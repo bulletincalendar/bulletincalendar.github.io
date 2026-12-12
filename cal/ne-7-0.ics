@@ -23,4 +23,68 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-7-con4-20261216@bulletin-to-calendar
+DTSTAMP:20261212T215551Z
+SUMMARY:Advent Reconciliation Service at St. Helen
+DTSTART;TZID=America/New_York:20261216T183000
+DTEND;TZID=America/New_York:20261216T190000
+LOCATION:St. Helen\, 605 Granville Pl\, Dayton\, OH 45431
+DESCRIPTION:Prayer service\, then confessions with seven priests.\nEnd ti
+ me not printed\, so it is set to 30 minutes.\nSource: Bread of Life / Pa
+ n de Vida family bulletin\, Dec 13\, 2026\, page 3. https://stmarydayton
+ .org/bulletins/2026/2026-12-13-EN.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-eve6-20261219@bulletin-to-calendar
+DTSTAMP:20261212T215551Z
+SUMMARY:Romero Rosary for Immigrants and Migrants at St. Helen
+DTSTART;TZID=America/New_York:20261219T103000
+DTEND;TZID=America/New_York:20261219T113000
+LOCATION:St. Helen\, 605 Granville Pl\, Dayton\, OH 45431
+DESCRIPTION:Social Justice Committee\, third Saturday monthly.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: Bread of Life / Pan de Vi
+ da family bulletin\, Dec 13\, 2026\, page 3. https://stmarydayton.org/bu
+ lletins/2026/2026-12-13-EN.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-lit11-20261224@bulletin-to-calendar
+DTSTAMP:20261212T215551Z
+SUMMARY:Christmas Eve Mass at St. Helen
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. Helen\, 605 Granville Pl\, Dayton\, OH 45431
+DESCRIPTION:Carols at 4:45 p.m.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 13\, 2
+ 026\, page 3. https://stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-lit15-20261225@bulletin-to-calendar
+DTSTAMP:20261212T215551Z
+SUMMARY:Christmas Midnight Mass at St. Helen
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Helen\, 605 Granville Pl\, Dayton\, OH 45431
+DESCRIPTION:Carols at 11:30 p.m. Dec 24.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Bread of Life / Pan de Vida family bulletin\, D
+ ec 13\, 2026\, page 3. https://stmarydayton.org/bulletins/2026/2026-12-1
+ 3-EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-eve23-20261220@bulletin-to-calendar
+DTSTAMP:20261212T215551Z
+SUMMARY:Baptism Workshop at St. Helen
+DTSTART;TZID=America/New_York:20261220T130000
+DTEND;TZID=America/New_York:20261220T140000
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270207T045959Z
+LOCATION:St. Helen\, 605 Granville Pl\, Dayton\, OH 45431
+DESCRIPTION:Required before baptism\; this or the Immaculate Conception s
+ ession.\nEnd time not printed\, so it is set to 1 hour.\nSource: Bread o
+ f Life / Pan de Vida family bulletin\, Dec 13\, 2026\, page 3. https://s
+ tmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -23,4 +23,54 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-7-lit8-20261220@bulletin-to-calendar
+DTSTAMP:20261212T215551Z
+SUMMARY:Lessons and Carols at St. Mary
+DTSTART;TZID=America/New_York:20261220T160000
+DTEND;TZID=America/New_York:20261220T170000
+LOCATION:St. Mary\, 310 Allen St\, Dayton\, OH 45410
+DESCRIPTION:St. Mary choir directed by Jeff Hecht.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family bu
+ lletin\, Dec 13\, 2026\, page 6. https://stmarydayton.org/bulletins/2026
+ /2026-12-13-EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-lit12-20261224@bulletin-to-calendar
+DTSTAMP:20261212T215551Z
+SUMMARY:Christmas Eve Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+LOCATION:St. Mary\, 310 Allen St\, Dayton\, OH 45410
+DESCRIPTION:Carols at 6:30 p.m.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 13\, 2
+ 026\, page 3. https://stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-lit18-20261225@bulletin-to-calendar
+DTSTAMP:20261212T215551Z
+SUMMARY:Christmas Day Mass in Spanish at St. Mary
+DTSTART;TZID=America/New_York:20261225T123000
+DTEND;TZID=America/New_York:20261225T133000
+LOCATION:St. Mary\, 310 Allen St\, Dayton\, OH 45410
+DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: Bread of Life / Pan de Vida family bulletin\, Dec 13\, 2026\, page 
+ 3. https://stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-con21-20261213@bulletin-to-calendar
+DTSTAMP:20261212T215551Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261213T091500
+DTEND;TZID=America/New_York:20261213T094500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270207T045959Z
+LOCATION:St. Mary\, 310 Allen St\, Dayton\, OH 45410
+DESCRIPTION:Before the 9:45 a.m. Mass.\nStart time worked out from the Ma
+ ss time printed.\nEnd time not printed\, so it is set to 30 minutes.\nSo
+ urce: Bread of Life / Pan de Vida family bulletin\, Dec 13\, 2026\, page
+  2. https://stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR
