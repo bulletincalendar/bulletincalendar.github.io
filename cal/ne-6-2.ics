@@ -24,35 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-6-fel10-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Program and Lunch
-DTSTART;TZID=America/New_York:20261209T120000
-DTEND;TZID=America/New_York:20261209T140000
-LOCATION:St. Gaspar Family of Parishes
-DESCRIPTION:Englewood Civic Band\; reserve by noon Dec 7.\nSource: St. Ga
- spar family bulletin\, Dec 6\, 2026\, page 5. https://bulletins.discover
- mass.com/download.php?bulletin=Btcx%2F5Ldp10avZmX576%2Bw9r%2Fpo4V3CoE3Dl
- tnMIv46sxinkqscNjYHEHoCqhrEcGWqOW6vN53nwfiewnyZhyPwYUepBckQTTzlTJaRdWHrQ
- %3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-6-dea16-20261211@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Military Prayer List Names Due at St. Rita
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-LOCATION:St. Rita\, 5401 N Main St\, Dayton\, OH 45415
-DESCRIPTION:Email communications@preciousbloodchurch.org or call the pari
- sh office.\nNo time printed.\nSource: St. Gaspar family bulletin\, Dec 6
- \, 2026\, page 10. https://bulletins.discovermass.com/download.php?bulle
- tin=Btcx%2F5Ldp10avZmX576%2Bw9r%2Fpo4V3CoE3DltnMIv46sxinkqscNjYHEHoCqhrE
- cGWqOW6vN53nwfiewnyZhyPwYUepBckQTTzlTJaRdWHrQ%3D\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-6-lit17-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Healing Mass at St. Rita
 DTSTART;TZID=America/New_York:20261212T163000
 DTEND;TZID=America/New_York:20261212T173000
@@ -65,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-fel19-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Donut Sunday at St. Rita
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
@@ -78,7 +51,7 @@ DESCRIPTION:After the 8:30 a.m. Mass.\nNo time printed.\nSource: St. Gasp
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-dea23-20261214@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Giving Tree Gift Cards Due at St. Rita
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
@@ -92,7 +65,7 @@ DESCRIPTION:Return to the box at your church\; $20 or $25 suggested.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve25-20261220@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Church Decorating at St. Rita
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -105,7 +78,7 @@ DESCRIPTION:After the 8:30 a.m. Mass\; all ages welcome.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve27-20270107@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -119,11 +92,11 @@ DESCRIPTION:First class\; free\; register via Flocknote or St. Paul offic
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-con3-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Rita
 DTSTART;TZID=America/New_York:20261212T153000
 DTEND;TZID=America/New_York:20261212T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
 LOCATION:St. Rita\, 5401 N Main St\, Dayton\, OH 45415
 DESCRIPTION:Before the 4:30 p.m. Mass\; location rotates every 4 months.\
  nStart time worked out from the Mass time printed.\nSource: St. Gaspar f
@@ -134,11 +107,11 @@ DESCRIPTION:Before the 4:30 p.m. Mass\; location rotates every 4 months.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-ado4-20270107@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Benediction and Adoration at St. Rita
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T173000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270204T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270207T045959Z
 LOCATION:St. Rita\, 5401 N Main St\, Dayton\, OH 45415
 DESCRIPTION:Location rotates every 4 months.\nSource: St. Gaspar family b
  ulletin\, Dec 6\, 2026\, page 3. https://bulletins.discovermass.com/down
@@ -148,11 +121,11 @@ DESCRIPTION:Location rotates every 4 months.\nSource: St. Gaspar family b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit6-20261214@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Miraculous Medal Novena at St. Rita
 DTSTART;TZID=America/New_York:20261214T113000
 DTEND;TZID=America/New_York:20261214T123000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270207T045959Z
 LOCATION:St. Rita\, 5401 N Main St\, Dayton\, OH 45415
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  aspar family bulletin\, Dec 6\, 2026\, page 3. https://bulletins.discove

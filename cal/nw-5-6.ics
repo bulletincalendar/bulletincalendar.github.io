@@ -24,49 +24,39 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-5-you12-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Junior High Youth Ministry
-DTSTART;TZID=America/New_York:20261209T201500
-DTEND;TZID=America/New_York:20261209T210000
-LOCATION:NWV Family of Parishes
-DESCRIPTION:Source: NWV family bulletin\, Nov 29\, 2026. https://files.cd
- n-files-a.com/uploads/10753125/normal_6b047ee5accb7.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-dea15-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Advent Giving Tree Donations Due
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:NWV Family of Parishes
-DESCRIPTION:Drop off at the main entrance.\nNo time printed.\nSource: NWV
-  family bulletin\, Nov 29\, 2026. https://files.cdn-files-a.com/uploads/
- 10753125/normal_6b047ee5accb7.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-you18-20261216@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:NW-5-you38-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:High School Youth Ministry
 DTSTART;TZID=America/New_York:20261216T201500
 DTEND;TZID=America/New_York:20261216T210000
 LOCATION:NWV Family of Parishes
-DESCRIPTION:Source: NWV family bulletin\, Nov 29\, 2026. https://files.cd
- n-files-a.com/uploads/10753125/normal_6b047ee5accb7.pdf\nUnofficial. Che
- ck the bulletin before you go.
+DESCRIPTION:Source: NWV family bulletin\, Dec 13\, 2026\, page 4. https:/
+ /files.cdn-files-a.com/uploads/10753125/normal_6b1967db351d2.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-5-fel22-20270103@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:NW-5-fel41-20270103@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:St. Anne Ladies Sodality Christmas Party
 DTSTART;TZID=America/New_York:20270103T123000
 DTEND;TZID=America/New_York:20270103T133000
 LOCATION:Frenchtown Hall
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
- amily bulletin\, Nov 29\, 2026. https://files.cdn-files-a.com/uploads/10
- 753125/normal_6b047ee5accb7.pdf\nUnofficial. Check the bulletin before y
- ou go.
+DESCRIPTION:Bring a covered dish\; RSVP by Dec. 31 to Dena Wuebker.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: NWV family bulletin\
+ , Dec 13\, 2026\, page 5. https://files.cdn-files-a.com/uploads/10753125
+ /normal_6b1967db351d2.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-5-fel43-20270130@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:St. Nicholas Parish Appreciation Dinner and Dance
+DTSTART;TZID=America/New_York:20270130T170000
+DTEND;TZID=America/New_York:20270130T180000
+LOCATION:Osgood Community Veterans Center
+DESCRIPTION:Social hour 5 p.m.\, dinner 6 p.m.\; raffle prize donations w
+ elcome.\nEnd time not printed\, so it is set to 1 hour.\nSource: NWV fam
+ ily bulletin\, Dec 13\, 2026\, page 6. https://files.cdn-files-a.com/upl
+ oads/10753125/normal_6b1967db351d2.pdf\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 END:VCALENDAR

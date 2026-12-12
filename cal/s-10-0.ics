@@ -24,137 +24,117 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-10-lit4-20261224@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Uptown Catholic Family of Parishes
-DESCRIPTION:Church not printed in the bulletin.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: Uptown Catholic family bulletin\, Dec 6\
- , 2026\, page 4. https://files.ecatholic.com/29515/documents/2026/12/Upt
- own%20Catholic%2012-6%20.pdf\nUnofficial. Check the bulletin before you 
- go.
+UID:S-10-dea2-20261217@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Food Pantry Giving Tree Gifts Due
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+LOCATION:Parish Office
+DESCRIPTION:Return gifts to the parish office by noon.\nNo time printed.\
+ nSource: Uptown Catholic family bulletin\, Dec 13\, 2026\, page 3. https
+ ://files.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%2012-13
+ %20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-10-lit5-20261225@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Uptown Catholic Family of Parishes
-DESCRIPTION:Church not printed in the bulletin.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: Uptown Catholic family bulletin\, Dec 6\
- , 2026\, page 4. https://files.ecatholic.com/29515/documents/2026/12/Upt
- own%20Catholic%2012-6%20.pdf\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-10-dea15-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Giving Tree Gifts Due
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Uptown Catholic Family of Parishes
-DESCRIPTION:Return wrapped gifts for the St. George Food Pantry.\nNo time
-  printed.\nSource: Uptown Catholic family bulletin\, Dec 6\, 2026\, page
+UID:S-10-eve3-20261218@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Food Pantry Christmas Setup
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T210000
+LOCATION:St. George Food Pantry
+DESCRIPTION:Christmas Elves volunteers needed\; register with the online 
+ sign-up.\nSource: Uptown Catholic family bulletin\, Dec 13\, 2026\, page
   3. https://files.ecatholic.com/29515/documents/2026/12/Uptown%20Catholi
- c%2012-6%20.pdf\nUnofficial. Check the bulletin before you go.
+ c%2012-13%20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-10-eve16-20261219@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:S-10-eve4-20261219@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Food Pantry Christmas Distribution
 DTSTART;TZID=America/New_York:20261219T093000
 DTEND;TZID=America/New_York:20261219T160000
 LOCATION:St. George Food Pantry
-DESCRIPTION:Volunteers needed\; questions to Brenda Beluan.\nSource: Upto
- wn Catholic family bulletin\, Dec 6\, 2026\, page 3. https://files.ecath
- olic.com/29515/documents/2026/12/Uptown%20Catholic%2012-6%20.pdf\nUnoffi
- cial. Check the bulletin before you go.
+DESCRIPTION:Volunteers needed\; questions to Brenda Beluan\, 513-300-6811
+ .\nSource: Uptown Catholic family bulletin\, Dec 13\, 2026\, page 3. htt
+ ps://files.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%2012-
+ 13%20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-10-con6-20261210@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:S-10-con7-20261215@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Monica-St. George
-DTSTART;TZID=America/New_York:20261210T173000
-DTEND;TZID=America/New_York:20261210T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261215T173000
+DTEND;TZID=America/New_York:20261215T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270207T045959Z
 LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
  9
-DESCRIPTION:Reduced schedule until Jan 11\; see bulletin page 4.\nSource:
-  Uptown Catholic family bulletin\, Dec 6\, 2026\, page 1. https://files.
- ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%2012-6%20.pdf\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
+ e 1. https://files.ecatholic.com/29515/documents/2026/12/Uptown%20Cathol
+ ic%2012-13%20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-10-con7-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:S-10-con8-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Monica-St. George
-DTSTART;TZID=America/New_York:20261209T083000
-DTEND;TZID=America/New_York:20261209T093000
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261216T083000
+DTEND;TZID=America/New_York:20261216T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270207T045959Z
 LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
  9
-DESCRIPTION:Reduced schedule until Jan 11\; see bulletin page 4.\nSource:
-  Uptown Catholic family bulletin\, Dec 6\, 2026\, page 1. https://files.
- ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%2012-6%20.pdf\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
+ e 1. https://files.ecatholic.com/29515/documents/2026/12/Uptown%20Cathol
+ ic%2012-13%20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-10-con8-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:S-10-con9-20261212@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Monica-St. George
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T110000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
 LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
  9
-DESCRIPTION:None on Dec 26.\nSource: Uptown Catholic family bulletin\, De
- c 6\, 2026\, page 1. https://files.ecatholic.com/29515/documents/2026/12
- /Uptown%20Catholic%2012-6%20.pdf\nUnofficial. Check the bulletin before 
- you go.
+DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
+ e 1. https://files.ecatholic.com/29515/documents/2026/12/Uptown%20Cathol
+ ic%2012-13%20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-10-ado10-20261215@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:S-10-ado11-20261215@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Eucharistic Adoration at St. Monica-St. George
 DTSTART;TZID=America/New_York:20261215T100000
 DTEND;TZID=America/New_York:20261215T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
 LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
  9
-DESCRIPTION:Paused Dec 8 to Jan 11.\nSource: Uptown Catholic family bulle
- tin\, Dec 6\, 2026\, page 1. https://files.ecatholic.com/29515/documents
- /2026/12/Uptown%20Catholic%2012-6%20.pdf\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
+ e 1. https://files.ecatholic.com/29515/documents/2026/12/Uptown%20Cathol
+ ic%2012-13%20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-10-ado11-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:S-10-ado12-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Eucharistic Adoration at St. Monica-St. George
-DTSTART;TZID=America/New_York:20261209T083000
-DTEND;TZID=America/New_York:20261209T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261216T083000
+DTEND;TZID=America/New_York:20261216T120000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270207T045959Z
 LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
  9
-DESCRIPTION:Paused Dec 8 to Jan 11.\nSource: Uptown Catholic family bulle
- tin\, Dec 6\, 2026\, page 1. https://files.ecatholic.com/29515/documents
- /2026/12/Uptown%20Catholic%2012-6%20.pdf\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
+ e 1. https://files.ecatholic.com/29515/documents/2026/12/Uptown%20Cathol
+ ic%2012-13%20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-10-ado12-20261210@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:S-10-ado13-20261217@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Eucharistic Adoration at St. Monica-St. George
-DTSTART;TZID=America/New_York:20261210T083000
-DTEND;TZID=America/New_York:20261210T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261217T083000
+DTEND;TZID=America/New_York:20261217T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270207T045959Z
 LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
  9
-DESCRIPTION:Paused Dec 8 to Jan 11.\nSource: Uptown Catholic family bulle
- tin\, Dec 6\, 2026\, page 1. https://files.ecatholic.com/29515/documents
- /2026/12/Uptown%20Catholic%2012-6%20.pdf\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
+ e 1. https://files.ecatholic.com/29515/documents/2026/12/Uptown%20Cathol
+ ic%2012-13%20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,97 +24,99 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-3-lit9-20261225@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:SE-3-eve4-20261217@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:SMS Christmas Musical
+DTSTART;TZID=America/New_York:20261217T183000
+DTEND;TZID=America/New_York:20261217T193000
+LOCATION:Eagles
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.disc
+ overmass.com/download.php?bulletin=06bzkOE4v%2F3bsinpwXe1kqCcIWJLwnwrtHA
+ qeqb2T71D9DPRbJAcqwmvs99d42yGxl1DwB11HphhyWKgd67Vz7SRxf6waHBBy7b2H%2Fsj9
+ Eg%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-lit7-20261225@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Midnight Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
 LOCATION:St. Mary\, 6647 Van Buren St\, Georgetown\, OH 45121
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
- d Heart family bulletin\, Dec 6\, 2026\, page 6. https://bulletins.disco
- vermass.com/download.php?bulletin=k9S9SV5fcNJj4k1G2mDYgWhUkqkB1v7IKpsmIG
- d1A615uUeUoJcJAQZu9GUIhWHupzCsFw40pk4E%2F%2FJN4R5Jmv8pX0edrIeQqIk6GbtXS8
- Q%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Midnight on the night of Dec 24.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 13\, 202
+ 6\, page 6. https://bulletins.discovermass.com/download.php?bulletin=06b
+ zkOE4v%2F3bsinpwXe1kqCcIWJLwnwrtHAqeqb2T71D9DPRbJAcqwmvs99d42yGxl1DwB11H
+ phhyWKgd67Vz7SRxf6waHBBy7b2H%2Fsj9Eg%3D\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-3-lit13-20261231@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:SE-3-lit11-20261231@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Mary\, 6647 Van Buren St\, Georgetown\, OH 45121
 DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Sacred Heart family bulletin\, Dec 6\, 2026\, page 6. https:
- //bulletins.discovermass.com/download.php?bulletin=k9S9SV5fcNJj4k1G2mDYg
- WhUkqkB1v7IKpsmIGd1A615uUeUoJcJAQZu9GUIhWHupzCsFw40pk4E%2F%2FJN4R5Jmv8pX
- 0edrIeQqIk6GbtXS8Q%3D\nUnofficial. Check the bulletin before you go.
+ r.\nSource: Sacred Heart family bulletin\, Dec 13\, 2026\, page 6. https
+ ://bulletins.discovermass.com/download.php?bulletin=06bzkOE4v%2F3bsinpwX
+ e1kqCcIWJLwnwrtHAqeqb2T71D9DPRbJAcqwmvs99d42yGxl1DwB11HphhyWKgd67Vz7SRxf
+ 6waHBBy7b2H%2Fsj9Eg%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-con21-20261217@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261217T180000
+DTEND;TZID=America/New_York:20261217T184500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270207T045959Z
+LOCATION:St. Mary\, 6647 Van Buren St\, Georgetown\, OH 45121
+DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 13\, 2026\, page 3
+ . https://bulletins.discovermass.com/download.php?bulletin=06bzkOE4v%2F3
+ bsinpwXe1kqCcIWJLwnwrtHAqeqb2T71D9DPRbJAcqwmvs99d42yGxl1DwB11HphhyWKgd67
+ Vz7SRxf6waHBBy7b2H%2Fsj9Eg%3D\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con25-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Advent Confession at St. Mary
-DTSTART;TZID=America/New_York:20261212T140000
-DTEND;TZID=America/New_York:20261212T150000
-LOCATION:St. Mary\, 6647 Van Buren St\, Georgetown\, OH 45121
-DESCRIPTION:Advent confession schedule.\nSource: Sacred Heart family bull
- etin\, Dec 6\, 2026\, page 6. https://bulletins.discovermass.com/downloa
- d.php?bulletin=k9S9SV5fcNJj4k1G2mDYgWhUkqkB1v7IKpsmIGd1A615uUeUoJcJAQZu9
- GUIhWHupzCsFw40pk4E%2F%2FJN4R5Jmv8pX0edrIeQqIk6GbtXS8Q%3D\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-3-con26-20261219@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Advent Confession at St. Mary
-DTSTART;TZID=America/New_York:20261219T140000
-DTEND;TZID=America/New_York:20261219T150000
-LOCATION:St. Mary\, 6647 Van Buren St\, Georgetown\, OH 45121
-DESCRIPTION:Advent confession schedule.\nSource: Sacred Heart family bull
- etin\, Dec 6\, 2026\, page 6. https://bulletins.discovermass.com/downloa
- d.php?bulletin=k9S9SV5fcNJj4k1G2mDYgWhUkqkB1v7IKpsmIGd1A615uUeUoJcJAQZu9
- GUIhWHupzCsFw40pk4E%2F%2FJN4R5Jmv8pX0edrIeQqIk6GbtXS8Q%3D\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-3-con30-20261210@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20261210T180000
-DTEND;TZID=America/New_York:20261210T184500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261212T140000
+DTEND;TZID=America/New_York:20261212T143000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
 LOCATION:St. Mary\, 6647 Van Buren St\, Georgetown\, OH 45121
-DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 6\, 2026\, page 3.
-  https://bulletins.discovermass.com/download.php?bulletin=k9S9SV5fcNJj4k
- 1G2mDYgWhUkqkB1v7IKpsmIGd1A615uUeUoJcJAQZu9GUIhWHupzCsFw40pk4E%2F%2FJN4R
- 5Jmv8pX0edrIeQqIk6GbtXS8Q%3D\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ acred Heart family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.
+ discovermass.com/download.php?bulletin=06bzkOE4v%2F3bsinpwXe1kqCcIWJLwnw
+ rtHAqeqb2T71D9DPRbJAcqwmvs99d42yGxl1DwB11HphhyWKgd67Vz7SRxf6waHBBy7b2H%2
+ Fsj9Eg%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-3-ado36-20261210@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:SE-3-ado28-20261217@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Eucharistic Adoration at St. Mary
-DTSTART;TZID=America/New_York:20261210T150000
-DTEND;TZID=America/New_York:20261210T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261217T150000
+DTEND;TZID=America/New_York:20261217T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270207T045959Z
 LOCATION:St. Mary\, 6647 Van Buren St\, Georgetown\, OH 45121
 DESCRIPTION:Benediction at 7 p.m.\nSource: Sacred Heart family bulletin\,
-  Dec 6\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
- bulletin=k9S9SV5fcNJj4k1G2mDYgWhUkqkB1v7IKpsmIGd1A615uUeUoJcJAQZu9GUIhWH
- upzCsFw40pk4E%2F%2FJN4R5Jmv8pX0edrIeQqIk6GbtXS8Q%3D\nUnofficial. Check t
- he bulletin before you go.
+  Dec 13\, 2026\, page 3. https://bulletins.discovermass.com/download.php
+ ?bulletin=06bzkOE4v%2F3bsinpwXe1kqCcIWJLwnwrtHAqeqb2T71D9DPRbJAcqwmvs99d
+ 42yGxl1DwB11HphhyWKgd67Vz7SRxf6waHBBy7b2H%2Fsj9Eg%3D\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-3-fel44-20261210@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:SE-3-fel31-20261217@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Men's S-3 Project at St. Mary
-DTSTART;TZID=America/New_York:20261210T191500
-DTEND;TZID=America/New_York:20261210T201500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261217T191500
+DTEND;TZID=America/New_York:20261217T201500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270207T045959Z
 LOCATION:St. Mary\, 6647 Van Buren St\, Georgetown\, OH 45121
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
- d Heart family bulletin\, Dec 6\, 2026\, page 3. https://bulletins.disco
- vermass.com/download.php?bulletin=k9S9SV5fcNJj4k1G2mDYgWhUkqkB1v7IKpsmIG
- d1A615uUeUoJcJAQZu9GUIhWHupzCsFw40pk4E%2F%2FJN4R5Jmv8pX0edrIeQqIk6GbtXS8
- Q%3D\nUnofficial. Check the bulletin before you go.
+ d Heart family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.disc
+ overmass.com/download.php?bulletin=06bzkOE4v%2F3bsinpwXe1kqCcIWJLwnwrtHA
+ qeqb2T71D9DPRbJAcqwmvs99d42yGxl1DwB11HphhyWKgd67Vz7SRxf6waHBBy7b2H%2Fsj9
+ Eg%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

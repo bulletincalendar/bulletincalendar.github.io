@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-4-lit8-20261224@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Eve Mass at Incarnation
 DTSTART;TZID=America/New_York:20261224T153000
 DTEND;TZID=America/New_York:20261224T163000
@@ -38,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-lit10-20261224@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Eve Mass at Incarnation
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -51,7 +51,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-lit12-20261225@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Midnight Mass at Incarnation
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -64,7 +64,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-lit14-20261225@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Day Mass at Incarnation
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -76,21 +76,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
  k5V2WOH8%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-4-con16-20261210@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Advent Penance Service at Incarnation
-DTSTART;TZID=America/New_York:20261210T190000
-DTEND;TZID=America/New_York:20261210T210000
-LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
-DESCRIPTION:Source: Our Lady of Light family bulletin\, Dec 6\, 2026\, pa
- ge 3. https://bulletins.discovermass.com/download.php?bulletin=uEASsj21R
- ovj%2Fpj6QBJqThBGi1JaVSFkKfXG9tBj56MVuoy8n1muT9WHg66a7Fn4kaC5ojV76reOU67
- Oh1XOw2z%2BQ%2BbPB8OKtDck5V2WOH8%3D\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-4-you35-20261220@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:EDGE Christmas Party at Incarnation
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -104,7 +91,7 @@ DESCRIPTION:Middle school\; time not printed.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-dea36-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:CYO Basketball K to 3Rd Grade Registration Deadline at Incarnatio
  n
 DTSTART;VALUE=DATE:20261212
@@ -118,7 +105,7 @@ DESCRIPTION:Register at incarnationcyo.org.\nNo time printed.\nSource: Ou
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-dea37-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Kindness Gifts and Cookies Due at Incarnation
 DTSTART;TZID=America/New_York:20261213T130000
 DTEND;TZID=America/New_York:20261213T131500
@@ -132,7 +119,7 @@ DESCRIPTION:Drop off before or after Mass.\nSource: Our Lady of Light fam
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-dea39-20261217@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Flower Memorial Requests Due
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
@@ -146,7 +133,7 @@ DESCRIPTION:Return form and donation in collection basket or parish offic
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve42-20270108@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:OLL Men's Retreat
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -160,11 +147,11 @@ DESCRIPTION:Through Jan 10\; commuter registration still open.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-con17-20261215@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at Incarnation
 DTSTART;TZID=America/New_York:20261215T120000
 DTEND;TZID=America/New_York:20261215T130000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
 LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
 DESCRIPTION:No confessions Dec 8.\nSource: Our Lady of Light family bulle
  tin\, Dec 6\, 2026\, page 2. https://bulletins.discovermass.com/download
@@ -174,11 +161,11 @@ DESCRIPTION:No confessions Dec 8.\nSource: Our Lady of Light family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-con20-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at Incarnation
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
 LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
 DESCRIPTION:Source: Our Lady of Light family bulletin\, Dec 6\, 2026\, pa
  ge 2. https://bulletins.discovermass.com/download.php?bulletin=uEASsj21R
@@ -188,11 +175,11 @@ DESCRIPTION:Source: Our Lady of Light family bulletin\, Dec 6\, 2026\, pa
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-you32-20261215@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Life Teen Breakfast Club at Incarnation
 DTSTART;TZID=America/New_York:20261215T063000
 DTEND;TZID=America/New_York:20261215T073000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
 LOCATION:Church\, Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 
  45459
 DESCRIPTION:High school\; 6:30 a.m. Mass\, then Bible study.\nSource: Our

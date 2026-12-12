@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-5-eve13-20261210@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Baptism Workshop at St. James the Greater
-DTSTART;TZID=America/New_York:20261210T173000
-DTEND;TZID=America/New_York:20261210T183000
-LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
-DESCRIPTION:Required before scheduling a child's Baptism.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: Mary\, Queen of Heaven family 
- bulletin\, Dec 6\, 2026\, page 9. https://files.ecatholic.com/34184/bull
- etins/20261206.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SW-5-eve19-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Cookie and Juice Collection at St. James the Greater
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
@@ -50,7 +38,7 @@ DESCRIPTION:Drop off before all Masses Dec 12-13\; for St. Anthony Minist
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-you26-20261221@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Hunger Service Project at St. James the Greater
 DTSTART;TZID=America/New_York:20261221T184500
 DTEND;TZID=America/New_York:20261221T200000
@@ -62,12 +50,12 @@ DESCRIPTION:Making PB&J sandwiches for Our Daily Bread.\nSource: Mary\, Q
   before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-5-con9-20261211@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:SW-5-con9-20261218@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. James the Greater
-DTSTART;TZID=America/New_York:20261211T090000
-DTEND;TZID=America/New_York:20261211T100000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261218T090000
+DTEND;TZID=America/New_York:20261218T100000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270207T045959Z
 LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
 DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 6\, 2026
  \, page 3. https://files.ecatholic.com/34184/bulletins/20261206.pdf\nUno

@@ -24,113 +24,117 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:C-3-lit5-20261203@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Our Lady of Guadalupe Novena at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261203T190000
-DTEND;TZID=America/New_York:20261203T200000
-LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
- 036
-DESCRIPTION:Nightly through Dec 11\; Monday Dec 7 is at 8 p.m.\nEnd time 
- not printed\, so it is set to 1 hour.\nSource: Our Lady of Hope family b
- ulletin\, Dec 6\, 2026\, page 11. https://www.olohparishfamily.org/about
- /bulletins/297-2026-12-06-second-sunday-of-advent/file\nUnofficial. Chec
- k the bulletin before you go.
+UID:C-3-lit1-20261224@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Eve Mass at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:No incense.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https
+ ://www.olohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-
+ of-advent/file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-lit6-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Our Lady of Guadalupe Mass at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261212T120000
-DTEND;TZID=America/New_York:20261212T130000
-LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
- 036
-DESCRIPTION:Celebration Mass for the feast.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: Our Lady of Hope family bulletin\, Dec 6\, 2
- 026\, page 6. https://www.olohparishfamily.org/about/bulletins/297-2026-
- 12-06-second-sunday-of-advent/file\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-fel7-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Our Lady of Guadalupe Celebration at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261212T130000
-DTEND;TZID=America/New_York:20261212T140000
-LOCATION:Cafe\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 4503
- 6
-DESCRIPTION:Fellowship after Mass\; bring a dish.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: Our Lady of Hope family bulletin\, Dec
-  6\, 2026\, page 6. https://www.olohparishfamily.org/about/bulletins/297
- -2026-12-06-second-sunday-of-advent/file\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-lit8-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Rosary and Mantle Healing Service at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261212T163000
-DTEND;TZID=America/New_York:20261212T173000
-LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:Our Lady of Guadalupe mantle healing service.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: Our Lady of Hope family bullet
- in\, Dec 6\, 2026\, page 12. https://www.olohparishfamily.org/about/bull
- etins/297-2026-12-06-second-sunday-of-advent/file\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-dea26-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Christmas Flower Donation Deadline
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Our Lady of Hope Family of Parishes
-DESCRIPTION:Donations to be listed in the Dec 20 bulletin.\nNo time print
- ed.\nSource: Our Lady of Hope family bulletin\, Dec 6\, 2026. https://ww
- w.olohparishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-a
- dvent/file\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-dea27-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Advent Giving Tree Gifts Due at St. Francis de Sales
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:C-3-lit2-20261224@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Eve Mass at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
 LOCATION:St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45036
-DESCRIPTION:Return gifts by Dec 13.\nNo time printed.\nSource: Our Lady o
- f Hope family bulletin\, Dec 6\, 2026\, page 10. https://www.olohparishf
- amily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent/file\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:No incense.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https
+ ://www.olohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-
+ of-advent/file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-dea28-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Angel Tree Gifts Due at St. Philip the Apostle
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Narthex\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:Return wrapped gifts to the narthex.\nNo time printed.\nSourc
- e: Our Lady of Hope family bulletin\, Dec 6\, 2026\, page 9. https://www
- .olohparishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-ad
- vent/file\nUnofficial. Check the bulletin before you go.
+UID:C-3-lit3-20261224@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Eve Mass at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-dea29-20270102@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Little Miami Food Pantry Donation Deadline at St. Philip the Apos
- tle
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
+UID:C-3-lit4-20261224@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Eve Mass at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45036
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-lit5-20261225@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Midnight Mass at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45036
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-lit6-20261225@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Day Mass at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-lit7-20261225@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Day Mass at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45036
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-lit8-20261225@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Day Mass (Spanish) at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261225T133000
+DTEND;TZID=America/New_York:20261225T143000
+LOCATION:St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45036
+DESCRIPTION:Misa en Español.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. 
+ https://www.olohparishfamily.org/about/bulletins/300-2026-12-13-third-su
+ nday-of-advent/file\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-you30-20261220@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Middle School Youth Ministry at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261220T130000
+DTEND;TZID=America/New_York:20261220T140000
 LOCATION:Undercroft\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45
  152
-DESCRIPTION:Non-perishable food drop-off.\nNo time printed.\nSource: Our 
- Lady of Hope family bulletin\, Dec 6\, 2026\, page 9. https://www.olohpa
- rishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent/fi
- le\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 5. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-eve30-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:C-3-eve31-20261213@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Baptism Preparation Class at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261213T124500
 DTEND;TZID=America/New_York:20261213T134500
@@ -138,265 +142,456 @@ LOCATION:Undercroft\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45
  152
 DESCRIPTION:Required for parents of a first child.\nEnd time not printed\
  , so it is set to 1 hour.\nSource: Our Lady of Hope family bulletin\, De
- c 6\, 2026\, page 2. https://www.olohparishfamily.org/about/bulletins/29
- 7-2026-12-06-second-sunday-of-advent/file\nUnofficial. Check the bulleti
+ c 13\, 2026\, page 2. https://www.olohparishfamily.org/about/bulletins/3
+ 00-2026-12-13-third-sunday-of-advent/file\nUnofficial. Check the bulleti
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-eve31-20270109@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:C-3-eve32-20270109@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Baptism Preparation Class at St. Francis de Sales
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 LOCATION:St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45036
 DESCRIPTION:Call the office to schedule.\nNo time printed.\nSource: Our L
- ady of Hope family bulletin\, Dec 6\, 2026\, page 2. https://www.olohpar
- ishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent/fil
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 2. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
  e\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-ado9-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Perpetual Eucharistic Adoration at St. Francis de Sales
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270203
+UID:C-3-eve33-20261214@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Church Cleaning at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261214T100000
+DTEND;TZID=America/New_York:20261214T110000
+LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 5. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-eve34-20261214@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Church Cleaning at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261214T190000
+DTEND;TZID=America/New_York:20261214T200000
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
-DESCRIPTION:Continuous from Monday 8 a.m. to Saturday 7 a.m.\nNo time pri
- nted.\nSource: Our Lady of Hope family bulletin\, Dec 6\, 2026\, page 4.
-  https://www.olohparishfamily.org/about/bulletins/297-2026-12-06-second-
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 5. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-eve35-20261215@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:School Christmas Program\, Grades K to 1 at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T200000
+LOCATION:Hohlmayer Hall\, St. Francis de Sales\, 20 Desales Ave\, Lebanon
+ \, OH 45036
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 5. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-eve36-20261217@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:School Christmas Program\, Grades 2 to 4 at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261217T190000
+DTEND;TZID=America/New_York:20261217T200000
+LOCATION:Hohlmayer Hall\, St. Francis de Sales\, 20 Desales Ave\, Lebanon
+ \, OH 45036
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 5. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-eve37-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:COR Men's Group at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T200000
+LOCATION:St. John Room\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH
+  45152
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 11. https://www.olohp
+ arishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fi
+ le\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-fel38-20261220@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:La Posada at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261220T140000
+DTEND;TZID=America/New_York:20261220T150000
+LOCATION:Cafe\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 4503
+ 6
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 5. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-fel39-20261220@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Community Dinner at St. Francis de Sales
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:School Cafeteria\, St. Francis de Sales\, 20 Desales Ave\, Leban
+ on\, OH 45036
+DESCRIPTION:After the 1:30 p.m. Spanish Mass\; bring a dish.\nNo time pri
+ nted.\nSource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 3
+ . https://www.olohparishfamily.org/about/bulletins/300-2026-12-13-third-
  sunday-of-advent/file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-ado10-20261215@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Eucharistic Adoration at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261215T100000
-DTEND;TZID=America/New_York:20261215T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270204T045959Z
-LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:Exposition on Tuesdays.\nSource: Our Lady of Hope family bull
- etin\, Dec 6\, 2026\, page 4. https://www.olohparishfamily.org/about/bul
- letins/297-2026-12-06-second-sunday-of-advent/file\nUnofficial. Check th
- e bulletin before you go.
+UID:C-3-dea40-20261213@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Flower Donation Deadline
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:Our Lady of Hope Family of Parishes
+DESCRIPTION:No time printed.\nSource: Our Lady of Hope family bulletin\, 
+ Dec 13\, 2026\, page 11. https://www.olohparishfamily.org/about/bulletin
+ s/300-2026-12-13-third-sunday-of-advent/file\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-ado11-20261210@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:24-Hour Eucharistic Adoration at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261210T100000
-DTEND;TZID=America/New_York:20261210T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270204T045959Z
-LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:Ends 8:30 a.m. Friday.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: Our Lady of Hope family bulletin\, Dec 6\, 2026\, pag
- e 4. https://www.olohparishfamily.org/about/bulletins/297-2026-12-06-sec
- ond-sunday-of-advent/file\nUnofficial. Check the bulletin before you go.
+UID:C-3-dea41-20261213@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Advent Giving Tree Gifts Due at St. Francis de Sales
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45036
+DESCRIPTION:Return gifts at the Masses this weekend.\nNo time printed.\nS
+ ource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 5. https:
+ //www.olohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-o
+ f-advent/file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-ado12-20270101@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:First Friday Adoration at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T150000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270204T045959Z
-LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:Exposition on First Fridays.\nSource: Our Lady of Hope family
-  bulletin\, Dec 6\, 2026\, page 4. https://www.olohparishfamily.org/abou
- t/bulletins/297-2026-12-06-second-sunday-of-advent/file\nUnofficial. Che
- ck the bulletin before you go.
+UID:C-3-dea42-20261213@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Angel Tree Gifts Due at St. Philip the Apostle
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:Narthex\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:Return wrapped gifts.\nNo time printed.\nSource: Our Lady of 
+ Hope family bulletin\, Dec 13\, 2026\, page 10. https://www.olohparishfa
+ mily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/file\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-con13-20261215@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:C-3-dea43-20270102@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Little Miami Food Pantry Donation Deadline at St. Philip the Apos
+ tle
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Undercroft\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45
+ 152
+DESCRIPTION:Non-perishable food drop-off.\nNo time printed.\nSource: Our 
+ Lady of Hope family bulletin\, Dec 13\, 2026\, page 10. https://www.oloh
+ parishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/f
+ ile\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-eve44-20270205@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:OLOH Silent Retreat
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+LOCATION:Maria Stein
+DESCRIPTION:With Fr. Jesus Salinas.\nNo time printed.\nSource: Our Lady o
+ f Hope family bulletin\, Dec 13\, 2026\, page 11. https://www.olohparish
+ family.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/file\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-con9-20261215@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261215T173000
 DTEND;TZID=America/New_York:20261215T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Hope family bulletin\, Dec 6\, 2026\, page 5. https://www.olo
- hparishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent
+ ur Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.ol
+ ohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent
  /file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-con14-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:C-3-con10-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261209T080000
-DTEND;TZID=America/New_York:20261209T083000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261216T080000
+DTEND;TZID=America/New_York:20261216T083000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270207T045959Z
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Hope family bulletin\, Dec 6\, 2026\, page 5. https://www.olo
- hparishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent
+ ur Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.ol
+ ohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent
  /file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-con15-20261210@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:C-3-con11-20261217@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261210T093000
-DTEND;TZID=America/New_York:20261210T100000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261217T093000
+DTEND;TZID=America/New_York:20261217T100000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270207T045959Z
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Hope family bulletin\, Dec 6\, 2026\, page 5. https://www.olo
- hparishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent
- /file\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:No confessions on Christmas Eve.\nEnd time not printed\, so i
+ t is set to 30 minutes.\nSource: Our Lady of Hope family bulletin\, Dec 
+ 13\, 2026\, page 3. https://www.olohparishfamily.org/about/bulletins/300
+ -2026-12-13-third-sunday-of-advent/file\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-con16-20261210@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:C-3-con12-20261217@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261210T173000
-DTEND;TZID=America/New_York:20261210T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261217T173000
+DTEND;TZID=America/New_York:20261217T180000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270207T045959Z
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Hope family bulletin\, Dec 6\, 2026\, page 5. https://www.olo
- hparishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent
- /file\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:No confessions on Christmas Eve.\nEnd time not printed\, so i
+ t is set to 30 minutes.\nSource: Our Lady of Hope family bulletin\, Dec 
+ 13\, 2026\, page 3. https://www.olohparishfamily.org/about/bulletins/300
+ -2026-12-13-third-sunday-of-advent/file\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-con17-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:C-3-con13-20261212@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261212T140000
 DTEND;TZID=America/New_York:20261212T143000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Hope family bulletin\, Dec 6\, 2026\, page 5. https://www.olo
- hparishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent
+ ur Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.ol
+ ohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent
  /file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-con18-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:C-3-con14-20261212@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261212T160000
 DTEND;TZID=America/New_York:20261212T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Hope family bulletin\, Dec 6\, 2026\, page 5. https://www.olo
- hparishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent
+ ur Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.ol
+ ohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent
  /file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-con19-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:C-3-con15-20261213@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261213T093000
 DTEND;TZID=America/New_York:20261213T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270207T045959Z
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Hope family bulletin\, Dec 6\, 2026\, page 5. https://www.olo
- hparishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent
+ ur Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.ol
+ ohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent
  /file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-con20-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:C-3-con16-20261213@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270207T045959Z
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Hope family bulletin\, Dec 6\, 2026\, page 5. https://www.olo
- hparishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent
+ ur Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.ol
+ ohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent
  /file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-con21-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Confesiones en Español at St. Francis de Sales
+UID:C-3-con17-20261213@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Confession (Spanish) at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261213T123000
 DTEND;TZID=America/New_York:20261213T131500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270207T045959Z
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
-DESCRIPTION:Spanish confessions every Sunday.\nSource: Our Lady of Hope f
- amily bulletin\, Dec 6\, 2026\, page 11. https://www.olohparishfamily.or
- g/about/bulletins/297-2026-12-06-second-sunday-of-advent/file\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:Confesiones en Español.\nSource: Our Lady of Hope family bull
+ etin\, Dec 13\, 2026\, page 12. https://www.olohparishfamily.org/about/b
+ ulletins/300-2026-12-13-third-sunday-of-advent/file\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-eve22-20261214@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Sisters in Christ Bible Study at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261214T190000
-DTEND;TZID=America/New_York:20261214T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270204T045959Z
-LOCATION:Undercroft\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45
- 152
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Hope family bulletin\, Dec 6\, 2026\, page 5. https://www.olohpar
- ishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent/fil
- e\nUnofficial. Check the bulletin before you go.
+UID:C-3-ado18-20261214@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Perpetual Eucharistic Adoration at St. Francis de Sales
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270206
+LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
+ 036
+DESCRIPTION:Continuous from Monday 8 a.m. to Saturday 7 a.m.\nNo time pri
+ nted.\nSource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 4
+ . https://www.olohparishfamily.org/about/bulletins/300-2026-12-13-third-
+ sunday-of-advent/file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-eve23-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Women's Bible Study at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261209T113000
-DTEND;TZID=America/New_York:20261209T123000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270204T045959Z
-LOCATION:De Sales Room\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\
- , OH 45036
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Hope family bulletin\, Dec 6\, 2026\, page 5. https://www.olohpar
- ishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent/fil
- e\nUnofficial. Check the bulletin before you go.
+UID:C-3-ado19-20261215@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Eucharistic Adoration at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261215T100000
+DTEND;TZID=America/New_York:20261215T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
+LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
+ ge 4. https://www.olohparishfamily.org/about/bulletins/300-2026-12-13-th
+ ird-sunday-of-advent/file\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-ado20-20261217@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:24-Hour Eucharistic Adoration at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261217T100000
+DTEND;TZID=America/New_York:20261217T110000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270207T045959Z
+LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:Ends 8:30 a.m. Friday.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
+ ge 4. https://www.olohparishfamily.org/about/bulletins/300-2026-12-13-th
+ ird-sunday-of-advent/file\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-ado21-20270101@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:First Friday Adoration at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T150000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270207T045959Z
+LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
+ ge 4. https://www.olohparishfamily.org/about/bulletins/300-2026-12-13-th
+ ird-sunday-of-advent/file\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-lit22-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Prayer for Souls in Purgatory (Spanish) at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261216T170000
+DTEND;TZID=America/New_York:20261216T180000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270207T045959Z
+LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
+ 036
+DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
+ ge 12. https://www.olohparishfamily.org/about/bulletins/300-2026-12-13-t
+ hird-sunday-of-advent/file\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-lit23-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Rosary (Spanish)
+DTSTART;TZID=America/New_York:20261216T191500
+DTEND;TZID=America/New_York:20261216T201500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270207T045959Z
+LOCATION:St. Mark Room\, Pastoral Center
+DESCRIPTION:Santo Rosario.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 12. h
+ ttps://www.olohparishfamily.org/about/bulletins/300-2026-12-13-third-sun
+ day-of-advent/file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-eve24-20261215@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Lectio Divina (Spanish)
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270204T045959Z
-LOCATION:St. John Room\, New Pastoral Center
-DESCRIPTION:Spanish Lectio Divina on Tuesdays.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: Our Lady of Hope family bulletin\, Dec 6\
- , 2026\, page 11. https://www.olohparishfamily.org/about/bulletins/297-2
- 026-12-06-second-sunday-of-advent/file\nUnofficial. Check the bulletin b
- efore you go.
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
+LOCATION:St. John Room\, Pastoral Center
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 12. https://www.olohp
+ arishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fi
+ le\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-fel25-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:C-3-eve25-20270102@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Encuentro Matrimonial (Spanish)
+DTSTART;TZID=America/New_York:20270102T180000
+DTEND;TZID=America/New_York:20270102T190000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270207T045959Z
+LOCATION:De Sales Room\, Pastoral Center
+DESCRIPTION:For couples.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 12. htt
+ ps://www.olohparishfamily.org/about/bulletins/300-2026-12-13-third-sunda
+ y-of-advent/file\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-fel26-20261212@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Apostles of Friendship at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261212T083000
 DTEND;TZID=America/New_York:20261212T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
 LOCATION:De Sales Room\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\
  , OH 45036
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Hope family bulletin\, Dec 6\, 2026\, page 5. https://www.olohpar
- ishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent/fil
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 5. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
  e\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-you32-20261213@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:C-3-you27-20261213@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Youth Faith Formation at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261213T093000
+DTEND;TZID=America/New_York:20261213T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270207T045959Z
+LOCATION:School\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
+ 036
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 5. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-you28-20261213@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Youth Faith Formation at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270207T045959Z
 LOCATION:Undercroft\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45
  152
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Hope family bulletin\, Dec 6\, 2026\, page 5. https://www.olohpar
- ishfamily.org/about/bulletins/297-2026-12-06-second-sunday-of-advent/fil
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 5. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
+ e\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-you29-20261213@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:High School Youth Ministry at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261213T183000
+DTEND;TZID=America/New_York:20261213T193000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270207T045959Z
+LOCATION:Undercroft\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45
+ 152
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 13\, 2026\, page 5. https://www.olohpa
+ rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
  e\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

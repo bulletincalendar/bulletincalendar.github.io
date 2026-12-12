@@ -24,57 +24,56 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-3-lit7-20261224@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:SE-3-eve4-20261217@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:SMS Christmas Musical
+DTSTART;TZID=America/New_York:20261217T183000
+DTEND;TZID=America/New_York:20261217T193000
+LOCATION:Eagles
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.disc
+ overmass.com/download.php?bulletin=06bzkOE4v%2F3bsinpwXe1kqCcIWJLwnwrtHA
+ qeqb2T71D9DPRbJAcqwmvs99d42yGxl1DwB11HphhyWKgd67Vz7SRxf6waHBBy7b2H%2Fsj9
+ Eg%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-lit5-20261224@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Eve Mass at St. Michael
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
 LOCATION:St. Michael\, 16 N 4th St\, Ripley\, OH 45167
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
- d Heart family bulletin\, Dec 6\, 2026\, page 6. https://bulletins.disco
- vermass.com/download.php?bulletin=k9S9SV5fcNJj4k1G2mDYgWhUkqkB1v7IKpsmIG
- d1A615uUeUoJcJAQZu9GUIhWHupzCsFw40pk4E%2F%2FJN4R5Jmv8pX0edrIeQqIk6GbtXS8
- Q%3D\nUnofficial. Check the bulletin before you go.
+ d Heart family bulletin\, Dec 13\, 2026\, page 6. https://bulletins.disc
+ overmass.com/download.php?bulletin=06bzkOE4v%2F3bsinpwXe1kqCcIWJLwnwrtHA
+ qeqb2T71D9DPRbJAcqwmvs99d42yGxl1DwB11HphhyWKgd67Vz7SRxf6waHBBy7b2H%2Fsj9
+ Eg%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-3-lit15-20270101@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:SE-3-lit13-20270101@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Mary\, Mother of God Mass at St. Michael
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Michael\, 16 N 4th St\, Ripley\, OH 45167
 DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Sacred Heart family bulletin\, Dec 6\, 2026\, page 6. https:
- //bulletins.discovermass.com/download.php?bulletin=k9S9SV5fcNJj4k1G2mDYg
- WhUkqkB1v7IKpsmIGd1A615uUeUoJcJAQZu9GUIhWHupzCsFw40pk4E%2F%2FJN4R5Jmv8pX
- 0edrIeQqIk6GbtXS8Q%3D\nUnofficial. Check the bulletin before you go.
+ r.\nSource: Sacred Heart family bulletin\, Dec 13\, 2026\, page 6. https
+ ://bulletins.discovermass.com/download.php?bulletin=06bzkOE4v%2F3bsinpwX
+ e1kqCcIWJLwnwrtHAqeqb2T71D9DPRbJAcqwmvs99d42yGxl1DwB11HphhyWKgd67Vz7SRxf
+ 6waHBBy7b2H%2Fsj9Eg%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-3-con20-20261215@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Advent Confession at St. Michael
+UID:SE-3-con18-20261215@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20261215T184500
 DTEND;TZID=America/New_York:20261215T191500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
 LOCATION:St. Michael\, 16 N 4th St\, Ripley\, OH 45167
-DESCRIPTION:Advent confession schedule.\nEnd time not printed\, so it is 
- set to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 6\, 2026\
- , page 6. https://bulletins.discovermass.com/download.php?bulletin=k9S9S
- V5fcNJj4k1G2mDYgWhUkqkB1v7IKpsmIGd1A615uUeUoJcJAQZu9GUIhWHupzCsFw40pk4E%
- 2F%2FJN4R5Jmv8pX0edrIeQqIk6GbtXS8Q%3D\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-3-con21-20261222@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Advent Confession at St. Michael
-DTSTART;TZID=America/New_York:20261222T184500
-DTEND;TZID=America/New_York:20261222T191500
-LOCATION:St. Michael\, 16 N 4th St\, Ripley\, OH 45167
-DESCRIPTION:Advent confession schedule.\nEnd time not printed\, so it is 
- set to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 6\, 2026\
- , page 6. https://bulletins.discovermass.com/download.php?bulletin=k9S9S
- V5fcNJj4k1G2mDYgWhUkqkB1v7IKpsmIGd1A615uUeUoJcJAQZu9GUIhWHupzCsFw40pk4E%
- 2F%2FJN4R5Jmv8pX0edrIeQqIk6GbtXS8Q%3D\nUnofficial. Check the bulletin be
- fore you go.
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ acred Heart family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.
+ discovermass.com/download.php?bulletin=06bzkOE4v%2F3bsinpwXe1kqCcIWJLwnw
+ rtHAqeqb2T71D9DPRbJAcqwmvs99d42yGxl1DwB11HphhyWKgd67Vz7SRxf6waHBBy7b2H%2
+ Fsj9Eg%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

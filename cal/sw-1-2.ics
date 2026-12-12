@@ -24,60 +24,152 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-1-eve25-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Rosary Scripture Study at St. Joseph
-DTSTART;TZID=America/New_York:20261209T084500
-DTEND;TZID=America/New_York:20261209T094500
+UID:SW-1-lit7-20261224@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Eve Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
 LOCATION:St. Joseph\, 25 E Harrison Ave\, North Bend\, OH 45052
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
- e Mercy family bulletin\, Dec 6\, 2026\, page 4. https://bulletins.disco
- vermass.com/download.php?bulletin=LoQDBsGEQvZqAm%2B8LpRAd8lWi8kYkaunGGyX
- liG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXcJMPPrp5z7o466u832aOx882d
- a5xzc%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Free copy of The Practice of the Presence of God for attendee
+ s.\nEnd time not printed\, so it is set to 1 hour.\nSource: Divine Mercy
+  family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.discovermas
+ s.com/download.php?bulletin=pehODI8TdGOnCxJ6ysttcLMTE8TQQQtHWXWiFHVHnVrJ
+ WtMWG8SjziN%2Fe2TsC7NugMX0gzKKC2Y9RkQeo2i8NS%2ByOCd4e9jnMtnZBkndlJ8%3D\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-1-con10-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:SW-1-lit13-20261225@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Joseph\, 25 E Harrison Ave\, North Bend\, OH 45052
+DESCRIPTION:Free copy of The Practice of the Presence of God for attendee
+ s.\nEnd time not printed\, so it is set to 1 hour.\nSource: Divine Mercy
+  family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.discovermas
+ s.com/download.php?bulletin=pehODI8TdGOnCxJ6ysttcLMTE8TQQQtHWXWiFHVHnVrJ
+ WtMWG8SjziN%2Fe2TsC7NugMX0gzKKC2Y9RkQeo2i8NS%2ByOCd4e9jnMtnZBkndlJ8%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-you17-20261214@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Family Faith Formation at St. Joseph
+DTSTART;TZID=America/New_York:20261214T183000
+DTEND;TZID=America/New_York:20261214T193000
+LOCATION:St. Joseph\, 25 E Harrison Ave\, North Bend\, OH 45052
+DESCRIPTION:Levels 2\, 6 and 7\, plus OCIC.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 13\, 2026
+ \, page 4. https://bulletins.discovermass.com/download.php?bulletin=pehO
+ DI8TdGOnCxJ6ysttcLMTE8TQQQtHWXWiFHVHnVrJWtMWG8SjziN%2Fe2TsC7NugMX0gzKKC2
+ Y9RkQeo2i8NS%2ByOCd4e9jnMtnZBkndlJ8%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-fel21-20261215@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:St. Joseph Ladies Society at St. Joseph
+DTSTART;TZID=America/New_York:20261215T090000
+DTEND;TZID=America/New_York:20261215T100000
+LOCATION:St. Joseph\, 25 E Harrison Ave\, North Bend\, OH 45052
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
+ e Mercy family bulletin\, Dec 13\, 2026\, page 4. https://bulletins.disc
+ overmass.com/download.php?bulletin=pehODI8TdGOnCxJ6ysttcLMTE8TQQQtHWXWiF
+ HVHnVrJWtMWG8SjziN%2Fe2TsC7NugMX0gzKKC2Y9RkQeo2i8NS%2ByOCd4e9jnMtnZBkndl
+ J8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-eve26-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Rosary Scripture Study at St. Joseph
+DTSTART;TZID=America/New_York:20261216T084500
+DTEND;TZID=America/New_York:20261216T094500
+LOCATION:St. Joseph\, 25 E Harrison Ave\, North Bend\, OH 45052
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
+ e Mercy family bulletin\, Dec 13\, 2026\, page 4. https://bulletins.disc
+ overmass.com/download.php?bulletin=pehODI8TdGOnCxJ6ysttcLMTE8TQQQtHWXWiF
+ HVHnVrJWtMWG8SjziN%2Fe2TsC7NugMX0gzKKC2Y9RkQeo2i8NS%2ByOCd4e9jnMtnZBkndl
+ J8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-eve29-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Advent Study Group at St. Joseph
+DTSTART;TZID=America/New_York:20261216T103000
+DTEND;TZID=America/New_York:20261216T113000
+LOCATION:St. Joseph\, 25 E Harrison Ave\, North Bend\, OH 45052
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
+ e Mercy family bulletin\, Dec 13\, 2026\, page 4. https://bulletins.disc
+ overmass.com/download.php?bulletin=pehODI8TdGOnCxJ6ysttcLMTE8TQQQtHWXWiF
+ HVHnVrJWtMWG8SjziN%2Fe2TsC7NugMX0gzKKC2Y9RkQeo2i8NS%2ByOCd4e9jnMtnZBkndl
+ J8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-fel30-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Knitting Ministry at St. Joseph
+DTSTART;TZID=America/New_York:20261216T130000
+DTEND;TZID=America/New_York:20261216T140000
+LOCATION:St. Joseph\, 25 E Harrison Ave\, North Bend\, OH 45052
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
+ e Mercy family bulletin\, Dec 13\, 2026\, page 4. https://bulletins.disc
+ overmass.com/download.php?bulletin=pehODI8TdGOnCxJ6ysttcLMTE8TQQQtHWXWiF
+ HVHnVrJWtMWG8SjziN%2Fe2TsC7NugMX0gzKKC2Y9RkQeo2i8NS%2ByOCd4e9jnMtnZBkndl
+ J8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-eve32-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Men of the Word Bible Study at St. Joseph
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T200000
+LOCATION:St. Joseph\, 25 E Harrison Ave\, North Bend\, OH 45052
+DESCRIPTION:Monthly Knights of Columbus Bible study for men\; contact Joh
+ n Hughes.\nEnd time not printed\, so it is set to 1 hour.\nSource: Divin
+ e Mercy family bulletin\, Dec 13\, 2026\, page 6. https://bulletins.disc
+ overmass.com/download.php?bulletin=pehODI8TdGOnCxJ6ysttcLMTE8TQQQtHWXWiF
+ HVHnVrJWtMWG8SjziN%2Fe2TsC7NugMX0gzKKC2Y9RkQeo2i8NS%2ByOCd4e9jnMtnZBkndl
+ J8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-eve35-20261218@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Rosary at St. Joseph
+DTSTART;TZID=America/New_York:20261218T083000
+DTEND;TZID=America/New_York:20261218T093000
+LOCATION:St. Joseph\, 25 E Harrison Ave\, North Bend\, OH 45052
+DESCRIPTION:Source: Divine Mercy family bulletin\, Dec 13\, 2026\, page 4
+ . https://bulletins.discovermass.com/download.php?bulletin=pehODI8TdGOnC
+ xJ6ysttcLMTE8TQQQtHWXWiFHVHnVrJWtMWG8SjziN%2Fe2TsC7NugMX0gzKKC2Y9RkQeo2i
+ 8NS%2ByOCd4e9jnMtnZBkndlJ8%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-con1-20261212@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261212T140000
 DTEND;TZID=America/New_York:20261212T143000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
 LOCATION:St. Joseph\, 25 E Harrison Ave\, North Bend\, OH 45052
-DESCRIPTION:Source: Divine Mercy family bulletin\, Dec 6\, 2026\, page 2.
-  https://bulletins.discovermass.com/download.php?bulletin=LoQDBsGEQvZqAm
- %2B8LpRAd8lWi8kYkaunGGyXliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXc
- JMPPrp5z7o466u832aOx882da5xzc%3D\nUnofficial. Check the bulletin before 
- you go.
+DESCRIPTION:Source: Divine Mercy family bulletin\, Dec 13\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=pehODI8TdGOnC
+ xJ6ysttcLMTE8TQQQtHWXWiFHVHnVrJWtMWG8SjziN%2Fe2TsC7NugMX0gzKKC2Y9RkQeo2i
+ 8NS%2ByOCd4e9jnMtnZBkndlJ8%3D\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-1-ado15-20270101@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:SW-1-ado6-20270101@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:First Friday Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270204T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270207T045959Z
 LOCATION:St. Joseph\, 25 E Harrison Ave\, North Bend\, OH 45052
-DESCRIPTION:Source: Divine Mercy family bulletin\, Dec 6\, 2026\, page 2.
-  https://bulletins.discovermass.com/download.php?bulletin=LoQDBsGEQvZqAm
- %2B8LpRAd8lWi8kYkaunGGyXliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXc
- JMPPrp5z7o466u832aOx882da5xzc%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-1-eve17-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Advent Study at St. Joseph
-DTSTART;TZID=America/New_York:20261209T103000
-DTEND;TZID=America/New_York:20261209T113000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270204T045959Z
-LOCATION:Hospitality Room\, St. Joseph\, 25 E Harrison Ave\, North Bend\,
-  OH 45052
-DESCRIPTION:Advent study\; sessions began Dec 2.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 6\, 
- 2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin=
- LoQDBsGEQvZqAm%2B8LpRAd8lWi8kYkaunGGyXliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67
- tMQbiSXupSdxXcJMPPrp5z7o466u832aOx882da5xzc%3D\nUnofficial. Check the bu
- lletin before you go.
+DESCRIPTION:Source: Divine Mercy family bulletin\, Dec 13\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=pehODI8TdGOnC
+ xJ6ysttcLMTE8TQQQtHWXWiFHVHnVrJWtMWG8SjziN%2Fe2TsC7NugMX0gzKKC2Y9RkQeo2i
+ 8NS%2ByOCd4e9jnMtnZBkndlJ8%3D\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 END:VCALENDAR

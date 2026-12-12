@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-5-lit10-20261224@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Eve Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -36,7 +36,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit11-20261224@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Eve Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -47,7 +47,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit15-20261225@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Day Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -57,21 +57,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
  rg/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-5-eve37-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Infant Baptism Preparation Class at St. Albert the Great
-DTSTART;TZID=America/New_York:20261209T183000
-DTEND;TZID=America/New_York:20261209T193000
-LOCATION:Spirit Center\, St. Albert the Great\, 3033 Far Hills Ave\, Dayt
- on\, OH 45429
-DESCRIPTION:RSVP required to Kristi Gaston.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 6\, 2026
- \, page 2. https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-5-eve42-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Food Pantry Collection at St. Albert the Great
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -83,23 +70,23 @@ DESCRIPTION:Weekend of Dec 12-13\; nonperishable food and hygiene items.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-con21-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Albert the Great
 DTSTART;TZID=America/New_York:20261212T150000
 DTEND;TZID=America/New_York:20261212T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
 LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
 DESCRIPTION:Source: Mother of God family bulletin\, Dec 6\, 2026\, page 2
  . https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bu
  lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-5-ado23-20261211@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:NE-5-ado23-20261218@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Exposition and Confessions at St. Albert the Great
-DTSTART;TZID=America/New_York:20261211T123000
-DTEND;TZID=America/New_York:20261211T133000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261218T123000
+DTEND;TZID=America/New_York:20261218T133000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270207T045959Z
 LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
 DESCRIPTION:Following the noon Mass.\nStart time worked out from the Mass
   time printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: 

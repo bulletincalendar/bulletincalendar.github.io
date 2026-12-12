@@ -25,28 +25,41 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-2-dea18-20261220@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:SVdP Giving Tree Donation Deadline
+UID:NE-2-eve5-20261219@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Church Decorating at St. Charles Borromeo
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+LOCATION:St. Charles Borromeo\, 31 N Chillicothe St\, South Charleston\, 
+ OH 45368
+DESCRIPTION:After the 4:30 p.m. Mass\; helpers from any parish welcome.\n
+ No time printed.\nSource: St. Rose family bulletin\, Dec 13\, 2026\, pag
+ e 5. https://files.ecatholic.com/37798/bulletins/20261213.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-dea11-20261220@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:SVdP Giving Tree Donations Due
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 LOCATION:St. Rose Family of Parishes
-DESCRIPTION:Diapers\, wipes and sanitary products\; return items under th
- e tree.\nNo time printed.\nSource: St. Rose family bulletin\, Dec 6\, 20
- 26\, page 5. https://files.ecatholic.com/37798/bulletins/20261206.pdf\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Diapers\, wipes and full-size sanitary products\; return item
+ s under the tree.\nNo time printed.\nSource: St. Rose family bulletin\, 
+ Dec 13\, 2026\, page 5. https://files.ecatholic.com/37798/bulletins/2026
+ 1213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-2-con19-20270109@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:NE-2-con12-20270109@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Second Saturday Confessions at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270109T160000
 DTEND;TZID=America/New_York:20270109T163000
 LOCATION:St. Charles Borromeo\, 31 N Chillicothe St\, South Charleston\, 
  OH 45368
-DESCRIPTION:New monthly time starting in January.\nEnd time not printed\,
-  so it is set to 30 minutes.\nSource: St. Rose family bulletin\, Dec 6\,
-  2026\, page 4. https://files.ecatholic.com/37798/bulletins/20261206.pdf
- \nUnofficial. Check the bulletin before you go.
+DESCRIPTION:New monthly time on the schedule starting Jan 1.\nEnd time no
+ t printed\, so it is set to 30 minutes.\nSource: St. Rose family bulleti
+ n\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/37798/bulletins/
+ 20261213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

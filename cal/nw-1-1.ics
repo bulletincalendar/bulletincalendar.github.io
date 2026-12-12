@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-1-lit9-20261224@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Eve Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261224T163000
 DTEND;TZID=America/New_York:20261224T173000
@@ -37,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-lit12-20261225@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Midnight Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -49,7 +49,7 @@ DESCRIPTION:Choir begins 11:30 p.m.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-lit14-20261225@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Day Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -61,7 +61,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-lit18-20261225@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Day Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -72,20 +72,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
  letin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-con21-20261210@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Advent Day of Mercy at Holy Trinity
-DTSTART;TZID=America/New_York:20261210T080000
-DTEND;TZID=America/New_York:20261210T200000
-LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
-DESCRIPTION:Several priests hearing confessions\; visiting priests 11 a.m
- . to 2 p.m.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, page 7.
-  https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-1-ado22-20261223@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Candlelit Adoration at Holy Trinity
 DTSTART;TZID=America/New_York:20261223T074500
 DTEND;TZID=America/New_York:20261223T114500
@@ -95,19 +83,8 @@ DESCRIPTION:With Christmas lights.\nSource: Holy Cross family bulletin\,
  mal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-you49-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Fishers of Fun Rec Night at Holy Trinity
-DTSTART;TZID=America/New_York:20261209T194500
-DTEND;TZID=America/New_York:20261209T203000
-LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
-DESCRIPTION:Grades 5 to 8.\nSource: Holy Cross family bulletin\, Dec 6\, 
- 2026\, page 11. https://files.cdn-files-a.com/uploads/6703874/normal_6b1
- 0723959d2c.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-1-you51-20261217@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Children's Adoration and Storytime at Holy Trinity
 DTSTART;TZID=America/New_York:20261217T151500
 DTEND;TZID=America/New_York:20261217T163000
@@ -118,7 +95,7 @@ DESCRIPTION:Grades K to 5.\nSource: Holy Cross family bulletin\, Dec 6\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-eve53-20270130@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Welcome Men's Retreat at Holy Trinity
 DTSTART;TZID=America/New_York:20270130T083000
 DTEND;TZID=America/New_York:20270130T093000
@@ -130,12 +107,12 @@ DESCRIPTION:Men 21 and up\, free\, 25 spots\; ends Sunday about 3 p.m.\nE
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-con31-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:NW-1-con31-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at Holy Trinity
-DTSTART;TZID=America/New_York:20261209T113000
-DTEND;TZID=America/New_York:20261209T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261216T113000
+DTEND;TZID=America/New_York:20261216T120000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270207T045959Z
 LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
 DESCRIPTION:Before the noon Mass.\nStart time worked out from the Mass ti
  me printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource:
@@ -145,11 +122,11 @@ DESCRIPTION:Before the noon Mass.\nStart time worked out from the Mass ti
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-con34-20261212@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261212T154500
 DTEND;TZID=America/New_York:20261212T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
 LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
 DESCRIPTION:Before the 4:30 p.m. Mass.\nStart time worked out from the Ma
  ss time printed.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, pa
@@ -157,12 +134,12 @@ DESCRIPTION:Before the 4:30 p.m. Mass.\nStart time worked out from the Ma
  .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-ado40-20261209@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+UID:NW-1-ado40-20261216@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
 SUMMARY:Eucharistic Adoration at Holy Trinity
-DTSTART;TZID=America/New_York:20261209T080000
-DTEND;TZID=America/New_York:20261209T114500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270204T045959Z
+DTSTART;TZID=America/New_York:20261216T080000
+DTEND;TZID=America/New_York:20261216T114500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270207T045959Z
 LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
 DESCRIPTION:Source: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
  ttps://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nU

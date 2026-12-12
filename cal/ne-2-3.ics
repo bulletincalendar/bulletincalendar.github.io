@@ -24,15 +24,27 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-2-dea18-20261220@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:SVdP Giving Tree Donation Deadline
+UID:NE-2-eve7-20261220@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:Christmas Church Decorating at St. Joseph
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:St. Joseph\, 801 Kenton St\, Springfield\, OH 45505
+DESCRIPTION:After the 8:00 a.m. Mass\; helpers from any parish welcome.\n
+ No time printed.\nSource: St. Rose family bulletin\, Dec 13\, 2026\, pag
+ e 5. https://files.ecatholic.com/37798/bulletins/20261213.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-dea11-20261220@bulletin-to-calendar
+DTSTAMP:20261212T183943Z
+SUMMARY:SVdP Giving Tree Donations Due
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 LOCATION:St. Rose Family of Parishes
-DESCRIPTION:Diapers\, wipes and sanitary products\; return items under th
- e tree.\nNo time printed.\nSource: St. Rose family bulletin\, Dec 6\, 20
- 26\, page 5. https://files.ecatholic.com/37798/bulletins/20261206.pdf\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Diapers\, wipes and full-size sanitary products\; return item
+ s under the tree.\nNo time printed.\nSource: St. Rose family bulletin\, 
+ Dec 13\, 2026\, page 5. https://files.ecatholic.com/37798/bulletins/2026
+ 1213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

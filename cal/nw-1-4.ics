@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-1-lit19-20261225@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Christmas Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -37,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-ado25-20261223@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Candlelit Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261223T183000
 DTEND;TZID=America/New_York:20261223T193000
@@ -47,25 +47,12 @@ DESCRIPTION:With Christmas lights.\nSource: Holy Cross family bulletin\,
  mal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-you50-20261210@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
-SUMMARY:Daughters of the King at St. Joseph
-DTSTART;TZID=America/New_York:20261210T181500
-DTEND;TZID=America/New_York:20261210T194500
-LOCATION:St. Joe's Hall\, St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, O
- H 45846
-DESCRIPTION:Grades 7 and 8\; RSVP Katie Fortkamp.\nSource: Holy Cross fam
- ily bulletin\, Dec 6\, 2026\, page 11. https://files.cdn-files-a.com/upl
- oads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-1-con30-20261215@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261215T174500
 DTEND;TZID=America/New_York:20261215T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
 LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
 DESCRIPTION:Before the 6:45 p.m. Mass.\nStart time worked out from the Ma
  ss time printed.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, pa
@@ -74,11 +61,11 @@ DESCRIPTION:Before the 6:45 p.m. Mass.\nStart time worked out from the Ma
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-ado39-20261215@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:Eucharistic Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261215T083000
 DTEND;TZID=America/New_York:20261215T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270204T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
 LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
 DESCRIPTION:Source: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
  ttps://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nU
@@ -86,11 +73,11 @@ DESCRIPTION:Source: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-ado44-20270101@bulletin-to-calendar
-DTSTAMP:20261209T191542Z
+DTSTAMP:20261212T183943Z
 SUMMARY:First Friday Overnight Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20270101T203000
 DTEND;TZID=America/New_York:20270101T213000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270204T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270207T045959Z
 LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
 DESCRIPTION:Ends Saturday 8:30 a.m.\nEnd time not printed\, so it is set 
  to 1 hour.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. 
