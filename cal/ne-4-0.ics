@@ -24,168 +24,286 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-4-lit8-20261224@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Christmas Eve Mass at Incarnation
-DTSTART;TZID=America/New_York:20261224T153000
-DTEND;TZID=America/New_York:20261224T163000
-LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Light family bulletin\, Dec 6\, 2026\, page 9. https://bulletins.
- discovermass.com/download.php?bulletin=uEASsj21Rovj%2Fpj6QBJqThBGi1JaVSF
- kKfXG9tBj56MVuoy8n1muT9WHg66a7Fn4kaC5ojV76reOU67Oh1XOw2z%2BQ%2BbPB8OKtDc
- k5V2WOH8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-4-lit10-20261224@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Christmas Eve Mass at Incarnation
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Light family bulletin\, Dec 6\, 2026\, page 9. https://bulletins.
- discovermass.com/download.php?bulletin=uEASsj21Rovj%2Fpj6QBJqThBGi1JaVSF
- kKfXG9tBj56MVuoy8n1muT9WHg66a7Fn4kaC5ojV76reOU67Oh1XOw2z%2BQ%2BbPB8OKtDc
- k5V2WOH8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-4-lit12-20261225@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Christmas Midnight Mass at Incarnation
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Light family bulletin\, Dec 6\, 2026\, page 9. https://bulletins.
- discovermass.com/download.php?bulletin=uEASsj21Rovj%2Fpj6QBJqThBGi1JaVSF
- kKfXG9tBj56MVuoy8n1muT9WHg66a7Fn4kaC5ojV76reOU67Oh1XOw2z%2BQ%2BbPB8OKtDc
- k5V2WOH8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-4-lit14-20261225@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Christmas Day Mass at Incarnation
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Light family bulletin\, Dec 6\, 2026\, page 9. https://bulletins.
- discovermass.com/download.php?bulletin=uEASsj21Rovj%2Fpj6QBJqThBGi1JaVSF
- kKfXG9tBj56MVuoy8n1muT9WHg66a7Fn4kaC5ojV76reOU67Oh1XOw2z%2BQ%2BbPB8OKtDc
- k5V2WOH8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-4-you35-20261220@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:EDGE Christmas Party at Incarnation
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:PAC\, Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 454
- 59
-DESCRIPTION:Middle school\; time not printed.\nNo time printed.\nSource: 
- Our Lady of Light family bulletin\, Dec 6\, 2026\, page 6. https://bulle
- tins.discovermass.com/download.php?bulletin=uEASsj21Rovj%2Fpj6QBJqThBGi1
- JaVSFkKfXG9tBj56MVuoy8n1muT9WHg66a7Fn4kaC5ojV76reOU67Oh1XOw2z%2BQ%2BbPB8
- OKtDck5V2WOH8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-4-dea36-20261212@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:CYO Basketball K to 3Rd Grade Registration Deadline at Incarnatio
- n
+UID:NE-4-dea1-20261212@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:CYO Basketball Registration Deadline at Incarnation
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
-DESCRIPTION:Register at incarnationcyo.org.\nNo time printed.\nSource: Ou
- r Lady of Light family bulletin\, Dec 6\, 2026\, page 8. https://bulleti
- ns.discovermass.com/download.php?bulletin=uEASsj21Rovj%2Fpj6QBJqThBGi1Ja
- VSFkKfXG9tBj56MVuoy8n1muT9WHg66a7Fn4kaC5ojV76reOU67Oh1XOw2z%2BQ%2BbPB8OK
- tDck5V2WOH8%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Kindergarten to 3rd grade intramural\; register online.\nNo t
+ ime printed.\nSource: Our Lady of Light family bulletin\, Dec 13\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=55dtF
+ u5bDDWClDBNASPq7ylAdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLB
+ wxhufJFGRWfCe1Ebmsw94N4ILA4atjoI%3D\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-4-dea37-20261213@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:NE-4-dea2-20261213@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Christmas Kindness Gifts and Cookies Due at Incarnation
 DTSTART;TZID=America/New_York:20261213T130000
 DTEND;TZID=America/New_York:20261213T131500
 LOCATION:In Front of the School\, Incarnation\, 7415 Far Hills Avenue\, C
  enterville\, OH 45459
-DESCRIPTION:Drop off before or after Mass.\nSource: Our Lady of Light fam
- ily bulletin\, Dec 6\, 2026\, page 8. https://bulletins.discovermass.com
- /download.php?bulletin=uEASsj21Rovj%2Fpj6QBJqThBGi1JaVSFkKfXG9tBj56MVuoy
- 8n1muT9WHg66a7Fn4kaC5ojV76reOU67Oh1XOw2z%2BQ%2BbPB8OKtDck5V2WOH8%3D\nUno
- fficial. Check the bulletin before you go.
+DESCRIPTION:Drop off before or after Mass\; cookies must be peanut-free.\
+ nSource: Our Lady of Light family bulletin\, Dec 13\, 2026\, page 3. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=55dtFu5bDDWClDBNAS
+ Pq7ylAdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJFGRWfCe
+ 1Ebmsw94N4ILA4atjoI%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-4-dea39-20261217@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Christmas Flower Memorial Requests Due
+UID:NE-4-ado6-20261215@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Eucharistic Exposition at Incarnation
+DTSTART;TZID=America/New_York:20261215T070000
+DTEND;TZID=America/New_York:20261215T183000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:All-day adoration\; two adorers needed per slot.\nSource: Our
+  Lady of Light family bulletin\, Dec 13\, 2026\, page 4. https://bulleti
+ ns.discovermass.com/download.php?bulletin=55dtFu5bDDWClDBNASPq7ylAdaEt5B
+ xiS7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebmsw94N4IL
+ A4atjoI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve7-20261216@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Capital Campaign Information Session
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T200000
+LOCATION:Online
+DESCRIPTION:Learn how to take part in the campaign.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Our Lady of Light family bulletin\, 
+ Dec 13\, 2026\, page 4. https://bulletins.discovermass.com/download.php?
+ bulletin=55dtFu5bDDWClDBNASPq7ylAdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCoQ
+ FjiD5T1RpB8JLBwxhufJFGRWfCe1Ebmsw94N4ILA4atjoI%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-dea10-20261217@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Flower Memorial Requests Due at Incarnation
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-LOCATION:Our Lady of Light Family of Parishes
-DESCRIPTION:Return form and donation in collection basket or parish offic
- e.\nNo time printed.\nSource: Our Lady of Light family bulletin\, Dec 6\
- , 2026\, page 9. https://bulletins.discovermass.com/download.php?bulleti
- n=uEASsj21Rovj%2Fpj6QBJqThBGi1JaVSFkKfXG9tBj56MVuoy8n1muT9WHg66a7Fn4kaC5
- ojV76reOU67Oh1XOw2z%2BQ%2BbPB8OKtDck5V2WOH8%3D\nUnofficial. Check the bu
- lletin before you go.
+LOCATION:Parish Office or Collection Basket\, Incarnation\, 7415 Far Hill
+ s Avenue\, Centerville\, OH 45459
+DESCRIPTION:Donations of $10 or more appreciated.\nNo time printed.\nSour
+ ce: Our Lady of Light family bulletin\, Dec 13\, 2026\, page 5. https://
+ bulletins.discovermass.com/download.php?bulletin=55dtFu5bDDWClDBNASPq7yl
+ AdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebms
+ w94N4ILA4atjoI%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-4-eve42-20270108@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:OLL Men's Retreat
+UID:NE-4-you14-20261220@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Life Teen Christmas Party
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:No time printed.\nSource: Our Lady of Light family bulletin\,
+  Dec 13\, 2026\, page 6. https://bulletins.discovermass.com/download.php
+ ?bulletin=55dtFu5bDDWClDBNASPq7ylAdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCo
+ QFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebmsw94N4ILA4atjoI%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-you15-20261220@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:EDGE Christmas Party
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:No time printed.\nSource: Our Lady of Light family bulletin\,
+  Dec 13\, 2026\, page 6. https://bulletins.discovermass.com/download.php
+ ?bulletin=55dtFu5bDDWClDBNASPq7ylAdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCo
+ QFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebmsw94N4ILA4atjoI%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-lit26-20261224@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Eve Mass at Incarnation
+DTSTART;TZID=America/New_York:20261224T153000
+DTEND;TZID=America/New_York:20261224T163000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Light family bulletin\, Dec 13\, 2026\, page 9. https://bulletins
+ .discovermass.com/download.php?bulletin=55dtFu5bDDWClDBNASPq7ylAdaEt5Bxi
+ S7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebmsw94N4ILA4
+ atjoI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-lit28-20261224@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Eve Mass at Incarnation
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Light family bulletin\, Dec 13\, 2026\, page 9. https://bulletins
+ .discovermass.com/download.php?bulletin=55dtFu5bDDWClDBNASPq7ylAdaEt5Bxi
+ S7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebmsw94N4ILA4
+ atjoI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-lit30-20261225@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Midnight Mass at Incarnation
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Light family bulletin\, Dec 13\, 2026\, page 9. https://bulletins
+ .discovermass.com/download.php?bulletin=55dtFu5bDDWClDBNASPq7ylAdaEt5Bxi
+ S7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebmsw94N4ILA4
+ atjoI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-lit32-20261225@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Day Mass at Incarnation
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Light family bulletin\, Dec 13\, 2026\, page 9. https://bulletins
+ .discovermass.com/download.php?bulletin=55dtFu5bDDWClDBNASPq7ylAdaEt5Bxi
+ S7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebmsw94N4ILA4
+ atjoI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-con34-20261226@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Confession Cancelled at Incarnation
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T100000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:No 9:00 a.m. confessions this Saturday.\nSource: Our Lady of 
+ Light family bulletin\, Dec 13\, 2026\, page 9. https://bulletins.discov
+ ermass.com/download.php?bulletin=55dtFu5bDDWClDBNASPq7ylAdaEt5BxiS7Al8Ey
+ voTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebmsw94N4ILA4atjoI%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-lit35-20261231@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Solemnity of Mary Vigil Mass at Incarnation
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Light family bulletin\, Dec 13\, 2026\, page 9. https://bulletins
+ .discovermass.com/download.php?bulletin=55dtFu5bDDWClDBNASPq7ylAdaEt5Bxi
+ S7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebmsw94N4ILA4
+ atjoI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-lit36-20270101@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Solemnity of Mary Mass at Incarnation
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:Holy Mother of God.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of Light family bulletin\, Dec 13\, 2026\, page
+  9. https://bulletins.discovermass.com/download.php?bulletin=55dtFu5bDDW
+ ClDBNASPq7ylAdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJ
+ FGRWfCe1Ebmsw94N4ILA4atjoI%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-lit38-20270101@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Solemnity of Mary Mass at Incarnation
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:Holy Mother of God.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of Light family bulletin\, Dec 13\, 2026\, page
+  9. https://bulletins.discovermass.com/download.php?bulletin=55dtFu5bDDW
+ ClDBNASPq7ylAdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJ
+ FGRWfCe1Ebmsw94N4ILA4atjoI%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve41-20270108@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Men's Retreat: Rebuild My Church
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 LOCATION:Maria Stein Retreat House
-DESCRIPTION:Through Jan 10\; commuter registration still open.\nNo time p
- rinted.\nSource: Our Lady of Light family bulletin\, Dec 6\, 2026\, page
-  9. https://bulletins.discovermass.com/download.php?bulletin=uEASsj21Rov
- j%2Fpj6QBJqThBGi1JaVSFkKfXG9tBj56MVuoy8n1muT9WHg66a7Fn4kaC5ojV76reOU67Oh
- 1XOw2z%2BQ%2BbPB8OKtDck5V2WOH8%3D\nUnofficial. Check the bulletin before
-  you go.
+DESCRIPTION:Jan 8 to 10\; commuter registration still open.\nNo time prin
+ ted.\nSource: Our Lady of Light family bulletin\, Dec 13\, 2026\, page 9
+ . https://bulletins.discovermass.com/download.php?bulletin=55dtFu5bDDWCl
+ DBNASPq7ylAdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJFG
+ RWfCe1Ebmsw94N4ILA4atjoI%3D\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-4-con17-20261215@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:NE-4-you43-20270103@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:EDGE Winter Fest
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:No time printed.\nSource: Our Lady of Light family bulletin\,
+  Dec 13\, 2026\, page 6. https://bulletins.discovermass.com/download.php
+ ?bulletin=55dtFu5bDDWClDBNASPq7ylAdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCo
+ QFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebmsw94N4ILA4atjoI%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-you46-20261227@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Life Teen Christmas Movie Night
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:No time printed.\nSource: Our Lady of Light family bulletin\,
+  Dec 13\, 2026\, page 6. https://bulletins.discovermass.com/download.php
+ ?bulletin=55dtFu5bDDWClDBNASPq7ylAdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCo
+ QFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebmsw94N4ILA4atjoI%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-fel17-20261215@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Breakfast Club at Incarnation
+DTSTART;TZID=America/New_York:20261215T063000
+DTEND;TZID=America/New_York:20261215T073000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:Daily Mass at 6:30 a.m.\, then Chick-fil-A Bible study.\nSour
+ ce: Our Lady of Light family bulletin\, Dec 13\, 2026\, page 6. https://
+ bulletins.discovermass.com/download.php?bulletin=55dtFu5bDDWClDBNASPq7yl
+ AdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxhufJFGRWfCe1Ebms
+ w94N4ILA4atjoI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-con20-20261215@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Confession at Incarnation
 DTSTART;TZID=America/New_York:20261215T120000
 DTEND;TZID=America/New_York:20261215T130000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
 LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
-DESCRIPTION:No confessions Dec 8.\nSource: Our Lady of Light family bulle
- tin\, Dec 6\, 2026\, page 2. https://bulletins.discovermass.com/download
- .php?bulletin=uEASsj21Rovj%2Fpj6QBJqThBGi1JaVSFkKfXG9tBj56MVuoy8n1muT9WH
- g66a7Fn4kaC5ojV76reOU67Oh1XOw2z%2BQ%2BbPB8OKtDck5V2WOH8%3D\nUnofficial. 
- Check the bulletin before you go.
+DESCRIPTION:Source: Our Lady of Light family bulletin\, Dec 13\, 2026\, p
+ age 2. https://bulletins.discovermass.com/download.php?bulletin=55dtFu5b
+ DDWClDBNASPq7ylAdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxh
+ ufJFGRWfCe1Ebmsw94N4ILA4atjoI%3D\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-4-con20-20261212@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:NE-4-con23-20261212@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Confession at Incarnation
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T100000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
 LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
-DESCRIPTION:Source: Our Lady of Light family bulletin\, Dec 6\, 2026\, pa
- ge 2. https://bulletins.discovermass.com/download.php?bulletin=uEASsj21R
- ovj%2Fpj6QBJqThBGi1JaVSFkKfXG9tBj56MVuoy8n1muT9WHg66a7Fn4kaC5ojV76reOU67
- Oh1XOw2z%2BQ%2BbPB8OKtDck5V2WOH8%3D\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-4-you32-20261215@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Life Teen Breakfast Club at Incarnation
-DTSTART;TZID=America/New_York:20261215T063000
-DTEND;TZID=America/New_York:20261215T073000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
-LOCATION:Church\, Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 
- 45459
-DESCRIPTION:High school\; 6:30 a.m. Mass\, then Bible study.\nSource: Our
-  Lady of Light family bulletin\, Dec 6\, 2026\, page 6. https://bulletin
- s.discovermass.com/download.php?bulletin=uEASsj21Rovj%2Fpj6QBJqThBGi1JaV
- SFkKfXG9tBj56MVuoy8n1muT9WHg66a7Fn4kaC5ojV76reOU67Oh1XOw2z%2BQ%2BbPB8OKt
- Dck5V2WOH8%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Source: Our Lady of Light family bulletin\, Dec 13\, 2026\, p
+ age 2. https://bulletins.discovermass.com/download.php?bulletin=55dtFu5b
+ DDWClDBNASPq7ylAdaEt5BxiS7Al8EyvoTXS%2BbuJb73dtQLE1qCoQFjiD5T1RpB8JLBwxh
+ ufJFGRWfCe1Ebmsw94N4ILA4atjoI%3D\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 END:VCALENDAR

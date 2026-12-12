@@ -24,63 +24,101 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-6-lit9-20261224@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Stell
- a Maris family bulletin\, Dec 6\, 2026\, page 7. https://files.ecatholic
- .com/30362/bulletins/20261206.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-6-lit15-20261225@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Christmas Day Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Stell
- a Maris family bulletin\, Dec 6\, 2026\, page 7. https://files.ecatholic
- .com/30362/bulletins/20261206.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-6-ado31-20261213@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:SE-6-ado1-20261213@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Brief Adoration at the End of Mass at St. Mary
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
 DESCRIPTION:Near the end of the weekend Mass.\nNo time printed.\nSource: 
- Stella Maris family bulletin\, Dec 6\, 2026\, page 7. https://files.ecat
- holic.com/30362/bulletins/20261206.pdf\nUnofficial. Check the bulletin b
- efore you go.
+ Stella Maris family bulletin\, Dec 13\, 2026\, page 7. https://files.eca
+ tholic.com/30362/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-6-con20-20261217@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:SE-6-fel3-20261216@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:RC Be GRACE Ministry Book Club
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T200000
+LOCATION:Private Home\; RSVP for Directions
+DESCRIPTION:Discussing Rome Sweet Rome\; RSVP to Terri Murrell\, 513-218-
+ 9535.\nEnd time not printed\, so it is set to 1 hour.\nSource: Stella Ma
+ ris family bulletin\, Dec 13\, 2026\, page 8. https://files.ecatholic.co
+ m/30362/bulletins/20261213.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-lit6-20270101@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Stell
+ a Maris family bulletin\, Dec 13\, 2026\, page 9. https://files.ecatholi
+ c.com/30362/bulletins/20261213.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-lit12-20261224@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Eve Vigil Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Stell
+ a Maris family bulletin\, Dec 13\, 2026\, page 7. https://files.ecatholi
+ c.com/30362/bulletins/20261213.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-lit18-20261225@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Stell
+ a Maris family bulletin\, Dec 13\, 2026\, page 7. https://files.ecatholi
+ c.com/30362/bulletins/20261213.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-con24-20261217@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T190000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270207T045959Z
 LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
 DESCRIPTION:Also by appointment.\nSource: Stella Maris family bulletin\, 
- Dec 6\, 2026\, page 2. https://files.ecatholic.com/30362/bulletins/20261
- 206.pdf\nUnofficial. Check the bulletin before you go.
+ Dec 13\, 2026\, page 2. https://files.ecatholic.com/30362/bulletins/2026
+ 1213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-6-ado25-20261217@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:SE-6-ado29-20261217@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Eucharistic Exposition at St. Mary
 DTSTART;TZID=America/New_York:20261217T170000
 DTEND;TZID=America/New_York:20261217T190000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270207T045959Z
 LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
 DESCRIPTION:No adoration Dec 21 to Jan 4.\nSource: Stella Maris family bu
- lletin\, Dec 6\, 2026\, page 2. https://files.ecatholic.com/30362/bullet
- ins/20261206.pdf\nUnofficial. Check the bulletin before you go.
+ lletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/30362/bulle
+ tins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-eve34-20261214@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Adult Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20261214T190000
+DTEND;TZID=America/New_York:20261214T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270207T045959Z
+LOCATION:Fr. Lewis Center\, St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:Weekly study.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Stella Maris family bulletin\, Dec 13\, 2026\, page 5. https:/
+ /files.ecatholic.com/30362/bulletins/20261213.pdf\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 END:VCALENDAR

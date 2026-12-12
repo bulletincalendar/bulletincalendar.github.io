@@ -24,76 +24,225 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-6-fel20-20261213@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Donut Sunday at St. Paul
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:NE-6-lit5-20261216@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Advent Vespers at St. Paul
+DTSTART;TZID=America/New_York:20261216T180000
+DTEND;TZID=America/New_York:20261216T193000
 LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
-DESCRIPTION:After the 10:30 a.m. Mass.\nNo time printed.\nSource: St. Gas
- par family bulletin\, Dec 6\, 2026\, page 3. https://bulletins.discoverm
- ass.com/download.php?bulletin=Btcx%2F5Ldp10avZmX576%2Bw9r%2Fpo4V3CoE3Dlt
- nMIv46sxinkqscNjYHEHoCqhrEcGWqOW6vN53nwfiewnyZhyPwYUepBckQTTzlTJaRdWHrQ%
- 3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Source: St. Gaspar family bulletin\, Dec 13\, 2026\, page 3. 
+ https://bulletins.discovermass.com/download.php?bulletin=Sqkk%2BnpZfnGCF
+ qhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2Fu
+ Xqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-dea22-20261214@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Giving Tree Gift Cards Due at St. Paul
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
-DESCRIPTION:Return to the box at your church\; $20 or $25 suggested.\nNo 
- time printed.\nSource: St. Gaspar family bulletin\, Dec 6\, 2026\, page 
- 6. https://bulletins.discovermass.com/download.php?bulletin=Btcx%2F5Ldp1
- 0avZmX576%2Bw9r%2Fpo4V3CoE3DltnMIv46sxinkqscNjYHEHoCqhrEcGWqOW6vN53nwfie
- wnyZhyPwYUepBckQTTzlTJaRdWHrQ%3D\nUnofficial. Check the bulletin before 
- you go.
+UID:NE-6-eve6-20261216@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:OCIA at St. Paul
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T203000
+LOCATION:Rosary Hall\, St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
+DESCRIPTION:For adults wishing to enter the Catholic Church.\nSource: St.
+  Gaspar family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.disc
+ overmass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1Dhjh
+ fsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7Virns
+ vpEc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-eve24-20261219@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Christmas Basket Distribution at St. Paul
+UID:NE-6-dea9-20261216@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Basket Donations Due at St. Paul
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
+DESCRIPTION:Gift cards of $20 or $25\, or cash\, in an envelope marked SV
+ DP.\nNo time printed.\nSource: St. Gaspar family bulletin\, Dec 13\, 202
+ 6\, page 6. https://bulletins.discovermass.com/download.php?bulletin=Sqk
+ k%2BnpZfnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwh
+ YeNTyvsj%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-dea10-20261217@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Volleyball Registration Deadline
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+LOCATION:St. Gaspar Family of Parishes
+DESCRIPTION:Bulldog volleyball registration closes Wednesday.\nNo time pr
+ inted.\nSource: St. Gaspar family bulletin\, Dec 13\, 2026\, page 7. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP
+ %2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqk
+ kkw5XHjLmhtMZ7VirnsvpEc%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-con11-20261217@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Communal Reconciliation Service at St. Paul
+DTSTART;TZID=America/New_York:20261217T180000
+DTEND;TZID=America/New_York:20261217T193000
+LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
+DESCRIPTION:Source: St. Gaspar family bulletin\, Dec 13\, 2026\, page 3. 
+ https://bulletins.discovermass.com/download.php?bulletin=Sqkk%2BnpZfnGCF
+ qhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2Fu
+ Xqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-eve14-20261219@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:St. Vincent de Paul Christmas Basket Project at St. Paul
 DTSTART;TZID=America/New_York:20261219T080000
 DTEND;TZID=America/New_York:20261219T120000
-LOCATION:Northwest Regional Pantry\, St. Paul\, 1000 Wenger Rd\, Englewoo
- d\, OH 45322
-DESCRIPTION:About 15 volunteers needed\; call Guy Fritchman 937-231-2375.
- \nSource: St. Gaspar family bulletin\, Dec 6\, 2026\, page 6. https://bu
- lletins.discovermass.com/download.php?bulletin=Btcx%2F5Ldp10avZmX576%2Bw
- 9r%2Fpo4V3CoE3DltnMIv46sxinkqscNjYHEHoCqhrEcGWqOW6vN53nwfiewnyZhyPwYUepB
- ckQTTzlTJaRdWHrQ%3D\nUnofficial. Check the bulletin before you go.
+LOCATION:Pilliod Hall\, St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
+DESCRIPTION:About 15 volunteers needed\; call Guy Fritchman.\nSource: St.
+  Gaspar family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.disc
+ overmass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1Dhjh
+ fsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7Virns
+ vpEc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-eve26-20261226@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:NE-6-you16-20261220@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:High School Youth Ministry at St. Paul
+DTSTART;TZID=America/New_York:20261220T183000
+DTEND;TZID=America/New_York:20261220T200000
+LOCATION:Rosary Hall\, St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
+DESCRIPTION:Source: St. Gaspar family bulletin\, Dec 13\, 2026\, page 3. 
+ https://bulletins.discovermass.com/download.php?bulletin=Sqkk%2BnpZfnGCF
+ qhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2Fu
+ Xqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-dea17-20261220@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Birthday Bag Donations Due at St. Paul
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
+DESCRIPTION:For the St. Vincent de Paul food pantry\; late donations acce
+ pted.\nNo time printed.\nSource: St. Gaspar family bulletin\, Dec 13\, 2
+ 026\, page 7. https://bulletins.discovermass.com/download.php?bulletin=S
+ qkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuS
+ whYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-eve20-20261223@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Help Decorate Our Church for Christmas at St. Paul
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
+DESCRIPTION:Volunteers after the 8:30 a.m. Mass\; call parish office.\nNo
+  time printed.\nSource: St. Gaspar family bulletin\, Dec 13\, 2026\, pag
+ e 6. https://bulletins.discovermass.com/download.php?bulletin=Sqkk%2BnpZ
+ fnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvs
+ j%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-lit22-20261224@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Eve Mass at St. Paul
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ aspar family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.discov
+ ermass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1Dhjhfs
+ JoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7Virnsvp
+ Ec%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-lit26-20261225@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Day Mass at St. Paul
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ aspar family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.discov
+ ermass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1Dhjhfs
+ JoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7Virnsvp
+ Ec%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-fel27-20261226@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Fishers of Men at St. Paul
 DTSTART;TZID=America/New_York:20261226T083000
 DTEND;TZID=America/New_York:20261226T100000
 LOCATION:Rosary Hall\, St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
-DESCRIPTION:Men's study of the Sunday readings\; Mass first in the nave.\
- nSource: St. Gaspar family bulletin\, Dec 6\, 2026\, page 5. https://bul
- letins.discovermass.com/download.php?bulletin=Btcx%2F5Ldp10avZmX576%2Bw9
- r%2Fpo4V3CoE3DltnMIv46sxinkqscNjYHEHoCqhrEcGWqOW6vN53nwfiewnyZhyPwYUepBc
- kQTTzlTJaRdWHrQ%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Mass in the nave\, then study of Sunday readings.\nSource: St
+ . Gaspar family bulletin\, Dec 13\, 2026\, page 5. https://bulletins.dis
+ covermass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1Dhj
+ hfsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7Virn
+ svpEc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-eve27-20270107@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:NE-6-eve36-20270107@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
 LOCATION:St. Gaspar Family of Parishes
-DESCRIPTION:First class\; free\; register via Flocknote or St. Paul offic
- e.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Gaspar f
- amily bulletin\, Dec 6\, 2026\, page 8. https://bulletins.discovermass.c
- om/download.php?bulletin=Btcx%2F5Ldp10avZmX576%2Bw9r%2Fpo4V3CoE3DltnMIv4
- 6sxinkqscNjYHEHoCqhrEcGWqOW6vN53nwfiewnyZhyPwYUepBckQTTzlTJaRdWHrQ%3D\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Free\; register through Flocknote or the St. Paul office.\nEn
+ d time not printed\, so it is set to 1 hour.\nSource: St. Gaspar family 
+ bulletin\, Dec 13\, 2026\, page 8. https://bulletins.discovermass.com/do
+ wnload.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7
+ kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-ado5-20261212@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:NE-6-eve8-20261216@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:St. Vincent de Paul Monthly Meeting at St. Paul
+DTSTART;TZID=America/New_York:20261216T183000
+DTEND;TZID=America/New_York:20261216T200000
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270207T045959Z
+LOCATION:Pilliod Hall\, St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
+DESCRIPTION:Just come to a meeting\; no reservations needed.\nSource: St.
+  Gaspar family bulletin\, Dec 13\, 2026\, page 4. https://bulletins.disc
+ overmass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1Dhjh
+ fsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7Virns
+ vpEc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-you28-20261213@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Children's Faith Formation at St. Paul
+DTSTART;TZID=America/New_York:20261213T090000
+DTEND;TZID=America/New_York:20261213T101500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270207T045959Z
+LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
+DESCRIPTION:Never too late to sign up\; contact Erica Rudemiller.\nSource
+ : St. Gaspar family bulletin\, Dec 13\, 2026\, page 7. https://bulletins
+ .discovermass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV
+ 1DhjhfsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7
+ VirnsvpEc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-con31-20261213@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Confession at St. Paul
+DTSTART;TZID=America/New_York:20261213T100000
+DTEND;TZID=America/New_York:20261213T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270207T045959Z
+LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
+DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
+ d.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Gasp
+ ar family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.discoverm
+ ass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQ
+ D8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-ado34-20261212@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Perpetual Adoration at St. Paul
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -101,24 +250,25 @@ RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270206
 LOCATION:Blessed Sacrament Chapel\, St. Paul\, 1000 Wenger Rd\, Englewood
  \, OH 45322
 DESCRIPTION:Open 24 hours\, 7 days a week\; to sign up call Mike Nieport.
- \nNo time printed.\nSource: St. Gaspar family bulletin\, Dec 6\, 2026\, 
- page 2. https://bulletins.discovermass.com/download.php?bulletin=Btcx%2F
- 5Ldp10avZmX576%2Bw9r%2Fpo4V3CoE3DltnMIv46sxinkqscNjYHEHoCqhrEcGWqOW6vN53
- nwfiewnyZhyPwYUepBckQTTzlTJaRdWHrQ%3D\nUnofficial. Check the bulletin be
- fore you go.
+ \nNo time printed.\nSource: St. Gaspar family bulletin\, Dec 13\, 2026\,
+  page 2. https://bulletins.discovermass.com/download.php?bulletin=Sqkk%2
+ BnpZfnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeN
+ Tyvsj%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-you7-20261213@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Children's Faith Formation at St. Paul
-DTSTART;TZID=America/New_York:20261213T090000
-DTEND;TZID=America/New_York:20261213T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270207T045959Z
+UID:NE-6-eve35-20270113@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Knights of Columbus Council Meeting at St. Paul
+DTSTART;TZID=America/New_York:20270113T180000
+DTEND;TZID=America/New_York:20270113T190000
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270207T045959Z
 LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
-DESCRIPTION:Never too late to sign up\; contact Erica Rudemiller.\nSource
- : St. Gaspar family bulletin\, Dec 6\, 2026\, page 7. https://bulletins.
- discovermass.com/download.php?bulletin=Btcx%2F5Ldp10avZmX576%2Bw9r%2Fpo4
- V3CoE3DltnMIv46sxinkqscNjYHEHoCqhrEcGWqOW6vN53nwfiewnyZhyPwYUepBckQTTzlT
- JaRdWHrQ%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Council 3754\; contact Gary Rammel.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Gaspar family bulletin\, Dec 13\, 20
+ 26\, page 4. https://bulletins.discovermass.com/download.php?bulletin=Sq
+ kk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSw
+ hYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 END:VCALENDAR

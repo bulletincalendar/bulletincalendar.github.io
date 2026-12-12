@@ -24,51 +24,89 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-1-lit15-20261225@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:NW-1-ado10-20261223@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Candlelit Adoration with Christmas Lights at St. Peter
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T193000
+LOCATION:St. Peter\, 1477 Philothea Rd\, St. Peter\, OH
+DESCRIPTION:Same hour at each church\; Holy Trinity 7:45 to 11:45 a.m.\nS
+ ource: Holy Cross family bulletin\, Dec 13\, 2026\, page 6. https://file
+ s.cdn-files-a.com/uploads/6703874/normal_6b1b2fab6a329.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit17-20261225@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Christmas Day Mass at St. Peter
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
 LOCATION:St. Peter\, 1477 Philothea Rd\, St. Peter\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a
- .com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bul
- letin before you go.
+ Cross family bulletin\, Dec 13\, 2026\, page 6. https://files.cdn-files-
+ a.com/uploads/6703874/normal_6b1b2fab6a329.pdf\nUnofficial. Check the bu
+ lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-ado28-20261223@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Candlelit Adoration at St. Peter
-DTSTART;TZID=America/New_York:20261223T183000
-DTEND;TZID=America/New_York:20261223T193000
-LOCATION:St. Peter\, 1477 Philothea Rd\, St. Peter\, OH
-DESCRIPTION:With Christmas lights.\nSource: Holy Cross family bulletin\, 
- Dec 6\, 2026\, page 7. https://files.cdn-files-a.com/uploads/6703874/nor
- mal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+UID:NW-1-you24-20270116@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Second Grade Retreat
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T120000
+LOCATION:Coldwater High School
+DESCRIPTION:All students and at least one parent should attend.\nSource: 
+ Holy Cross family bulletin\, Dec 13\, 2026\, page 11. https://files.cdn-
+ files-a.com/uploads/6703874/normal_6b1b2fab6a329.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-con29-20261214@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:NW-1-you32-20261214@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:High School Lunches (9Th to 12Th)
+DTSTART;TZID=America/New_York:20261214T111800
+DTEND;TZID=America/New_York:20261214T114500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270207T045959Z
+LOCATION:Fr. Yauss Building
+DESCRIPTION:No lunches Dec 21\, Dec 28 or Jan 4.\nSource: Holy Cross fami
+ ly bulletin\, Dec 13\, 2026\, page 12. https://files.cdn-files-a.com/upl
+ oads/6703874/normal_6b1b2fab6a329.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-you33-20261215@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christ and Coffee (7Th to 12Th)
+DTSTART;TZID=America/New_York:20261215T071500
+DTEND;TZID=America/New_York:20261215T080000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
+LOCATION:Rooster Joe
+DESCRIPTION:No Christ and Coffee Dec 22 or Dec 29.\nSource: Holy Cross fa
+ mily bulletin\, Dec 13\, 2026\, page 12. https://files.cdn-files-a.com/u
+ ploads/6703874/normal_6b1b2fab6a329.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con41-20261213@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Confession at St. Peter
-DTSTART;TZID=America/New_York:20261214T174500
-DTEND;TZID=America/New_York:20261214T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270207T045959Z
+DTSTART;TZID=America/New_York:20261213T102500
+DTEND;TZID=America/New_York:20261213T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270207T045959Z
 LOCATION:St. Peter\, 1477 Philothea Rd\, St. Peter\, OH
-DESCRIPTION:Before the 6:45 p.m. Mass.\nStart time worked out from the Ma
- ss time printed.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, pa
- ge 2. https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c
- .pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Source: Holy Cross family bulletin\, Dec 13\, 2026\, page 2. 
+ https://files.cdn-files-a.com/uploads/6703874/normal_6b1b2fab6a329.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-ado37-20261214@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Eucharistic Adoration at St. Peter
+UID:NW-1-ado43-20261214@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20261214T174500
 DTEND;TZID=America/New_York:20261214T183000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270207T045959Z
 LOCATION:St. Peter\, 1477 Philothea Rd\, St. Peter\, OH
-DESCRIPTION:Source: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
- ttps://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Source: Holy Cross family bulletin\, Dec 13\, 2026\, page 2. 
+ https://files.cdn-files-a.com/uploads/6703874/normal_6b1b2fab6a329.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

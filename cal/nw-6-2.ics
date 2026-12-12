@@ -24,75 +24,124 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-6-lit17-20261224@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Christmas Eve Mass at St. Boniface
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Fatima family bulletin\, Dec 6\, 2026\, page 5. https://files.eca
- tholic.com/2912/bulletins/20261206.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit18-20261225@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Christmas Day Mass at St. Boniface
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Fatima family bulletin\, Dec 6\, 2026\, page 5. https://files.eca
- tholic.com/2912/bulletins/20261206.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit28-20261231@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Boniface
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
-DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Our Lady of Fatima family bulletin\, Dec 6\, 2026\, page 5. 
- https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-dea47-20261213@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:NW-6-dea2-20261213@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Christmas Flower Tribute Forms Due
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 LOCATION:Our Lady of Fatima Family of Parishes
 DESCRIPTION:Forms at church entrances\; checks to your own church.\nNo ti
- me printed.\nSource: Our Lady of Fatima family bulletin\, Dec 6\, 2026\,
-  page 3. https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnoffi
- cial. Check the bulletin before you go.
+ me printed.\nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\
+ , page 3. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-dea49-20261221@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:NW-6-dea3-20261213@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Youth Ministry Canned Goods Due
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:Our Lady of Fatima Family of Parishes
+DESCRIPTION:Non-perishable food and paper products\; bring to church offi
+ ce.\nNo time printed.\nSource: Our Lady of Fatima family bulletin\, Dec 
+ 13\, 2026\, page 7. https://files.ecatholic.com/2912/bulletins/20261213.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-dea4-20261213@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Blessing Boxes Donations Due
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:Our Lady of Fatima Family of Parishes
+DESCRIPTION:St. Patrick and Piqua Catholic students collect for families 
+ in need.\nNo time printed.\nSource: Our Lady of Fatima family bulletin\,
+  Dec 13\, 2026\, page 7. https://files.ecatholic.com/2912/bulletins/2026
+ 1213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-dea7-20261214@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:St. Boniface Quilt Raffle Tickets Due at St. Boniface
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
+DESCRIPTION:Tickets $1 each or 6 for $5.\nNo time printed.\nSource: Our L
+ ady of Fatima family bulletin\, Dec 13\, 2026\, page 8. https://files.ec
+ atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-dea14-20261221@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Bethany Center Drive Items Due at St. Boniface
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
 DESCRIPTION:Hand warmers\, gloves\, new toys\, canned goods\, paper produ
  cts.\nNo time printed.\nSource: Our Lady of Fatima family bulletin\, Dec
-  6\, 2026\, page 6. https://files.ecatholic.com/2912/bulletins/20261206.
- pdf\nUnofficial. Check the bulletin before you go.
+  13\, 2026\, page 7. https://files.ecatholic.com/2912/bulletins/20261213
+ .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-con31-20261214@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:NW-6-lit21-20261224@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Eve Mass at St. Boniface
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Fatima family bulletin\, Dec 13\, 2026\, page 5. https://files.ec
+ atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit22-20261225@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Day Mass at St. Boniface
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Fatima family bulletin\, Dec 13\, 2026\, page 5. https://files.ec
+ atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-eve28-20261228@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Quilt Raffle Drawing at St. Boniface
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+LOCATION:St. Boniface BINGO\, St. Boniface\, 310 S Downing St\, Piqua\, O
+ H 45356
+DESCRIPTION:Need not be present to win.\nNo time printed.\nSource: Our La
+ dy of Fatima family bulletin\, Dec 13\, 2026\, page 8. https://files.eca
+ tholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit33-20261231@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Boniface
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
+DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, page 5.
+  https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-con37-20261214@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Confession at St. Boniface
 DTSTART;TZID=America/New_York:20261214T111500
 DTEND;TZID=America/New_York:20261214T114500
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270207T045959Z
 LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
-DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 6\, 2026\, p
- age 1. https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, 
+ page 1. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,17 +24,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-6-eve27-20270107@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:NE-6-dea10-20261217@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Volleyball Registration Deadline
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+LOCATION:St. Gaspar Family of Parishes
+DESCRIPTION:Bulldog volleyball registration closes Wednesday.\nNo time pr
+ inted.\nSource: St. Gaspar family bulletin\, Dec 13\, 2026\, page 7. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP
+ %2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqk
+ kkw5XHjLmhtMZ7VirnsvpEc%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-eve36-20270107@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
 LOCATION:St. Gaspar Family of Parishes
-DESCRIPTION:First class\; free\; register via Flocknote or St. Paul offic
- e.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Gaspar f
- amily bulletin\, Dec 6\, 2026\, page 8. https://bulletins.discovermass.c
- om/download.php?bulletin=Btcx%2F5Ldp10avZmX576%2Bw9r%2Fpo4V3CoE3DltnMIv4
- 6sxinkqscNjYHEHoCqhrEcGWqOW6vN53nwfiewnyZhyPwYUepBckQTTzlTJaRdWHrQ%3D\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Free\; register through Flocknote or the St. Paul office.\nEn
+ d time not printed\, so it is set to 1 hour.\nSource: St. Gaspar family 
+ bulletin\, Dec 13\, 2026\, page 8. https://bulletins.discovermass.com/do
+ wnload.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7
+ kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

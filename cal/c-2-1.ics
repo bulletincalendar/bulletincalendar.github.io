@@ -24,85 +24,137 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:C-2-con7-20261217@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Advent Penance Service at Holy Family
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-LOCATION:Holy Trinity Church\, Holy Family\, 201 Clark St\, Middletown\, 
- OH 45042
-DESCRIPTION:After the 12:10 p.m. Mass.\nNo time printed.\nSource: Our Lad
- y of Peace family bulletin\, Dec 6\, 2026\, page 4. https://irp.cdn-webs
- ite.com/24e52caa/files/uploaded/20261206B.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-2-con8-20261217@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Advent Penance Service at Holy Family
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T193000
-LOCATION:Holy Trinity Church\, Holy Family\, 201 Clark St\, Middletown\, 
- OH 45042
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Peace family bulletin\, Dec 6\, 2026\, page 4. https://irp.cd
- n-website.com/24e52caa/files/uploaded/20261206B.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-2-fel27-20261213@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:C-2-fel1-20261213@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Knights of Columbus Pancake Breakfast with Santa at Holy Family
 DTSTART;TZID=America/New_York:20261213T090000
 DTEND;TZID=America/New_York:20261213T120000
 LOCATION:St. John Undercroft\, 1405 First Ave.\, Holy Family\, 201 Clark 
  St\, Middletown\, OH 45042
 DESCRIPTION:Adults $10\, under 12 $5\; benefits St. John XXIII School.\nS
- ource: Our Lady of Peace family bulletin\, Dec 6\, 2026\, page 4. https:
- //irp.cdn-website.com/24e52caa/files/uploaded/20261206B.pdf\nUnofficial.
-  Check the bulletin before you go.
+ ource: Our Lady of Peace family bulletin\, Dec 13\, 2026\, page 4. https
+ ://irp.cdn-website.com/24e52caa/files/uploaded/20261213B.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-dea32-20261220@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:C-2-con8-20261217@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Communal Advent Penance Service at Holy Family
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+LOCATION:Holy Trinity Church\, Holy Family\, 201 Clark St\, Middletown\, 
+ OH 45042
+DESCRIPTION:After the 12:10 p.m. Mass.\nNo time printed.\nSource: Our Lad
+ y of Peace family bulletin\, Dec 13\, 2026\, page 5. https://irp.cdn-web
+ site.com/24e52caa/files/uploaded/20261213B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-con9-20261217@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Communal Advent Penance Service at Holy Family
+DTSTART;TZID=America/New_York:20261217T190000
+DTEND;TZID=America/New_York:20261217T193000
+LOCATION:Holy Trinity Church\, Holy Family\, 201 Clark St\, Middletown\, 
+ OH 45042
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
+ ur Lady of Peace family bulletin\, Dec 13\, 2026\, page 5. https://irp.c
+ dn-website.com/24e52caa/files/uploaded/20261213B.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-dea12-20261220@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Christmas Flower Fund Deadline at Holy Family
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 LOCATION:Holy Family\, 201 Clark St\, Middletown\, OH 45042
 DESCRIPTION:Use the envelope in the December packet.\nNo time printed.\nS
- ource: Our Lady of Peace family bulletin\, Dec 6\, 2026\, page 5. https:
- //irp.cdn-website.com/24e52caa/files/uploaded/20261206B.pdf\nUnofficial.
-  Check the bulletin before you go.
+ ource: Our Lady of Peace family bulletin\, Dec 13\, 2026\, page 5. https
+ ://irp.cdn-website.com/24e52caa/files/uploaded/20261213B.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-eve34-20261222@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:C-2-eve14-20261222@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Decorating the Churches for Christmas at Holy Family
 DTSTART;TZID=America/New_York:20261222T110000
 DTEND;TZID=America/New_York:20261222T120000
 LOCATION:St. John Church\, Then Holy Trinity Church\, Holy Family\, 201 C
  lark St\, Middletown\, OH 45042
 DESCRIPTION:Volunteers welcome.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Our Lady of Peace family bulletin\, Dec 6\, 2026\, page 
- 5. https://irp.cdn-website.com/24e52caa/files/uploaded/20261206B.pdf\nUn
- official. Check the bulletin before you go.
+  hour.\nSource: Our Lady of Peace family bulletin\, Dec 13\, 2026\, page
+  5. https://irp.cdn-website.com/24e52caa/files/uploaded/20261213B.pdf\nU
+ nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-dea36-20270131@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:C-2-lit15-20261224@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Eve Mass at Holy Family
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. John Church\, Holy Family\, 201 Clark St\, Middletown\, OH 4
+ 5042
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Peace family bulletin\, Dec 13\, 2026\, page 4. https://irp.cdn-w
+ ebsite.com/24e52caa/files/uploaded/20261213B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-lit16-20261224@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Eve Mass at Holy Family
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. John Church\, Holy Family\, 201 Clark St\, Middletown\, OH 4
+ 5042
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Peace family bulletin\, Dec 13\, 2026\, page 4. https://irp.cdn-w
+ ebsite.com/24e52caa/files/uploaded/20261213B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-lit19-20261225@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Midnight Mass at Holy Family
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Holy Trinity Church\, Holy Family\, 201 Clark St\, Middletown\, 
+ OH 45042
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Peace family bulletin\, Dec 13\, 2026\, page 4. https://irp.cdn-w
+ ebsite.com/24e52caa/files/uploaded/20261213B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-lit21-20261225@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
+SUMMARY:Christmas Day Mass at Holy Family
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. John Church\, Holy Family\, 201 Clark St\, Middletown\, OH 4
+ 5042
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Peace family bulletin\, Dec 13\, 2026\, page 4. https://irp.cdn-w
+ ebsite.com/24e52caa/files/uploaded/20261213B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-dea24-20270131@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:365 Lotto Final Turn-In at Holy Family
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 LOCATION:St. John XXIII Catholic School\, Holy Family\, 201 Clark St\, Mi
  ddletown\, OH 45042
 DESCRIPTION:$20 per ticket.\nNo time printed.\nSource: Our Lady of Peace 
- family bulletin\, Dec 6\, 2026\, page 7. https://irp.cdn-website.com/24e
- 52caa/files/uploaded/20261206B.pdf\nUnofficial. Check the bulletin befor
- e you go.
+ family bulletin\, Dec 13\, 2026\, page 7. https://irp.cdn-website.com/24
+ e52caa/files/uploaded/20261213B.pdf\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-con9-20261212@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
+UID:C-2-con25-20261212@bulletin-to-calendar
+DTSTAMP:20261212T200631Z
 SUMMARY:Confession at Holy Family
 DTSTART;TZID=America/New_York:20261212T153000
 DTEND;TZID=America/New_York:20261212T160000
@@ -110,21 +162,8 @@ RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
 LOCATION:St. John Church\, Holy Family\, 201 Clark St\, Middletown\, OH 4
  5042
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Peace family bulletin\, Dec 6\, 2026\, page 1. https://irp.cd
- n-website.com/24e52caa/files/uploaded/20261206B.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-2-fel37-20261214@bulletin-to-calendar
-DTSTAMP:20261212T183943Z
-SUMMARY:Men's Welcome+ Group Meeting
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270206
-LOCATION:Our Lady of Peace Family of Parishes
-DESCRIPTION:Time not printed\; see welcomemenolop.com.\nNo time printed.\
- nSource: Our Lady of Peace family bulletin\, Dec 6\, 2026\, page 3. http
- s://irp.cdn-website.com/24e52caa/files/uploaded/20261206B.pdf\nUnofficia
- l. Check the bulletin before you go.
+ ur Lady of Peace family bulletin\, Dec 13\, 2026\, page 1. https://irp.c
+ dn-website.com/24e52caa/files/uploaded/20261213B.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 END:VCALENDAR
