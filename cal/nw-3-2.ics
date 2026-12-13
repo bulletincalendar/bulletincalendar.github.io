@@ -23,4 +23,16 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-3-lit4-20261225@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Day Mass at St. Aloysius
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T083000
+LOCATION:St. Aloysius\, 6063 OH-274\, Celina\, OH 45822
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Saint
+  Henry Parish family bulletin\, Dec 13\, 2026\, page 6. https://containe
+ r.parishesonline.com/bulletins/14/1487/20261213B.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

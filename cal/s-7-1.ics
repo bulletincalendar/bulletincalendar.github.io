@@ -23,4 +23,86 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-7-lit1-20261224@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Eve Vigil Mass at Assumption
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:Assumption\, 7711 Joseph St\, Cincinnati\, OH 45231
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
+ ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
+ SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
+ PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-lit8-20261225@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Day Mass at Assumption
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Assumption\, 7711 Joseph St\, Cincinnati\, OH 45231
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
+ ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
+ SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
+ PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-eve12-20261214@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Shelterhouse Christmas Party
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+LOCATION:Shelterhouse\, 411 Gest St.
+DESCRIPTION:Volunteers serve dinner and gifts\; contact Julie Wanstrath.\
+ nNo time printed.\nSource: Our Lady of Divine Providence family bulletin
+ \, Dec 13\, 2026\, page 10. https://bulletins.discovermass.com/download.
+ php?bulletin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZ
+ JlFI3bP0CExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-eve28-20270115@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Blood Drive at Assumption
+DTSTART;TZID=America/New_York:20270115T120000
+DTEND;TZID=America/New_York:20270115T170000
+LOCATION:Parish Center\, Assumption\, 7711 Joseph St\, Cincinnati\, OH 45
+ 231
+DESCRIPTION:Call Hoxworth 513-451-0910 for an appointment.\nSource: Our L
+ ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 10. http
+ s://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQ
+ tSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRP
+ wPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-con32-20261214@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at Assumption
+DTSTART;TZID=America/New_York:20261214T071500
+DTEND;TZID=America/New_York:20261214T074500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
+LOCATION:Assumption\, 7711 Joseph St\, Cincinnati\, OH 45231
+DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 1
+ 3\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0C
+ ExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-con36-20261219@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at Assumption
+DTSTART;TZID=America/New_York:20261219T141500
+DTEND;TZID=America/New_York:20261219T144500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+LOCATION:Assumption\, 7711 Joseph St\, Cincinnati\, OH 45231
+DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 1
+ 3\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0C
+ ExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
 END:VCALENDAR

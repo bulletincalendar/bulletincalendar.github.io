@@ -23,4 +23,76 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-4-lit1-20261224@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Eve Mass at St. Lawrence
+DTSTART;TZID=America/New_York:20261224T153000
+DTEND;TZID=America/New_York:20261224T163000
+LOCATION:St. Lawrence\, 16053 Botkins Rd\, Botkins\, OH 45306
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Face of Jesus Parish family bulletin\, Dec 13\, 2026\, page 5. https://h
+ olyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-dea23-20261215@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Poinsettia Orders Due
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+LOCATION:Holy Face of Jesus Parish Family of Parishes
+DESCRIPTION:Order directly from listed florists.\nNo time printed.\nSourc
+ e: Holy Face of Jesus Parish family bulletin\, Dec 13\, 2026\, page 4. h
+ ttps://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-
+ 12-13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-fel28-20261219@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Anchored Christmas Party and Bowling
+DTSTART;TZID=America/New_York:20261219T190000
+DTEND;TZID=America/New_York:20261219T200000
+LOCATION:Astro Lanes\, Wapak
+DESCRIPTION:Young adults 18 to 35.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 13\, 
+ 2026\, page 7. https://holyfaceparish.org/wp-content/uploads/2026/12/Hol
+ y-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-eve29-20270105@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Chelsea Lukey Memorial Blood Drive
+DTSTART;TZID=America/New_York:20270105T123000
+DTEND;TZID=America/New_York:20270105T183000
+LOCATION:The Palazzo\, Botkins
+DESCRIPTION:Appointments preferred\, walk-ins welcome.\nSource: Holy Face
+  of Jesus Parish family bulletin\, Dec 13\, 2026\, page 6. https://holyf
+ aceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-con11-20261213@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at St. Lawrence
+DTSTART;TZID=America/New_York:20261213T074500
+DTEND;TZID=America/New_York:20261213T081500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270208T045959Z
+LOCATION:St. Lawrence\, 16053 Botkins Rd\, Botkins\, OH 45306
+DESCRIPTION:Source: Holy Face of Jesus Parish family bulletin\, Dec 13\, 
+ 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12/Hol
+ y-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-con15-20261217@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at St. Lawrence
+DTSTART;TZID=America/New_York:20261217T170000
+DTEND;TZID=America/New_York:20261217T180000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+LOCATION:St. Lawrence\, 16053 Botkins Rd\, Botkins\, OH 45306
+DESCRIPTION:Source: Holy Face of Jesus Parish family bulletin\, Dec 13\, 
+ 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12/Hol
+ y-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

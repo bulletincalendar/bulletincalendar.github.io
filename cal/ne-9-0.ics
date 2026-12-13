@@ -23,4 +23,113 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-9-lit3-20261224@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Eve Mass at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Our Lady of Good Hope\, 6 S 3rd St\, Miamisburg\, OH 45342
+DESCRIPTION:Caroling begins 30 minutes before.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Saint John Paul II family bulletin\, Dec 
+ 13\, 2026\, page 13. https://container.parishesonline.com/bulletins/14/1
+ 793/20261213B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-9-lit6-20261224@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Eve Mass at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:Our Lady of Good Hope\, 6 S 3rd St\, Miamisburg\, OH 45342
+DESCRIPTION:Caroling begins 30 minutes before.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Saint John Paul II family bulletin\, Dec 
+ 13\, 2026\, page 13. https://container.parishesonline.com/bulletins/14/1
+ 793/20261213B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-9-lit10-20261225@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Day Mass at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Our Lady of Good Hope\, 6 S 3rd St\, Miamisburg\, OH 45342
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Saint
+  John Paul II family bulletin\, Dec 13\, 2026\, page 13. https://contain
+ er.parishesonline.com/bulletins/14/1793/20261213B.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-9-lit14-20261231@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Our Lady of Good Hope\, 6 S 3rd St\, Miamisburg\, OH 45342
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Saint John Paul II family bulletin\, Dec 13\, 2026\,
+  page 13. https://container.parishesonline.com/bulletins/14/1793/2026121
+ 3B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-9-lit16-20270101@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Mary\, Mother of God Mass at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Our Lady of Good Hope\, 6 S 3rd St\, Miamisburg\, OH 45342
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Saint John Paul II family bulletin\, Dec 13\, 2026\,
+  page 13. https://container.parishesonline.com/bulletins/14/1793/2026121
+ 3B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-9-dea27-20261213@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Poinsettia Forms Due
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:Saint John Paul II Family of Parishes
+DESCRIPTION:For names in the Dec 27 bulletin\; $10 suggested.\nNo time pr
+ inted.\nSource: Saint John Paul II family bulletin\, Dec 13\, 2026\, pag
+ e 12. https://container.parishesonline.com/bulletins/14/1793/20261213B.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-9-eve31-20261219@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:OLGH Church Cleaning at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261219T093000
+DTEND;TZID=America/New_York:20261219T103000
+LOCATION:Our Lady of Good Hope\, 6 S 3rd St\, Miamisburg\, OH 45342
+DESCRIPTION:Deep clean before Christmas\; supplies provided.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Saint John Paul II family b
+ ulletin\, Dec 13\, 2026\, page 4. https://container.parishesonline.com/b
+ ulletins/14/1793/20261213B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-9-con21-20261219@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261219T154500
+DTEND;TZID=America/New_York:20261219T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+LOCATION:Our Lady of Good Hope\, 6 S 3rd St\, Miamisburg\, OH 45342
+DESCRIPTION:Source: Saint John Paul II family bulletin\, Dec 13\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/1793/20261213B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-9-ado22-20261214@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Eucharistic Exposition at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261214T173000
+DTEND;TZID=America/New_York:20261214T183000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
+LOCATION:Our Lady of Good Hope\, 6 S 3rd St\, Miamisburg\, OH 45342
+DESCRIPTION:Source: Saint John Paul II family bulletin\, Dec 13\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/1793/20261213B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

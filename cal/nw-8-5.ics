@@ -24,4 +24,42 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-8-lit13-20261225@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Day Mass at Nativity of the Blessed Virgin Mary
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Nativity of the Blessed Virgin Mary\, 6524 OH-119\, Maria Stein\
+ , OH 45860
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
+ t Our Light family bulletin\, Dec 13\, 2026\, page 5. https://container.
+ parishesonline.com/bulletins/14/1857/20261213B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-8-ado43-20261216@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Nativity CCD Adoration at Nativity of the Blessed Virgin Mary
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T210000
+LOCATION:Nativity of the Blessed Virgin Mary\, 6524 OH-119\, Maria Stein\
+ , OH 45860
+DESCRIPTION:Led by Deacon Steve\, all welcome.\nSource: Christ Our Light 
+ family bulletin\, Dec 13\, 2026\, page 11. https://container.parishesonl
+ ine.com/bulletins/14/1857/20261213B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-8-lit45-20270106@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Mass and Relic Veneration of St. Andre Bessette
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Maria Stein Shrine
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
+ t Our Light family bulletin\, Dec 13\, 2026\, page 11. https://container
+ .parishesonline.com/bulletins/14/1857/20261213B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
 END:VCALENDAR

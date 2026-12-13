@@ -23,4 +23,18 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-8-dea2-20261214@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Parish Naming Suggestions Due
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+LOCATION:Riverview Catholics Family of Parishes
+DESCRIPTION:Drop form in basket or at parish office\; online form closed 
+ Dec 13.\nNo time printed.\nSource: Riverview Catholics family bulletin\,
+  Dec 13\, 2026\, page 7. https://bulletins.discovermass.com/download.php
+ ?bulletin=yQJ2EI%2F%2BxcXlrzNkLGNQcnkJyvZcoiOyxZWvujFn0VnAivXX15KLmRWI5%
+ 2BlZ%2BJM7NxOOp668H0PVjm4yFeF4huS8eX5nARdPvYf8exEuMz8%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

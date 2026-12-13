@@ -23,4 +23,31 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:SE-5-fel22-20261216@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Men's Faith and Fellowship
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T200000
+LOCATION:Jungle Jim's\, Eastgate
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family family bulletin\, Dec 13\, 2026\, page 7. https://bulletins.disco
+ vermass.com/download.php?bulletin=ap1EXwz0NQwyCY1f2YSHS5h1i4KOC0OYtjbHMC
+ AZF696%2Fpy23MtU%2Bex7cSwOZBzVKm%2FC16xmt0LonB9ZXerGG8ma0BqPCL68TAEqTO6B
+ n8Q%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-con1-20261219@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at St. Ann
+DTSTART;TZID=America/New_York:20261219T144500
+DTEND;TZID=America/New_York:20261219T151500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+LOCATION:St. Ann\, 370 S 5th St\, Williamsburg\, OH 45176
+DESCRIPTION:Source: Holy Family family bulletin\, Dec 13\, 2026\, page 1.
+  https://bulletins.discovermass.com/download.php?bulletin=ap1EXwz0NQwyCY
+ 1f2YSHS5h1i4KOC0OYtjbHMCAZF696%2Fpy23MtU%2Bex7cSwOZBzVKm%2FC16xmt0LonB9Z
+ XerGG8ma0BqPCL68TAEqTO6Bn8Q%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
 END:VCALENDAR

@@ -23,4 +23,124 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-10-lit5-20261224@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Eve Mass at Our Lady of the Rosary
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:Our Lady of the Rosary\, 22 Notre Dame Ave\, Dayton\, OH 45404
+DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Gabriel family bulletin\, Dec 13\, 2026\, page 8. https://conta
+ iner.parishesonline.com/bulletins/14/1804/20261213B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lit6-20261224@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Eve Mass at Our Lady of the Rosary
+DTSTART;TZID=America/New_York:20261224T210000
+DTEND;TZID=America/New_York:20261224T220000
+LOCATION:Our Lady of the Rosary\, 22 Notre Dame Ave\, Dayton\, OH 45404
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ abriel family bulletin\, Dec 13\, 2026\, page 8. https://container.paris
+ hesonline.com/bulletins/14/1804/20261213B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lit11-20261225@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Day Mass at Our Lady of the Rosary
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Our Lady of the Rosary\, 22 Notre Dame Ave\, Dayton\, OH 45404
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ abriel family bulletin\, Dec 13\, 2026\, page 8. https://container.paris
+ hesonline.com/bulletins/14/1804/20261213B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lit17-20270101@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Mary\, Mother of God Mass at Our Lady of the Rosary
+DTSTART;TZID=America/New_York:20270101T073000
+DTEND;TZID=America/New_York:20270101T083000
+LOCATION:Our Lady of the Rosary\, 22 Notre Dame Ave\, Dayton\, OH 45404
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ abriel family bulletin\, Dec 13\, 2026\, page 8. https://container.paris
+ hesonline.com/bulletins/14/1804/20261213B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-ado24-20261219@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Holy Hour at Our Lady of the Rosary
+DTSTART;TZID=America/New_York:20261219T130000
+DTEND;TZID=America/New_York:20261219T140000
+LOCATION:Our Lady of the Rosary\, 22 Notre Dame Ave\, Dayton\, OH 45404
+DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 13\, 2026\, page 8.
+  https://container.parishesonline.com/bulletins/14/1804/20261213B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lit26-20261217@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Candlelight Mass at Our Lady of the Rosary
+DTSTART;TZID=America/New_York:20261217T183000
+DTEND;TZID=America/New_York:20261217T193000
+LOCATION:Our Lady of the Rosary\, 22 Notre Dame Ave\, Dayton\, OH 45404
+DESCRIPTION:Dayton Catholic Young Adults.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Gabriel family bulletin\, Dec 13\, 2026\, 
+ page 8. https://container.parishesonline.com/bulletins/14/1804/20261213B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-fel29-20261227@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Coffee and Donuts at Our Lady of the Rosary
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Shumaker Hall\, Our Lady of the Rosary\, 22 Notre Dame Ave\, Day
+ ton\, OH 45404
+DESCRIPTION:After the 9 a.m. Mass\; hosted by the Choir.\nNo time printed
+ .\nSource: St. Gabriel family bulletin\, Dec 13\, 2026\, page 3. https:/
+ /container.parishesonline.com/bulletins/14/1804/20261213B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-fel30-20270108@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Fish Fry at Our Lady of the Rosary
+DTSTART;TZID=America/New_York:20270108T173000
+DTEND;TZID=America/New_York:20270108T220000
+LOCATION:Shumaker Hall\, Our Lady of the Rosary\, 22 Notre Dame Ave\, Day
+ ton\, OH 45404
+DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 13\, 2026\, page 3.
+  https://container.parishesonline.com/bulletins/14/1804/20261213B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-con38-20261215@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at Our Lady of the Rosary
+DTSTART;TZID=America/New_York:20261215T180000
+DTEND;TZID=America/New_York:20261215T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270208T045959Z
+LOCATION:Our Lady of the Rosary\, 22 Notre Dame Ave\, Dayton\, OH 45404
+DESCRIPTION:Spanish.\nSource: St. Gabriel family bulletin\, Dec 13\, 2026
+ \, page 9. https://container.parishesonline.com/bulletins/14/1804/202612
+ 13B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-con44-20261219@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at Our Lady of the Rosary
+DTSTART;TZID=America/New_York:20261219T173000
+DTEND;TZID=America/New_York:20261219T180000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+LOCATION:Our Lady of the Rosary\, 22 Notre Dame Ave\, Dayton\, OH 45404
+DESCRIPTION:Spanish.\nSource: St. Gabriel family bulletin\, Dec 13\, 2026
+ \, page 9. https://container.parishesonline.com/bulletins/14/1804/202612
+ 13B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

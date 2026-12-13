@@ -23,4 +23,65 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-7-con13-20261231@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession Before First Friday at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
+DESCRIPTION:Thursday before First Friday.\nSource: St. Joseph\, Pillar of
+  Families family bulletin\, Dec 13\, 2026\, page 6. https://container.pa
+ rishesonline.com/bulletins/14/1852/20261213B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-con14-20270204@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession Before First Friday at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270204T163000
+DTEND;TZID=America/New_York:20270204T173000
+LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
+DESCRIPTION:Thursday before First Friday.\nSource: St. Joseph\, Pillar of
+  Families family bulletin\, Dec 13\, 2026\, page 6. https://container.pa
+ rishesonline.com/bulletins/14/1852/20261213B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve32-20261223@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Holy Angels School Fundraiser
+DTSTART;TZID=America/New_York:20261223T150000
+DTEND;TZID=America/New_York:20261223T220000
+LOCATION:Texas Roadhouse\, Troy
+DESCRIPTION:Bring the flyer.\nSource: St. Joseph\, Pillar of Families fam
+ ily bulletin\, Dec 13\, 2026\, page 8. https://container.parishesonline.
+ com/bulletins/14/1852/20261213B.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve34-20270206@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Ladies Welcome Retreat
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:Spiritual Center\, Montezuma
+DESCRIPTION:Overnight Feb 6 to 7\, call Erin Poeppelman.\nNo time printed
+ .\nSource: St. Joseph\, Pillar of Families family bulletin\, Dec 13\, 20
+ 26\, page 3. https://container.parishesonline.com/bulletins/14/1852/2026
+ 1213B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve21-20261214@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Patriotic Rosary at Sts. Peter and Paul
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270207
+LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
+DESCRIPTION:After the 8AM Mass.\nNo time printed.\nSource: St. Joseph\, P
+ illar of Families family bulletin\, Dec 13\, 2026\, page 6. https://cont
+ ainer.parishesonline.com/bulletins/14/1852/20261213B.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

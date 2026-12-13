@@ -23,4 +23,59 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-1-lit17-20261216@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Monthly Mass at St. Michael
+DTSTART;TZID=America/New_York:20261216T173000
+DTEND;TZID=America/New_York:20261216T183000
+LOCATION:St. Michael\, 40 Walnut St\, Mechanicsburg\, OH 43044
+DESCRIPTION:Monthly Mass at St. Michael.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Mary\, Queen of Angels family bulletin\, Dec 13
+ \, 2026\, page 5. https://bulletins.discovermass.com/download.php?bullet
+ in=LzvXIDtdxqnrpD%2Bpp240%2Fkl9RgndoNeEQt1nn84IcOh9XaTGv8J26jpNJfR9yEbd4
+ swi02RxGdTq1JIXUJR4MiuRigIfL2MChUvN5LOVUMw%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-1-fel21-20270107@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Santa Maria Bookclub
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:Mary\, Queen of Angels Family of Parishes
+DESCRIPTION:At the Schaeffer home\; Timeless chapters 3-5.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: Mary\, Queen of Angels family
+  bulletin\, Dec 13\, 2026\, page 9. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=LzvXIDtdxqnrpD%2Bpp240%2Fkl9RgndoNeEQt1nn84IcOh9XaT
+ Gv8J26jpNJfR9yEbd4swi02RxGdTq1JIXUJR4MiuRigIfL2MChUvN5LOVUMw%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-1-dea22-20270124@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Request 2026 Contribution Statements
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Mary\, Queen of Angels Family of Parishes
+DESCRIPTION:Call the parish office before January 24.\nNo time printed.\n
+ Source: Mary\, Queen of Angels family bulletin\, Dec 13\, 2026\, page 3.
+  https://bulletins.discovermass.com/download.php?bulletin=LzvXIDtdxqnrpD
+ %2Bpp240%2Fkl9RgndoNeEQt1nn84IcOh9XaTGv8J26jpNJfR9yEbd4swi02RxGdTq1JIXUJ
+ R4MiuRigIfL2MChUvN5LOVUMw%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-1-eve23-20270202@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Parish Council Meeting
+DTSTART;TZID=America/New_York:20270202T190000
+DTEND;TZID=America/New_York:20270202T200000
+LOCATION:Mary\, Queen of Angels Family of Parishes
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
+ , Queen of Angels family bulletin\, Dec 13\, 2026\, page 3. https://bull
+ etins.discovermass.com/download.php?bulletin=LzvXIDtdxqnrpD%2Bpp240%2Fkl
+ 9RgndoNeEQt1nn84IcOh9XaTGv8J26jpNJfR9yEbd4swi02RxGdTq1JIXUJR4MiuRigIfL2M
+ ChUvN5LOVUMw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

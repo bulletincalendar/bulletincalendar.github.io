@@ -23,4 +23,45 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-3-lit5-20261225@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Day Mass at St. Wendelin
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:St. Wendelin\, 2997 Fort Recovery-Minster Rd\, St Henry\, OH 458
+ 83
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Saint
+  Henry Parish family bulletin\, Dec 13\, 2026\, page 6. https://containe
+ r.parishesonline.com/bulletins/14/1487/20261213B.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-ado17-20261214@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Adoration at St. Wendelin
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270207
+LOCATION:St. Wendelin\, 2997 Fort Recovery-Minster Rd\, St Henry\, OH 458
+ 83
+DESCRIPTION:8AM Monday through 5PM Friday\, closed Dec 21 to Jan 1.\nNo t
+ ime printed.\nSource: Saint Henry Parish family bulletin\, Dec 13\, 2026
+ \, page 2. https://container.parishesonline.com/bulletins/14/1487/202612
+ 13B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-ado18-20261218@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Benediction Closing Adoration at St. Wendelin
+DTSTART;TZID=America/New_York:20261218T170000
+DTEND;TZID=America/New_York:20261218T180000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270208T045959Z
+LOCATION:St. Wendelin\, 2997 Fort Recovery-Minster Rd\, St Henry\, OH 458
+ 83
+DESCRIPTION:Closed Dec 21 to Jan 1.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Saint Henry Parish family bulletin\, Dec 13\, 2026\,
+  page 2. https://container.parishesonline.com/bulletins/14/1487/20261213
+ B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

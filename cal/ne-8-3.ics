@@ -23,4 +23,55 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-8-lit3-20261225@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Day Mass at St. Benedict the Moor
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. Benedict the Moor\, 519 Liscum Dr\, Dayton\, OH 45417
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic
+ .com/40259/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-you18-20261216@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:St. Benedict School Christmas Program at St. Benedict the Moor
+DTSTART;TZID=America/New_York:20261216T123000
+DTEND;TZID=America/New_York:20261216T133000
+LOCATION:St. Benedict the Moor School\, 138 Gramont Ave.\, St. Benedict t
+ he Moor\, 519 Liscum Dr\, Dayton\, OH 45417
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic
+ .com/40259/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-con7-20261219@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at St. Benedict the Moor
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207
+LOCATION:St. Benedict the Moor\, 519 Liscum Dr\, Dayton\, OH 45417
+DESCRIPTION:Before the 4 p.m. Saturday Mass.\nNo time printed.\nSource: H
+ oly Spirit family bulletin\, Dec 13\, 2026\, page 2. https://files.ecath
+ olic.com/40259/bulletins/20261213.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-ado14-20270107@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Liturgy of the Hours with Adoration at St. Benedict the Moor
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T190000
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270208T045959Z
+LOCATION:St. Benedict the Moor\, 519 Liscum Dr\, Dayton\, OH 45417
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic
+ .com/40259/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
 END:VCALENDAR

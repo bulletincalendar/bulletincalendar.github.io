@@ -23,4 +23,40 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:SW-3-lit30-20261224@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Eve Mass at St. Vincent de Paul
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. Vincent de Paul\, 4026 River Rd\, Cincinnati\, OH 45204
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
+ , Queen of All Saints family bulletin\, Dec 13\, 2026\, page 13. https:/
+ /container.parishesonline.com/bulletins/14/1348/20261213B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-lit31-20261224@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Eve Mass at St. Vincent de Paul
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:St. Vincent de Paul\, 4026 River Rd\, Cincinnati\, OH 45204
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
+ , Queen of All Saints family bulletin\, Dec 13\, 2026\, page 13. https:/
+ /container.parishesonline.com/bulletins/14/1348/20261213B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-lit32-20261225@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Day Mass at St. Vincent de Paul
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Vincent de Paul\, 4026 River Rd\, Cincinnati\, OH 45204
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
+ , Queen of All Saints family bulletin\, Dec 13\, 2026\, page 13. https:/
+ /container.parishesonline.com/bulletins/14/1348/20261213B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

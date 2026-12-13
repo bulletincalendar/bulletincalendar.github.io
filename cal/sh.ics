@@ -24,33 +24,115 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-3-con15-20261215@bulletin-to-calendar
-DTSTAMP:20261213T143945Z
+UID:NE-3-lit10-20261225@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Day Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ichael the Archangel family bulletin\, Dec 13\, 2026\, page 11. https://
+ bulletins.discovermass.com/download.php?bulletin=hZNCkHegdbwHyqNCbFV2xbz
+ EsHj1ARwtT8eAhMAGqL4FDBasdQdDKyVAtMftnVK4m2Mvh7X8xmkJ%2BLc%2FAsxd7bdB2vr
+ ukSiYVs0k3ZmneMc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-lit13-20261225@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Day Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
+DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Michael the Archangel family bulletin\, Dec 13\, 2026\, page 11
+ . https://bulletins.discovermass.com/download.php?bulletin=hZNCkHegdbwHy
+ qNCbFV2xbzEsHj1ARwtT8eAhMAGqL4FDBasdQdDKyVAtMftnVK4m2Mvh7X8xmkJ%2BLc%2FA
+ sxd7bdB2vrukSiYVs0k3ZmneMc%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-dea34-20261213@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Giving Tree Gifts Due at Sacred Heart
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
+DESCRIPTION:Return unwrapped gifts with tags.\nNo time printed.\nSource: 
+ St. Michael the Archangel family bulletin\, Dec 13\, 2026\, page 4. http
+ s://bulletins.discovermass.com/download.php?bulletin=hZNCkHegdbwHyqNCbFV
+ 2xbzEsHj1ARwtT8eAhMAGqL4FDBasdQdDKyVAtMftnVK4m2Mvh7X8xmkJ%2BLc%2FAsxd7bd
+ B2vrukSiYVs0k3ZmneMc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-con41-20261215@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:PSR Advent Confessions at Sacred Heart
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T193000
+LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Michael the Archangel family bulletin\, Dec 13\, 2026\, page 16. http
+ s://bulletins.discovermass.com/download.php?bulletin=hZNCkHegdbwHyqNCbFV
+ 2xbzEsHj1ARwtT8eAhMAGqL4FDBasdQdDKyVAtMftnVK4m2Mvh7X8xmkJ%2BLc%2FAsxd7bd
+ B2vrukSiYVs0k3ZmneMc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-dea42-20261220@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Poinsettia Donations Due at Sacred Heart
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
+DESCRIPTION:No time printed.\nSource: St. Michael the Archangel family bu
+ lletin\, Dec 13\, 2026\, page 5. https://bulletins.discovermass.com/down
+ load.php?bulletin=hZNCkHegdbwHyqNCbFV2xbzEsHj1ARwtT8eAhMAGqL4FDBasdQdDKy
+ VAtMftnVK4m2Mvh7X8xmkJ%2BLc%2FAsxd7bdB2vrukSiYVs0k3ZmneMc%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-eve45-20261223@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Decorate the Church for Christmas at Sacred Heart
+DTSTART;TZID=America/New_York:20261223T133000
+DTEND;TZID=America/New_York:20261223T143000
+LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ichael the Archangel family bulletin\, Dec 13\, 2026\, page 6. https://b
+ ulletins.discovermass.com/download.php?bulletin=hZNCkHegdbwHyqNCbFV2xbzE
+ sHj1ARwtT8eAhMAGqL4FDBasdQdDKyVAtMftnVK4m2Mvh7X8xmkJ%2BLc%2FAsxd7bdB2vru
+ kSiYVs0k3ZmneMc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-ado15-20261215@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Eucharistic Exposition and Holy Hour at Sacred Heart
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270208T045959Z
+LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
+DESCRIPTION:Confession offered in English and Spanish.\nSource: St. Micha
+ el the Archangel family bulletin\, Dec 13\, 2026\, page 2. https://bulle
+ tins.discovermass.com/download.php?bulletin=hZNCkHegdbwHyqNCbFV2xbzEsHj1
+ ARwtT8eAhMAGqL4FDBasdQdDKyVAtMftnVK4m2Mvh7X8xmkJ%2BLc%2FAsxd7bdB2vrukSiY
+ Vs0k3ZmneMc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-con22-20261215@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T193000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270208T045959Z
 LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- t. Michael the Archangel family bulletin\, Nov 15\, 2026\, page 2. https
- ://mhcparish.org/PDF_Files/Bulletins/111526.pdf\nUnofficial. Check the b
- ulletin before you go.
+ t. Michael the Archangel family bulletin\, Dec 13\, 2026\, page 2. https
+ ://bulletins.discovermass.com/download.php?bulletin=hZNCkHegdbwHyqNCbFV2
+ xbzEsHj1ARwtT8eAhMAGqL4FDBasdQdDKyVAtMftnVK4m2Mvh7X8xmkJ%2BLc%2FAsxd7bdB
+ 2vrukSiYVs0k3ZmneMc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-ado25-20261215@bulletin-to-calendar
-DTSTAMP:20261213T143945Z
-SUMMARY:Eucharistic Exposition at Sacred Heart
-DTSTART;TZID=America/New_York:20261215T190000
-DTEND;TZID=America/New_York:20261215T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270208T045959Z
-LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
-DESCRIPTION:Benediction at 8 p.m.\nSource: St. Michael the Archangel fami
- ly bulletin\, Nov 15\, 2026\, page 2. https://mhcparish.org/PDF_Files/Bu
- lletins/111526.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-fel30-20261216@bulletin-to-calendar
-DTSTAMP:20261213T143945Z
+UID:NE-3-fel31-20261216@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
 SUMMARY:Coffee Klatsch at Sacred Heart
 DTSTART;TZID=America/New_York:20261216T093000
 DTEND;TZID=America/New_York:20261216T103000
@@ -59,7 +141,24 @@ LOCATION:Fr. Paul Vieson Hall\, Sacred Heart\, 209 W Lake Ave\, New Carli
  sle\, OH 45344
 DESCRIPTION:Coffee and a talk after the 9 a.m. Mass.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Michael the Archangel family bu
- lletin\, Nov 15\, 2026\, page 9. https://mhcparish.org/PDF_Files/Bulleti
- ns/111526.pdf\nUnofficial. Check the bulletin before you go.
+ lletin\, Dec 13\, 2026\, page 7. https://bulletins.discovermass.com/down
+ load.php?bulletin=hZNCkHegdbwHyqNCbFV2xbzEsHj1ARwtT8eAhMAGqL4FDBasdQdDKy
+ VAtMftnVK4m2Mvh7X8xmkJ%2BLc%2FAsxd7bdB2vrukSiYVs0k3ZmneMc%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-eve32-20261217@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Estudio Bíblico y Grupo de Oración at Sacred Heart
+DTSTART;TZID=America/New_York:20261217T190000
+DTEND;TZID=America/New_York:20261217T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+LOCATION:Salón Parroquial\, Sacred Heart\, 209 W Lake Ave\, New Carlisle\
+ , OH 45344
+DESCRIPTION:Spanish Bible study and prayer group.\nSource: St. Michael th
+ e Archangel family bulletin\, Dec 13\, 2026\, page 8. https://bulletins.
+ discovermass.com/download.php?bulletin=hZNCkHegdbwHyqNCbFV2xbzEsHj1ARwtT
+ 8eAhMAGqL4FDBasdQdDKyVAtMftnVK4m2Mvh7X8xmkJ%2BLc%2FAsxd7bdB2vrukSiYVs0k3
+ ZmneMc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

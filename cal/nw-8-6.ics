@@ -23,4 +23,53 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-8-lit4-20261224@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Eve Mass at St. Rose
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. Rose\, 7428 OH-119\, Maria Stein\, OH 45860
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
+ t Our Light family bulletin\, Dec 13\, 2026\, page 5. https://container.
+ parishesonline.com/bulletins/14/1857/20261213B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-8-lit25-20270101@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Mary Mother of God Mass at St. Rose
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Rose\, 7428 OH-119\, Maria Stein\, OH 45860
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
+ t Our Light family bulletin\, Dec 13\, 2026\, page 5. https://container.
+ parishesonline.com/bulletins/14/1857/20261213B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-8-fel41-20261215@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Ladies Sodality Christmas Party at St. Rose
+DTSTART;TZID=America/New_York:20261215T183000
+DTEND;TZID=America/New_York:20261215T193000
+LOCATION:Homan Harvest Barn\, St. Rose\, 7428 OH-119\, Maria Stein\, OH 4
+ 5860
+DESCRIPTION:RSVP to Carrie G. 419-733-4629.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Christ Our Light family bulletin\, Dec 13\, 
+ 2026\, page 11. https://container.parishesonline.com/bulletins/14/1857/2
+ 0261213B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-8-lit45-20270106@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Mass and Relic Veneration of St. Andre Bessette
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Maria Stein Shrine
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
+ t Our Light family bulletin\, Dec 13\, 2026\, page 11. https://container
+ .parishesonline.com/bulletins/14/1857/20261213B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
 END:VCALENDAR

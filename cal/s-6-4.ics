@@ -23,4 +23,193 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-6-lit3-20261224@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Eve Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
+ ent Parishes family bulletin\, Dec 13\, 2026\, page 6. https://bulletins
+ .discovermass.com/download.php?bulletin=1FoQXI6p%2Fh1ayQ7dL%2F0Us3rjDCF4
+ rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm48zkgycZMXa3G8f%2BW%2F0MlR%2B1AQlM%
+ 2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-lit5-20261224@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Eve Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261224T200000
+DTEND;TZID=America/New_York:20261224T210000
+LOCATION:Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: Crescent Parishes family bulletin\, Dec 13\, 2026\, page 6. https:/
+ /bulletins.discovermass.com/download.php?bulletin=1FoQXI6p%2Fh1ayQ7dL%2F
+ 0Us3rjDCF4rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm48zkgycZMXa3G8f%2BW%2F0Ml
+ R%2B1AQlM%2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-lit7-20261225@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Christmas Day Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: Crescent Parishes family bulletin\, Dec 13\, 2026\, page 6. https:/
+ /bulletins.discovermass.com/download.php?bulletin=1FoQXI6p%2Fh1ayQ7dL%2F
+ 0Us3rjDCF4rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm48zkgycZMXa3G8f%2BW%2F0Ml
+ R%2B1AQlM%2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-lit12-20270101@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:New Year's Day Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: Crescent Parishes family bulletin\, Dec 13\, 2026\, page 6. https:/
+ /bulletins.discovermass.com/download.php?bulletin=1FoQXI6p%2Fh1ayQ7dL%2F
+ 0Us3rjDCF4rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm48zkgycZMXa3G8f%2BW%2F0Ml
+ R%2B1AQlM%2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-dea15-20270103@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Holy Trinity Giving Tree Gifts Due at Holy Trinity
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Church\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:Return unwrapped gifts for Baby Bear.\nNo time printed.\nSour
+ ce: Crescent Parishes family bulletin\, Dec 13\, 2026\, page 10. https:/
+ /bulletins.discovermass.com/download.php?bulletin=1FoQXI6p%2Fh1ayQ7dL%2F
+ 0Us3rjDCF4rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm48zkgycZMXa3G8f%2BW%2F0Ml
+ R%2B1AQlM%2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-con17-20261226@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Reconciliation at Holy Trinity
+DTSTART;TZID=America/New_York:20261226T190000
+DTEND;TZID=America/New_York:20261226T210000
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270208T045959Z
+LOCATION:Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:Spanish.\nSource: Crescent Parishes family bulletin\, Dec 13\
+ , 2026\, page 4. https://bulletins.discovermass.com/download.php?bulleti
+ n=1FoQXI6p%2Fh1ayQ7dL%2F0Us3rjDCF4rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm4
+ 8zkgycZMXa3G8f%2BW%2F0MlR%2B1AQlM%2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-ado18-20261219@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Adoration of the Blessed Sacrament at Holy Trinity
+DTSTART;TZID=America/New_York:20261219T200000
+DTEND;TZID=America/New_York:20261219T210000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+LOCATION:Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:Source: Crescent Parishes family bulletin\, Dec 13\, 2026\, p
+ age 4. https://bulletins.discovermass.com/download.php?bulletin=1FoQXI6p
+ %2Fh1ayQ7dL%2F0Us3rjDCF4rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm48zkgycZMXa
+ 3G8f%2BW%2F0MlR%2B1AQlM%2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve21-20261213@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Free Blood Pressure Screenings at Holy Trinity
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270207
+LOCATION:Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:Before and after the 9am and 11am Spanish Masses.\nNo time pr
+ inted.\nSource: Crescent Parishes family bulletin\, Dec 13\, 2026\, page
+  8. https://bulletins.discovermass.com/download.php?bulletin=1FoQXI6p%2F
+ h1ayQ7dL%2F0Us3rjDCF4rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm48zkgycZMXa3G8
+ f%2BW%2F0MlR%2B1AQlM%2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve23-20261214@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Comunidad Bible Study at Holy Trinity
+DTSTART;TZID=America/New_York:20261214T190000
+DTEND;TZID=America/New_York:20261214T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
+LOCATION:Trinity Hall\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45
+ 212
+DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: Crescent Parishes family bulletin\, Dec 13\, 2026\, page 3. https:/
+ /bulletins.discovermass.com/download.php?bulletin=1FoQXI6p%2Fh1ayQ7dL%2F
+ 0Us3rjDCF4rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm48zkgycZMXa3G8f%2BW%2F0Ml
+ R%2B1AQlM%2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve24-20261215@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Comunidad Bible Study at Holy Trinity
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270208T045959Z
+LOCATION:Dining Room\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 452
+ 12
+DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: Crescent Parishes family bulletin\, Dec 13\, 2026\, page 3. https:/
+ /bulletins.discovermass.com/download.php?bulletin=1FoQXI6p%2Fh1ayQ7dL%2F
+ 0Us3rjDCF4rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm48zkgycZMXa3G8f%2BW%2F0Ml
+ R%2B1AQlM%2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve25-20261215@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:GriefShare at Holy Trinity
+DTSTART;TZID=America/New_York:20261215T163000
+DTEND;TZID=America/New_York:20261215T173000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270208T045959Z
+LOCATION:Trinity Hall\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45
+ 212
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
+ ent Parishes family bulletin\, Dec 13\, 2026\, page 3. https://bulletins
+ .discovermass.com/download.php?bulletin=1FoQXI6p%2Fh1ayQ7dL%2F0Us3rjDCF4
+ rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm48zkgycZMXa3G8f%2BW%2F0MlR%2B1AQlM%
+ 2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-fel27-20261217@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Men's Prayer Group at Holy Trinity
+DTSTART;TZID=America/New_York:20261217T060000
+DTEND;TZID=America/New_York:20261217T070000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+LOCATION:Trinity Hall\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45
+ 212
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
+ ent Parishes family bulletin\, Dec 13\, 2026\, page 3. https://bulletins
+ .discovermass.com/download.php?bulletin=1FoQXI6p%2Fh1ayQ7dL%2F0Us3rjDCF4
+ rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm48zkgycZMXa3G8f%2BW%2F0MlR%2B1AQlM%
+ 2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve29-20261217@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Comunidad Prayer Group at Holy Trinity
+DTSTART;TZID=America/New_York:20261217T190000
+DTEND;TZID=America/New_York:20261217T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+LOCATION:Church\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: Crescent Parishes family bulletin\, Dec 13\, 2026\, page 3. https:/
+ /bulletins.discovermass.com/download.php?bulletin=1FoQXI6p%2Fh1ayQ7dL%2F
+ 0Us3rjDCF4rNYrEp%2FELHOidYc%2FkUfOoG8aihElfIWZm48zkgycZMXa3G8f%2BW%2F0Ml
+ R%2B1AQlM%2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
 END:VCALENDAR

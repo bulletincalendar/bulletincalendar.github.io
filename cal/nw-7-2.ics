@@ -23,4 +23,177 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-7-eve25-20261214@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Adult Evangelization Meeting at Holy Angels
+DTSTART;TZID=America/New_York:20261214T183000
+DTEND;TZID=America/New_York:20261214T193000
+LOCATION:Holy Angels Parish Office\, Holy Angels\, 324 S Ave\, Sidney\, O
+ H 45365
+DESCRIPTION:All welcome.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Joseph\, Pillar of Families family bulletin\, Dec 13\, 2026
+ \, page 4. https://container.parishesonline.com/bulletins/14/1852/202612
+ 13B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve26-20261216@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:The Saints of Christmas Presentation at Holy Angels
+DTSTART;TZID=America/New_York:20261216T103000
+DTEND;TZID=America/New_York:20261216T113000
+LOCATION:Holy Angels Parish Office\, Holy Angels\, 324 S Ave\, Sidney\, O
+ H 45365
+DESCRIPTION:Cookies served\, register with McKenna.\nSource: St. Joseph\,
+  Pillar of Families family bulletin\, Dec 13\, 2026\, page 7. https://co
+ ntainer.parishesonline.com/bulletins/14/1852/20261213B.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve29-20261220@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Baptism Preparation Class at Holy Angels
+DTSTART;TZID=America/New_York:20261220T130000
+DTEND;TZID=America/New_York:20261220T143000
+LOCATION:Holy Angels\, 324 S Ave\, Sidney\, OH 45365
+DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Dec
+  13\, 2026\, page 6. https://container.parishesonline.com/bulletins/14/1
+ 852/20261213B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve32-20261223@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Holy Angels School Fundraiser
+DTSTART;TZID=America/New_York:20261223T150000
+DTEND;TZID=America/New_York:20261223T220000
+LOCATION:Texas Roadhouse\, Troy
+DESCRIPTION:Bring the flyer.\nSource: St. Joseph\, Pillar of Families fam
+ ily bulletin\, Dec 13\, 2026\, page 8. https://container.parishesonline.
+ com/bulletins/14/1852/20261213B.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve34-20270206@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Ladies Welcome Retreat
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:Spiritual Center\, Montezuma
+DESCRIPTION:Overnight Feb 6 to 7\, call Erin Poeppelman.\nNo time printed
+ .\nSource: St. Joseph\, Pillar of Families family bulletin\, Dec 13\, 20
+ 26\, page 3. https://container.parishesonline.com/bulletins/14/1852/2026
+ 1213B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-con4-20261215@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at Holy Angels
+DTSTART;TZID=America/New_York:20261215T170000
+DTEND;TZID=America/New_York:20261215T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270208T045959Z
+LOCATION:Holy Angels\, 324 S Ave\, Sidney\, OH 45365
+DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Dec
+  13\, 2026\, page 4. https://container.parishesonline.com/bulletins/14/1
+ 852/20261213B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-con5-20261216@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at Holy Angels
+DTSTART;TZID=America/New_York:20261216T120000
+DTEND;TZID=America/New_York:20261216T130000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270208T045959Z
+LOCATION:Holy Angels\, 324 S Ave\, Sidney\, OH 45365
+DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Dec
+  13\, 2026\, page 4. https://container.parishesonline.com/bulletins/14/1
+ 852/20261213B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-con6-20261219@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at Holy Angels
+DTSTART;TZID=America/New_York:20261219T151500
+DTEND;TZID=America/New_York:20261219T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+LOCATION:Holy Angels\, 324 S Ave\, Sidney\, OH 45365
+DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Dec
+  13\, 2026\, page 4. https://container.parishesonline.com/bulletins/14/1
+ 852/20261213B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-con7-20261213@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Confession at Holy Angels
+DTSTART;TZID=America/New_York:20261213T083000
+DTEND;TZID=America/New_York:20261213T090000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270208T045959Z
+LOCATION:Holy Angels\, 324 S Ave\, Sidney\, OH 45365
+DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Dec
+  13\, 2026\, page 4. https://container.parishesonline.com/bulletins/14/1
+ 852/20261213B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-con8-20270101@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:First Friday Confession at Holy Angels
+DTSTART;TZID=America/New_York:20270101T160000
+DTEND;TZID=America/New_York:20270101T170000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270208T045959Z
+LOCATION:Holy Angels\, 324 S Ave\, Sidney\, OH 45365
+DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Dec
+  13\, 2026\, page 4. https://container.parishesonline.com/bulletins/14/1
+ 852/20261213B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-ado15-20261215@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Eucharistic Adoration at Holy Angels
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207
+LOCATION:Holy Angels\, 324 S Ave\, Sidney\, OH 45365
+DESCRIPTION:After 7AM Mass\, Benediction at 6PM.\nNo time printed.\nSourc
+ e: St. Joseph\, Pillar of Families family bulletin\, Dec 13\, 2026\, pag
+ e 4. https://container.parishesonline.com/bulletins/14/1852/20261213B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-ado16-20270101@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:First Friday Adoration at Holy Angels
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270207
+LOCATION:Holy Angels\, 324 S Ave\, Sidney\, OH 45365
+DESCRIPTION:After 8:30AM Mass\, Benediction at 5PM.\nNo time printed.\nSo
+ urce: St. Joseph\, Pillar of Families family bulletin\, Dec 13\, 2026\, 
+ page 4. https://container.parishesonline.com/bulletins/14/1852/20261213B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve19-20261214@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Divine Mercy Chaplet at Holy Angels
+DTSTART;TZID=America/New_York:20261214T150000
+DTEND;TZID=America/New_York:20261214T160000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
+LOCATION:Holy Angels\, 324 S Ave\, Sidney\, OH 45365
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph\, Pillar of Families family bulletin\, Dec 13\, 2026\, page 4. htt
+ ps://container.parishesonline.com/bulletins/14/1852/20261213B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve20-20261214@bulletin-to-calendar
+DTSTAMP:20261213T162713Z
+SUMMARY:Patriotic Rosary at Holy Angels
+DTSTART;TZID=America/New_York:20261214T193000
+DTEND;TZID=America/New_York:20261214T203000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
+LOCATION:Holy Angels\, 324 S Ave\, Sidney\, OH 45365
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph\, Pillar of Families family bulletin\, Dec 13\, 2026\, page 4. htt
+ ps://container.parishesonline.com/bulletins/14/1852/20261213B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR
