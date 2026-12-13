@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-3-fel12-20261213@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Coffee and Donuts at St. Brigid
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
@@ -37,11 +37,11 @@ DESCRIPTION:After Mass.\nNo time printed.\nSource: St. Michael the Archan
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con14-20261215@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Confession at St. Brigid
 DTSTART;TZID=America/New_York:20261215T073000
 DTEND;TZID=America/New_York:20261215T080000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270207T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270208T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Michael the Archangel family bulletin\, Nov 15\, 2026\, page 2. https
@@ -50,11 +50,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con18-20261218@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Confession at St. Brigid
 DTSTART;TZID=America/New_York:20261218T083000
 DTEND;TZID=America/New_York:20261218T090000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270207T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270208T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Michael the Archangel family bulletin\, Nov 15\, 2026\, page 2. https
@@ -62,12 +62,12 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-con21-20261212@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+UID:NE-3-con21-20261219@bulletin-to-calendar
+DTSTAMP:20261213T055108Z
 SUMMARY:Confession at St. Brigid
-DTSTART;TZID=America/New_York:20261212T150000
-DTEND;TZID=America/New_York:20261212T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
+DTSTART;TZID=America/New_York:20261219T150000
+DTEND;TZID=America/New_York:20261219T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Michael the Archangel family bulletin\, Nov 15\, 2026\, page 2. https
@@ -76,11 +76,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-ado28-20261218@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Eucharistic Exposition at St. Brigid
 DTSTART;TZID=America/New_York:20261218T083000
 DTEND;TZID=America/New_York:20261218T093000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270207T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270208T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
 DESCRIPTION:Benediction 9:30 a.m.\; 4 p.m. on First Fridays.\nSource: St.
   Michael the Archangel family bulletin\, Nov 15\, 2026\, page 2. https:/

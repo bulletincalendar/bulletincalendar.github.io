@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-11-lit6-20261212@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
-SUMMARY:Rorate Mass at Holy Family
-DTSTART;TZID=America/New_York:20261212T070000
-DTEND;TZID=America/New_York:20261212T080000
-LOCATION:Holy Family\, 140 S Findlay St\, Dayton\, OH 45403
-DESCRIPTION:Candlelight Mass before dawn.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: Holy Family family bulletin\, Nov 29\, 2026. h
- ttps://www.daytonlatinmass.org/wp-content/uploads/2026/11/2026-11-29-A.p
- df\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-11-lit7-20261217@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Christmas Novena of Masses Begins
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
@@ -49,11 +37,11 @@ DESCRIPTION:Masses offered for loved ones\; order envelopes at the entran
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-11-eve8-20261217@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Catechism Class at Holy Family
 DTSTART;TZID=America/New_York:20261217T183000
 DTEND;TZID=America/New_York:20261217T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270207T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
 LOCATION:Naz Center Basement Classroom\, Holy Family\, 140 S Findlay St\,
   Dayton\, OH 45403
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
@@ -63,11 +51,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-11-eve9-20261216@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Gregorian Chant Practice at Holy Family
 DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270207T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270208T045959Z
 LOCATION:Church\, Holy Family\, 140 S Findlay St\, Dayton\, OH 45403
 DESCRIPTION:Contact Amanda Gulick.\nEnd time not printed\, so it is set t
  o 1 hour.\nSource: Holy Family family bulletin\, Nov 29\, 2026. https://
@@ -76,11 +64,11 @@ DESCRIPTION:Contact Amanda Gulick.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-11-con10-20261218@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Confession at Holy Family
 DTSTART;TZID=America/New_York:20261218T183000
 DTEND;TZID=America/New_York:20261218T190000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270207T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270208T045959Z
 LOCATION:Holy Family\, 140 S Findlay St\, Dayton\, OH 45403
 DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
  30 minutes.\nSource: Holy Family family bulletin\, Nov 29\, 2026. https:
@@ -89,11 +77,11 @@ DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-11-fel11-20270113@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Knights of Columbus at Holy Family
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T200000
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270207T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270208T045959Z
 LOCATION:Naz Center\, Holy Family\, 140 S Findlay St\, Dayton\, OH 45403
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
  Family family bulletin\, Nov 29\, 2026. https://www.daytonlatinmass.org/
@@ -102,11 +90,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-11-fel12-20261215@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Altar Rosary Society at Holy Family
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T200000
-RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270207T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270208T045959Z
 LOCATION:Church\, Holy Family\, 140 S Findlay St\, Dayton\, OH 45403
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
  Family family bulletin\, Nov 29\, 2026. https://www.daytonlatinmass.org/

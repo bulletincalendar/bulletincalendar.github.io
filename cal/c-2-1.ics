@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:C-2-fel1-20261213@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Knights of Columbus Pancake Breakfast with Santa at Holy Family
 DTSTART;TZID=America/New_York:20261213T090000
 DTEND;TZID=America/New_York:20261213T120000
@@ -38,7 +38,7 @@ DESCRIPTION:Adults $10\, under 12 $5\; benefits St. John XXIII School.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-con8-20261217@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Communal Advent Penance Service at Holy Family
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
@@ -51,7 +51,7 @@ DESCRIPTION:After the 12:10 p.m. Mass.\nNo time printed.\nSource: Our Lad
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-con9-20261217@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Communal Advent Penance Service at Holy Family
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T193000
@@ -64,7 +64,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-dea12-20261220@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Christmas Flower Fund Deadline at Holy Family
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -76,7 +76,7 @@ DESCRIPTION:Use the envelope in the December packet.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-eve14-20261222@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Decorating the Churches for Christmas at Holy Family
 DTSTART;TZID=America/New_York:20261222T110000
 DTEND;TZID=America/New_York:20261222T120000
@@ -89,7 +89,7 @@ DESCRIPTION:Volunteers welcome.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-lit15-20261224@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Christmas Eve Mass at Holy Family
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -102,7 +102,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-lit16-20261224@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Christmas Eve Mass at Holy Family
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -115,7 +115,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-lit19-20261225@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Christmas Midnight Mass at Holy Family
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -128,7 +128,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-lit21-20261225@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Christmas Day Mass at Holy Family
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -141,7 +141,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-dea24-20270131@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:365 Lotto Final Turn-In at Holy Family
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -153,12 +153,12 @@ DESCRIPTION:$20 per ticket.\nNo time printed.\nSource: Our Lady of Peace
  re you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-con25-20261212@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+UID:C-2-con25-20261219@bulletin-to-calendar
+DTSTAMP:20261213T055108Z
 SUMMARY:Confession at Holy Family
-DTSTART;TZID=America/New_York:20261212T153000
-DTEND;TZID=America/New_York:20261212T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
+DTSTART;TZID=America/New_York:20261219T153000
+DTEND;TZID=America/New_York:20261219T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
 LOCATION:St. John Church\, Holy Family\, 201 Clark St\, Middletown\, OH 4
  5042
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O

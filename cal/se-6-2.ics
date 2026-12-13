@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-6-fel3-20261216@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:RC Be GRACE Ministry Book Club
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T200000
@@ -38,7 +38,7 @@ DESCRIPTION:Discussing Rome Sweet Rome\; RSVP to Terri Murrell\, 513-218-
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-lit7-20270101@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -51,7 +51,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Stell
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-lit13-20261224@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Christmas Eve Vigil Mass at St. Peter
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -64,7 +64,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Stell
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-lit19-20261225@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Christmas Day Mass at St. Peter
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -77,11 +77,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Stell
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-con25-20261214@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270207T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
 LOCATION:St. Peter\, 1192 Bethel-New Richmond Rd\, New Richmond\, OH 4515
  7
 DESCRIPTION:Also by appointment.\nSource: Stella Maris family bulletin\, 
@@ -89,12 +89,12 @@ DESCRIPTION:Also by appointment.\nSource: Stella Maris family bulletin\,
  1213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-6-con26-20261212@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+UID:SE-6-con26-20261219@bulletin-to-calendar
+DTSTAMP:20261213T055108Z
 SUMMARY:Confession at St. Peter
-DTSTART;TZID=America/New_York:20261212T160000
-DTEND;TZID=America/New_York:20261212T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
+DTSTART;TZID=America/New_York:20261219T160000
+DTEND;TZID=America/New_York:20261219T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
 LOCATION:St. Peter\, 1192 Bethel-New Richmond Rd\, New Richmond\, OH 4515
  7
 DESCRIPTION:Also by appointment.\nSource: Stella Maris family bulletin\, 
@@ -103,11 +103,11 @@ DESCRIPTION:Also by appointment.\nSource: Stella Maris family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-ado30-20261214@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Eucharistic Exposition at St. Peter
 DTSTART;TZID=America/New_York:20261214T130000
 DTEND;TZID=America/New_York:20261214T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270207T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
 LOCATION:St. Peter\, 1192 Bethel-New Richmond Rd\, New Richmond\, OH 4515
  7
 DESCRIPTION:No adoration Dec 21 to Jan 4.\nSource: Stella Maris family bu
@@ -116,11 +116,11 @@ DESCRIPTION:No adoration Dec 21 to Jan 4.\nSource: Stella Maris family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-eve38-20261218@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Women's Bible Study at St. Peter
 DTSTART;TZID=America/New_York:20261218T091500
 DTEND;TZID=America/New_York:20261218T101500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270207T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270208T045959Z
 LOCATION:Fr. Kennedy Hall\, St. Peter\, 1192 Bethel-New Richmond Rd\, New
   Richmond\, OH 45157
 DESCRIPTION:Weekly study.\nEnd time not printed\, so it is set to 1 hour.
@@ -129,12 +129,12 @@ DESCRIPTION:Weekly study.\nEnd time not printed\, so it is set to 1 hour.
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-6-eve39-20261212@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+UID:SE-6-eve39-20261219@bulletin-to-calendar
+DTSTAMP:20261213T055108Z
 SUMMARY:Men's Bible Study at St. Peter
-DTSTART;TZID=America/New_York:20261212T073000
-DTEND;TZID=America/New_York:20261212T083000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
+DTSTART;TZID=America/New_York:20261219T073000
+DTEND;TZID=America/New_York:20261219T083000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
 LOCATION:St. Peter\, 1192 Bethel-New Richmond Rd\, New Richmond\, OH 4515
  7
 DESCRIPTION:Weekly study.\nEnd time not printed\, so it is set to 1 hour.

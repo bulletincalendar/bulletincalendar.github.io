@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-16-lit5-20261212@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
-SUMMARY:Rorate Mass (High Latin) at Old St. Mary's
-DTSTART;TZID=America/New_York:20261212T064500
-DTEND;TZID=America/New_York:20261212T074500
-LOCATION:Old St. Mary's\, 123 E 13th St\, Cincinnati\, OH 45202
-DESCRIPTION:Annual tradition\; replaces the 7:15 a.m. Mass.\nEnd time not
-  printed\, so it is set to 1 hour.\nSource: St. Philip Neri family bulle
- tin\, Dec 6\, 2026\, page 2. https://www.oldstmarys.org/wp-content/uploa
- ds/OSMSH12062026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-16-fel6-20261212@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
-SUMMARY:Rorate Social at Old St. Mary's
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-LOCATION:Old St. Mary's\, 123 E 13th St\, Cincinnati\, OH 45202
-DESCRIPTION:After the 6:45 a.m. Rorate Mass\; bring a snack to share.\nNo
-  time printed.\nSource: St. Philip Neri family bulletin\, Dec 6\, 2026\,
-  page 2. https://www.oldstmarys.org/wp-content/uploads/OSMSH12062026.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-16-eve8-20261215@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Musical Oratory of Advent
 DTSTART;TZID=America/New_York:20261215T183000
 DTEND;TZID=America/New_York:20261215T193000
@@ -62,7 +38,7 @@ DESCRIPTION:Choral reflection on Scripture\, ending with Benediction.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-eve9-20261219@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Pre-Christmas Church Deep Cleaning at Old St. Mary's
 DTSTART;TZID=America/New_York:20261219T094500
 DTEND;TZID=America/New_York:20261219T114500
@@ -74,7 +50,7 @@ DESCRIPTION:Volunteers\; email the Sisters at floscarmeli@carmelitedaught
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-eve10-20261222@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Christmas Decorating at Old St. Mary's
 DTSTART;TZID=America/New_York:20261222T163000
 DTEND;TZID=America/New_York:20261222T173000
@@ -87,7 +63,7 @@ DESCRIPTION:Pizza dinner after in Fr. Felten Hall\; email the Sisters to
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-eve11-20261222@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Christmas Decorating at Sacred Heart
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T183000
@@ -99,7 +75,7 @@ DESCRIPTION:Anyone welcome\; contact the office to help.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-dea12-20270106@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Maria for Life Diaper and Wipes Drive
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -111,11 +87,11 @@ DESCRIPTION:Bring with your ornament on Epiphany or the Sunday after.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-eve7-20261214@bulletin-to-calendar
-DTSTAMP:20261212T221720Z
+DTSTAMP:20261213T055108Z
 SUMMARY:Catholics United for the Faith at Sacred Heart
 DTSTART;TZID=America/New_York:20261214T190000
 DTEND;TZID=America/New_York:20261214T200000
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270207T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270208T045959Z
 LOCATION:School Building\, First Floor\, Sacred Heart\, 2733 Massachusett
  s Ave\, Cincinnati\, OH 45225
 DESCRIPTION:Dec 14: Lottie Hilgefort on Advent with the Blessed Mother.\n
