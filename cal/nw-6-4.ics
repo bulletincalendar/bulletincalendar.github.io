@@ -24,44 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-6-dea2-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Christmas Flower Tribute Forms Due
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Our Lady of Fatima Family of Parishes
-DESCRIPTION:Forms at church entrances\; checks to your own church.\nNo ti
- me printed.\nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\
- , page 3. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-dea3-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Youth Ministry Canned Goods Due
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Our Lady of Fatima Family of Parishes
-DESCRIPTION:Non-perishable food and paper products\; bring to church offi
- ce.\nNo time printed.\nSource: Our Lady of Fatima family bulletin\, Dec 
- 13\, 2026\, page 7. https://files.ecatholic.com/2912/bulletins/20261213.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-dea4-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Blessing Boxes Donations Due
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Our Lady of Fatima Family of Parishes
-DESCRIPTION:St. Patrick and Piqua Catholic students collect for families 
- in need.\nNo time printed.\nSource: Our Lady of Fatima family bulletin\,
-  Dec 13\, 2026\, page 7. https://files.ecatholic.com/2912/bulletins/2026
- 1213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-dea9-20261216@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-deae1162e-20261216@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Helping Hands Donations Due at Transfiguration
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
@@ -72,8 +36,8 @@ DESCRIPTION:Donation goal: 100 boxes of cereal\; place items in church en
  tins/20261213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-dea12-20261221@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-dead72f21-20261221@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Giving Tree Gifts Due at Transfiguration
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
@@ -83,8 +47,8 @@ DESCRIPTION:No time printed.\nSource: Our Lady of Fatima family bulletin\
  61213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-lit15-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-lit1fe78b-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at Transfiguration
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -95,8 +59,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-lit16-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-litb5c8bb-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at Transfiguration
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -107,8 +71,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-lit29-20261231@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-lit21c7a3-20261231@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Transfiguration
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -119,8 +83,8 @@ DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-lit30-20270101@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-lit0c3190-20270101@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mary\, Mother of God Mass at Transfiguration
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -131,24 +95,24 @@ DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-con40-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-con5ca63a-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at Transfiguration
 DTSTART;TZID=America/New_York:20261217T170000
 DTEND;TZID=America/New_York:20261217T184500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270209T045959Z
 LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
 DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, 
  page 1. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoffic
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-ado44-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-adod533c1-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Eucharistic Adoration at Transfiguration
 DTSTART;TZID=America/New_York:20261217T090000
 DTEND;TZID=America/New_York:20261217T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270209T045959Z
 LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
 DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, 
  page 1. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoffic

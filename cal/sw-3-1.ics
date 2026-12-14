@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-3-lit28-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-3-litb86069-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at St. Simon the Apostle
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T200000
@@ -36,8 +36,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-lit29-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-3-lit4236f6-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at St. Simon the Apostle
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -48,20 +48,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-dea33-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Giving Tree Gifts Due at St. Simon the Apostle
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:St. Simon the Apostle\, 825 Pontius Rd\, Cincinnati\, OH 45233
-DESCRIPTION:Gifts unwrapped except Delshire C&S Program.\nNo time printed
- .\nSource: Mary\, Queen of All Saints family bulletin\, Dec 13\, 2026\, 
- page 9. https://container.parishesonline.com/bulletins/14/1348/20261213B
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-fel35-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-3-fela4713c-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:St. Al's and St. Simon Ladies Group at St. Simon the Apostle
 DTSTART;TZID=America/New_York:20261214T190000
 DTEND;TZID=America/New_York:20261214T200000
@@ -74,12 +62,12 @@ DESCRIPTION:Bring a sweet or snack\; RSVP Connie Baker.\nEnd time not pri
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-con1-20270101@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-3-conc56590-20270101@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:First Friday Confession at St. Simon the Apostle
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270208T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270209T045959Z
 LOCATION:St. Simon the Apostle\, 825 Pontius Rd\, Cincinnati\, OH 45233
 DESCRIPTION:Or by appointment.\nSource: Mary\, Queen of All Saints family
   bulletin\, Dec 13\, 2026\, page 3. https://container.parishesonline.com

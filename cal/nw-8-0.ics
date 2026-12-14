@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-8-lit9-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-8-lit911af6-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at St. Sebastian
 DTSTART;TZID=America/New_York:20261224T193000
 DTEND;TZID=America/New_York:20261224T203000
@@ -36,8 +36,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
  e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-8-lit45-20270106@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-8-lit4c8069-20270106@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mass and Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -48,12 +48,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-8-ado38-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-8-ado0017cc-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Eucharistic Adoration at St. Sebastian
 DTSTART;TZID=America/New_York:20261214T080000
 DTEND;TZID=America/New_York:20261214T173000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270209T045959Z
 LOCATION:St. Sebastian\, 3280 Co Rd 716A\, Celina\, OH 45822
 DESCRIPTION:Until the 5:30PM Mass.\nSource: Christ Our Light family bulle
  tin\, Dec 13\, 2026\, page 4. https://container.parishesonline.com/bulle

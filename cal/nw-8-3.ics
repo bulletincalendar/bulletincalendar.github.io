@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-8-lit12-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-8-lit5e8911-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -36,8 +36,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
  e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-8-lit45-20270106@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-8-lit4c8069-20270106@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mass and Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -48,12 +48,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-8-ado40-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-8-ado827135-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Eucharistic Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270209T045959Z
 LOCATION:St. Joseph\, 2441 OH-364\, Minster\, OH 45865
 DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 13\, 2026\, pa
  ge 4. https://container.parishesonline.com/bulletins/14/1857/20261213B.p

@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-6-lit1-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-6-lit2729a7-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261224T153000
 DTEND;TZID=America/New_York:20261224T163000
@@ -38,8 +38,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
  2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-lit6-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-6-lit0dd0f2-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -52,8 +52,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
  2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-lit9-20261231@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-6-lit87e1fd-20261231@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:New Year's Eve Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -66,12 +66,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
  2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-eve20-20270103@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-6-eveabff14-20270103@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Free Blood Pressure Screenings at St. John the Evangelist
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270207
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270208
 LOCATION:St. John the Evangelist\, 7121 Plainfield Rd\, Cincinnati\, OH 4
  5236
 DESCRIPTION:Before and after the 10:30am Mass.\nNo time printed.\nSource:

@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-7-dea1-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Giving Tree Gift Returns
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Most Holy Eucharist Family of Parishes
-DESCRIPTION:Return gifts to the tree this weekend\; forgotten gifts to Pa
- rish Office Monday.\nNo time printed.\nSource: Most Holy Eucharist famil
- y bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/34200/b
- ulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-eve5-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-eve02206b-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:St. Al's School Concert at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20261215T170000
 DTEND;TZID=America/New_York:20261215T200000
@@ -48,8 +36,8 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-fel12-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-fel007902-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Caroling at Hillebrand Nursing and Rehabilitation Cente
  r
 DTSTART;TZID=America/New_York:20261217T183000
@@ -61,8 +49,8 @@ DESCRIPTION:Bring cookies for the residents.\nEnd time not printed\, so i
  pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit13-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit6cf2af-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Bambinelli Blessing
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
@@ -73,8 +61,8 @@ DESCRIPTION:After the homily at all weekend Masses Dec 19-20\; bring your
  s/20261213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit15-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit658448-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -86,8 +74,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit24-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit17d5eb-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -99,12 +87,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con32-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-con984e00-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20261217T083000
 DTEND;TZID=America/New_York:20261217T090000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270209T045959Z
 LOCATION:St. Aloysius Gonzaga\, 4366 Bridgetown Rd\, Cincinnati\, OH 4521
  1
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
@@ -112,12 +100,12 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con36-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-con8e7f44-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
 LOCATION:St. Aloysius Gonzaga\, 4366 Bridgetown Rd\, Cincinnati\, OH 4521
  1
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
@@ -125,12 +113,12 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-ado43-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-ado4e9312-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Eucharistic Adoration at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20261217T083000
 DTEND;TZID=America/New_York:20261217T093000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270209T045959Z
 LOCATION:St. Aloysius Gonzaga\, 4366 Bridgetown Rd\, Cincinnati\, OH 4521
  1
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,

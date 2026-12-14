@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-3-lit6-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-3-lit43c71d-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at St. Francis
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -36,24 +36,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Saint
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-3-you19-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Fratres in Christo at St. Francis
-DTSTART;TZID=America/New_York:20261213T144500
-DTEND;TZID=America/New_York:20261213T164500
-LOCATION:St. Francis\, 1509 Cranberry Rd\, St Henry\, OH 45883
-DESCRIPTION:Young men grades 7 to 12 with the priests.\nSource: Saint Hen
- ry Parish family bulletin\, Dec 13\, 2026\, page 5. https://container.pa
- rishesonline.com/bulletins/14/1487/20261213B.pdf\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-3-fel34-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-3-fel74dc4d-20270110@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Family Vespers at St. Francis
-DTSTART;TZID=America/New_York:20261213T170000
-DTEND;TZID=America/New_York:20261213T180000
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270208T045959Z
+DTSTART;TZID=America/New_York:20270110T170000
+DTEND;TZID=America/New_York:20270110T180000
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270209T045959Z
 LOCATION:St. Francis\, 1509 Cranberry Rd\, St Henry\, OH 45883
 DESCRIPTION:Vespers then potluck dinner in the basement.\nEnd time not pr
  inted\, so it is set to 1 hour.\nSource: Saint Henry Parish family bulle

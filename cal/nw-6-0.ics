@@ -25,56 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-6-dea2-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Christmas Flower Tribute Forms Due
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Our Lady of Fatima Family of Parishes
-DESCRIPTION:Forms at church entrances\; checks to your own church.\nNo ti
- me printed.\nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\
- , page 3. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-dea3-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Youth Ministry Canned Goods Due
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Our Lady of Fatima Family of Parishes
-DESCRIPTION:Non-perishable food and paper products\; bring to church offi
- ce.\nNo time printed.\nSource: Our Lady of Fatima family bulletin\, Dec 
- 13\, 2026\, page 7. https://files.ecatholic.com/2912/bulletins/20261213.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-dea4-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Blessing Boxes Donations Due
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Our Lady of Fatima Family of Parishes
-DESCRIPTION:St. Patrick and Piqua Catholic students collect for families 
- in need.\nNo time printed.\nSource: Our Lady of Fatima family bulletin\,
-  Dec 13\, 2026\, page 7. https://files.ecatholic.com/2912/bulletins/2026
- 1213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-dea6-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Giving Tree Gifts Due at St. Teresa of the Infant Jesus
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
- 5318
-DESCRIPTION:No time printed.\nSource: Our Lady of Fatima family bulletin\
- , Dec 13\, 2026\, page 7. https://files.ecatholic.com/2912/bulletins/202
- 61213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit8-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-lita31f5a-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Charismatic Healing Mass at St. Teresa of the Infant Jesus
 DTSTART;TZID=America/New_York:20261214T193000
 DTEND;TZID=America/New_York:20261214T203000
@@ -86,8 +38,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-eve11-20261220@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-eveb93ba6-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Decorate St. Teresa for Christmas at St. Teresa of the Infant Jes
  us
 DTSTART;VALUE=DATE:20261220
@@ -100,8 +52,8 @@ DESCRIPTION:Join after 7:30 a.m. Mass\; help needed.\nNo time printed.\nS
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-lit26-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-litb237d3-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at St. Teresa of the Infant Jesus
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -113,8 +65,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-lit27-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-litdf9d50-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at St. Teresa of the Infant Jesus
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -126,8 +78,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-lit35-20270101@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-litc35d0e-20270101@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mary\, Mother of God Mass at St. Teresa of the Infant Jesus
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -139,12 +91,12 @@ DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-con38-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-con3d5b33-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Teresa of the Infant Jesus
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270209T045959Z
 LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
  5318
 DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, 
@@ -152,13 +104,13 @@ DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\,
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-fel46-20261228@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-6-fel972adf-20261228@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Knights of Columbus Council 15424 at St. Teresa of the Infant Jes
  us
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270207
+RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270208
 LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
  5318
 DESCRIPTION:Time not printed.\nNo time printed.\nSource: Our Lady of Fati

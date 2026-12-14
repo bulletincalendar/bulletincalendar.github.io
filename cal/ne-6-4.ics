@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-6-dea10-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-6-deac74f22-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Volleyball Registration Deadline
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
@@ -38,8 +38,8 @@ DESCRIPTION:Bulldog volleyball registration closes Wednesday.\nNo time pr
  .
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-eve36-20270107@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-6-evea71d28-20270107@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -50,5 +50,58 @@ DESCRIPTION:Free\; register through Flocknote or the St. Paul office.\nEn
  wnload.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7
  kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnoffi
  cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-litc7a13a-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
+SUMMARY:Christmas Eve Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
+DESCRIPTION:Caroling 30 minutes before Mass.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Downtown Dayton Bulletin\, Dec 13\, page 9.
+  https://bulletins.discovermass.com/download.php?bulletin=we3ltt0k6jtxLP
+ MULUR%2BBSF2wIH9XImaJRwW%2Bmq25sW4tTBLqmfye%2BkPgkaxNgTj20fGPz7n9W6bU6zz
+ MnV3yx5UAORMiKxuhc3OgPj2fDg%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-lite35ad9-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
+SUMMARY:Christmas Day Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
+DESCRIPTION:Prelude begins at 8:20 a.m.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Downtown Dayton Bulletin\, Dec 13\, page 9. http
+ s://bulletins.discovermass.com/download.php?bulletin=we3ltt0k6jtxLPMULUR
+ %2BBSF2wIH9XImaJRwW%2Bmq25sW4tTBLqmfye%2BkPgkaxNgTj20fGPz7n9W6bU6zzMnV3y
+ x5UAORMiKxuhc3OgPj2fDg%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-lit2a77a2-20261231@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
+ own Dayton Bulletin\, Dec 13\, page 9. https://bulletins.discovermass.co
+ m/download.php?bulletin=we3ltt0k6jtxLPMULUR%2BBSF2wIH9XImaJRwW%2Bmq25sW4
+ tTBLqmfye%2BkPgkaxNgTj20fGPz7n9W6bU6zzMnV3yx5UAORMiKxuhc3OgPj2fDg%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-con6ea85b-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
+SUMMARY:Confession at Holy Trinity
+DTSTART;TZID=America/New_York:20261220T080000
+DTEND;TZID=America/New_York:20261220T082500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209T045959Z
+LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
+DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 13\, page 2. https://b
+ ulletins.discovermass.com/download.php?bulletin=we3ltt0k6jtxLPMULUR%2BBS
+ F2wIH9XImaJRwW%2Bmq25sW4tTBLqmfye%2BkPgkaxNgTj20fGPz7n9W6bU6zzMnV3yx5UAO
+ RMiKxuhc3OgPj2fDg%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

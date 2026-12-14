@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-6-eve4-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-6-eve7354c3-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Choir Rehearsal at Precious Blood
 DTSTART;TZID=America/New_York:20261215T183000
 DTEND;TZID=America/New_York:20261215T200000
@@ -37,8 +37,8 @@ DESCRIPTION:Source: St. Gaspar family bulletin\, Dec 13\, 2026\, page 3.
   go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-eve7-20261216@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-6-eve51357d-20261216@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mother Brunner Christmas Program at Precious Blood
 DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T200000
@@ -50,8 +50,8 @@ DESCRIPTION:Source: St. Gaspar family bulletin\, Dec 13\, 2026\, page 3.
   go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-dea10-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-6-deac74f22-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Volleyball Registration Deadline
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
@@ -64,8 +64,8 @@ DESCRIPTION:Bulldog volleyball registration closes Wednesday.\nNo time pr
  .
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-eve12-20261218@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-6-eve3be474-20261218@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Friday Hour at Precious Blood
 DTSTART;TZID=America/New_York:20261218T093000
 DTEND;TZID=America/New_York:20261218T113000
@@ -77,8 +77,8 @@ DESCRIPTION:Source: St. Gaspar family bulletin\, Dec 13\, 2026\, page 3.
   go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-lit13-20261218@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-6-litbc760f-20261218@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Celebration of the Baptism of Mother Brunner Students at Precious
   Blood
 DTSTART;TZID=America/New_York:20261218T083000
@@ -92,8 +92,8 @@ DESCRIPTION:All parishioners invited to school Mass.\nEnd time not printe
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-eve19-20261221@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-6-eve75bd5f-20261221@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Help Decorate Our Church for Christmas at Precious Blood
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
@@ -106,8 +106,8 @@ DESCRIPTION:Volunteers after the 8:30 a.m. Mass\; call parish office.\nNo
  e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-lit21-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-6-lit0aa4dc-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at Precious Blood
 DTSTART;TZID=America/New_York:20261224T163000
 DTEND;TZID=America/New_York:20261224T173000
@@ -119,8 +119,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  Ec%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-lit24-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-6-lit925c65-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at Precious Blood
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -132,8 +132,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  Ec%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-eve36-20270107@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-6-evea71d28-20270107@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -146,12 +146,12 @@ DESCRIPTION:Free\; register through Flocknote or the St. Paul office.\nEn
  cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-con30-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-6-con2348e4-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at Precious Blood
-DTSTART;TZID=America/New_York:20261213T080000
-DTEND;TZID=America/New_York:20261213T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270208T045959Z
+DTSTART;TZID=America/New_York:20261220T080000
+DTEND;TZID=America/New_York:20261220T083000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209T045959Z
 LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
 DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
  d.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Gasp

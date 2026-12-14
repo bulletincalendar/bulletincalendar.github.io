@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:C-2-eve5-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-2-evea1e5c0-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:OCIA at Holy Name of Jesus
 DTSTART;TZID=America/New_York:20261215T183000
 DTEND;TZID=America/New_York:20261215T193000
@@ -37,8 +37,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-ado7-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-2-ado6cd9f5-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Exposition and Adoration at Holy Name of Jesus
 DTSTART;TZID=America/New_York:20261217T090000
 DTEND;TZID=America/New_York:20261217T120000
@@ -48,8 +48,8 @@ DESCRIPTION:Source: Our Lady of Peace family bulletin\, Dec 13\, 2026\, p
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-dea11-20261220@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-2-dea139cc4-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Share the Joy Items Due at Holy Name of Jesus
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -61,8 +61,8 @@ DESCRIPTION:Benefits Elizabeth's New Life Center.\nNo time printed.\nSour
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-dea13-20261220@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-2-dea744fb2-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Purgatorial Society Enrollment Deadline at Holy Name of Jesus
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -73,8 +73,8 @@ DESCRIPTION:$5 per name\, red envelopes.\nNo time printed.\nSource: Our L
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-lit18-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-2-litb5b11e-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at Holy Name of Jesus
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -85,8 +85,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-lit20-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-2-lit642dd3-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at Holy Name of Jesus
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -97,24 +97,24 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-con27-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-2-con4610ef-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20261213T073000
-DTEND;TZID=America/New_York:20261213T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270208T045959Z
+DTSTART;TZID=America/New_York:20261220T073000
+DTEND;TZID=America/New_York:20261220T080000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209T045959Z
 LOCATION:Holy Name of Jesus\, 222 Hamilton Ave\, Trenton\, OH 45067
 DESCRIPTION:Source: Our Lady of Peace family bulletin\, Dec 13\, 2026\, p
  age 1. https://irp.cdn-website.com/24e52caa/files/uploaded/20261213B.pdf
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-con29-20261223@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-2-con4be3a8-20261223@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at Holy Name of Jesus
 DTSTART;TZID=America/New_York:20261223T183000
 DTEND;TZID=America/New_York:20261223T190000
-RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270208T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270209T045959Z
 LOCATION:Holy Name of Jesus\, 222 Hamilton Ave\, Trenton\, OH 45067
 DESCRIPTION:Source: Our Lady of Peace family bulletin\, Dec 13\, 2026\, p
  age 1. https://irp.cdn-website.com/24e52caa/files/uploaded/20261213B.pdf

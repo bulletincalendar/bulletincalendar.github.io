@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-4-lit6-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-4-lit9a85ef-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at St. John
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -36,8 +36,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-dea23-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-4-dea51adbf-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Poinsettia Orders Due
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
@@ -48,8 +48,8 @@ DESCRIPTION:Order directly from listed florists.\nNo time printed.\nSourc
  12-13.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-fel28-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-4-fele96305-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Anchored Christmas Party and Bowling
 DTSTART;TZID=America/New_York:20261219T190000
 DTEND;TZID=America/New_York:20261219T200000
@@ -60,8 +60,8 @@ DESCRIPTION:Young adults 18 to 35.\nEnd time not printed\, so it is set t
  y-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-eve29-20270105@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-4-evea15be3-20270105@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Chelsea Lukey Memorial Blood Drive
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T183000
@@ -72,12 +72,12 @@ DESCRIPTION:Appointments preferred\, walk-ins welcome.\nSource: Holy Face
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-con10-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-4-conf5d9e6-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. John
-DTSTART;TZID=America/New_York:20261213T071500
-DTEND;TZID=America/New_York:20261213T074500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270208T045959Z
+DTSTART;TZID=America/New_York:20261220T071500
+DTEND;TZID=America/New_York:20261220T074500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209T045959Z
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
 DESCRIPTION:Also after every daily Mass.\nSource: Holy Face of Jesus Pari
  sh family bulletin\, Dec 13\, 2026\, page 3. https://holyfaceparish.org/
@@ -85,24 +85,24 @@ DESCRIPTION:Also after every daily Mass.\nSource: Holy Face of Jesus Pari
  ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-con13-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-4-con5f044f-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20261215T170000
 DTEND;TZID=America/New_York:20261215T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270209T045959Z
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
 DESCRIPTION:Source: Holy Face of Jesus Parish family bulletin\, Dec 13\, 
  2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12/Hol
  y-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-ado18-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NW-4-ado28fbf2-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Holy Hour and Morning Prayer at St. John
 DTSTART;TZID=America/New_York:20261214T063000
 DTEND;TZID=America/New_York:20261214T073000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270209T045959Z
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
 DESCRIPTION:Christmas Eve at 7:30AM\, none Christmas Day.\nSource: Holy F
  ace of Jesus Parish family bulletin\, Dec 13\, 2026\, page 7. https://ho

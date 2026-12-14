@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-8-lit4-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-8-lit37be8e-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at Queen of Martyrs
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -36,8 +36,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-8-con5-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-8-con7d9011-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Advent Confessions at Queen of Martyrs
 DTSTART;TZID=America/New_York:20261215T180000
 DTEND;TZID=America/New_York:20261215T183000
@@ -48,8 +48,8 @@ DESCRIPTION:Extra Advent confession time.\nEnd time not printed\, so it i
  official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-8-fel17-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-8-fel1893a9-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Rosary Altar Christmas Party at Queen of Martyrs
 DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T190000
@@ -62,8 +62,8 @@ DESCRIPTION:All ladies\; covered dish and $15-$20 wrapped gift\; dinner 6
  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-8-eve19-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-8-evec93370-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Decorating at Queen of Martyrs
 DTSTART;TZID=America/New_York:20261217T083000
 DTEND;TZID=America/New_York:20261217T093000
@@ -75,12 +75,12 @@ DESCRIPTION:After the Thursday morning Mass.\nStart time worked out from
  lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-8-con10-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-8-con9614cb-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at Queen of Martyrs
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270207
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208
 LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
 DESCRIPTION:After the 8:30 a.m. Mass.\nNo time printed.\nSource: Holy Spi
  rit family bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.co
@@ -88,12 +88,12 @@ DESCRIPTION:After the 8:30 a.m. Mass.\nNo time printed.\nSource: Holy Spi
  u go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-8-lit11-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-8-litaaaeac-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Liturgy of the Hours at Queen of Martyrs
 DTSTART;TZID=America/New_York:20261214T103000
 DTEND;TZID=America/New_York:20261214T113000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270209T045959Z
 LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
  Spirit family bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic
@@ -101,12 +101,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-8-ado13-20270104@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-8-ado452252-20270104@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Adoration and Liturgy of the Hours at Queen of Martyrs
 DTSTART;TZID=America/New_York:20270104T090000
 DTEND;TZID=America/New_York:20270104T114000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270208T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270209T045959Z
 LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
 DESCRIPTION:Adoration starts at 9 a.m.\nSource: Holy Spirit family bullet
  in\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/40259/bulletins

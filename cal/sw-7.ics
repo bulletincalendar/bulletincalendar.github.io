@@ -24,33 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-7-dea1-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Giving Tree Gift Returns
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Most Holy Eucharist Family of Parishes
-DESCRIPTION:Return gifts to the tree this weekend\; forgotten gifts to Pa
- rish Office Monday.\nNo time printed.\nSource: Most Holy Eucharist famil
- y bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/34200/b
- ulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-eve2-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Cincinnati Camerata Winter Concert at St. Catharine of Siena
-DTSTART;TZID=America/New_York:20261213T150000
-DTEND;TZID=America/New_York:20261213T160000
-LOCATION:Church\, St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\,
-  OH 45211
-DESCRIPTION:Two choirs\, one sanctuary\; Ben Owen\, conductor.\nSource: M
- ost Holy Eucharist family bulletin\, Dec 13\, 2026\, page 8. https://fil
- es.ecatholic.com/34200/bulletins/20261213.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-fel3-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-fel873a12-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Family Mondays at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T190000
@@ -62,8 +37,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  in before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-eve4-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-eve1dc570-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mother of Mercy Alumnae Chorus Concert at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261215T193000
 DTEND;TZID=America/New_York:20261215T203000
@@ -75,8 +50,8 @@ DESCRIPTION:Krista Cornish Scott\, conductor.\nEnd time not printed\, so
  .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-eve5-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-eve02206b-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:St. Al's School Concert at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20261215T170000
 DTEND;TZID=America/New_York:20261215T200000
@@ -87,8 +62,8 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit6-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit72be66-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Advent Reflections at St. Martin of Tours
 DTSTART;TZID=America/New_York:20261215T183000
 DTEND;TZID=America/New_York:20261215T193000
@@ -99,8 +74,8 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-eve7-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-eve1bef01-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:St. Antoninus Christmas Concert at St. Antoninus
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T200000
@@ -110,8 +85,8 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-fel8-20261216@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-fel53e0f9-20261216@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Bingo at St. Martin of Tours
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T220000
@@ -123,8 +98,8 @@ DESCRIPTION:Doors open 5 p.m.\; snacks and drinks.\nSource: Most Holy Euc
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con9-20261216@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-con4d4e3b-20261216@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Advent Family Penance Service at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T193000
@@ -135,8 +110,8 @@ DESCRIPTION:Come with your loved ones.\nEnd time not printed\, so it is s
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con10-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-conc91bb2-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Antoninus
 DTSTART;TZID=America/New_York:20261217T183000
 DTEND;TZID=America/New_York:20261217T200000
@@ -147,8 +122,8 @@ DESCRIPTION:Extra confession time.\nSource: Most Holy Eucharist family bu
  etins/20261213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-eve11-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-eved55150-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:School Christmas Concert at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T210000
@@ -159,8 +134,8 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-fel12-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-fel007902-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Caroling at Hillebrand Nursing and Rehabilitation Cente
  r
 DTSTART;TZID=America/New_York:20261217T183000
@@ -172,8 +147,8 @@ DESCRIPTION:Bring cookies for the residents.\nEnd time not printed\, so i
  pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit13-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit6cf2af-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Bambinelli Blessing
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
@@ -184,8 +159,8 @@ DESCRIPTION:After the homily at all weekend Masses Dec 19-20\; bring your
  s/20261213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit14-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit264629-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -196,8 +171,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit15-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit658448-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -209,8 +184,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit16-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-litc13113-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at St. Antoninus
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -221,8 +196,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit17-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-litba56df-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at St. Antoninus
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -233,8 +208,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit18-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit9c06d5-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -245,8 +220,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit19-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-litbc8ff2-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at St. Martin of Tours
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -257,8 +232,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit20-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-litcf97a3-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at St. Martin of Tours
 DTSTART;TZID=America/New_York:20261224T230000
 DTEND;TZID=America/New_York:20261225T000000
@@ -269,8 +244,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit21-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit09374d-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -281,8 +256,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit22-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-litc6f6da-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at St. Martin of Tours
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -293,8 +268,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit23-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit1a97e7-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at St. Antoninus
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -305,8 +280,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit24-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit17d5eb-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -318,8 +293,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit25-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit3cc154-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -330,12 +305,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-eve26-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-evef76318-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Monday Morning Bible Study at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261214T100000
 DTEND;TZID=America/New_York:20261214T113000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270209T045959Z
 LOCATION:Rectory\, St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\
  , OH 45211
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
@@ -343,12 +318,12 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-lit27-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-lit1275a1-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Fatima Holy Hour with Rosary at St. Antoninus
 DTSTART;TZID=America/New_York:20261214T190000
 DTEND;TZID=America/New_York:20261214T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270209T045959Z
 LOCATION:Church\, St. Antoninus\, 1500 Linneman Rd\, Cincinnati\, OH 4523
  8
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
@@ -356,12 +331,12 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-you28-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-youfcd2b5-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Children's Liturgy at St. Antoninus
-DTSTART;TZID=America/New_York:20261213T100000
-DTEND;TZID=America/New_York:20261213T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270208T045959Z
+DTSTART;TZID=America/New_York:20261220T100000
+DTEND;TZID=America/New_York:20261220T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209T045959Z
 LOCATION:Youth Room\, St. Antoninus\, 1500 Linneman Rd\, Cincinnati\, OH 
  45238
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
@@ -369,48 +344,48 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con29-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-con3f5917-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Martin of Tours
 DTSTART;TZID=America/New_York:20261214T071500
 DTEND;TZID=America/New_York:20261214T074500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270209T045959Z
 LOCATION:St. Martin of Tours\, 3720 St Martins Pl\, Cincinnati\, OH 45211
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
   page 1. https://files.ecatholic.com/34200/bulletins/20261213.pdf\nUnoff
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con30-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-con61f3a6-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261214T090000
 DTEND;TZID=America/New_York:20261214T093000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270209T045959Z
 LOCATION:Our Lady of Lourdes\, 2832 Rosebud Drive\, Cincinnati\, OH 45238
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
   page 1. https://files.ecatholic.com/34200/bulletins/20261213.pdf\nUnoff
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con31-20261216@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-cone5cd4c-20261216@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261216T083000
 DTEND;TZID=America/New_York:20261216T090000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270209T045959Z
 LOCATION:St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\, OH 45211
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
   page 1. https://files.ecatholic.com/34200/bulletins/20261213.pdf\nUnoff
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con32-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-con984e00-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20261217T083000
 DTEND;TZID=America/New_York:20261217T090000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270209T045959Z
 LOCATION:St. Aloysius Gonzaga\, 4366 Bridgetown Rd\, Cincinnati\, OH 4521
  1
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
@@ -418,48 +393,48 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con33-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-con0b6c12-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Antoninus
 DTSTART;TZID=America/New_York:20261217T183000
 DTEND;TZID=America/New_York:20261217T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270209T045959Z
 LOCATION:St. Antoninus\, 1500 Linneman Rd\, Cincinnati\, OH 45238
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
   page 1. https://files.ecatholic.com/34200/bulletins/20261213.pdf\nUnoff
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con34-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-conc07396-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Antoninus
 DTSTART;TZID=America/New_York:20261219T083000
 DTEND;TZID=America/New_York:20261219T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
 LOCATION:St. Antoninus\, 1500 Linneman Rd\, Cincinnati\, OH 45238
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
   page 1. https://files.ecatholic.com/34200/bulletins/20261213.pdf\nUnoff
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con35-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-con490a64-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
 LOCATION:Our Lady of Lourdes\, 2832 Rosebud Drive\, Cincinnati\, OH 45238
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
   page 1. https://files.ecatholic.com/34200/bulletins/20261213.pdf\nUnoff
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con36-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-con8e7f44-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
 LOCATION:St. Aloysius Gonzaga\, 4366 Bridgetown Rd\, Cincinnati\, OH 4521
  1
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
@@ -467,24 +442,24 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con37-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-conbfe9a3-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Martin of Tours
-DTSTART;TZID=America/New_York:20261213T080000
-DTEND;TZID=America/New_York:20261213T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270208T045959Z
+DTSTART;TZID=America/New_York:20261220T080000
+DTEND;TZID=America/New_York:20261220T083000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209T045959Z
 LOCATION:St. Martin of Tours\, 3720 St Martins Pl\, Cincinnati\, OH 45211
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
   page 1. https://files.ecatholic.com/34200/bulletins/20261213.pdf\nUnoff
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-ado38-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-ado0b4c25-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Eucharistic Adoration at St. Antoninus
-DTSTART;TZID=America/New_York:20261213T110000
-DTEND;TZID=America/New_York:20261213T180000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270208T045959Z
+DTSTART;TZID=America/New_York:20261220T110000
+DTEND;TZID=America/New_York:20261220T180000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209T045959Z
 LOCATION:Chapel\, St. Antoninus\, 1500 Linneman Rd\, Cincinnati\, OH 4523
  8
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
@@ -492,12 +467,12 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-ado39-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-ado162623-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Eucharistic Adoration at St. Antoninus
 DTSTART;TZID=America/New_York:20261214T090000
 DTEND;TZID=America/New_York:20261214T220000
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270209T045959Z
 LOCATION:Chapel\, St. Antoninus\, 1500 Linneman Rd\, Cincinnati\, OH 4523
  8
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
@@ -505,12 +480,12 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-ado40-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-adob6f046-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Eucharistic Adoration at St. Antoninus
 DTSTART;TZID=America/New_York:20261215T090000
 DTEND;TZID=America/New_York:20261215T230000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270209T045959Z
 LOCATION:Chapel\, St. Antoninus\, 1500 Linneman Rd\, Cincinnati\, OH 4523
  8
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
@@ -518,12 +493,12 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-ado41-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-ado5afd37-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Eucharistic Adoration at St. Antoninus
 DTSTART;TZID=America/New_York:20261217T090000
 DTEND;TZID=America/New_York:20261217T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270209T045959Z
 LOCATION:Chapel\, St. Antoninus\, 1500 Linneman Rd\, Cincinnati\, OH 4523
  8
 DESCRIPTION:Rosary\, Benediction and Divine Mercy at 7 p.m.\nSource: Most
@@ -532,12 +507,12 @@ DESCRIPTION:Rosary\, Benediction and Divine Mercy at 7 p.m.\nSource: Most
  in before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-ado42-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-ado6187a9-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Eucharistic Adoration at St. Antoninus
 DTSTART;TZID=America/New_York:20261219T083000
 DTEND;TZID=America/New_York:20261219T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
 LOCATION:Chapel\, St. Antoninus\, 1500 Linneman Rd\, Cincinnati\, OH 4523
  8
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
@@ -545,12 +520,12 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-ado43-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-ado4e9312-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Eucharistic Adoration at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20261217T083000
 DTEND;TZID=America/New_York:20261217T093000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270209T045959Z
 LOCATION:St. Aloysius Gonzaga\, 4366 Bridgetown Rd\, Cincinnati\, OH 4521
  1
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
@@ -558,12 +533,12 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-ado44-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:SW-7-ado0f26e8-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Eucharistic Adoration at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261219T120000
 DTEND;TZID=America/New_York:20261219T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
 LOCATION:Our Lady of Lourdes\, 2832 Rosebud Drive\, Cincinnati\, OH 45238
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
   page 1. https://files.ecatholic.com/34200/bulletins/20261213.pdf\nUnoff

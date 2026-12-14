@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-13-eve1-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Building for Mission Gathering at St. Gertrude
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:St. Dominic Lobby\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\,
-  OH 45243
-DESCRIPTION:After the 8\, 10 and 12 p.m. Masses\; no RSVP.\nNo time print
- ed.\nSource: St. Gertrude family bulletin\, Dec 13\, 2026\, page 8. http
- s://stgertrude.org/wp-content/uploads/2026/12/December-13-2026-Bulletin.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-lit2-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Advent Lessons and Carols at St. Gertrude
-DTSTART;TZID=America/New_York:20261213T150000
-DTEND;TZID=America/New_York:20261213T160000
-LOCATION:Church\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Schola Cantorum and Dominican Novitiate Choir.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: St. Gertrude family bulletin\
- , Dec 13\, 2026\, page 8. https://stgertrude.org/wp-content/uploads/2026
- /12/December-13-2026-Bulletin.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-eve3-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-eve3fce2f-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:St. John Vianney Prayer Group at St. Gertrude
 DTSTART;TZID=America/New_York:20261214T121500
 DTEND;TZID=America/New_York:20261214T131500
@@ -63,8 +37,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-eve4-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-eveb4460c-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Healing Rosary at St. Gertrude
 DTSTART;TZID=America/New_York:20261214T190000
 DTEND;TZID=America/New_York:20261214T200000
@@ -75,8 +49,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-fel5-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-fel17cf5d-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Fun Bunch at St. Gertrude
 DTSTART;TZID=America/New_York:20261215T121500
 DTEND;TZID=America/New_York:20261215T131500
@@ -88,8 +62,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-you6-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-you224181-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Boy Scouts at St. Gertrude
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T200000
@@ -101,8 +75,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-eve7-20261216@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-eveab9ca7-20261216@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Preschool Pups at St. Gertrude
 DTSTART;TZID=America/New_York:20261216T101500
 DTEND;TZID=America/New_York:20261216T111500
@@ -114,8 +88,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-you8-20261216@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-you07ffcb-20261216@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Cub Scouts Den Meeting at St. Gertrude
 DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T193000
@@ -127,8 +101,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-eve9-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-evef2e257-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:St. Gertrude School Christmas Pageant at St. Gertrude
 DTSTART;TZID=America/New_York:20261217T183000
 DTEND;TZID=America/New_York:20261217T193000
@@ -139,8 +113,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-fel10-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-fele7d191-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Caroling in Madeira at St. Gertrude
 DTSTART;TZID=America/New_York:20261219T173000
 DTEND;TZID=America/New_York:20261219T183000
@@ -153,8 +127,8 @@ DESCRIPTION:Pizza dinner\, caroling\, then hot chocolate and cookies.\nEn
  etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-you11-20261220@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-youef3dde-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Youth Ministry Christmas Skate Event at St. Gertrude
 DTSTART;TZID=America/New_York:20261220T183000
 DTEND;TZID=America/New_York:20261220T193000
@@ -166,8 +140,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit12-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-lit93fb9c-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Vigil Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -178,8 +152,8 @@ DESCRIPTION:Times printed in the Dec 6 bulletin\, page 10.\nEnd time not
  ber-13-2026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit13-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-lit790c4e-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Vigil Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20261224T173000
 DTEND;TZID=America/New_York:20261224T183000
@@ -190,8 +164,8 @@ DESCRIPTION:Times printed in the Dec 6 bulletin\, page 10.\nEnd time not
  ber-13-2026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit14-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-lite10255-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Midnight Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20261224T235500
 DTEND;TZID=America/New_York:20261225T005500
@@ -203,8 +177,8 @@ DESCRIPTION:Messiah excerpts at 11:30 p.m.\; times printed in the Dec 6 b
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit15-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-lit57e7cd-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Mass at Dawn at St. Gertrude
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -215,8 +189,8 @@ DESCRIPTION:Times printed in the Dec 6 bulletin\, page 10.\nEnd time not
  ber-13-2026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit16-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-litc46d8b-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Mass During the Day at St. Gertrude
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -227,8 +201,8 @@ DESCRIPTION:Times printed in the Dec 6 bulletin\, page 10.\nEnd time not
  ber-13-2026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit17-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-lit5b37ed-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Mass During the Day at St. Gertrude
 DTSTART;TZID=America/New_York:20261225T120000
 DTEND;TZID=America/New_York:20261225T130000
@@ -239,8 +213,8 @@ DESCRIPTION:Times printed in the Dec 6 bulletin\, page 10.\nEnd time not
  ber-13-2026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit18-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-litf62ee9-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Handel's Messiah Excerpts Before Midnight Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20261224T233000
 DTEND;TZID=America/New_York:20261225T003000
@@ -252,8 +226,8 @@ DESCRIPTION:Free\; Parish Choir and Cincinnati Symphony musicians.\nEnd t
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit19-20261226@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-lite0503c-20261226@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mass for Peace in Jerusalem (in Hebrew) at St. Gertrude
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T100000
@@ -265,8 +239,8 @@ DESCRIPTION:Celebrated by Fr. Joseph Alobaidi\, O.P.\nEnd time not printe
  o.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit20-20261231@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-lit329d76-20261231@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -277,8 +251,8 @@ DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit21-20270101@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-lite4a0e3-20270101@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mary\, Mother of God Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -289,8 +263,8 @@ DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit22-20270101@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-lit71856a-20270101@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mary\, Mother of God Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -301,8 +275,8 @@ DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit23-20270101@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-lit93a3db-20270101@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mary\, Mother of God Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -313,8 +287,8 @@ DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit24-20270102@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-lit9f69be-20270102@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Mass for Peace in Jerusalem (in Arabic) at St. Gertrude
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -326,8 +300,8 @@ DESCRIPTION:Celebrated by Fr. Joseph Alobaidi\, O.P.\nEnd time not printe
  o.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-eve25-20270111@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-evec930ab-20270111@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Adult Spirituality Institute Class
 DTSTART;TZID=America/New_York:20270111T100000
 DTEND;TZID=America/New_York:20270111T123000
@@ -338,12 +312,12 @@ DESCRIPTION:Three sessions\; register at spirituality-institute.com.\nSou
  official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-con26-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-condb46c3-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Gertrude
 DTSTART;TZID=America/New_York:20261214T160000
 DTEND;TZID=America/New_York:20261214T163000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270209T045959Z
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
 DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
  30 minutes.\nSource: St. Gertrude family bulletin\, Dec 13\, 2026\, page
@@ -351,12 +325,12 @@ DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to
  ulletin.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-con27-20261216@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-con450984-20261216@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Holy Hour and Confession at St. Gertrude
 DTSTART;TZID=America/New_York:20261216T193000
 DTEND;TZID=America/New_York:20261216T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270209T045959Z
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Gertrude family bulletin\, Dec 13\, 2026\, page 12. https://stgertrud
@@ -364,12 +338,12 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-con28-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-conc4a80f-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at St. Gertrude
 DTSTART;TZID=America/New_York:20261219T153000
 DTEND;TZID=America/New_York:20261219T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Gertrude family bulletin\, Dec 13\, 2026\, page 9. https://stgertrude
@@ -377,12 +351,12 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-ado29-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-13-ado484e6e-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Adoration Chapel Open at St. Gertrude
-DTSTART;TZID=America/New_York:20261213T073000
-DTEND;TZID=America/New_York:20261213T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270208T045959Z
+DTSTART;TZID=America/New_York:20261214T073000
+DTEND;TZID=America/New_York:20261214T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270209T045959Z
 LOCATION:Mother of Mercy Adoration Chapel\, St. Gertrude\, 6543 Miami Ave
  \, Cincinnati\, OH 45243
 DESCRIPTION:Overnight on Wednesdays.\nSource: St. Gertrude family bulleti

@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-6-lit4-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-6-lit40af85-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at St. Saviour
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -37,8 +37,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
  2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-lit10-20270101@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-6-lit22ae1f-20270101@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:New Year's Day Mass at St. Saviour
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -50,8 +50,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
  2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-you13-20261220@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-6-youf500e1-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confirmation Service and Party at St. Saviour
 DTSTART;TZID=America/New_York:20261220T183000
 DTEND;TZID=America/New_York:20261220T193000
@@ -64,8 +64,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
  2FPEhRxQcAKNy%2FVlDjA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-fel14-20270102@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-6-fel37b88d-20270102@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Feast of the Epiphany Celebration at St. Saviour
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -79,12 +79,12 @@ DESCRIPTION:After 4pm Mass\; food\, music\, pinatas\, bring a dish.\nNo t
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-con16-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-6-conb03431-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Reconciliation at St. Saviour
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
 LOCATION:St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 45236
 DESCRIPTION:Source: Crescent Parishes family bulletin\, Dec 13\, 2026\, p
  age 4. https://bulletins.discovermass.com/download.php?bulletin=1FoQXI6p
@@ -93,12 +93,12 @@ DESCRIPTION:Source: Crescent Parishes family bulletin\, Dec 13\, 2026\, p
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-eve19-20270102@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-6-eve2f5c32-20270102@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Free Blood Pressure Screenings at St. Saviour
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270207
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270208
 LOCATION:St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 45236
 DESCRIPTION:Before and after the 4pm Mass.\nNo time printed.\nSource: Cre
  scent Parishes family bulletin\, Dec 13\, 2026\, page 8. https://bulleti
@@ -108,12 +108,12 @@ DESCRIPTION:Before and after the 4pm Mass.\nNo time printed.\nSource: Cre
  .
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-eve28-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:S-6-eve6040a7-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Bible Study at St. Saviour
 DTSTART;TZID=America/New_York:20261217T133000
 DTEND;TZID=America/New_York:20261217T143000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270209T045959Z
 LOCATION:Room B\, St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 45236
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
  ent Parishes family bulletin\, Dec 13\, 2026\, page 3. https://bulletins

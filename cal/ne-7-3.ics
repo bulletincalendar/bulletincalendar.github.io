@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-7-lit9-20261224@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-7-lit1e76c7-20261224@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Eve Mass at Holy Angels
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -36,8 +36,8 @@ DESCRIPTION:Prelude at 3:30 p.m.\nEnd time not printed\, so it is set to
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-7-lit17-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-7-litd78e33-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Day Mass at Holy Angels
 DTSTART;TZID=America/New_York:20261225T104500
 DTEND;TZID=America/New_York:20261225T114500
@@ -48,12 +48,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bread
  e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-7-con20-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-7-conac8afa-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Confession at Holy Angels
 DTSTART;TZID=America/New_York:20261219T160000
 DTEND;TZID=America/New_York:20261219T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270208T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
 LOCATION:Holy Angels\, 1322 Brown St\, Dayton\, OH 45409
 DESCRIPTION:Before the 5 p.m. Mass.\nStart time worked out from the Mass 
  time printed.\nEnd time not printed\, so it is set to 30 minutes.\nSourc

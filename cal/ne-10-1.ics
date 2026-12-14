@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-10-lit10-20261225@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-10-lit0c21eb-20261225@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Christmas Midnight Mass at Holy Cross
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -36,20 +36,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  letin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-10-fel25-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Kucios Dinner at Holy Cross
-DTSTART;TZID=America/New_York:20261213T173000
-DTEND;TZID=America/New_York:20261213T183000
-LOCATION:Church Hall\, Holy Cross\, 1924 Leo St\, Dayton\, OH 45404
-DESCRIPTION:RSVP to Mike at 937.422.7946.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Gabriel family bulletin\, Dec 13\, 2026\, 
- page 8. https://container.parishesonline.com/bulletins/14/1804/20261213B
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-10-eve28-20261220@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:NE-10-eve05b0d4-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Free Christmas Wafers at Holy Cross
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221

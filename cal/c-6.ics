@@ -24,45 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:C-6-fel1-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Men's Communion Breakfast at St. Aloysius
-DTSTART;TZID=America/New_York:20261213T110000
-DTEND;TZID=America/New_York:20261213T120000
-LOCATION:St. Aloysius\, 3350 Chapel Rd\, Shandon\, OH 45063
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
- tephen family bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic
- .com/38715/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-fel2-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Coffee Hour at St. Julie Billiart
-DTSTART;TZID=America/New_York:20261213T100000
-DTEND;TZID=America/New_York:20261213T110000
-LOCATION:Fenmont\, St. Julie Billiart\, 224 Dayton St\, Hamilton\, OH 450
- 11
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
- tephen family bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic
- .com/38715/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-fel3-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
-SUMMARY:Donut Sunday at St. Peter in Chains
-DTSTART;TZID=America/New_York:20261213T110000
-DTEND;TZID=America/New_York:20261213T120000
-LOCATION:St. Peter in Chains\, 382 Liberty Ave\, Hamilton\, OH 45013
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
- tephen family bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic
- .com/38715/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-fel5-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-fela5ffe2-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Young at Heart Luncheon
 DTSTART;TZID=America/New_York:20261214T130000
 DTEND;TZID=America/New_York:20261214T140000
@@ -73,8 +36,8 @@ DESCRIPTION:Lunch at Applebee's\, 700 NW Washington Blvd.\nEnd time not p
  1213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-eve6-20261214@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-evefad4cf-20261214@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Little Flowers and Blue Knights at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261214T183000
 DTEND;TZID=America/New_York:20261214T193000
@@ -86,8 +49,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-eve7-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-eve633cc8-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Bible Study at Queen of Peace
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T200000
@@ -98,8 +61,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-eve8-20261215@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-evedfcbc7-20261215@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Love in Action at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T200000
@@ -110,8 +73,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-eve9-20261216@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-eve5d4237-20261216@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:NAMI Family and Friends Free Seminar
 DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T203000
@@ -122,8 +85,8 @@ DESCRIPTION:Free online seminar\; register at nami-bc.org/class-registrat
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-eve10-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-eve891313-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Bible Study at Queen of Peace
 DTSTART;TZID=America/New_York:20261217T090000
 DTEND;TZID=America/New_York:20261217T100000
@@ -134,8 +97,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-eve11-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-eve190391-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Blood Drive at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261217T160000
 DTEND;TZID=America/New_York:20261217T190000
@@ -147,8 +110,8 @@ DESCRIPTION:Appointments preferred at donortime.com.\nSource: St. Stephen
  o.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-eve12-20261217@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-eve8c56b0-20261217@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Bingo at Queen of Peace
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T200000
@@ -159,8 +122,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-fel13-20261219@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-felaa298a-20261219@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Social Justice Cookie Sale at Queen of Peace
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T150000
@@ -171,8 +134,8 @@ DESCRIPTION:Homemade cookies and candies sold by the pound.\nSource: St.
  e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-fel14-20261220@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-fel2725cf-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Social Justice Cookie Sale at Queen of Peace
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -183,8 +146,8 @@ DESCRIPTION:Sold after the 8 a.m. and 11 a.m. Masses.\nNo time printed.\n
  lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-fel15-20261220@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-felee246f-20261220@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Coffee Hour at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T110000
@@ -196,8 +159,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-eve16-20270116@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-eve72ee72-20270116@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Platicas Pre-Bautismales at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270116T130000
 DTEND;TZID=America/New_York:20270116T160000
@@ -209,8 +172,8 @@ DESCRIPTION:Spanish baptism preparation for parents and godparents\; no c
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-fel17-20270120@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-felae7d12-20270120@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:St. Al's Loomers at St. Aloysius
 DTSTART;TZID=America/New_York:20270120T100000
 DTEND;TZID=America/New_York:20270120T110000
@@ -222,12 +185,12 @@ DESCRIPTION:Resume in January\; no December meeting.\nEnd time not printe
  pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-fel4-20261213@bulletin-to-calendar
-DTSTAMP:20261213T165523Z
+UID:C-6-fel8f3682-20270110@bulletin-to-calendar
+DTSTAMP:20261214T162432Z
 SUMMARY:Second Sunday Family Evening at St. Julie Billiart
-DTSTART;TZID=America/New_York:20261213T170000
-DTEND;TZID=America/New_York:20261213T180000
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270208T045959Z
+DTSTART;TZID=America/New_York:20270110T170000
+DTEND;TZID=America/New_York:20270110T180000
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270209T045959Z
 LOCATION:St. Julie Billiart\, 224 Dayton St\, Hamilton\, OH 45011
 DESCRIPTION:Prayer\, potluck and fellowship\; all ages welcome.\nEnd time
   not printed\, so it is set to 1 hour.\nSource: St. Stephen family bulle
