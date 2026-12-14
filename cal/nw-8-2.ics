@@ -25,14 +25,38 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-8-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261214T162432Z
+DTSTAMP:20261214T210259Z
 SUMMARY:Mass and Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
 LOCATION:Maria Stein Shrine
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
- t Our Light family bulletin\, Dec 13\, 2026\, page 11. https://container
- .parishesonline.com/bulletins/14/1857/20261213B.pdf\nUnofficial. Check t
- he bulletin before you go.
+DESCRIPTION:Holy Mass at 6:30 PM.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Christ Our Light family bulletin\, Dec 20\, 2026\, pag
+ e 10. https://container.parishesonline.com/bulletins/14/1857/20261220B.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-8-dea876fae-20270122@bulletin-to-calendar
+DTSTAMP:20261214T210259Z
+SUMMARY:Mercer County Right to Life Essay Contest Deadline
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Marion Catholic Community
+DESCRIPTION:Essays by email\; grades 9 to 12.\nNo time printed.\nSource: 
+ Christ Our Light family bulletin\, Dec 20\, 2026\, page 10. https://cont
+ ainer.parishesonline.com/bulletins/14/1857/20261220B.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-8-eve4f6103-20270212@bulletin-to-calendar
+DTSTAMP:20261214T210259Z
+SUMMARY:Adult Life in the Spirit Retreat
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+LOCATION:Maria Stein Spiritual Center
+DESCRIPTION:February 12 to 14.\nNo time printed.\nSource: Christ Our Ligh
+ t family bulletin\, Dec 20\, 2026\, page 10. https://container.parisheso
+ nline.com/bulletins/14/1857/20261220B.pdf\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 END:VCALENDAR

@@ -25,63 +25,64 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-7-con42291d-20261231@bulletin-to-calendar
-DTSTAMP:20261214T162432Z
-SUMMARY:Confession Before First Friday at Sts. Peter and Paul
+DTSTAMP:20261214T210259Z
+SUMMARY:Confession at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
-DESCRIPTION:Thursday before First Friday.\nSource: St. Joseph\, Pillar of
-  Families family bulletin\, Dec 13\, 2026\, page 6. https://container.pa
- rishesonline.com/bulletins/14/1852/20261213B.pdf\nUnofficial. Check the 
- bulletin before you go.
+DESCRIPTION:Before First Friday.\nStart time worked out from the Mass tim
+ e printed.\nSource: St. Joseph\, Pillar of Families family bulletin\, De
+ c 20\, 2026\, page 2. https://container.parishesonline.com/bulletins/14/
+ 1852/20261220B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-con471dc9-20270204@bulletin-to-calendar
-DTSTAMP:20261214T162432Z
-SUMMARY:Confession Before First Friday at Sts. Peter and Paul
+DTSTAMP:20261214T210259Z
+SUMMARY:Confession at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270204T163000
 DTEND;TZID=America/New_York:20270204T173000
 LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
-DESCRIPTION:Thursday before First Friday.\nSource: St. Joseph\, Pillar of
-  Families family bulletin\, Dec 13\, 2026\, page 6. https://container.pa
- rishesonline.com/bulletins/14/1852/20261213B.pdf\nUnofficial. Check the 
- bulletin before you go.
+DESCRIPTION:Before First Friday.\nStart time worked out from the Mass tim
+ e printed.\nSource: St. Joseph\, Pillar of Families family bulletin\, De
+ c 20\, 2026\, page 2. https://container.parishesonline.com/bulletins/14/
+ 1852/20261220B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-7-eveddcef3-20261223@bulletin-to-calendar
-DTSTAMP:20261214T162432Z
-SUMMARY:Holy Angels School Fundraiser
-DTSTART;TZID=America/New_York:20261223T150000
-DTEND;TZID=America/New_York:20261223T220000
-LOCATION:Texas Roadhouse\, Troy
-DESCRIPTION:Bring the flyer.\nSource: St. Joseph\, Pillar of Families fam
- ily bulletin\, Dec 13\, 2026\, page 8. https://container.parishesonline.
- com/bulletins/14/1852/20261213B.pdf\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-7-eve41367e-20270206@bulletin-to-calendar
-DTSTAMP:20261214T162432Z
-SUMMARY:Ladies Welcome Retreat
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-LOCATION:Spiritual Center\, Montezuma
-DESCRIPTION:Overnight Feb 6 to 7\, call Erin Poeppelman.\nNo time printed
- .\nSource: St. Joseph\, Pillar of Families family bulletin\, Dec 13\, 20
- 26\, page 3. https://container.parishesonline.com/bulletins/14/1852/2026
- 1213B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-7-evedb3287-20261214@bulletin-to-calendar
-DTSTAMP:20261214T162432Z
-SUMMARY:Patriotic Rosary at Sts. Peter and Paul
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270208
+UID:NW-7-lit68734d-20261224@bulletin-to-calendar
+DTSTAMP:20261214T210259Z
+SUMMARY:Christmas Eve Mass at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
 LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
-DESCRIPTION:After the 8AM Mass.\nNo time printed.\nSource: St. Joseph\, P
- illar of Families family bulletin\, Dec 13\, 2026\, page 6. https://cont
- ainer.parishesonline.com/bulletins/14/1852/20261213B.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph\, Pillar of Families family bulletin\, Dec 20\, 2026\, page 6. htt
+ ps://container.parishesonline.com/bulletins/14/1852/20261220B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-lit12db44-20261225@bulletin-to-calendar
+DTSTAMP:20261214T210259Z
+SUMMARY:Christmas Day Mass at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph\, Pillar of Families family bulletin\, Dec 20\, 2026\, page 6. htt
+ ps://container.parishesonline.com/bulletins/14/1852/20261220B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-lit46e58e-20261214@bulletin-to-calendar
+DTSTAMP:20261214T210259Z
+SUMMARY:Patriotic Rosary at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261214T080000
+DTEND;TZID=America/New_York:20261214T090000
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270209T045959Z
+LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
+DESCRIPTION:After the 8 AM Mass.\nStart time worked out from the Mass tim
+ e printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. 
+ Joseph\, Pillar of Families family bulletin\, Dec 20\, 2026\, page 6. ht
+ tps://container.parishesonline.com/bulletins/14/1852/20261220B.pdf\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

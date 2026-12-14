@@ -24,27 +24,27 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-10-lit0c21eb-20261225@bulletin-to-calendar
-DTSTAMP:20261214T162432Z
-SUMMARY:Christmas Midnight Mass at Holy Cross
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Holy Cross\, 1924 Leo St\, Dayton\, OH 45404
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
- abriel family bulletin\, Dec 13\, 2026\, page 8. https://container.paris
- hesonline.com/bulletins/14/1804/20261213B.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-10-eve05b0d4-20261220@bulletin-to-calendar
-DTSTAMP:20261214T162432Z
+DTSTAMP:20261214T210259Z
 SUMMARY:Free Christmas Wafers at Holy Cross
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 LOCATION:Holy Cross\, 1924 Leo St\, Dayton\, OH 45404
 DESCRIPTION:Pick up after the 10:30 a.m. Mass.\nNo time printed.\nSource:
-  St. Gabriel family bulletin\, Dec 13\, 2026\, page 6. https://container
- .parishesonline.com/bulletins/14/1804/20261213B.pdf\nUnofficial. Check t
+  St. Gabriel family bulletin\, Dec 20\, 2026\, page 7. https://container
+ .parishesonline.com/bulletins/14/1804/20261220B.pdf\nUnofficial. Check t
  he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lit0c21eb-20261225@bulletin-to-calendar
+DTSTAMP:20261214T210259Z
+SUMMARY:Midnight Mass at Holy Cross
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Holy Cross\, 1924 Leo St\, Dayton\, OH 45404
+DESCRIPTION:Christmas Eve midnight Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Gabriel family bulletin\, Dec 20\, 2026\, p
+ age 3. https://container.parishesonline.com/bulletins/14/1804/20261220B.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR
