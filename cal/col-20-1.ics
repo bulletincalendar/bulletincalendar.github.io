@@ -23,4 +23,66 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-20-litd0d80b-20261224@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Eve Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261224T200000
+DTEND;TZID=America/New_York:20261224T210000
+LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Bernadette family bulletin\, Dec 13\, 2026\, page 3.
+  https://files.ecatholic.com/11858/bulletins/20261213.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-20-lita5971d-20261225@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Bernadette family bulletin\, Dec 13\, 2026\, page 3.
+  https://files.ecatholic.com/11858/bulletins/20261213.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-20-con6241cf-20261220@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261220T073000
+DTEND;TZID=America/New_York:20261220T080000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
+DESCRIPTION:Sunday confession.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: St. Bernadette family bulletin\, Dec 13\, 2026\, page
+  2. https://files.ecatholic.com/11858/bulletins/20261213.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-20-conbb1506-20270105@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20270105T113000
+DTEND;TZID=America/New_York:20270105T120000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270210T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
+DESCRIPTION:First Tuesday confession.\nEnd time not printed\, so it is se
+ t to 30 minutes.\nSource: St. Bernadette family bulletin\, Dec 13\, 2026
+ \, page 2. https://files.ecatholic.com/11858/bulletins/20261213.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-20-adocf480e-20270107@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Eucharistic Holy Hour at St. Joseph
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270209
+LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
+DESCRIPTION:After NOON Mass.\nNo time printed.\nSource: St. Bernadette fa
+ mily bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/1185
+ 8/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

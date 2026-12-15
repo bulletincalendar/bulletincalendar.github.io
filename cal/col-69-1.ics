@@ -23,4 +23,18 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-69-ado5143c7-20261215@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Adoration & Confession at St. Thomas the Apostle
+DTSTART;TZID=America/New_York:20261215T183000
+DTEND;TZID=America/New_York:20261215T193000
+LOCATION:St. Thomas the Apostle Church\, St. Thomas the Apostle\, St. Tho
+ mas the Apostle\, Columbus\, OH
+DESCRIPTION:Tuesday evening adoration and confession.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Christ the King and St. Thomas the
+  Apostle (JMJ) family bulletin\, Dec 13\, 2026\, page 2. https://files.e
+ catholic.com/6770/bulletins/20261213.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
 END:VCALENDAR

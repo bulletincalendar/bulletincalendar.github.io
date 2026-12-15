@@ -23,4 +23,101 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-11-cona1cc74-20261216@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Advent Penance Service
+DTSTART;TZID=America/New_York:20261216T183000
+DTEND;TZID=America/New_York:20261216T190000
+LOCATION:Deshler ICC
+DESCRIPTION:Advent penance service at Immaculate Conception\, Deshler.\nE
+ nd time not printed\, so it is set to 30 minutes.\nSource: Holy Family f
+ amily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/156
+ 87/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-11-dea0d389a-20261220@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Flower Envelopes Due at Holy Family
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Holy Family\, Holy Family\, North Baltimore\, OH
+DESCRIPTION:Turn in Christmas flower envelopes by this Sunday.\nNo time p
+ rinted.\nSource: Holy Family family bulletin\, Dec 13\, 2026\, page 2. h
+ ttps://files.ecatholic.com/15687/bulletins/20261213.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-11-litb6c4ea-20261224@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Deshler ICC
+DESCRIPTION:Christmas Eve Mass at Immaculate Conception\, Deshler.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: Holy Family family bu
+ lletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/15687/bulle
+ tins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-11-lit23d99a-20261224@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Eve Mass at Holy Family
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:Holy Family\, Holy Family\, North Baltimore\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Holy Family family bulletin\, Dec 13\, 2026\, page 1. ht
+ tps://files.ecatholic.com/15687/bulletins/20261213.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-11-eve018a72-20261224@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Carol Singing at Holy Family
+DTSTART;TZID=America/New_York:20261224T233000
+DTEND;TZID=America/New_York:20261225T003000
+LOCATION:Holy Family\, Holy Family\, North Baltimore\, OH
+DESCRIPTION:Carol singing before midnight Mass.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Holy Family family bulletin\, Dec 13\, 2
+ 026\, page 1. https://files.ecatholic.com/15687/bulletins/20261213.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-11-lit98269d-20261225@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Midnight Mass at Holy Family
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Holy Family\, Holy Family\, North Baltimore\, OH
+DESCRIPTION:Christmas midnight Mass.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Holy Family family bulletin\, Dec 13\, 2026\, page 
+ 1. https://files.ecatholic.com/15687/bulletins/20261213.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-11-lite01a84-20261225@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Morning Mass
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Deshler ICC
+DESCRIPTION:Christmas morning Mass at Immaculate Conception\, Deshler.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: Holy Family famil
+ y bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/15687/b
+ ulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-11-con32f45f-20261219@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Sacrament of Reconciliation at Holy Family
+DTSTART;TZID=America/New_York:20261219T161500
+DTEND;TZID=America/New_York:20261219T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+LOCATION:Holy Family\, Holy Family\, North Baltimore\, OH
+DESCRIPTION:Before Saturday 5 pm Mass or by appointment.\nStart time work
+ ed out from the Mass time printed.\nSource: Holy Family family bulletin\
+ , Dec 13\, 2026\, page 1. https://files.ecatholic.com/15687/bulletins/20
+ 261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

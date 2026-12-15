@@ -23,4 +23,129 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-83-eve40942c-20261220@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Toledo Choral Society Concert
+DTSTART;TZID=America/New_York:20261220T140000
+DTEND;TZID=America/New_York:20261220T150000
+LOCATION:St. Patrick Historic Family of Parishes
+DESCRIPTION:Advent Sunday concert\, time as printed.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Patrick Historic family bulleti
+ n\, Dec 20\, 2026\, page 3. https://stpatshistoric.org/wp-content/upload
+ s/2026/12/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-83-litb6c4ea-20261224@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Children's Christmas Mass
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Immaculate Conception
+DESCRIPTION:Msgr. Chris and Deacon Paul celebrate.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Patrick Historic family bulletin\
+ , Dec 20\, 2026\, page 7. https://stpatshistoric.org/wp-content/uploads/
+ 2026/12/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-83-lit5bc9da-20261224@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Family Mass at St. Patrick Historic
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. Patrick Historic\, St. Patrick Historic\, Toledo\, OH
+DESCRIPTION:Fr. Rudi\; streamed on Facebook.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Patrick Historic family bulletin\, Dec 
+ 20\, 2026\, page 7. https://stpatshistoric.org/wp-content/uploads/2026/1
+ 2/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-83-litc422b7-20261224@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Carols/Midnight Mass at St. Patrick Historic
+DTSTART;TZID=America/New_York:20261224T233000
+DTEND;TZID=America/New_York:20261225T003000
+LOCATION:St. Patrick Historic\, St. Patrick Historic\, Toledo\, OH
+DESCRIPTION:Msgr. Chris\; streamed on Facebook.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Patrick Historic family bulletin\, D
+ ec 20\, 2026\, page 7. https://stpatshistoric.org/wp-content/uploads/202
+ 6/12/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-83-lit784235-20261225@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Midnight Mass
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Immaculate Conception
+DESCRIPTION:Fr. Rudi celebrates.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Patrick Historic family bulletin\, Dec 20\, 2026\, 
+ page 7. https://stpatshistoric.org/wp-content/uploads/2026/12/20261220.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-83-lite01a84-20261225@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Immaculate Conception
+DESCRIPTION:Msgr. Chris celebrates.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Patrick Historic family bulletin\, Dec 20\, 2026
+ \, page 7. https://stpatshistoric.org/wp-content/uploads/2026/12/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-83-con8848f0-20261219@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Sacrament of Penance
+DTSTART;TZID=America/New_York:20261219T153000
+DTEND;TZID=America/New_York:20261219T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+LOCATION:Immaculate Conception
+DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Patrick Historic family bulletin\, Dec 20\, 202
+ 6\, page 2. https://stpatshistoric.org/wp-content/uploads/2026/12/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-83-cond30a80-20261220@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Sacrament of Penance at St. Patrick Historic
+DTSTART;TZID=America/New_York:20261220T093000
+DTEND;TZID=America/New_York:20261220T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
+LOCATION:St. Patrick Historic\, St. Patrick Historic\, Toledo\, OH
+DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Patrick Historic family bulletin\, Dec 20\, 202
+ 6\, page 2. https://stpatshistoric.org/wp-content/uploads/2026/12/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-83-con03f4ac-20261220@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Sacrament of Penance
+DTSTART;TZID=America/New_York:20261220T103000
+DTEND;TZID=America/New_York:20261220T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
+LOCATION:Immaculate Conception
+DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Patrick Historic family bulletin\, Dec 20\, 202
+ 6\, page 2. https://stpatshistoric.org/wp-content/uploads/2026/12/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-83-eveb190c8-20261220@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:2027 March Calendar Sales at St. Patrick Historic
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209
+LOCATION:Back of Church\, St. Patrick Historic\, St. Patrick Historic\, T
+ oledo\, OH
+DESCRIPTION:$10\; proceeds benefit Preservation Society\; through Feb 28.
+ \nNo time printed.\nSource: St. Patrick Historic family bulletin\, Dec 2
+ 0\, 2026\, page 7. https://stpatshistoric.org/wp-content/uploads/2026/12
+ /20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

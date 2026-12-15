@@ -23,4 +23,97 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-9-lit536b24-20261224@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Eve Mass at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Church\, Sts. Peter and Paul\, Sts. Peter and Paul\, Sandusky\, 
+ OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family bu
+ lletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.com/25058/bulle
+ tins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-litcc3515-20261224@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Eve Mass at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+LOCATION:Church\, Sts. Peter and Paul\, Sts. Peter and Paul\, Sandusky\, 
+ OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family bu
+ lletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.com/25058/bulle
+ tins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-litcd8213-20261224@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Noon Mass Canceled at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261224T120000
+DTEND;TZID=America/New_York:20261224T130000
+LOCATION:Church\, Sts. Peter and Paul\, Sts. Peter and Paul\, Sandusky\, 
+ OH
+DESCRIPTION:Canceled with 5 PM confessions.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Pa
+ ul family bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.com
+ /25058/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-conf754ea-20261224@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Confessions Canceled at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:Church\, Sts. Peter and Paul\, Sts. Peter and Paul\, Sandusky\, 
+ OH
+DESCRIPTION:Regular 5 PM confessions canceled.\nSource: Holy Angels\, St.
+  Mary and Sts. Peter and Paul family bulletin\, Dec 13\, 2026\, page 5. 
+ https://files.ecatholic.com/25058/bulletins/20261213.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-litec8a54-20261225@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Christmas Day Mass at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Church\, Sts. Peter and Paul\, Sts. Peter and Paul\, Sandusky\, 
+ OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family bu
+ lletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.com/25058/bulle
+ tins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-lit74c62a-20261225@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Noon Mass Canceled at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:Church\, Sts. Peter and Paul\, Sts. Peter and Paul\, Sandusky\, 
+ OH
+DESCRIPTION:Canceled for Christmas Day.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul f
+ amily bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.com/250
+ 58/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-con8dfa7f-20261215@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Confessions at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261215T170000
+DTEND;TZID=America/New_York:20261215T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270210T045959Z
+LOCATION:Church\, Sts. Peter and Paul\, Sts. Peter and Paul\, Sandusky\, 
+ OH
+DESCRIPTION:Regular Tuesday and Thursday confessions.\nSource: Holy Angel
+ s\, St. Mary and Sts. Peter and Paul family bulletin\, Dec 13\, 2026\, p
+ age 3. https://files.ecatholic.com/25058/bulletins/20261213.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -23,4 +23,178 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:STB-3-eve5409c0-20261216@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Holy Cross Choir Practice at Holy Cross
+DTSTART;TZID=America/New_York:20261216T173000
+DTEND;TZID=America/New_York:20261216T183000
+LOCATION:Holy Cross\, Holy Cross\, Glouster\, OH
+DESCRIPTION:Choir practice.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Athens Catholic Community family bulletin\, Dec 13\, 2026\, 
+ page 2. https://files.ecatholic.com/2848/bulletins/20261213.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-you917496-20261216@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Frassati Fellowship
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T200000
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Young adult fellowship.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Athens Catholic Community family bulletin\, Dec 13\,
+  2026\, page 2. https://files.ecatholic.com/2848/bulletins/20261213.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-fela0ac23-20261218@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Parish Board Game Night
+DTSTART;TZID=America/New_York:20261218T180000
+DTEND;TZID=America/New_York:20261218T190000
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Parish game night.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Athens Catholic Community family bulletin\, Dec 13\, 2026
+ \, page 2. https://files.ecatholic.com/2848/bulletins/20261213.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-eve3e957a-20261219@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Saturday Morning Men's Group
+DTSTART;TZID=America/New_York:20261219T080000
+DTEND;TZID=America/New_York:20261219T090000
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Men's group meeting.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Athens Catholic Community family bulletin\, Dec 13\, 20
+ 26\, page 2. https://files.ecatholic.com/2848/bulletins/20261213.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-felb4208a-20261219@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:CWC Cinnamon Rolls Sale
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Available after Masses\; CWC fundraiser.\nNo time printed.\nS
+ ource: Athens Catholic Community family bulletin\, Dec 13\, 2026\, page 
+ 2. https://files.ecatholic.com/2848/bulletins/20261213.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-fel231f80-20261220@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:CWC Cinnamon Rolls Sale
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Available after Masses\; CWC fundraiser.\nNo time printed.\nS
+ ource: Athens Catholic Community family bulletin\, Dec 13\, 2026\, page 
+ 2. https://files.ecatholic.com/2848/bulletins/20261213.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-evec091b6-20261222@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Trimble Township Christmas Cantata: Come Home for Christmas at Ho
+ ly Cross
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T200000
+LOCATION:Holy Cross\, Holy Cross\, Glouster\, OH
+DESCRIPTION:Trimble Township Community Choir\; refreshments after.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: Athens Catholic Commu
+ nity family bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.c
+ om/2848/bulletins/20261213.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-eve6415ec-20270113@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Monthly Cleaning at Holy Cross
+DTSTART;TZID=America/New_York:20270113T090000
+DTEND;TZID=America/New_York:20270113T120000
+LOCATION:Holy Cross\, Holy Cross\, Glouster\, OH
+DESCRIPTION:Monthly parish cleaning.\nSource: Athens Catholic Community f
+ amily bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/284
+ 8/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-ado096298-20261217@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Adoration Hours
+DTSTART;TZID=America/New_York:20261217T130000
+DTEND;TZID=America/New_York:20261217T171500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270210T045959Z
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Weekly adoration hours.\nSource: Athens Catholic Community fa
+ mily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/2848
+ /bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-ado260c92-20261218@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Adoration Hours
+DTSTART;TZID=America/New_York:20261218T110000
+DTEND;TZID=America/New_York:20261218T120000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270210T045959Z
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Weekly adoration hours.\nSource: Athens Catholic Community fa
+ mily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/2848
+ /bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-cone624cd-20261218@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261218T110000
+DTEND;TZID=America/New_York:20261218T113000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270210T045959Z
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Regular weekly confession\; also by appointment.\nEnd time no
+ t printed\, so it is set to 30 minutes.\nSource: Athens Catholic Communi
+ ty family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com
+ /2848/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-con44d9b1-20261219@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261219T100000
+DTEND;TZID=America/New_York:20261219T110000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Regular weekly confession\; also by appointment.\nSource: Ath
+ ens Catholic Community family bulletin\, Dec 13\, 2026\, page 1. https:/
+ /files.ecatholic.com/2848/bulletins/20261213.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-conbc8eda-20261219@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261219T160000
+DTEND;TZID=America/New_York:20261219T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Regular weekly confession\; also by appointment.\nSource: Ath
+ ens Catholic Community family bulletin\, Dec 13\, 2026\, page 1. https:/
+ /files.ecatholic.com/2848/bulletins/20261213.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-con93d256-20261220@bulletin-to-calendar
+DTSTAMP:20261215T214040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261220T170000
+DTEND;TZID=America/New_York:20261220T174500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Cancelled until week of Jan 10.\nSource: Athens Catholic Comm
+ unity family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.
+ com/2848/bulletins/20261213.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
 END:VCALENDAR
