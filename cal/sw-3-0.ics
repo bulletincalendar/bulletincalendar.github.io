@@ -25,28 +25,54 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SW-3-litf257da-20261224@bulletin-to-calendar
-DTSTAMP:20261215T155355Z
+DTSTAMP:20261215T155621Z
 SUMMARY:Christmas Eve Mass at St. Aloysius on the Ohio
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
 LOCATION:St. Aloysius on the Ohio\, 6218 Portage St\, Cincinnati\, OH 452
  33
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
- , Queen of All Saints family bulletin\, Dec 13\, 2026\, page 13. https:/
- /container.parishesonline.com/bulletins/14/1348/20261213B.pdf\nUnofficia
+ , Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. https:/
+ /container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUnofficia
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-litb21c7d-20261225@bulletin-to-calendar
-DTSTAMP:20261215T155355Z
+DTSTAMP:20261215T155621Z
 SUMMARY:Christmas Day Mass at St. Aloysius on the Ohio
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
 LOCATION:St. Aloysius on the Ohio\, 6218 Portage St\, Cincinnati\, OH 452
  33
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
- , Queen of All Saints family bulletin\, Dec 13\, 2026\, page 13. https:/
- /container.parishesonline.com/bulletins/14/1348/20261213B.pdf\nUnofficia
+ , Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. https:/
+ /container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUnofficia
  l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-fel75a9f8-20270113@bulletin-to-calendar
+DTSTAMP:20261215T155621Z
+SUMMARY:Men for Christ
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T200000
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270210T045959Z
+LOCATION:Mary\, Queen of All Saints Family of Parishes
+DESCRIPTION:Video\, faith sharing and prayer\; contact Ron Lewis.\nSource
+ : Mary\, Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. 
+ https://container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-fel39c83a-20261223@bulletin-to-calendar
+DTSTAMP:20261215T155621Z
+SUMMARY:Men for Christ
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T200000
+RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270210T045959Z
+LOCATION:Mary\, Queen of All Saints Family of Parishes
+DESCRIPTION:Video\, faith sharing and prayer\; contact Ron Lewis.\nSource
+ : Mary\, Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. 
+ https://container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR
