@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:C-1-fel3ba1eb-20261216@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Community Dinner at St. Mary
 DTSTART;TZID=America/New_York:20261216T173000
 DTEND;TZID=America/New_York:20261216T183000
@@ -37,7 +37,7 @@ DESCRIPTION:All are welcome\; volunteers and donations needed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-lit194602-20261224@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -49,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-lit9a8087-20261224@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -61,7 +61,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-litbe3816-20261225@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Day Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -73,7 +73,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-lit5087e6-20261231@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -85,7 +85,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-litdd4ca1-20270101@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -97,11 +97,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-cond35e8e-20261219@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261219T143000
 DTEND;TZID=America/New_York:20261219T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
 LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
 DESCRIPTION:Also 45 minutes before daily Masses.\nSource: St. Francis of 
  Assisi family bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic
@@ -109,12 +109,12 @@ DESCRIPTION:Also 45 minutes before daily Masses.\nSource: St. Francis of
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-1-adoa436ac-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+UID:C-1-adoa436ac-20261221@bulletin-to-calendar
+DTSTAMP:20261215T025153Z
 SUMMARY:Rosary and Holy Hour at St. Mary
-DTSTART;TZID=America/New_York:20261214T140000
-DTEND;TZID=America/New_York:20261214T150000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270209T045959Z
+DTSTART;TZID=America/New_York:20261221T140000
+DTEND;TZID=America/New_York:20261221T150000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270210T045959Z
 LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
 DESCRIPTION:Source: St. Francis of Assisi family bulletin\, Dec 13\, 2026
  \, page 4. https://files.ecatholic.com/22688/bulletins/20261213.pdf\nUno
@@ -122,11 +122,11 @@ DESCRIPTION:Source: St. Francis of Assisi family bulletin\, Dec 13\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-ado967bd3-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Eucharistic Adoration at St. Mary
 DTSTART;TZID=America/New_York:20261215T080000
 DTEND;TZID=America/New_York:20261215T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270210T045959Z
 LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
 DESCRIPTION:Source: St. Francis of Assisi family bulletin\, Dec 13\, 2026
  \, page 4. https://files.ecatholic.com/22688/bulletins/20261213.pdf\nUno
@@ -134,11 +134,11 @@ DESCRIPTION:Source: St. Francis of Assisi family bulletin\, Dec 13\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-ado159a2d-20261216@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Eucharistic Adoration at St. Mary
 DTSTART;TZID=America/New_York:20261216T080000
 DTEND;TZID=America/New_York:20261216T210000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270210T045959Z
 LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
 DESCRIPTION:All family friendly.\nSource: St. Francis of Assisi family bu
  lletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/22688/bulle

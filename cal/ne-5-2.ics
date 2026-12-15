@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-5-cone671e9-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
-SUMMARY:MGFP Reconciliation Service at Ascension
-DTSTART;TZID=America/New_York:20261214T190000
-DTEND;TZID=America/New_York:20261214T193000
-LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
-DESCRIPTION:Family of parishes Advent reconciliation service.\nEnd time n
- ot printed\, so it is set to 30 minutes.\nSource: Mother of God family b
- ulletin\, Dec 13\, 2026\, page 3. https://www.mgparish.org/s/MGFP_121320
- 26.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-5-lit36048b-20261224@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Eve Mass at Ascension
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -48,7 +36,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit66fb83-20261224@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Eve Mass at Ascension
 DTSTART;TZID=America/New_York:20261224T173000
 DTEND;TZID=America/New_York:20261224T183000
@@ -59,7 +47,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit01b13c-20261224@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Lessons and Carols at Ascension
 DTSTART;TZID=America/New_York:20261224T213000
 DTEND;TZID=America/New_York:20261224T223000
@@ -72,7 +60,7 @@ DESCRIPTION:Before the 10 p.m. Mass.\nStart time worked out from the Mass
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit06a3d5-20261224@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Eve Mass at Ascension
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -84,7 +72,7 @@ DESCRIPTION:Lessons and carols at 9:30 p.m. before Mass.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-litcde8b0-20261225@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Day Mass at Ascension
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -95,7 +83,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit51981b-20270101@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Mary\, Mother of God Mass at Ascension
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -107,7 +95,7 @@ DESCRIPTION:Holy day.\nEnd time not printed\, so it is set to 1 hour.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-eve8371d5-20270207@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Baptism Preparation Class at Ascension
 DTSTART;TZID=America/New_York:20270207T093000
 DTEND;TZID=America/New_York:20270207T103000
@@ -120,11 +108,11 @@ DESCRIPTION:Required for parents before baptism\; RSVP required.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-con61969b-20261219@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Confession at Ascension
 DTSTART;TZID=America/New_York:20261219T154500
 DTEND;TZID=America/New_York:20261219T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
 LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
 DESCRIPTION:Source: Mother of God family bulletin\, Dec 13\, 2026\, page 
  2. https://www.mgparish.org/s/MGFP_12132026.pdf\nUnofficial. Check the b
@@ -132,11 +120,11 @@ DESCRIPTION:Source: Mother of God family bulletin\, Dec 13\, 2026\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-con4a8ca1-20261220@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Confession at Ascension
 DTSTART;TZID=America/New_York:20261220T160000
 DTEND;TZID=America/New_York:20261220T163000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
 LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
 DESCRIPTION:Source: Mother of God family bulletin\, Dec 13\, 2026\, page 
  2. https://www.mgparish.org/s/MGFP_12132026.pdf\nUnofficial. Check the b

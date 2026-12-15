@@ -24,51 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-2-deada9825-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
-SUMMARY:In Loving Memory Listing Forms Due at St. John the Baptist
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
- 5030
-DESCRIPTION:$125 to list a loved one in 2027 bulletins.\nNo time printed.
- \nSource: St. John the Baptist family bulletin\, Dec 13\, 2026\, page 3.
-  https://bulletins.discovermass.com/download.php?bulletin=2BnWmfG8bFTRLR
- IMSE8gGC2AUAi%2BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NSXTehFkMxd%2Fw8fAw8XiEAYeDZ
- uX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-2-evef6a1f1-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
-SUMMARY:Athletic Association at St. John the Baptist
-DTSTART;TZID=America/New_York:20261214T180000
-DTEND;TZID=America/New_York:20261214T190000
-LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
- 5030
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn the Baptist family bulletin\, Dec 13\, 2026\, page 3. https://bullet
- ins.discovermass.com/download.php?bulletin=2BnWmfG8bFTRLRIMSE8gGC2AUAi%2
- BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NSXTehFkMxd%2Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt
- 5Q8lqLgfUawc%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-2-fel6bc404-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
-SUMMARY:Young Adults at St. John the Baptist
-DTSTART;TZID=America/New_York:20261214T183000
-DTEND;TZID=America/New_York:20261214T193000
-LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
- 5030
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn the Baptist family bulletin\, Dec 13\, 2026\, page 3. https://bullet
- ins.discovermass.com/download.php?bulletin=2BnWmfG8bFTRLRIMSE8gGC2AUAi%2
- BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NSXTehFkMxd%2Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt
- 5Q8lqLgfUawc%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SW-2-ado664a01-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Fatima Holy Hour at St. John the Baptist
 DTSTART;TZID=America/New_York:20261215T080000
 DTEND;TZID=America/New_York:20261215T090000
@@ -83,7 +40,7 @@ DESCRIPTION:With confessions.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-eve96dd4c-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Advent Study at St. John the Baptist
 DTSTART;TZID=America/New_York:20261215T100000
 DTEND;TZID=America/New_York:20261215T110000
@@ -97,7 +54,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-youc33b45-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:OCIA Teen at St. John the Baptist
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T170000
@@ -111,7 +68,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-eve528058-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Bible Study at St. John the Baptist
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T200000
@@ -126,7 +83,7 @@ DESCRIPTION:Adult formation.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-eve12187c-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Parish Pastoral Council at St. John the Baptist
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T200000
@@ -140,7 +97,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-ado85be14-20261216@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:24 Hour Eucharistic Adoration at St. John the Baptist
 DTSTART;TZID=America/New_York:20261216T180000
 DTEND;TZID=America/New_York:20261216T190000
@@ -155,7 +112,7 @@ DESCRIPTION:Ends with Benediction Thursday before the 6 p.m. Mass.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-youc648a9-20261216@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:OCIC at St. John the Baptist
 DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T193000
@@ -169,7 +126,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-eveb8e138-20261216@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Discipleship at St. John the Baptist
 DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T193000
@@ -184,7 +141,7 @@ DESCRIPTION:Adult formation.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-eveb5f57a-20261217@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:OCIA at St. John the Baptist
 DTSTART;TZID=America/New_York:20261217T183000
 DTEND;TZID=America/New_York:20261217T193000
@@ -198,7 +155,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-eve2adefb-20261217@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Men's CRHP Formation at St. John the Baptist
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T200000
@@ -212,7 +169,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-evedbbe7d-20261218@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Advent Concert with Mike Davis at St. John the Baptist
 DTSTART;TZID=America/New_York:20261218T190000
 DTEND;TZID=America/New_York:20261218T200000
@@ -227,7 +184,7 @@ DESCRIPTION:Free admission\; freewill donations accepted.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-dea46754b-20261220@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Sharing Tree Gifts Due at St. John the Baptist
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -242,7 +199,7 @@ DESCRIPTION:Wrapped with original tag\; due after the 11:15 a.m. Mass.\nN
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Retrouvaille Weekend
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -256,11 +213,11 @@ DESCRIPTION:For struggling marriages\, Jan 8 to 10\; HelpOurMarriage.org
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-conf0afc3-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Confession at St. John the Baptist
 DTSTART;TZID=America/New_York:20261215T080000
 DTEND;TZID=America/New_York:20261215T083000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270210T045959Z
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
 DESCRIPTION:Until finished.\nEnd time not printed\, so it is set to 30 mi
@@ -272,11 +229,11 @@ DESCRIPTION:Until finished.\nEnd time not printed\, so it is set to 30 mi
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-cone7a48a-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Confession at St. John the Baptist
 DTSTART;TZID=America/New_York:20261215T181500
 DTEND;TZID=America/New_York:20261215T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270210T045959Z
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
 DESCRIPTION:Source: St. John the Baptist family bulletin\, Dec 13\, 2026\
@@ -287,11 +244,11 @@ DESCRIPTION:Source: St. John the Baptist family bulletin\, Dec 13\, 2026\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-con1e527a-20261219@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Confession at St. John the Baptist
 DTSTART;TZID=America/New_York:20261219T080000
 DTEND;TZID=America/New_York:20261219T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
 DESCRIPTION:Source: St. John the Baptist family bulletin\, Dec 13\, 2026\
@@ -301,12 +258,12 @@ DESCRIPTION:Source: St. John the Baptist family bulletin\, Dec 13\, 2026\
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-2-eve8e79d5-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+UID:SW-2-eve8e79d5-20261221@bulletin-to-calendar
+DTSTAMP:20261215T025153Z
 SUMMARY:Catholic in Recovery: Family and Friends at St. John the Baptist
-DTSTART;TZID=America/New_York:20261214T180000
-DTEND;TZID=America/New_York:20261214T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270209T045959Z
+DTSTART;TZID=America/New_York:20261221T180000
+DTEND;TZID=America/New_York:20261221T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270210T045959Z
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
 DESCRIPTION:Support group\; contact Irvin at 812-209-8340.\nEnd time not 
@@ -317,12 +274,12 @@ DESCRIPTION:Support group\; contact Irvin at 812-209-8340.\nEnd time not
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-2-eveed5191-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+UID:SW-2-eveed5191-20261221@bulletin-to-calendar
+DTSTAMP:20261215T025153Z
 SUMMARY:Catholic in Recovery: General Addiction at St. John the Baptist
-DTSTART;TZID=America/New_York:20261214T190000
-DTEND;TZID=America/New_York:20261214T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270209T045959Z
+DTSTART;TZID=America/New_York:20261221T190000
+DTEND;TZID=America/New_York:20261221T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270210T045959Z
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
 DESCRIPTION:12-step group\; contact Jill at 812-571-3070.\nEnd time not p
@@ -334,11 +291,11 @@ DESCRIPTION:12-step group\; contact Jill at 812-571-3070.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-youbc0a78-20261220@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:PSR Classes at St. John the Baptist
 DTSTART;TZID=America/New_York:20261220T095000
 DTEND;TZID=America/New_York:20261220T105000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
 LOCATION:St. John's School\, St. John the Baptist\, 10010 Carolina Trace 
  Rd\, Harrison\, OH 45030
 DESCRIPTION:Grades 1 to 6.\nSource: St. John the Baptist family bulletin\
@@ -349,11 +306,11 @@ DESCRIPTION:Grades 1 to 6.\nSource: St. John the Baptist family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-you4b4e72-20261220@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:PSR Jr. High Classes at St. John the Baptist
 DTSTART;TZID=America/New_York:20261220T184500
 DTEND;TZID=America/New_York:20261220T201500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
 LOCATION:St. John's School\, St. John the Baptist\, 10010 Carolina Trace 
  Rd\, Harrison\, OH 45030
 DESCRIPTION:Grades 7 and 8.\nSource: St. John the Baptist family bulletin

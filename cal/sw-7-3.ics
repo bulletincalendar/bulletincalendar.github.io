@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-7-fel873a12-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
-SUMMARY:Family Mondays at Our Lady of Lourdes
-DTSTART;TZID=America/New_York:20261214T180000
-DTEND;TZID=America/New_York:20261214T190000
-LOCATION:School Cafeteria\, Our Lady of Lourdes\, 2832 Rosebud Drive\, Ci
- ncinnati\, OH 45238
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most 
- Holy Eucharist family bulletin\, Dec 13\, 2026\, page 10. https://files.
- ecatholic.com/34200/bulletins/20261213.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SW-7-con4d4e3b-20261216@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Advent Family Penance Service at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T193000
@@ -50,7 +37,7 @@ DESCRIPTION:Come with your loved ones.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-fel007902-20261217@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Caroling at Hillebrand Nursing and Rehabilitation Cente
  r
 DTSTART;TZID=America/New_York:20261217T183000
@@ -63,7 +50,7 @@ DESCRIPTION:Bring cookies for the residents.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-lit6cf2af-20261219@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Bambinelli Blessing
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
@@ -75,7 +62,7 @@ DESCRIPTION:After the homily at all weekend Masses Dec 19-20\; bring your
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-lit264629-20261224@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Eve Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -87,7 +74,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-lit09374d-20261225@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Day Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -98,12 +85,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-con61f3a6-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+UID:SW-7-con61f3a6-20261221@bulletin-to-calendar
+DTSTAMP:20261215T025153Z
 SUMMARY:Confession at Our Lady of Lourdes
-DTSTART;TZID=America/New_York:20261214T090000
-DTEND;TZID=America/New_York:20261214T093000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270209T045959Z
+DTSTART;TZID=America/New_York:20261221T090000
+DTEND;TZID=America/New_York:20261221T093000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270210T045959Z
 LOCATION:Our Lady of Lourdes\, 2832 Rosebud Drive\, Cincinnati\, OH 45238
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
   page 1. https://files.ecatholic.com/34200/bulletins/20261213.pdf\nUnoff
@@ -111,11 +98,11 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-con490a64-20261219@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Confession at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
 LOCATION:Our Lady of Lourdes\, 2832 Rosebud Drive\, Cincinnati\, OH 45238
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
   page 1. https://files.ecatholic.com/34200/bulletins/20261213.pdf\nUnoff
@@ -123,11 +110,11 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-ado0f26e8-20261219@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Eucharistic Adoration at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261219T120000
 DTEND;TZID=America/New_York:20261219T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
 LOCATION:Our Lady of Lourdes\, 2832 Rosebud Drive\, Cincinnati\, OH 45238
 DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 13\, 2026\,
   page 1. https://files.ecatholic.com/34200/bulletins/20261213.pdf\nUnoff

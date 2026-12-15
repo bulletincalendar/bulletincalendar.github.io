@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-5-cone9e58e-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
-SUMMARY:Advent Confession at St. Louis
-DTSTART;TZID=America/New_York:20261214T170000
-DTEND;TZID=America/New_York:20261214T180000
-LOCATION:St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
-DESCRIPTION:Extra Monday Advent confession.\nSource: Holy Family family b
- ulletin\, Dec 13\, 2026\, page 2. https://bulletins.discovermass.com/dow
- nload.php?bulletin=ap1EXwz0NQwyCY1f2YSHS5h1i4KOC0OYtjbHMCAZF696%2Fpy23Mt
- U%2Bex7cSwOZBzVKm%2FC16xmt0LonB9ZXerGG8ma0BqPCL68TAEqTO6Bn8Q%3D\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-5-confae7da-20261221@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Advent Confession at St. Louis
 DTSTART;TZID=America/New_York:20261221T170000
 DTEND;TZID=America/New_York:20261221T180000
@@ -51,7 +38,7 @@ DESCRIPTION:Extra Monday Advent confession.\nSource: Holy Family family b
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-lit685eed-20261224@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Eve Mass at St. Louis
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -64,7 +51,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-lit8425aa-20261224@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Eve Mass at St. Louis
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -77,7 +64,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-lit2c83d6-20261225@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Christmas Day Mass at St. Louis
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -89,35 +76,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
  n8Q%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-5-eve9d3636-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
-SUMMARY:OCIA Class at St. Louis
-DTSTART;TZID=America/New_York:20261214T190000
-DTEND;TZID=America/New_York:20261214T200000
-LOCATION:Meeting Room\, St. Louis\, 210 N Broadway St\, Owensville\, OH 4
- 5160
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Family family bulletin\, Dec 13\, 2026\, page 2. https://bulletins.disco
- vermass.com/download.php?bulletin=ap1EXwz0NQwyCY1f2YSHS5h1i4KOC0OYtjbHMC
- AZF696%2Fpy23MtU%2Bex7cSwOZBzVKm%2FC16xmt0LonB9ZXerGG8ma0BqPCL68TAEqTO6B
- n8Q%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-5-evecaa67c-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
-SUMMARY:Jail Ministry Meeting at St. Louis
-DTSTART;TZID=America/New_York:20261214T190000
-DTEND;TZID=America/New_York:20261214T200000
-LOCATION:Basement\, St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Family family bulletin\, Dec 13\, 2026\, page 7. https://bulletins.disco
- vermass.com/download.php?bulletin=ap1EXwz0NQwyCY1f2YSHS5h1i4KOC0OYtjbHMC
- AZF696%2Fpy23MtU%2Bex7cSwOZBzVKm%2FC16xmt0LonB9ZXerGG8ma0BqPCL68TAEqTO6B
- n8Q%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-5-fel395ace-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Catholic Oldies Organization at St. Louis
 DTSTART;TZID=America/New_York:20261215T130000
 DTEND;TZID=America/New_York:20261215T140000
@@ -132,7 +92,7 @@ DESCRIPTION:Bingo\, bring a wrapped gift under $10.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-youdd678f-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Boy Scout Troop 741 at St. Louis
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T200000
@@ -145,7 +105,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve331d7b-20261216@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:School Advent Program at St. Louis
 DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T193000
@@ -159,7 +119,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-fel2817c2-20261216@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Men's Faith and Fellowship
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T200000
@@ -172,7 +132,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve05b564-20261217@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Adult Religious Education at St. Louis
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T200000
@@ -187,7 +147,7 @@ DESCRIPTION:Taught by Fr. McCarthy.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-you35e76b-20261220@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Basketball Games at St. Louis
 DTSTART;TZID=America/New_York:20261220T150000
 DTEND;TZID=America/New_York:20261220T180000
@@ -201,7 +161,7 @@ DESCRIPTION:Source: Holy Family family bulletin\, Dec 13\, 2026\, page 7.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-dea1b1ccf-20261218@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:RSVP for Parish Gathering Dec 27 at St. Louis
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -214,7 +174,7 @@ DESCRIPTION:Call the office at 513-732-2218.\nNo time printed.\nSource: H
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-felfb730b-20261227@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Parish Gathering at St. Louis
 DTSTART;TZID=America/New_York:20261227T143000
 DTEND;TZID=America/New_York:20261227T163000
@@ -228,7 +188,7 @@ DESCRIPTION:Appetizers and drinks\, raffle drawing 3:30 PM\, RSVP.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve6ba0d5-20270206@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:St. Louis Gala 2027: Boots\, Bison and Black Tie at St. Louis
 DTSTART;TZID=America/New_York:20270206T180000
 DTEND;TZID=America/New_York:20270206T190000
@@ -243,11 +203,11 @@ DESCRIPTION:Evening with a western twist.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-con237f5b-20261217@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Confession at St. Louis
 DTSTART;TZID=America/New_York:20261217T170000
 DTEND;TZID=America/New_York:20261217T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270210T045959Z
 LOCATION:St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
 DESCRIPTION:Source: Holy Family family bulletin\, Dec 13\, 2026\, page 1.
   https://bulletins.discovermass.com/download.php?bulletin=ap1EXwz0NQwyCY
@@ -257,11 +217,11 @@ DESCRIPTION:Source: Holy Family family bulletin\, Dec 13\, 2026\, page 1.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-ado70e582-20261217@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Exposition at St. Louis
 DTSTART;TZID=America/New_York:20261217T100000
 DTEND;TZID=America/New_York:20261217T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270210T045959Z
 LOCATION:St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
 DESCRIPTION:Source: Holy Family family bulletin\, Dec 13\, 2026\, page 1.
   https://bulletins.discovermass.com/download.php?bulletin=ap1EXwz0NQwyCY

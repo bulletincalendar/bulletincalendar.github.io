@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-5-deaec5925-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
-SUMMARY:Dirty Santa Social RSVP Deadline at St. Ann
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-LOCATION:St. Ann\, 2900 Galbraith Rd\, Cincinnati\, OH 45239
-DESCRIPTION:RSVP for food count.\nNo time printed.\nSource: Mary\, Queen 
- of Heaven family bulletin\, Dec 13\, 2026\, page 6. https://files.ecatho
- lic.com/34184/bulletins/20261213.pdf\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-5-fel43ef0b-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
-SUMMARY:St. Mary's Ladies Christmas Party at St. James the Greater
-DTSTART;TZID=America/New_York:20261214T180000
-DTEND;TZID=America/New_York:20261214T190000
-LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
- , Queen of Heaven family bulletin\, Dec 13\, 2026\, page 7. https://file
- s.ecatholic.com/34184/bulletins/20261213.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SW-5-eve8d0965-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Bible Study at St. James the Greater
 DTSTART;TZID=America/New_York:20261215T093000
 DTEND;TZID=America/New_York:20261215T103000
@@ -61,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-lit493ec5-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Spanish Mass at St. Ann
 DTSTART;TZID=America/New_York:20261215T180000
 DTEND;TZID=America/New_York:20261215T190000
@@ -73,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-eved77a81-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Our Lady of Guadalupe Fiesta at St. Ann
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T200000
@@ -85,7 +61,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-lit6d319f-20261217@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Holy Hour for Life at St. Ann
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T190000
@@ -97,7 +73,7 @@ DESCRIPTION:Respect Life Ministry\; all are welcome.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-you652193-20261217@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Share the Love Service Project at St. Ann
 DTSTART;TZID=America/New_York:20261217T160000
 DTEND;TZID=America/New_York:20261217T180000
@@ -110,7 +86,7 @@ DESCRIPTION:Helping with groceries at St. Vincent de Paul pantry.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-fel4c9b6f-20261217@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Dirty Santa Social at St. Ann
 DTSTART;TZID=America/New_York:20261217T183000
 DTEND;TZID=America/New_York:20261217T200000
@@ -123,7 +99,7 @@ DESCRIPTION:Bring a wrapped gift worth less than $8\; food and games prov
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-fel96f224-20261217@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Women's and Mom's Ministry at St. James the Greater
 DTSTART;TZID=America/New_York:20261217T110000
 DTEND;TZID=America/New_York:20261217T120000
@@ -135,7 +111,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-eve482337-20261219@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Women of the Word at St. Bernard
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T110000
@@ -147,7 +123,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-eve400650-20261220@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Mass+ at St. Ann
 DTSTART;TZID=America/New_York:20261220T101000
 DTEND;TZID=America/New_York:20261220T111000
@@ -161,7 +137,7 @@ DESCRIPTION:Deacon Don Naiman on Admirabile Signum and the Nativity scene
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-eve69c39f-20261220@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Groesbeck Discussion Group at St. Ann
 DTSTART;TZID=America/New_York:20261220T190000
 DTEND;TZID=America/New_York:20261220T200000
@@ -173,7 +149,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-felba3092-20261220@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Coffee and Donuts at St. James the Greater
 DTSTART;TZID=America/New_York:20261220T090000
 DTEND;TZID=America/New_York:20261220T100000
@@ -185,7 +161,7 @@ DESCRIPTION:Also at 11 a.m.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-youbb7d62-20261221@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Hunger Service Project at St. James the Greater
 DTSTART;TZID=America/New_York:20261221T184500
 DTEND;TZID=America/New_York:20261221T200000
@@ -198,7 +174,7 @@ DESCRIPTION:Making PB&J for Our Daily Bread\; bring peanut butter\, jelly
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-lit0f62a3-20261231@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Solemnity of Mary Vigil Mass at St. James the Greater
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T160000
@@ -211,7 +187,7 @@ DESCRIPTION:Holy day of obligation\; exposition and confessions at St. An
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-litf32c43-20261231@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Solemnity of Mary Vigil Mass at St. Bernard
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -223,7 +199,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-lit0b0fe0-20270101@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Solemnity of Mary Mass at St. Ann
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -235,7 +211,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-lit2b9b57-20270101@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Solemnity of Mary Mass at St. James the Greater
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -247,7 +223,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-eve41367e-20270206@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Ladies Night Out Bunco Fundraiser
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -259,11 +235,11 @@ DESCRIPTION:Tickets $25 each\, available in January.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-eved5d5eb-20261218@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Rosary Guild Meeting at St. Ann
 DTSTART;TZID=America/New_York:20261218T190000
 DTEND;TZID=America/New_York:20261218T200000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270209T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270210T045959Z
 LOCATION:Blessed Mother Hall\, St. Ann\, 2900 Galbraith Rd\, Cincinnati\,
   OH 45239
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
@@ -272,12 +248,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
  etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-5-con407d50-20261214@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+UID:SW-5-con407d50-20261217@bulletin-to-calendar
+DTSTAMP:20261215T025153Z
 SUMMARY:Confession at St. Ann
-DTSTART;TZID=America/New_York:20261214T170000
-DTEND;TZID=America/New_York:20261214T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270209T045959Z
+DTSTART;TZID=America/New_York:20261217T170000
+DTEND;TZID=America/New_York:20261217T183000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270210T045959Z
 LOCATION:St. Ann\, 2900 Galbraith Rd\, Cincinnati\, OH 45239
 DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 13\, 202
  6\, page 3. https://files.ecatholic.com/34184/bulletins/20261213.pdf\nUn
@@ -285,11 +261,11 @@ DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 13\, 202
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-cona8f299-20261218@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Confession at St. James the Greater
 DTSTART;TZID=America/New_York:20261218T090000
 DTEND;TZID=America/New_York:20261218T100000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270210T045959Z
 LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
 DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 13\, 202
  6\, page 3. https://files.ecatholic.com/34184/bulletins/20261213.pdf\nUn
@@ -297,11 +273,11 @@ DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 13\, 202
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-cone72c43-20261219@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
 LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
 DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 13\, 202
  6\, page 3. https://files.ecatholic.com/34184/bulletins/20261213.pdf\nUn
@@ -309,11 +285,11 @@ DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 13\, 202
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-ado7aabb1-20261215@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Exposition at St. Bernard
 DTSTART;TZID=America/New_York:20261215T123000
 DTEND;TZID=America/New_York:20261215T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270210T045959Z
 LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
 DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 13\, 202
  6\, page 5. https://files.ecatholic.com/34184/bulletins/20261213.pdf\nUn
@@ -321,11 +297,11 @@ DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 13\, 202
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-adoa4e30e-20261217@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Exposition at St. Ann
 DTSTART;TZID=America/New_York:20261217T090000
 DTEND;TZID=America/New_York:20261217T184500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270210T045959Z
 LOCATION:St. Ann\, 2900 Galbraith Rd\, Cincinnati\, OH 45239
 DESCRIPTION:Benediction at 6:45 p.m.\nSource: Mary\, Queen of Heaven fami
  ly bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.com/34184/
@@ -333,11 +309,11 @@ DESCRIPTION:Benediction at 6:45 p.m.\nSource: Mary\, Queen of Heaven fami
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-you8d8d42-20261220@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Children's Liturgy of the Word at St. James the Greater
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
 LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
 DESCRIPTION:Children over age 4 welcome.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 13
@@ -346,11 +322,11 @@ DESCRIPTION:Children over age 4 welcome.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-you2b0502-20261220@bulletin-to-calendar
-DTSTAMP:20261214T210259Z
+DTSTAMP:20261215T025153Z
 SUMMARY:Children's Liturgy of the Word at St. Bernard
 DTSTART;TZID=America/New_York:20261220T103000
 DTEND;TZID=America/New_York:20261220T113000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270209T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
 LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
 DESCRIPTION:Children over age 4 welcome.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 13
