@@ -23,4 +23,110 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-31-evebee6b4-20261216@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:OCIA Session: Mary & Joseph at St. Benedict
+DTSTART;TZID=America/New_York:20261216T183000
+DTEND;TZID=America/New_York:20261216T203000
+LOCATION:St. Joseph University Gregorian Room\, 113 S. 5Th St.\, St. Bene
+ dict\, St. Benedict\, Terre Haute\, OH
+DESCRIPTION:Presenter Sue Butwin\; catechumens and candidates.\nSource: S
+ t. Benedict family bulletin\, Dec 13\, 2026\, page 4. https://files.ecat
+ holic.com/21803/bulletins/20261213.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-31-lit0985b8-20261218@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Novena to St. Benedict at St. Benedict
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+LOCATION:Church\, St. Benedict\, St. Benedict\, Terre Haute\, OH
+DESCRIPTION:Follows 12:05 Mass.\nNo time printed.\nSource: St. Benedict f
+ amily bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/218
+ 03/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-31-eve4269cc-20261219@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Children's Christmas Program Practice at St. Benedict
+DTSTART;TZID=America/New_York:20261219T100000
+DTEND;TZID=America/New_York:20261219T103000
+LOCATION:St. Benedict\, St. Benedict\, Terre Haute\, OH
+DESCRIPTION:Practice session.\nSource: St. Benedict family bulletin\, Dec
+  13\, 2026\, page 2. https://files.ecatholic.com/21803/bulletins/2026121
+ 3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-31-con869fa1-20261219@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Confessions at St. Benedict
+DTSTART;TZID=America/New_York:20261219T160000
+DTEND;TZID=America/New_York:20261219T170000
+LOCATION:Church\, St. Benedict\, St. Benedict\, Terre Haute\, OH
+DESCRIPTION:Fr. Roger and Fr. Fred.\nSource: St. Benedict family bulletin
+ \, Dec 13\, 2026\, page 2. https://files.ecatholic.com/21803/bulletins/2
+ 0261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-31-yoube424c-20261220@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Teen Connection
+DTSTART;TZID=America/New_York:20261220T123000
+DTEND;TZID=America/New_York:20261220T143000
+LOCATION:St. Benedict Family of Parishes
+DESCRIPTION:Teen event at SMM.\nSource: St. Benedict family bulletin\, De
+ c 13\, 2026\, page 2. https://files.ecatholic.com/21803/bulletins/202612
+ 13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-31-litf262ec-20261224@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Children's Mass of Christmas Eve at St. Benedict
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Church\, St. Benedict\, St. Benedict\, Terre Haute\, OH
+DESCRIPTION:Christmas Eve children's Mass.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Benedict family bulletin\, Dec 13\, 2026\
+ , page 6. https://files.ecatholic.com/21803/bulletins/20261213.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-31-lit54fb3b-20261224@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Eve Mass at St. Benedict
+DTSTART;TZID=America/New_York:20261224T193000
+DTEND;TZID=America/New_York:20261224T203000
+LOCATION:Church\, St. Benedict\, St. Benedict\, Terre Haute\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
+ enedict family bulletin\, Dec 13\, 2026\, page 6. https://files.ecatholi
+ c.com/21803/bulletins/20261213.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-31-lita3a68c-20261225@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Day Mass at St. Benedict
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Church\, St. Benedict\, St. Benedict\, Terre Haute\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
+ enedict family bulletin\, Dec 13\, 2026\, page 6. https://files.ecatholi
+ c.com/21803/bulletins/20261213.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-31-conf6fb72-20261219@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Reconciliation at St. Benedict
+DTSTART;TZID=America/New_York:20261219T160000
+DTEND;TZID=America/New_York:20261219T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+LOCATION:Church\, St. Benedict\, St. Benedict\, Terre Haute\, OH
+DESCRIPTION:Or by appointment\; parish office 812-232-8421.\nEnd time not
+  printed\, so it is set to 30 minutes.\nSource: St. Benedict family bull
+ etin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/21803/bulleti
+ ns/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

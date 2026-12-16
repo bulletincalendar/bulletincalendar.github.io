@@ -23,4 +23,80 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-5-eve94f03a-20261216@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:CCD Christmas Party at St. Maurice
+DTSTART;TZID=America/New_York:20261216T184500
+DTEND;TZID=America/New_York:20261216T200000
+LOCATION:St. Maurice Hall\, St. Maurice\, St. Maurice\, Greensburg\, OH
+DESCRIPTION:CCD families Christmas party.\nSource: St. Catherine of Siena
+  family bulletin\, Dec 13\, 2026\, page 3. https://stcatherinegreensburg
+ .com/wp-content/uploads/2026/12/20261213B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-5-eve091677-20261218@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Church Cleaning at St. Maurice
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+LOCATION:St. Maurice Church\, St. Maurice\, St. Maurice\, Greensburg\, OH
+DESCRIPTION:St. Maurice cleaning volunteers.\nNo time printed.\nSource: S
+ t. Catherine of Siena family bulletin\, Dec 13\, 2026\, page 2. https://
+ stcatherinegreensburg.com/wp-content/uploads/2026/12/20261213B.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-5-evec580e2-20261220@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Preschool Classes at St. Maurice
+DTSTART;TZID=America/New_York:20261220T100000
+DTEND;TZID=America/New_York:20261220T110000
+LOCATION:St. Maurice Church\, St. Maurice\, St. Maurice\, Greensburg\, OH
+DESCRIPTION:Held during the 10 a.m. Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Catherine of Siena family bulletin\, Dec 1
+ 3\, 2026\, page 3. https://stcatherinegreensburg.com/wp-content/uploads/
+ 2026/12/20261213B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-5-you67abcb-20270120@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Youth Rally for Life
+DTSTART;TZID=America/New_York:20270120T090000
+DTEND;TZID=America/New_York:20270120T100000
+LOCATION:Indiana Convention Center - Hall J
+DESCRIPTION:Youth rally for 8th-12th grade students.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Catherine of Siena family bulle
+ tin\, Dec 13\, 2026\, page 3. https://stcatherinegreensburg.com/wp-conte
+ nt/uploads/2026/12/20261213B.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-5-lit568110-20270120@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Mass for Life
+DTSTART;TZID=America/New_York:20270120T113000
+DTEND;TZID=America/New_York:20270120T123000
+LOCATION:Indiana Convention Center - Hall J
+DESCRIPTION:Followed by youth rally\; with Mary as guide.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Catherine of Siena family 
+ bulletin\, Dec 13\, 2026\, page 3. https://stcatherinegreensburg.com/wp-
+ content/uploads/2026/12/20261213B.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-5-cone91228-20261219@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Confessions at St. Maurice
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270210
+LOCATION:St. Maurice\, St. Maurice\, St. Maurice\, Greensburg\, OH
+DESCRIPTION:Sat after 5 p.m. Mass\, Sun after 10 a.m. Mass\; by appointme
+ nt.\nNo time printed.\nSource: St. Catherine of Siena family bulletin\, 
+ Dec 13\, 2026\, page 1. https://stcatherinegreensburg.com/wp-content/upl
+ oads/2026/12/20261213B.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
 END:VCALENDAR

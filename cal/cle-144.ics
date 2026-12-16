@@ -23,4 +23,112 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-144-evef23dff-20261220@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Grief Support Group (in Person)
+DTSTART;TZID=America/New_York:20261220T150000
+DTEND;TZID=America/New_York:20261220T160000
+LOCATION:In Person\; Virtual at 5:00 PM
+DESCRIPTION:Virtual session 5:00 PM\; Suzi Richter 216-930-4866.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: St. Michael the Archang
+ el family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com
+ /20822/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-144-lit6a1eb7-20261224@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Solemnity of the Nativity Vigil Mass – English at St. Michael the
+  Archangel
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Clevelan
+ d\, OH
+DESCRIPTION:Christmas Eve Mass in English.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Michael the Archangel family bulletin\, D
+ ec 13\, 2026\, page 3. https://files.ecatholic.com/20822/bulletins/20261
+ 213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-144-lit5c5edd-20261224@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Solemnidad de la Natividad del Señor: Misa Vespertina de la Vigil
+ ia – Español at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Clevelan
+ d\, OH
+DESCRIPTION:Christmas Eve Mass in Spanish.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Michael the Archangel family bulletin\, D
+ ec 13\, 2026\, page 3. https://files.ecatholic.com/20822/bulletins/20261
+ 213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-144-litb7ef26-20261225@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Day – Bilingual Mass at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Clevelan
+ d\, OH
+DESCRIPTION:Bilingual Christmas Day Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Michael the Archangel family bulletin\, De
+ c 13\, 2026\, page 3. https://files.ecatholic.com/20822/bulletins/202612
+ 13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-144-lit73d715-20261231@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Solemnity of the Blessed Virgin Mary – Bilingual Mass at St. Mich
+ ael the Archangel
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Clevelan
+ d\, OH
+DESCRIPTION:Bilingual New Year's Eve Mass.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Michael the Archangel family bulletin\, D
+ ec 13\, 2026\, page 3. https://files.ecatholic.com/20822/bulletins/20261
+ 213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-144-con15de9b-20261219@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Confessions at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261219T180000
+DTEND;TZID=America/New_York:20261219T184500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Clevelan
+ d\, OH
+DESCRIPTION:Also by appointment.\nSource: St. Michael the Archangel famil
+ y bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/20822/b
+ ulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-144-ado3a6751-20261219@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Eucharistic Adoration at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261219T180000
+DTEND;TZID=America/New_York:20261219T184500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Clevelan
+ d\, OH
+DESCRIPTION:Every Saturday.\nSource: St. Michael the Archangel family bul
+ letin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/20822/bullet
+ ins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-144-ado1a3c03-20270101@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Holy Hour at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270211T045959Z
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Clevelan
+ d\, OH
+DESCRIPTION:First Friday holy hour at 7 PM.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Michael the Archangel family bulletin\, 
+ Dec 13\, 2026\, page 1. https://files.ecatholic.com/20822/bulletins/2026
+ 1213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

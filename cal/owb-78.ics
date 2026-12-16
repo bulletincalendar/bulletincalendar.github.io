@@ -23,4 +23,29 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:OWB-78-conb1a50b-20261216@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Servicio Penitencial de Adviento at St. Michael
+DTSTART;TZID=America/New_York:20261216T180000
+DTEND;TZID=America/New_York:20261216T183000
+LOCATION:St. Michael\, St. Michael\, Sebree\, OH
+DESCRIPTION:Advent penance service.\nEnd time not printed\, so it is set 
+ to 30 minutes.\nSource: St. Michael family bulletin\, Dec 6\, 2026\, pag
+ e 4. http://smsebree.org/wp-content/uploads/2026/12/12-06-2026_S.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-78-you842a0a-20261222@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Grupo Juvenil (YG) at St. Michael
+DTSTART;TZID=America/New_York:20261222T173000
+DTEND;TZID=America/New_York:20261222T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+LOCATION:St. Michael\, St. Michael\, Sebree\, OH
+DESCRIPTION:Todos son bienvenidos del grado 6to al 12vo.\nSource: St. Mic
+ hael family bulletin\, Dec 6\, 2026\, page 4. http://smsebree.org/wp-con
+ tent/uploads/2026/12/12-06-2026_S.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
 END:VCALENDAR

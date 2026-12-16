@@ -23,4 +23,67 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-97-ado87c5c4-20261217@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Third Thursday Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261217T110000
+DTEND;TZID=America/New_York:20261217T173000
+LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
+DESCRIPTION:Flame of Love Devotion begins at 4:30 p.m.\nSource: St. Josep
+ h family bulletin\, Dec 13\, 2026\, page 2. https://irp.cdn-website.com/
+ 14027731/files/uploaded/SJ+Bulletin+12.13.26.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-97-dea6b586d-20261220@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Flower Names Due at St. Joseph
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
+DESCRIPTION:Turn in Christmas Flower names by Sunday.\nNo time printed.\n
+ Source: St. Joseph family bulletin\, Dec 13\, 2026\, page 2. https://irp
+ .cdn-website.com/14027731/files/uploaded/SJ+Bulletin+12.13.26.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-97-con91cd22-20261221@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Reconciliation (Confession) at St. Joseph
+DTSTART;TZID=America/New_York:20261221T083000
+DTEND;TZID=America/New_York:20261221T090000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270211T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
+DESCRIPTION:Also available by appointment.\nEnd time not printed\, so it 
+ is set to 30 minutes.\nSource: St. Joseph family bulletin\, Dec 13\, 202
+ 6\, page 1. https://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulle
+ tin+12.13.26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-97-con806f41-20261219@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Reconciliation (Confession) at St. Joseph
+DTSTART;TZID=America/New_York:20261219T153000
+DTEND;TZID=America/New_York:20261219T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
+DESCRIPTION:Also available by appointment.\nEnd time not printed\, so it 
+ is set to 30 minutes.\nSource: St. Joseph family bulletin\, Dec 13\, 202
+ 6\, page 1. https://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulle
+ tin+12.13.26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-97-adob656ab-20261217@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Devotion and Exposition of the Blessed Sacrament at St. Joseph
+DTSTART;TZID=America/New_York:20261217T160000
+DTEND;TZID=America/New_York:20261217T170000
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270211T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
+DESCRIPTION:Followed by Mass at 5:45 p.m.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 13\, 2026\, p
+ age 1. https://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+1
+ 2.13.26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

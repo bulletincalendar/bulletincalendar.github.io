@@ -23,4 +23,90 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:OWB-44-eveede8b8-20261216@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Religious Education at Immaculate Conception
+DTSTART;TZID=America/New_York:20261216T183000
+DTEND;TZID=America/New_York:20261216T193000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Hawesville\, OH
+DESCRIPTION:Religious education session.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 13\
+ , 2026\, page 4. https://files.ecatholic.com/15043/bulletins/20261213.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-44-eve0e81d2-20261216@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Adult Scripture Study at Immaculate Conception
+DTSTART;TZID=America/New_York:20261216T183000
+DTEND;TZID=America/New_York:20261216T193000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Hawesville\, OH
+DESCRIPTION:Adult Scripture Study.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 13\, 2026
+ \, page 4. https://files.ecatholic.com/15043/bulletins/20261213.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-44-eve1c6368-20261219@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Church Cleanup at Immaculate Conception
+DTSTART;TZID=America/New_York:20261219T100000
+DTEND;TZID=America/New_York:20261219T110000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Hawesville\, OH
+DESCRIPTION:Parish church cleanup.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 13\, 2026
+ \, page 4. https://files.ecatholic.com/15043/bulletins/20261213.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-44-lit44fae1-20261224@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Eve Mass at Immaculate Conception
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Hawesville\, OH
+DESCRIPTION:Choir begins at 9:30 pm.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 13\, 20
+ 26\, page 6. https://files.ecatholic.com/15043/bulletins/20261213.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-44-lit868a95-20261225@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Day Mass at Immaculate Conception
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Hawesville\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Immaculate Conception family bulletin\, Dec 13\, 2026\, 
+ page 6. https://files.ecatholic.com/15043/bulletins/20261213.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-44-litfd9089-20270101@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Immaculate Conception
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Hawesville\, OH
+DESCRIPTION:New Year's Day Mass at noon.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 13\
+ , 2026\, page 6. https://files.ecatholic.com/15043/bulletins/20261213.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-44-eve1e70de-20261223@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Acts 2:24 Scripture Study at Immaculate Conception
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T193000
+RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270211T045959Z
+LOCATION:IC Parish Hall\, Immaculate Conception\, Immaculate Conception\,
+  Hawesville\, OH
+DESCRIPTION:Diocesan program\, September–May.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Immaculate Conception family bulletin\, De
+ c 13\, 2026\, page 5. https://files.ecatholic.com/15043/bulletins/202612
+ 13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

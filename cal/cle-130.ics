@@ -23,4 +23,52 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-130-fel0fc67d-20261216@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Marco's Pizza Night
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+LOCATION:Marco's Pizza (Berea)
+DESCRIPTION:Dinner fundraiser\; order from Berea Marco's for SMS PTO.\nNo
+  time printed.\nSource: St. Mary\, Berea family bulletin\, Dec 6\, 2026\
+ , page 6. https://files.ecatholic.com/12892/bulletins/20261206.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-deac21cb5-20261216@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:St. Mary Christmas Food Collection at St. Mary
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Side/dessert donations for Second Mile Outreach families.\nNo
+  time printed.\nSource: St. Mary\, Berea family bulletin\, Dec 6\, 2026\
+ , page 9. https://files.ecatholic.com/12892/bulletins/20261206.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-fel5fe224-20270123@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Chilin' with the Chargers Alumni Event at St. Mary
+DTSTART;TZID=America/New_York:20270123T170000
+DTEND;TZID=America/New_York:20270123T180000
+LOCATION:St. Mary Catholic School\, St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Skyline Chili after Mass\; first annual alumni event.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Mary\, Berea famil
+ y bulletin\, Dec 6\, 2026\, page 6. https://files.ecatholic.com/12892/bu
+ lletins/20261206.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-evecf58b1-20270211@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Kalahari Night
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+LOCATION:St. Mary\, Berea Family of Parishes
+DESCRIPTION:Annual school event\; reservations open now.\nNo time printed
+ .\nSource: St. Mary\, Berea family bulletin\, Dec 6\, 2026\, page 6. htt
+ ps://files.ecatholic.com/12892/bulletins/20261206.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

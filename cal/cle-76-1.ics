@@ -23,4 +23,65 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-76-adof08138-20261218@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Advent Adoration and Confessions at St. Mary
+DTSTART;TZID=America/New_York:20261218T183000
+DTEND;TZID=America/New_York:20261218T200000
+LOCATION:St. Mary\, St. Mary\, Akron\, OH
+DESCRIPTION:Adoration and confessions.\nSource: St. Bernard\, St. Mary\, 
+ Akron family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.
+ com/22544/bulletins/20261213.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-76-eve6b7c39-20261220@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Parish Party at St. Mary
+DTSTART;TZID=America/New_York:20261220T150000
+DTEND;TZID=America/New_York:20261220T160000
+LOCATION:St. Mary\, St. Mary\, Akron\, OH
+DESCRIPTION:All are invited\, including guests.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Bernard\, St. Mary\, Akron family bu
+ lletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/22544/bulle
+ tins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-76-adodceeb7-20261225@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Adoration at St. Mary
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:St. Mary\, St. Mary\, Akron\, OH
+DESCRIPTION:Christmas Day adoration.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Bernard\, St. Mary\, Akron family bulletin\, De
+ c 13\, 2026\, page 3. https://files.ecatholic.com/22544/bulletins/202612
+ 13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-76-litc5129b-20261225@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Mary\, St. Mary\, Akron\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Bernard\, St. Mary\, Akron family bulletin\, Dec 13\
+ , 2026\, page 3. https://files.ecatholic.com/22544/bulletins/20261213.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-76-litd6b010-20270101@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Mass at St. Mary
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:St. Mary\, St. Mary\, Akron\, OH
+DESCRIPTION:Mary\, Mother of God (holy day of obligation).\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Bernard\, St. Mary\, Akro
+ n family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/
+ 22544/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
 END:VCALENDAR

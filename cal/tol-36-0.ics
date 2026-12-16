@@ -23,4 +23,92 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-36-eve307967-20261216@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Advent Day of Grace at St. Ann
+DTSTART;TZID=America/New_York:20261216T083000
+DTEND;TZID=America/New_York:20261216T110000
+LOCATION:St. Ann\, St. Ann\, Fremont\, OH
+DESCRIPTION:Advent Day of Grace\, 8:30-11:00 a.m.\nSource: St. Ann and St
+ . Joseph family bulletin\, Dec 13\, 2026\, page 7. https://files.ecathol
+ ic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-13.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-eved99b61-20261216@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Advent Day of Grace and Holy Hour for Priests at St. Ann
+DTSTART;TZID=America/New_York:20261216T183000
+DTEND;TZID=America/New_York:20261216T193000
+LOCATION:St. Ann\, St. Ann\, Fremont\, OH
+DESCRIPTION:Holy Hour for priests\, part of Day of Grace.\nSource: St. An
+ n and St. Joseph family bulletin\, Dec 13\, 2026\, page 7. https://files
+ .ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-13
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-litda8934-20261224@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Eve Mass at St. Ann
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:St. Ann\, St. Ann\, Fremont\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Ann and St. Joseph family bulletin\, Dec 13\, 2026\,
+  page 2. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Jo
+ seph%20Fremont%2012-13.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-litfd952f-20261224@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Carols Before Midnight Mass at St. Ann
+DTSTART;TZID=America/New_York:20261224T233000
+DTEND;TZID=America/New_York:20261225T003000
+LOCATION:St. Ann\, St. Ann\, Fremont\, OH
+DESCRIPTION:Carols start 11:30 p.m.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Dec 13\, 20
+ 26\, page 7. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%
+ 20Joseph%20Fremont%2012-13.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-lit9a12f0-20261225@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Midnight Mass at St. Ann
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Ann\, St. Ann\, Fremont\, OH
+DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Ann and St. Joseph family bulletin\, Dec 13\, 2026\, page
+  2. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%
+ 20Fremont%2012-13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-lit5aa15d-20270101@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Ann
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Ann\, St. Ann\, Fremont\, OH
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Dec 13\, 2026\
+ , page 8. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20J
+ oseph%20Fremont%2012-13.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-ado4f753b-20261216@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Holy Hour & Confessions at St. Ann
+DTSTART;TZID=America/New_York:20261216T183000
+DTEND;TZID=America/New_York:20261216T193000
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270211T045959Z
+LOCATION:St. Ann\, St. Ann\, Fremont\, OH
+DESCRIPTION:Holy hour\, pray for priests.\nSource: St. Ann and St. Joseph
+  family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/2
+ 4777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-13.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

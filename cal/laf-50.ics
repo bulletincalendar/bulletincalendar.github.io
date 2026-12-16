@@ -23,4 +23,90 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LAF-50-lit021759-20261224@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Eve Mass (Bilingual) at St. Mary
+DTSTART;TZID=America/New_York:20261224T193000
+DTEND;TZID=America/New_York:20261224T203000
+LOCATION:St. Mary\, St. Mary\, Union City\, OH
+DESCRIPTION:Bilingual Christmas Eve Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec 20
+ \, 2026\, page 3. https://files.ecatholic.com/17000/bulletins/20261220.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-litc6ccd4-20261225@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Mary\, St. Mary\, Union City\, OH
+DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec 20\, 2026\
+ , page 3. https://files.ecatholic.com/17000/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-lit48ecda-20261231@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Holy Day Vigil Mass\, Mary Mother of God at St. Mary
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Mary\, St. Mary\, Union City\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Mary\, Union City family bulletin\, D
+ ec 20\, 2026\, page 3. https://files.ecatholic.com/17000/bulletins/20261
+ 220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-ado1d269d-20270104@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Adoration at St. Mary
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Mary\, St. Mary\, Union City\, OH
+DESCRIPTION:After 8:00 am Mass\, one hour.\nNo time printed.\nSource: St.
+  Mary\, Union City family bulletin\, Dec 20\, 2026\, page 5. https://fil
+ es.ecatholic.com/17000/bulletins/20261220.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-con745ea4-20261216@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261216T184500
+DTEND;TZID=America/New_York:20261216T191500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
+LOCATION:St. Mary\, St. Mary\, Union City\, OH
+DESCRIPTION:Also offered at Immaculate Conception.\nSource: St. Mary\, Un
+ ion City family bulletin\, Dec 20\, 2026\, page 7. https://files.ecathol
+ ic.com/17000/bulletins/20261220.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-evef3ecfa-20261222@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Hispanic Prayer & Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+LOCATION:St. Mary\, St. Mary\, Union City\, OH
+DESCRIPTION:Hosted by Hispanic leaders.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec 20\,
+  2026\, page 5. https://files.ecatholic.com/17000/bulletins/20261220.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-adobb0e10-20270104@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Adoration at St. Mary
+DTSTART;TZID=America/New_York:20270104T083000
+DTEND;TZID=America/New_York:20270104T093000
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270211T045959Z
+LOCATION:St. Mary\, St. Mary\, Union City\, OH
+DESCRIPTION:First Monday of the month.\nSource: St. Mary\, Union City fam
+ ily bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.com/17000
+ /bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

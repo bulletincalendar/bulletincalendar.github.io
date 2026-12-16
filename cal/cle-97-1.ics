@@ -23,4 +23,77 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-97-coneed09c-20261222@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Advent Confession at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20261222T170000
+DTEND;TZID=America/New_York:20261222T173000
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Elyria Township\, OH
+DESCRIPTION:Advent confessions.\nEnd time not printed\, so it is set to 3
+ 0 minutes.\nSource: St. Frances Xavier Cabrini\, St. Vincent De Paul\, E
+ lyria Township family bulletin\, Dec 20\, 2026\, page 4. https://bulleti
+ ns.discovermass.com/download.php?bulletin=y5VScwuKFAbhsmSixrBIlA197d0Y1Z
+ he6meYGxmyJDoSxdgLpQ2nJahBp651Nr4VFUg19ih3rKdyJuR0l%2BAqpD6OKJT7thkW2HW0
+ z6WB2qA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-97-lit8f7d1d-20261225@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Day Mass at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Elyria Township\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyri
+ a Township family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.d
+ iscovermass.com/download.php?bulletin=y5VScwuKFAbhsmSixrBIlA197d0Y1Zhe6m
+ eYGxmyJDoSxdgLpQ2nJahBp651Nr4VFUg19ih3rKdyJuR0l%2BAqpD6OKJT7thkW2HW0z6WB
+ 2qA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-97-dea7a55bf-20270210@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Return Signed Liturgical Minister Policy Forms
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+LOCATION:St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Townsh
+ ip Family of Parishes
+DESCRIPTION:Forms due to sacristy.\nNo time printed.\nSource: St. Frances
+  Xavier Cabrini\, St. Vincent De Paul\, Elyria Township family bulletin\
+ , Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/download.ph
+ p?bulletin=y5VScwuKFAbhsmSixrBIlA197d0Y1Zhe6meYGxmyJDoSxdgLpQ2nJahBp651N
+ r4VFUg19ih3rKdyJuR0l%2BAqpD6OKJT7thkW2HW0z6WB2qA%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-97-ado020f6e-20261222@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Adoration at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20261222T080000
+DTEND;TZID=America/New_York:20261222T170000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Elyria Township\, OH
+DESCRIPTION:Tuesdays 8 AM to 5 PM.\nSource: St. Frances Xavier Cabrini\, 
+ St. Vincent De Paul\, Elyria Township family bulletin\, Dec 20\, 2026\, 
+ page 1. https://bulletins.discovermass.com/download.php?bulletin=y5VScwu
+ KFAbhsmSixrBIlA197d0Y1Zhe6meYGxmyJDoSxdgLpQ2nJahBp651Nr4VFUg19ih3rKdyJuR
+ 0l%2BAqpD6OKJT7thkW2HW0z6WB2qA%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-97-cone5d6a3-20261220@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Reconciliation at St. Vincent De Paul
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Elyria Township\, OH
+DESCRIPTION:After 8 AM Mass only\, starting Jan 1 2027.\nNo time printed.
+ \nSource: St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Town
+ ship family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discove
+ rmass.com/download.php?bulletin=y5VScwuKFAbhsmSixrBIlA197d0Y1Zhe6meYGxmy
+ JDoSxdgLpQ2nJahBp651Nr4VFUg19ih3rKdyJuR0l%2BAqpD6OKJT7thkW2HW0z6WB2qA%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

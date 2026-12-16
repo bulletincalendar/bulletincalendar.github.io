@@ -23,4 +23,82 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LOU-106-felc38887-20261220@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Live Nativity/Soup Social at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261220T170000
+DTEND;TZID=America/New_York:20261220T190000
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
+ d\, OH
+DESCRIPTION:Live nativity with soup social.\nSource: St. Michael family b
+ ulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/28852/bull
+ etins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-106-adoe8fe70-20261221@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Eucharistic Adoration at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261221T180000
+DTEND;TZID=America/New_York:20261221T190000
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
+ d\, OH
+DESCRIPTION:Next adoration meeting.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Michael family bulletin\, Dec 13\, 2026\, page 3
+ . https://files.ecatholic.com/28852/bulletins/20261213.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-106-conee1734-20261219@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Confessions at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261219T170000
+DTEND;TZID=America/New_York:20261219T174500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
+ d\, OH
+DESCRIPTION:Regular Saturday confession.\nSource: St. Michael family bull
+ etin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/28852/bulleti
+ ns/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-106-conf6c678-20261220@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Confessions at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261220T091500
+DTEND;TZID=America/New_York:20261220T094500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
+ d\, OH
+DESCRIPTION:Regular Sunday confession.\nSource: St. Michael family bullet
+ in\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/28852/bulletins
+ /20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-106-con3515a2-20261218@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Confessions at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261218T080000
+DTEND;TZID=America/New_York:20261218T084500
+RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270211T045959Z
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
+ d\, OH
+DESCRIPTION:Regular Tuesday and Friday confession.\nSource: St. Michael f
+ amily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/288
+ 52/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-106-ado8c93fa-20261221@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Eucharistic Adoration at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261221T180000
+DTEND;TZID=America/New_York:20261221T190000
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270211T045959Z
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
+ d\, OH
+DESCRIPTION:Regular adoration on 1st and 3rd Mondays.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Michael family bulletin\, Dec 
+ 13\, 2026\, page 1. https://files.ecatholic.com/28852/bulletins/20261213
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

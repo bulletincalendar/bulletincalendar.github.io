@@ -23,4 +23,78 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:OWB-44-adod85c77-20261217@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Adoration at St. Columba
+DTSTART;TZID=America/New_York:20261217T083000
+DTEND;TZID=America/New_York:20261217T150000
+LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
+DESCRIPTION:Adoration during the day.\nSource: Immaculate Conception fami
+ ly bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/15043/
+ bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-44-eve503f6d-20261220@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Adult Class at St. Columba
+DTSTART;TZID=America/New_York:20261220T093000
+DTEND;TZID=America/New_York:20261220T103000
+LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
+DESCRIPTION:Adult class.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: Immaculate Conception family bulletin\, Dec 13\, 2026\, page 4.
+  https://files.ecatholic.com/15043/bulletins/20261213.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-44-lit48011f-20261224@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Eve Family Mass at St. Columba
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
+DESCRIPTION:Family Mass\; choir sings from 4:30 pm.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Immaculate Conception family bulleti
+ n\, Dec 13\, 2026\, page 6. https://files.ecatholic.com/15043/bulletins/
+ 20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-44-lita67316-20261231@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Columba
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
+DESCRIPTION:Solemnity of Mary Mass.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 13\, 202
+ 6\, page 6. https://files.ecatholic.com/15043/bulletins/20261213.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-44-eve9a59ee-20261227@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Acts 2:24 Scripture Study at St. Columba
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270210
+LOCATION:St. Joseph's Classroom\, St. Columba\, St. Columba\, Lewisport\,
+  OH
+DESCRIPTION:Follows 8:30am Mass\; September–May.\nNo time printed.\nSourc
+ e: Immaculate Conception family bulletin\, Dec 13\, 2026\, page 5. https
+ ://files.ecatholic.com/15043/bulletins/20261213.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-44-eve3fde1d-20270103@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:The Bible and the Sacraments at St. Columba
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270210
+LOCATION:St. Joseph's Room\, St. Columba\, St. Columba\, Lewisport\, OH
+DESCRIPTION:Limited series led by Denise Long\; follows 8:30am Mass.\nNo 
+ time printed.\nSource: Immaculate Conception family bulletin\, Dec 13\, 
+ 2026\, page 5. https://files.ecatholic.com/15043/bulletins/20261213.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

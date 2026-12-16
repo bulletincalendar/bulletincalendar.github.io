@@ -23,4 +23,16 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LEX-8-lit998ab9-20261225@bulletin-to-calendar
+DTSTAMP:20261216T211102Z
+SUMMARY:Christmas Day Mass at St. Lawrence Mission
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T083000
+LOCATION:St. Lawrence Mission\, St. Lawrence Mission\, Greenup\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family\, Ashland family bulletin\, Dec 13\, 2026\, page 6. https://hfchu
+ rchashland.weebly.com/uploads/5/3/5/3/5353064/hf_church_bulletin_12-13-2
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR
