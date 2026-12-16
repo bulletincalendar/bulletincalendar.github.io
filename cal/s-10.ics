@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-10-deac74f22-20261217@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Food Pantry Giving Tree Gifts Due
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
@@ -37,7 +37,7 @@ DESCRIPTION:Return gifts to the parish office by noon.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-evece6d16-20261218@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Food Pantry Christmas Setup
 DTSTART;TZID=America/New_York:20261218T190000
 DTEND;TZID=America/New_York:20261218T210000
@@ -49,7 +49,7 @@ DESCRIPTION:Christmas Elves volunteers needed\; register with the online
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-eve749566-20261219@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Food Pantry Christmas Distribution
 DTSTART;TZID=America/New_York:20261219T093000
 DTEND;TZID=America/New_York:20261219T160000
@@ -61,7 +61,7 @@ DESCRIPTION:Volunteers needed\; questions to Brenda Beluan\, 513-300-6811
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-eve39afe7-20270103@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:The Good Shepherd and the Child Book Study at Annunciation
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
@@ -76,7 +76,7 @@ DESCRIPTION:After the 9 a.m. Mass\; books and childcare provided\; sign u
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-eved06eeb-20270207@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:The Good Shepherd and the Child Book Study at Annunciation
 DTSTART;TZID=America/New_York:20270207T100000
 DTEND;TZID=America/New_York:20270207T110000
@@ -90,12 +90,12 @@ DESCRIPTION:After the 9 a.m. Mass\; books and childcare provided\; sign u
  tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-10-conca066e-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+UID:S-10-conca066e-20261217@bulletin-to-calendar
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. Monica-St. George
-DTSTART;TZID=America/New_York:20261215T173000
-DTEND;TZID=America/New_York:20261215T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270210T045959Z
+DTSTART;TZID=America/New_York:20261217T173000
+DTEND;TZID=America/New_York:20261217T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270211T045959Z
 LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
  9
 DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
@@ -104,11 +104,11 @@ DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-con03d203-20261216@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. Monica-St. George
 DTSTART;TZID=America/New_York:20261216T083000
 DTEND;TZID=America/New_York:20261216T093000
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270211T045959Z
 LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
  9
 DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
@@ -117,11 +117,11 @@ DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-conf18454-20261219@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. Monica-St. George
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T110000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
 LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
  9
 DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
@@ -130,11 +130,11 @@ DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-conbbfff8-20261220@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at Annunciation
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
 LOCATION:Annunciation\, 3547 Clifton Ave\, Cincinnati\, OH 45220
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: U
  ptown Catholic family bulletin\, Dec 13\, 2026\, page 1. https://files.e
@@ -142,12 +142,12 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: U
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-10-adoa3e198-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+UID:S-10-adoa3e198-20261222@bulletin-to-calendar
+DTSTAMP:20261216T000820Z
 SUMMARY:Eucharistic Adoration at St. Monica-St. George
-DTSTART;TZID=America/New_York:20261215T100000
-DTEND;TZID=America/New_York:20261215T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270210T045959Z
+DTSTART;TZID=America/New_York:20261222T100000
+DTEND;TZID=America/New_York:20261222T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
 LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
  9
 DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
@@ -156,11 +156,11 @@ DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-ado2b7e33-20261216@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Eucharistic Adoration at St. Monica-St. George
 DTSTART;TZID=America/New_York:20261216T083000
 DTEND;TZID=America/New_York:20261216T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
 LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
  9
 DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
@@ -169,11 +169,11 @@ DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-ado8bef0f-20261217@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Eucharistic Adoration at St. Monica-St. George
 DTSTART;TZID=America/New_York:20261217T083000
 DTEND;TZID=America/New_York:20261217T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270211T045959Z
 LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
  9
 DESCRIPTION:Source: Uptown Catholic family bulletin\, Dec 13\, 2026\, pag

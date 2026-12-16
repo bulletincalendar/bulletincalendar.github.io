@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-3-lit2f1aef-20261224@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Christmas Eve Mass at St. Brigid
 DTSTART;TZID=America/New_York:20261224T163000
 DTEND;TZID=America/New_York:20261224T173000
@@ -38,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-lit2f1621-20261225@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Christmas Day Mass at St. Brigid
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -51,11 +51,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-adoc7d16e-20261218@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Eucharistic Exposition at St. Brigid
 DTSTART;TZID=America/New_York:20261218T083000
 DTEND;TZID=America/New_York:20261218T093000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270211T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
 DESCRIPTION:Benediction at 9:30 a.m.\; 4 p.m. on First Fridays.\nSource: 
  St. Michael the Archangel family bulletin\, Dec 13\, 2026\, page 2. http
@@ -65,11 +65,11 @@ DESCRIPTION:Benediction at 9:30 a.m.\; 4 p.m. on First Fridays.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-adob89f28-20270101@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:First Friday Eucharistic Exposition at St. Brigid
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T160000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270210T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270211T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
 DESCRIPTION:Benediction at 4 p.m. on First Fridays.\nSource: St. Michael 
  the Archangel family bulletin\, Dec 13\, 2026\, page 2. https://bulletin
@@ -78,12 +78,12 @@ DESCRIPTION:Benediction at 4 p.m. on First Fridays.\nSource: St. Michael
  k3ZmneMc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-con945cd6-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+UID:NE-3-con945cd6-20261222@bulletin-to-calendar
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. Brigid
-DTSTART;TZID=America/New_York:20261215T073000
-DTEND;TZID=America/New_York:20261215T080000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270210T045959Z
+DTSTART;TZID=America/New_York:20261222T073000
+DTEND;TZID=America/New_York:20261222T080000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Michael the Archangel family bulletin\, Dec 13\, 2026\, page 2. https
@@ -93,11 +93,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con6a2609-20261218@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. Brigid
 DTSTART;TZID=America/New_York:20261218T083000
 DTEND;TZID=America/New_York:20261218T090000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270211T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Michael the Archangel family bulletin\, Dec 13\, 2026\, page 2. https
@@ -107,11 +107,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con6300cc-20261219@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. Brigid
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Michael the Archangel family bulletin\, Dec 13\, 2026\, page 2. https

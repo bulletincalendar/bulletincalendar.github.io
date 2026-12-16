@@ -24,53 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-75-conf782bc-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
-SUMMARY:Day of Grace Confessions
-DTSTART;TZID=America/New_York:20261215T083000
-DTEND;TZID=America/New_York:20261215T093000
-LOCATION:Our Lady of Lourdes
-DESCRIPTION:Day of Grace at OLOL.\nSource: St. Mary family bulletin\, Dec
-  13\, 2026\, page 2. https://files.ecatholic.com/27022/bulletins/2026121
- 3.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-75-conf43a41-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
-SUMMARY:Day of Grace Confessions
-DTSTART;TZID=America/New_York:20261215T120000
-DTEND;TZID=America/New_York:20261215T130000
-LOCATION:Our Lady of Lourdes
-DESCRIPTION:Day of Grace at OLOL.\nSource: St. Mary family bulletin\, Dec
-  13\, 2026\, page 2. https://files.ecatholic.com/27022/bulletins/2026121
- 3.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-75-condc643d-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
-SUMMARY:Day of Grace Confessions
-DTSTART;TZID=America/New_York:20261215T173000
-DTEND;TZID=America/New_York:20261215T190000
-LOCATION:Our Lady of Lourdes
-DESCRIPTION:Day of Grace at OLOL.\nSource: St. Mary family bulletin\, Dec
-  13\, 2026\, page 2. https://files.ecatholic.com/27022/bulletins/2026121
- 3.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-75-litd4d336-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
-SUMMARY:Mass
-DTSTART;TZID=America/New_York:20261215T190000
-DTEND;TZID=America/New_York:20261215T200000
-LOCATION:Our Lady of Lourdes
-DESCRIPTION:Mass at OLOL.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Mary family bulletin\, Dec 13\, 2026\, page 1. https://fil
- es.ecatholic.com/27022/bulletins/20261213.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-75-adoc00c1c-20261216@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Advent Holy Hour at St. Mary
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T200000
@@ -82,7 +37,7 @@ DESCRIPTION:Advent holy hour.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-lite8ecea-20261217@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Stations of the Cross for Priests at St. Mary
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
@@ -94,7 +49,7 @@ DESCRIPTION:After 9:00 am Mass\, prayer for priests.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-confe7029-20261217@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Day of Grace Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261217T080000
 DTEND;TZID=America/New_York:20261217T090000
@@ -105,7 +60,7 @@ DESCRIPTION:Day of Grace confessions.\nSource: St. Mary family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-con7429b2-20261217@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Day of Grace Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261217T093000
 DTEND;TZID=America/New_York:20261217T103000
@@ -116,7 +71,7 @@ DESCRIPTION:Day of Grace confessions.\nSource: St. Mary family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-con151c80-20261217@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Day of Grace Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261217T120000
 DTEND;TZID=America/New_York:20261217T130000
@@ -127,7 +82,7 @@ DESCRIPTION:Day of Grace confessions.\nSource: St. Mary family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-cond97dd5-20261217@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Day of Grace Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T193000
@@ -138,7 +93,7 @@ DESCRIPTION:Day of Grace confessions.\nSource: St. Mary family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-eve2d0c5a-20261220@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:FFF Sessions at St. Mary
 DTSTART;TZID=America/New_York:20261220T093000
 DTEND;TZID=America/New_York:20261220T104500
@@ -150,7 +105,7 @@ DESCRIPTION:Family Faith sessions before 11:00 am Mass.\nSource: St. Mary
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-con8bf15f-20261220@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Sacrament of Reconciliation at St. Mary
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -162,7 +117,7 @@ DESCRIPTION:After 11:00 am Mass\; prayer team in Cry Room.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-conf159a8-20270117@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Sacrament of Reconciliation at St. Mary
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -174,7 +129,7 @@ DESCRIPTION:After 11:00 am Mass\, third Sunday monthly.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-litac0dd6-20270121@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Stations of the Cross for Priests at St. Mary
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -186,11 +141,11 @@ DESCRIPTION:After 9:00 am Mass\, Cenacle prayer for priests.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-con5f30d1-20261219@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261219T153000
 DTEND;TZID=America/New_York:20261219T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
 LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
 DESCRIPTION:Before Saturday 4:00 pm Mass.\nStart time worked out from the
   Mass time printed.\nEnd time not printed\, so it is set to 30 minutes.\

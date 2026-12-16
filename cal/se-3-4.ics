@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-3-lit30596d-20261224@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Christmas Eve Mass at St. Michael
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -38,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-lit5fa3e7-20270101@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Mary\, Mother of God Mass at St. Michael
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -51,12 +51,12 @@ DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-3-con3915d8-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+UID:SE-3-con3915d8-20261222@bulletin-to-calendar
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. Michael
-DTSTART;TZID=America/New_York:20261215T184500
-DTEND;TZID=America/New_York:20261215T191500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270210T045959Z
+DTSTART;TZID=America/New_York:20261222T184500
+DTEND;TZID=America/New_York:20261222T191500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
 LOCATION:St. Michael\, 16 N 4th St\, Ripley\, OH 45167
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  acred Heart family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.

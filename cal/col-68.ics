@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-68-evebd8c06-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
-SUMMARY:Communion and Confirmation Catechism (1 & 2 Year) at St. Stephen 
- the Martyr
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
-DESCRIPTION:Catechism class\; none Dec 21-31.\nNo time printed.\nSource: 
- St. Stephen the Martyr family bulletin\, Dec 13\, 2026\, page 6. https:/
- /bulletins.discovermass.com/download.php?bulletin=Nzd%2FPv2VLrH3YYi%2FJN
- wjxXsVSt8ef2%2FaOylEdeZNfYHHU0yWXRQMFp5%2BQnbzOsx%2FrmvL1NbNg5H0YMIKzGjK
- t2il%2BB7IsoFQG6APl3tvbsw%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-68-evec55338-20261216@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Communion and Confirmation Catechism (1 & 2 Year) at St. Stephen 
  the Martyr
 DTSTART;VALUE=DATE:20261216
@@ -55,7 +40,7 @@ DESCRIPTION:Catechism class\; none Dec 21-31.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-eve4818f0-20261217@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Communion and Confirmation Catechism (1 & 2 Year) at St. Stephen 
  the Martyr
 DTSTART;VALUE=DATE:20261217
@@ -70,11 +55,11 @@ DESCRIPTION:Catechism class\; none Dec 21-31.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-con686c7f-20261217@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270211T045959Z
 LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
 DESCRIPTION:Regular Thursday confession.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: St. Stephen the Martyr family bulletin\, De
@@ -85,11 +70,11 @@ DESCRIPTION:Regular Thursday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-con0fac6e-20261219@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20261219T180000
 DTEND;TZID=America/New_York:20261219T183000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
 LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Stephen the Martyr 
  family bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discovermass
@@ -99,12 +84,12 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Stephen the Martyr
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-evebfb9ed-20261216@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Baptism Preparation for Parents and Godparents at St. Stephen the
   Martyr
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-RRULE:FREQ=MONTHLY;BYDAY=2WE,3WE;UNTIL=20270209
+RRULE:FREQ=MONTHLY;BYDAY=2WE,3WE;UNTIL=20270210
 LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
 DESCRIPTION:Bring Bible and notebook\; two required classes.\nNo time pri
  nted.\nSource: St. Stephen the Martyr family bulletin\, Dec 13\, 2026\, 
@@ -114,12 +99,12 @@ DESCRIPTION:Bring Bible and notebook\; two required classes.\nNo time pri
  tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-68-eve882c89-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+UID:COL-68-eve882c89-20261222@bulletin-to-calendar
+DTSTAMP:20261216T000820Z
 SUMMARY:Saint Bernard (Apologetic Group) at St. Stephen the Martyr
-DTSTART;TZID=America/New_York:20261215T190000
-DTEND;TZID=America/New_York:20261215T210000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270210T045959Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T210000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
 LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
 DESCRIPTION:Apologetics group meeting.\nSource: St. Stephen the Martyr fa
  mily bulletin\, Dec 13\, 2026\, page 7. https://bulletins.discovermass.c
@@ -129,11 +114,11 @@ DESCRIPTION:Apologetics group meeting.\nSource: St. Stephen the Martyr fa
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-fel8cfc5d-20261218@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Evangelizing Community (CERS) at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20261218T200000
 DTEND;TZID=America/New_York:20261218T210000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270211T045959Z
 LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
 DESCRIPTION:Evangelizing community gathering.\nEnd time not printed\, so 
  it is set to 1 hour.\nSource: St. Stephen the Martyr family bulletin\, D
@@ -144,11 +129,11 @@ DESCRIPTION:Evangelizing community gathering.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-you23cc09-20261219@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Youth Group (Grupo de Adolescentes LSP) at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T120000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
 LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
 DESCRIPTION:Youth group meeting.\nSource: St. Stephen the Martyr family b
  ulletin\, Dec 13\, 2026\, page 7. https://bulletins.discovermass.com/dow
@@ -158,12 +143,12 @@ DESCRIPTION:Youth group meeting.\nSource: St. Stephen the Martyr family b
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-you371fe6-20261219@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Missionary Children (Chiquitines Misioneros LSP) at St. Stephen t
  he Martyr
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T120000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
 LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
 DESCRIPTION:Missionary children meeting.\nSource: St. Stephen the Martyr 
  family bulletin\, Dec 13\, 2026\, page 7. https://bulletins.discovermass
@@ -173,12 +158,12 @@ DESCRIPTION:Missionary children meeting.\nSource: St. Stephen the Martyr
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-you1f760d-20261220@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Young Adults Group (Grupo de Jovenes Adultos LSP) at St. Stephen 
  the Martyr
 DTSTART;TZID=America/New_York:20261220T170000
 DTEND;TZID=America/New_York:20261220T190000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
 LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
 DESCRIPTION:Young adults group meeting.\nSource: St. Stephen the Martyr f
  amily bulletin\, Dec 13\, 2026\, page 7. https://bulletins.discovermass.

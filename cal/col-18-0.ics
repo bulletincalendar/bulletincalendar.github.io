@@ -24,36 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-18-ado77e9de-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
-SUMMARY:Advent Adoration at Holy Trinity
-DTSTART;TZID=America/New_York:20261215T090000
-DTEND;TZID=America/New_York:20261215T185000
-LOCATION:Holy Trinity\, Holy Trinity\, Somerset\, OH
-DESCRIPTION:Exposition 9:00 a.m.\; Solemn Benediction 6:50 p.m.\nSource: 
- Holy Trinity - St. Joseph family bulletin\, Dec 6\, 2026\, page 2. https
- ://files.ecatholic.com/12293/bulletins/20261206.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-18-con702fd9-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
-SUMMARY:Advent Confession at Holy Trinity
-DTSTART;TZID=America/New_York:20261215T180000
-DTEND;TZID=America/New_York:20261215T183000
-LOCATION:Holy Trinity\, Holy Trinity\, Somerset\, OH
-DESCRIPTION:Confession during Advent Adoration.\nEnd time not printed\, s
- o it is set to 30 minutes.\nSource: Holy Trinity - St. Joseph family bul
- letin\, Dec 6\, 2026\, page 2. https://files.ecatholic.com/12293/bulleti
- ns/20261206.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-18-cond64df0-20261219@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Weekly Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261219T160000
 DTEND;TZID=America/New_York:20261219T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
 LOCATION:Holy Trinity\, Holy Trinity\, Somerset\, OH
 DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: Holy Trinity - St. Joseph family bulletin\,

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:STB-9-dea8e030f-20261222@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Deadline to Reserve March for Life Bus Seat at St. John
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
@@ -38,7 +38,7 @@ DESCRIPTION:Reserve bus seat\; call/text (740) 298-4158.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-eveaa7350-20270122@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:March for Life at St. John
 DTSTART;TZID=America/New_York:20270122T050000
 DTEND;TZID=America/New_York:20270122T220000
@@ -51,11 +51,11 @@ DESCRIPTION:Charter bus\; $75/person\; return by 10pm.\nSource: St. John
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-con7b2d23-20261219@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
 LOCATION:St. Mary Church\, St. Mary\, St. Mary\, Shadyside\, OH
 DESCRIPTION:Regular weekly confession time.\nSource: St. John Bellaire an
  d St. Mary Shadyside family bulletin\, Dec 6\, 2026\, page 1. https://bn
@@ -64,11 +64,11 @@ DESCRIPTION:Regular weekly confession time.\nSource: St. John Bellaire an
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-con7358c5-20261220@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20261220T083000
 DTEND;TZID=America/New_York:20261220T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
 LOCATION:St. John Church\, St. John\, St. John\, Bellaire\, OH
 DESCRIPTION:Regular weekly confession time.\nSource: St. John Bellaire an
  d St. Mary Shadyside family bulletin\, Dec 6\, 2026\, page 1. https://bn
@@ -77,11 +77,11 @@ DESCRIPTION:Regular weekly confession time.\nSource: St. John Bellaire an
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-conc08932-20261221@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20261221T163000
 DTEND;TZID=America/New_York:20261221T170000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270211T045959Z
 LOCATION:St. John Church\, St. John\, St. John\, Bellaire\, OH
 DESCRIPTION:Regular weekly confession time.\nSource: St. John Bellaire an
  d St. Mary Shadyside family bulletin\, Dec 6\, 2026\, page 1. https://bn
@@ -89,12 +89,12 @@ DESCRIPTION:Regular weekly confession time.\nSource: St. John Bellaire an
  ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:STB-9-con51a847-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+UID:STB-9-con51a847-20261217@bulletin-to-calendar
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20261215T073000
-DTEND;TZID=America/New_York:20261215T074500
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270210T045959Z
+DTSTART;TZID=America/New_York:20261217T073000
+DTEND;TZID=America/New_York:20261217T074500
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270211T045959Z
 LOCATION:St. Mary Church\, St. Mary\, St. Mary\, Shadyside\, OH
 DESCRIPTION:Regular weekly confession time.\nSource: St. John Bellaire an
  d St. Mary Shadyside family bulletin\, Dec 6\, 2026\, page 1. https://bn
@@ -103,11 +103,11 @@ DESCRIPTION:Regular weekly confession time.\nSource: St. John Bellaire an
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-conb75d85-20261216@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20261216T073000
 DTEND;TZID=America/New_York:20261216T074500
-RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270211T045959Z
 LOCATION:St. John Church\, St. John\, St. John\, Bellaire\, OH
 DESCRIPTION:Regular weekly confession time.\nSource: St. John Bellaire an
  d St. Mary Shadyside family bulletin\, Dec 6\, 2026\, page 1. https://bn

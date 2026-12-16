@@ -25,38 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-51-evef434d9-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
-SUMMARY:Tradición Navideña Familiar (Camino a Belén) at Shrine of Our Lad
- y of Guadalupe
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-LOCATION:Shrine of Our Lady of Guadalupe\, Shrine of Our Lady of Guadalup
- e\, Columbus\, OH
-DESCRIPTION:Family Christmas tradition\; times not printed.\nNo time prin
- ted.\nSource: Shrine of Our Lady of Guadalupe\, Star of the New Evangeli
- zation family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic
- .com/30387/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-51-eve433704-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
-SUMMARY:Ceremonia de Ejemplificación\, Caballeros de Colón at Shrine of O
- ur Lady of Guadalupe
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-LOCATION:Shrine of Our Lady of Guadalupe\, Shrine of Our Lady of Guadalup
- e\, Columbus\, OH
-DESCRIPTION:Knights of Columbus ceremony\; time not printed.\nNo time pri
- nted.\nSource: Shrine of Our Lady of Guadalupe\, Star of the New Evangel
- ization family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholi
- c.com/30387/bulletins/20261213.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-51-litebdeac-20261216@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Santa Misa at Shrine of Our Lady of Guadalupe
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T200000
@@ -70,7 +40,7 @@ DESCRIPTION:Mass at 7:00 PM.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-51-fele61c2d-20261216@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Grupos de Emaús (Grupo de San José) at Shrine of Our Lady of Guad
  alupe
 DTSTART;TZID=America/New_York:20261216T193000

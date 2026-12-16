@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-72-eve0f01a0-20261220@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Faith Formation Classes at St. Mary
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T110000
@@ -37,7 +37,7 @@ DESCRIPTION:Faith formation class\, all welcome.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-eve86489d-20261220@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Baptism Class at St. Mary
 DTSTART;TZID=America/New_York:20261220T123000
 DTEND;TZID=America/New_York:20261220T133000
@@ -50,7 +50,7 @@ DESCRIPTION:Required for parents and godparents.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-litb064c2-20261224@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Christmas Eve Mass at St. Michael
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -62,7 +62,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-lit37a2ad-20261224@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -74,7 +74,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-lit784235-20261225@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Midnight Mass
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -86,7 +86,7 @@ DESCRIPTION:Church not printed in bulletin.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-lit1c7bd7-20261225@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Christmas Day Mass at St. Michael
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -98,7 +98,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-lit1f694e-20261231@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Vigil Mass\, Solemnity of Mary Mother of God at St. Michael
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -110,7 +110,7 @@ DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-lit4925d5-20270101@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Solemnity of Mary\, Mother of God at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -122,11 +122,11 @@ DESCRIPTION:Octave Day of Nativity Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-conc31ce7-20261219@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Reconciliation at St. Michael
 DTSTART;TZID=America/New_York:20261219T160000
 DTEND;TZID=America/New_York:20261219T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
 LOCATION:St. Michael\, St. Michael\, Gibsonburg\, OH
 DESCRIPTION:Saturday confession.\nEnd time not printed\, so it is set to 
  30 minutes.\nSource: St. Mary and St. Michael family bulletin\, Dec 6\, 
@@ -135,11 +135,11 @@ DESCRIPTION:Saturday confession.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-con0e6a3f-20261220@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Reconciliation at St. Mary
 DTSTART;TZID=America/New_York:20261220T080000
 DTEND;TZID=America/New_York:20261220T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
 LOCATION:St. Mary\, St. Mary\, Millersville (Helena)\, OH
 DESCRIPTION:Sunday confession.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: St. Mary and St. Michael family bulletin\, Dec 6\, 20
@@ -147,12 +147,12 @@ DESCRIPTION:Sunday confession.\nEnd time not printed\, so it is set to 30
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-72-evedfd7b4-20261215@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+UID:TOL-72-evedfd7b4-20270105@bulletin-to-calendar
+DTSTAMP:20261216T000820Z
 SUMMARY:Millions of Monicas at St. Michael
-DTSTART;TZID=America/New_York:20261215T174500
-DTEND;TZID=America/New_York:20261215T184500
-RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270210T045959Z
+DTSTART;TZID=America/New_York:20270105T174500
+DTEND;TZID=America/New_York:20270105T184500
+RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270211T045959Z
 LOCATION:St. Michael\, St. Michael\, Gibsonburg\, OH
 DESCRIPTION:Mothers praying for their children's faith.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: St. Mary and St. Michael family 
@@ -161,11 +161,11 @@ DESCRIPTION:Mothers praying for their children's faith.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-felad0f29-20261217@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Young Adults Group at St. Mary
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270211T045959Z
 LOCATION:St. Mary's School Building\, St. Mary\, St. Mary\, Millersville 
  (Helena)\, OH
 DESCRIPTION:Weekly young adults meeting.\nEnd time not printed\, so it is
@@ -175,11 +175,11 @@ DESCRIPTION:Weekly young adults meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-eved0c8c0-20261220@bulletin-to-calendar
-DTSTAMP:20261215T225903Z
+DTSTAMP:20261216T000820Z
 SUMMARY:Mourning Series at St. Mary
 DTSTART;TZID=America/New_York:20261220T170000
 DTEND;TZID=America/New_York:20261220T180000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270210T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
 LOCATION:St. Mary\, St. Mary\, Millersville (Helena)\, OH
 DESCRIPTION:Meal\, video\, discussion\; free\; open to anyone.\nEnd time 
  not printed\, so it is set to 1 hour.\nSource: St. Mary and St. Michael 
