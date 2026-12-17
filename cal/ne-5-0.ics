@@ -24,73 +24,123 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:NE-5-dea421371-20261221@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Early Bulletin Submission Deadline
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+LOCATION:Mother of God Family of Parishes
+DESCRIPTION:Submit requests to communications@mgparish.org.\nNo time prin
+ ted.\nSource: Mother of God family bulletin\, Dec 20\, 2026\, page 4. ht
+ tps://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-5-lit197eb0-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
 LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
- r of God family bulletin\, Dec 13\, 2026\, page 7. https://www.mgparish.
- org/s/MGFP_12132026.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2
+ 026\, page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-litd78504-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
 LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
- r of God family bulletin\, Dec 13\, 2026\, page 7. https://www.mgparish.
- org/s/MGFP_12132026.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2
+ 026\, page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit965126-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
 LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
- r of God family bulletin\, Dec 13\, 2026\, page 7. https://www.mgparish.
- org/s/MGFP_12132026.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention of the Celebrant.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2026\, 
+ page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lite517a8-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20261231T153000
 DTEND;TZID=America/New_York:20261231T163000
 LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
-DESCRIPTION:Holy day vigil.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Mother of God family bulletin\, Dec 13\, 2026\, page 11. htt
- ps://www.mgparish.org/s/MGFP_12132026.pdf\nUnofficial. Check the bulleti
- n before you go.
+DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2026\
+ , page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check
+  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-5-con5ae8a4-20261218@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confession at St. Albert the Great
+UID:NE-5-eve14fdea-20270131@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:The Chosen
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Mother of God Family of Parishes
+DESCRIPTION:Tentative\; after 10 a.m. and 5 p.m. Sunday Masses.\nNo time 
+ printed.\nSource: Mother of God family bulletin\, Dec 20\, 2026\, page 6
+ . https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve465f75-20270207@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:The Chosen
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:Mother of God Family of Parishes
+DESCRIPTION:Tentative\; after 10 a.m. and 5 p.m. Sunday Masses.\nNo time 
+ printed.\nSource: Mother of God family bulletin\, Dec 20\, 2026\, page 6
+ . https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-ado998b0e-20261218@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Exposition and Confessions at St. Albert the Great
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270210
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270211
 LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
-DESCRIPTION:After noon Mass\; exposition also offered.\nNo time printed.\
- nSource: Mother of God family bulletin\, Dec 13\, 2026\, page 2. https:/
- /www.mgparish.org/s/MGFP_12132026.pdf\nUnofficial. Check the bulletin be
- fore you go.
+DESCRIPTION:Following Noon Mass.\nNo time printed.\nSource: Mother of God
+  family bulletin\, Dec 20\, 2026\, page 2. https://www.mgparish.org/s/MG
+ FP_122026_.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-con9c0f2d-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Confession at St. Albert the Great
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
 LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
-DESCRIPTION:Source: Mother of God family bulletin\, Dec 13\, 2026\, page 
- 2. https://www.mgparish.org/s/MGFP_12132026.pdf\nUnofficial. Check the b
- ulletin before you go.
+DESCRIPTION:Saturday reconciliation.\nSource: Mother of God family bullet
+ in\, Dec 20\, 2026\, page 2. https://www.mgparish.org/s/MGFP_122026_.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve5b94b8-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Divorce Care & Support Group
+DTSTART;TZID=America/New_York:20261217T183000
+DTEND;TZID=America/New_York:20261217T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+LOCATION:St. Francis of Assisi Campus\, Centerville
+DESCRIPTION:13-week group\, Jan 7–Apr 8\, 2027.\nSource: Mother of God fa
+ mily bulletin\, Dec 20\, 2026\, page 6. https://www.mgparish.org/s/MGFP_
+ 122026_.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

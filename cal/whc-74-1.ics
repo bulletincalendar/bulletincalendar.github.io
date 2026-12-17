@@ -23,4 +23,44 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-74-lit617213-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Mass at St. Zita Mission
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+LOCATION:St. Zita\, St. Zita Mission\, St. Zita Mission\, Masontown\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Sebastian family bulletin\, Dec 13\, 2026\, page 2. 
+ https://prestoncountycatholic.org/wp-content/uploads/sites/62/2026/12/CC
+ PC-Bulletin-12-13-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-74-litb15336-20261231@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Vigil Mass for the Solemnity of the Blessed Virgin Mary at St. Zi
+ ta Mission
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:St. Zita\, St. Zita Mission\, St. Zita Mission\, Masontown\, OH
+DESCRIPTION:Vigil Mass\, Solemnity of the Blessed Virgin Mary.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Sebastian family bull
+ etin\, Dec 13\, 2026\, page 2. https://prestoncountycatholic.org/wp-cont
+ ent/uploads/sites/62/2026/12/CCPC-Bulletin-12-13-26.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-74-ado45c5f8-20270106@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Holy Hour/Rosary/Confession at St. Zita Mission
+DTSTART;TZID=America/New_York:20270106T173000
+DTEND;TZID=America/New_York:20270106T183000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270212T045959Z
+LOCATION:St. Zita\, St. Zita Mission\, St. Zita Mission\, Masontown\, OH
+DESCRIPTION:First Wednesday holy hour\, rosary\, and confession.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: St. Sebastian family bu
+ lletin\, Dec 13\, 2026\, page 1. https://prestoncountycatholic.org/wp-co
+ ntent/uploads/sites/62/2026/12/CCPC-Bulletin-12-13-26.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -25,76 +25,140 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-7-deac74f22-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Ministry Scheduling and Offertory Sign-Up Deadline
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-LOCATION:Epiphany of the Lord Family of Parishes
-DESCRIPTION:Return sheet to Kathy Singlar by this date.\nNo time printed.
- \nSource: Epiphany of the Lord family bulletin\, Dec 13\, 2026\, page 11
- . https://bulletins.discovermass.com/download.php?bulletin=3qHMzsG0BpzNF
- HTDy%2BfXsp1jS%2B7I7D%2FPmhXbHXwmsLfFs1HmWIKKSIQQUc6y%2BlL6V0mb3GXxJMiVE
- Kjbv4Il0PlW%2FqXwVVTt5iH9uknjqZ4%3D\nUnofficial. Check the bulletin befo
- re you go.
+UID:TOL-7-eveb34848-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Decorating Phase 2 at Epiphany of the Lord - St. Stephe
+ n campus
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
+  - St. Stephen campus\, Toledo\, OH
+DESCRIPTION:After 9:30 AM Mass\; many hands needed.\nNo time printed.\nSo
+ urce: Epiphany of the Lord family bulletin\, Dec 20\, 2026\, page 9. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=vFRU8%2B7t9sLPhqsS
+ xSLstCxMXVYCRuqH6M5v4SCnOriOuWDgqCAxaBMw6qeq4RdOut0qdmDkKb0DGQI9%2FvkH8C
+ WTnm1Y701AseQmitOE8h8%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-litbb74f5-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at Epiphany of the Lord - St. Stephen campus
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
 LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
   - St. Stephen campus\, Toledo\, OH
-DESCRIPTION:Youth choir sings.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: Epiphany of the Lord family bulletin\, Dec 13\, 2026\, pa
- ge 9. https://bulletins.discovermass.com/download.php?bulletin=3qHMzsG0B
- pzNFHTDy%2BfXsp1jS%2B7I7D%2FPmhXbHXwmsLfFs1HmWIKKSIQQUc6y%2BlL6V0mb3GXxJ
- MiVEKjbv4Il0PlW%2FqXwVVTt5iH9uknjqZ4%3D\nUnofficial. Check the bulletin 
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Epiph
+ any of the Lord family bulletin\, Dec 20\, 2026\, page 4. https://bullet
+ ins.discovermass.com/download.php?bulletin=vFRU8%2B7t9sLPhqsSxSLstCxMXVY
+ CRuqH6M5v4SCnOriOuWDgqCAxaBMw6qeq4RdOut0qdmDkKb0DGQI9%2FvkH8CWTnm1Y701As
+ eQmitOE8h8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-7-evef20ff6-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Music at Epiphany of the Lord - St. Stephen campus
+DTSTART;TZID=America/New_York:20261224T233000
+DTEND;TZID=America/New_York:20261225T003000
+LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
+  - St. Stephen campus\, Toledo\, OH
+DESCRIPTION:Before Midnight Mass.\nStart time worked out from the Mass ti
+ me printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: Epi
+ phany of the Lord family bulletin\, Dec 20\, 2026\, page 4. https://bull
+ etins.discovermass.com/download.php?bulletin=vFRU8%2B7t9sLPhqsSxSLstCxMX
+ VYCRuqH6M5v4SCnOriOuWDgqCAxaBMw6qeq4RdOut0qdmDkKb0DGQI9%2FvkH8CWTnm1Y701
+ AseQmitOE8h8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-7-litf170f0-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Midnight Mass at Epiphany of the Lord - St. Stephen campus
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
+  - St. Stephen campus\, Toledo\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Epiph
+ any of the Lord family bulletin\, Dec 20\, 2026\, page 4. https://bullet
+ ins.discovermass.com/download.php?bulletin=vFRU8%2B7t9sLPhqsSxSLstCxMXVY
+ CRuqH6M5v4SCnOriOuWDgqCAxaBMw6qeq4RdOut0qdmDkKb0DGQI9%2FvkH8CWTnm1Y701As
+ eQmitOE8h8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-7-litf0b271-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Epiphany of the Lord - 
+ St. Stephen campus
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
+  - St. Stephen campus\, Toledo\, OH
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Epiphany of the Lord family bulletin\, Dec 20\, 2026
+ \, page 10. https://bulletins.discovermass.com/download.php?bulletin=vFR
+ U8%2B7t9sLPhqsSxSLstCxMXVYCRuqH6M5v4SCnOriOuWDgqCAxaBMw6qeq4RdOut0qdmDkK
+ b0DGQI9%2FvkH8CWTnm1Y701AseQmitOE8h8%3D\nUnofficial. Check the bulletin 
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-7-litd6733d-20270210@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Ash Wednesday
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-LOCATION:Epiphany of the Lord Family of Parishes
-DESCRIPTION:Schedule not printed in bulletin.\nNo time printed.\nSource: 
- Epiphany of the Lord family bulletin\, Dec 13\, 2026\, page 11. https://
- bulletins.discovermass.com/download.php?bulletin=3qHMzsG0BpzNFHTDy%2BfXs
- p1jS%2B7I7D%2FPmhXbHXwmsLfFs1HmWIKKSIQQUc6y%2BlL6V0mb3GXxJMiVEKjbv4Il0Pl
- W%2FqXwVVTt5iH9uknjqZ4%3D\nUnofficial. Check the bulletin before you go.
+UID:TOL-7-lit81988c-20270110@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Misa en Español at Epiphany of the Lord - St. Stephen campus
+DTSTART;TZID=America/New_York:20270110T140000
+DTEND;TZID=America/New_York:20270110T150000
+LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
+  - St. Stephen campus\, Toledo\, OH
+DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Epiphany of the Lord family bulletin\, Dec 20\, 2026\, page 11
+ . https://bulletins.discovermass.com/download.php?bulletin=vFRU8%2B7t9sL
+ PhqsSxSLstCxMXVYCRuqH6M5v4SCnOriOuWDgqCAxaBMw6qeq4RdOut0qdmDkKb0DGQI9%2F
+ vkH8CWTnm1Y701AseQmitOE8h8%3D\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-7-youa2b8cd-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confirmation and First Communion Preparation Classes
-DTSTART;TZID=America/New_York:20261217T180000
-DTEND;TZID=America/New_York:20261217T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270211T045959Z
-LOCATION:Epiphany of the Lord Family of Parishes
-DESCRIPTION:Grades 2 and 8\; call Shellee Murcko to enroll.\nEnd time not
-  printed\, so it is set to 1 hour.\nSource: Epiphany of the Lord family 
- bulletin\, Dec 13\, 2026\, page 9. https://bulletins.discovermass.com/do
- wnload.php?bulletin=3qHMzsG0BpzNFHTDy%2BfXsp1jS%2B7I7D%2FPmhXbHXwmsLfFs1
- HmWIKKSIQQUc6y%2BlL6V0mb3GXxJMiVEKjbv4Il0PlW%2FqXwVVTt5iH9uknjqZ4%3D\nUn
+UID:TOL-7-con45293f-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Sacrament of Reconciliation at Epiphany of the Lord - St. Stephen
+  campus
+DTSTART;TZID=America/New_York:20261217T080000
+DTEND;TZID=America/New_York:20261217T082000
+RRULE:FREQ=WEEKLY;BYDAY=TH,FR;UNTIL=20270212T045959Z
+LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
+  - St. Stephen campus\, Toledo\, OH
+DESCRIPTION:Prior to morning Mass.\nSource: Epiphany of the Lord family b
+ ulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=vFRU8%2B7t9sLPhqsSxSLstCxMXVYCRuqH6M5v4SCnOriOuWDgqCA
+ xaBMw6qeq4RdOut0qdmDkKb0DGQI9%2FvkH8CWTnm1Y701AseQmitOE8h8%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-7-con9026e8-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Sacrament of Reconciliation at Epiphany of the Lord - St. Stephen
+  campus
+DTSTART;TZID=America/New_York:20261220T083000
+DTEND;TZID=America/New_York:20261220T091500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
+  - St. Stephen campus\, Toledo\, OH
+DESCRIPTION:Prior to Sunday morning Mass.\nSource: Epiphany of the Lord f
+ amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.
+ com/download.php?bulletin=vFRU8%2B7t9sLPhqsSxSLstCxMXVYCRuqH6M5v4SCnOriO
+ uWDgqCAxaBMw6qeq4RdOut0qdmDkKb0DGQI9%2FvkH8CWTnm1Y701AseQmitOE8h8%3D\nUn
  official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-adob540ef-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Adoration on First Friday at Epiphany of the Lord - St. Stephen c
- ampus
+DTSTAMP:20261217T015012Z
+SUMMARY:First Friday Adoration at Epiphany of the Lord - St. Stephen camp
+ us
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270210
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270211
 LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
   - St. Stephen campus\, Toledo\, OH
-DESCRIPTION:After 8:30am Mass for 1 hour.\nNo time printed.\nSource: Epip
- hany of the Lord family bulletin\, Dec 13\, 2026\, page 1. https://bulle
- tins.discovermass.com/download.php?bulletin=3qHMzsG0BpzNFHTDy%2BfXsp1jS%
- 2B7I7D%2FPmhXbHXwmsLfFs1HmWIKKSIQQUc6y%2BlL6V0mb3GXxJMiVEKjbv4Il0PlW%2Fq
- XwVVTt5iH9uknjqZ4%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:After 8:30 AM Mass\; one hour.\nNo time printed.\nSource: Epi
+ phany of the Lord family bulletin\, Dec 20\, 2026\, page 1. https://bull
+ etins.discovermass.com/download.php?bulletin=vFRU8%2B7t9sLPhqsSxSLstCxMX
+ VYCRuqH6M5v4SCnOriOuWDgqCAxaBMw6qeq4RdOut0qdmDkKb0DGQI9%2FvkH8CWTnm1Y701
+ AseQmitOE8h8%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

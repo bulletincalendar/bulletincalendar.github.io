@@ -24,88 +24,52 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-1-you4c9da5-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Whole Family PSR at Our Lady of Lourdes
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Ada\, OH
-DESCRIPTION:Whole family PSR session\; time not printed.\nNo time printed
- .\nSource: Our Lady\, the Immaculate Conception family bulletin\, Dec 13
- \, 2026\, page 3. https://files.ecatholic.com/39011/bulletins/20261213.p
- df\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-1-eve185fb1-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Christmas Church Decorating at Our Lady of Lourdes
+DTSTAMP:20261217T015012Z
+SUMMARY:Church Decorating at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261224T090000
 DTEND;TZID=America/New_York:20261224T100000
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Ada\, OH
-DESCRIPTION:Many hands make light work.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: Our Lady\, the Immaculate Conception family bull
- etin\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/39011/bulleti
- ns/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Decorating at OLL Ada.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Our Lady\, the Immaculate Conception family bulletin\
+ , Dec 20\, 2026\, page 2. https://files.ecatholic.com/39011/bulletins/20
+ 261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-1-litb6f684-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Ada\, OH
 DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
   hour.\nSource: Our Lady\, the Immaculate Conception family bulletin\, D
- ec 13\, 2026\, page 2. https://files.ecatholic.com/39011/bulletins/20261
- 213.pdf\nUnofficial. Check the bulletin before you go.
+ ec 20\, 2026\, page 2. https://files.ecatholic.com/39011/bulletins/20261
+ 220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-1-lit368b00-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Midnight Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Ada\, OH
-DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Our Lady\, the Immaculate Conception family bulletin\, Dec 13
- \, 2026\, page 2. https://files.ecatholic.com/39011/bulletins/20261213.p
- df\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Carols at 11:30 PM\, candlelight Mass.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Our Lady\, the Immaculate Conception 
+ family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/39
+ 011/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go
+ .
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-1-you50bb4f-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Seek 2027
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-LOCATION:Columbus\, OH
-DESCRIPTION:Five-day young adult gathering\, Jan 1-5.\nNo time printed.\n
- Source: Our Lady\, the Immaculate Conception family bulletin\, Dec 13\, 
- 2026\, page 2. https://files.ecatholic.com/39011/bulletins/20261213.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-1-eve4f6731-20270103@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:St. Vincent de Paul Meeting
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-LOCATION:Our Lady\, the Immaculate Conception Family of Parishes
-DESCRIPTION:Next meeting\; no time printed.\nNo time printed.\nSource: Ou
- r Lady\, the Immaculate Conception family bulletin\, Dec 13\, 2026\, pag
- e 3. https://files.ecatholic.com/39011/bulletins/20261213.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-1-fel8d7a2b-20270109@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Men's Prayer and Fellowship at Our Lady of Lourdes
-DTSTART;TZID=America/New_York:20270109T073000
-DTEND;TZID=America/New_York:20270109T083000
-RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270211T045959Z
+UID:COL-1-litd0786a-20261228@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Holy Innocents Mass at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20261228T070000
+DTEND;TZID=America/New_York:20261228T080000
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Ada\, OH
-DESCRIPTION:Prayer and fellowship\; next meeting Dec 12.\nSource: Our Lad
- y\, the Immaculate Conception family bulletin\, Dec 13\, 2026\, page 3. 
- https://files.ecatholic.com/39011/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:Holy Innocents Mass\, Monday.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Our Lady\, the Immaculate Conception family bu
+ lletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/39011/bulle
+ tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

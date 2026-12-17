@@ -24,4 +24,29 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-17-eve5a90b3-20270110@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Knights of Columbus Officers Meeting
+DTSTART;TZID=America/New_York:20270110T150000
+DTEND;TZID=America/New_York:20270110T160000
+LOCATION:St. Charles Borromeo Family of Parishes
+DESCRIPTION:Next officers meeting.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 2026\
+ , page 2. http://stcharlesborromeowv.org/download/bulletin-12-20-26/?wpd
+ mdl=561&refresh=6b2302ff12d881797456639\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-17-evec0123c-20270124@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Knights of Columbus Regular Meeting
+DTSTART;TZID=America/New_York:20270124T150000
+DTEND;TZID=America/New_York:20270124T160000
+LOCATION:St. Charles Borromeo Family of Parishes
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ harles Borromeo family bulletin\, Dec 20\, 2026\, page 2. http://stcharl
+ esborromeowv.org/download/bulletin-12-20-26/?wpdmdl=561&refresh=6b2302ff
+ 12d881797456639\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

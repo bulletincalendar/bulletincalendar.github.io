@@ -24,407 +24,476 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-8-eve868d90-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Men's Bible Study at St. Paul the Apostle
-DTSTART;TZID=America/New_York:20261216T070000
-DTEND;TZID=America/New_York:20261216T080000
-LOCATION:St. Peter Room\, St. Paul the Apostle\, St. Paul the Apostle\, W
- esterville\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- aul family bulletin\, Dec 13\, 2026\, page 15. https://bulletins.discove
- rmass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq
- 0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy
- 8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-8-lit0c6f6b-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Rorate Caeli Votive Mass at St. Paul the Apostle
-DTSTART;TZID=America/New_York:20261216T063000
-DTEND;TZID=America/New_York:20261216T073000
-LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
- le\, OH
-DESCRIPTION:Traditional candlelit votive Mass for Blessed Virgin Mary.\nE
- nd time not printed\, so it is set to 1 hour.\nSource: St. Paul family b
- ulletin\, Dec 13\, 2026\, page 16. https://bulletins.discovermass.com/do
- wnload.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfwT6
- EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-8-con3f41a2-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Advent Penance Service at St. Paul the Apostle
-DTSTART;TZID=America/New_York:20261216T190000
-DTEND;TZID=America/New_York:20261216T193000
-LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
- le\, OH
-DESCRIPTION:8-10 priests hear confessions\; exposition from 6:30 PM.\nEnd
-  time not printed\, so it is set to 30 minutes.\nSource: St. Paul family
-  bulletin\, Dec 13\, 2026\, page 10. https://bulletins.discovermass.com/
- download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfw
- T6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-8-evea5050b-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Veneration of St. Paul Relics at St. Paul the Apostle
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
- le\, OH
-DESCRIPTION:Following 6:15 PM Mass\; Year of St. Paul.\nNo time printed.\
- nSource: St. Paul family bulletin\, Dec 13\, 2026\, page 15. https://bul
- letins.discovermass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1
- G0MfEVxSYnpCCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY
- 4EW5YECIuAOIdy8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-8-you81cc22-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:DOYMAR Prayer Movement (Girls) at St. Paul the Apostle
-DTSTART;TZID=America/New_York:20261219T100000
-DTEND;TZID=America/New_York:20261219T130000
-LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Westerville\, OH
-DESCRIPTION:Prayer\, talk\, adoration\, games\; calendar lists Dec 18 Mil
- ler Hall.\nSource: St. Paul family bulletin\, Dec 13\, 2026\, page 14. h
- ttps://bulletins.discovermass.com/download.php?bulletin=NBGvfjpCga73ZnRC
- 4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJM
- xKERa7reUY4EW5YECIuAOIdy8%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-8-dea027ba8-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Jesse Tree Gifts Due at St. Paul the Apostle
+DTSTAMP:20261217T015012Z
+SUMMARY:Jesse Giving Tree Gifts Due at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261220T120000
 DTEND;TZID=America/New_York:20261220T121500
 LOCATION:Narthex\, St. Paul the Apostle\, St. Paul the Apostle\, Westervi
  lle\, OH
-DESCRIPTION:Return purchased gift items to church by noon.\nSource: St. P
- aul family bulletin\, Dec 13\, 2026\, page 12. https://bulletins.discove
- rmass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq
- 0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy
- 8%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Return all gift tree items to narthex by noon.\nSource: St. P
+ aul family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discover
+ mass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA6I
+ nXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-8-con1cb9c7-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Advent Sunday Confessions at St. Paul the Apostle
-DTSTART;TZID=America/New_York:20261220T071500
-DTEND;TZID=America/New_York:20261220T074500
+UID:COL-8-con7719ef-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession Before All Masses at St. Paul the Apostle
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
  le\, OH
-DESCRIPTION:Also 9:00 AM\, 11:15 AM\, 4:15 PM before Masses.\nEnd time no
- t printed\, so it is set to 30 minutes.\nSource: St. Paul family bulleti
- n\, Dec 13\, 2026\, page 10. https://bulletins.discovermass.com/download
- .php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfwT6EFCcHE
- par%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\nUnofficial. 
- Check the bulletin before you go.
+DESCRIPTION:Before each Sunday Mass during Advent.\nNo time printed.\nSou
+ rce: St. Paul family bulletin\, Dec 20\, 2026\, page 15. https://bulleti
+ ns.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3Bcb
+ PGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M
+ 4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-8-you213ba5-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Young Adult Swing Dance
-DTSTART;TZID=America/New_York:20261220T190000
-DTEND;TZID=America/New_York:20261220T200000
-LOCATION:The St. Carlo Center
-DESCRIPTION:Young adult social.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Paul family bulletin\, Dec 13\, 2026\, page 15. http
- s://bulletins.discovermass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m0
- 8N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKE
- Ra7reUY4EW5YECIuAOIdy8%3D\nUnofficial. Check the bulletin before you go.
+UID:COL-8-eved51c9f-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Order of Christian Initiation of Adults (OCIA) at St. Paul the Ap
+ ostle
+DTSTART;TZID=America/New_York:20261220T113000
+DTEND;TZID=America/New_York:20261220T123000
+LOCATION:Klinger Center\, St. Paul the Apostle\, St. Paul the Apostle\, W
+ esterville\, OH
+DESCRIPTION:OCIA session.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 15. https://bu
+ lletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRy
+ l3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQ
+ DWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-litb24331-20261223@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Rorate Caeli Votive Mass at St. Paul the Apostle
+DTSTAMP:20261217T015012Z
+SUMMARY:Rorate Caeli Mass at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261223T063000
 DTEND;TZID=America/New_York:20261223T073000
 LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
  le\, OH
-DESCRIPTION:Traditional candlelit votive Mass for Blessed Virgin Mary.\nE
- nd time not printed\, so it is set to 1 hour.\nSource: St. Paul family b
- ulletin\, Dec 13\, 2026\, page 16. https://bulletins.discovermass.com/do
- wnload.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfwT6
- EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\nUnoffi
- cial. Check the bulletin before you go.
+DESCRIPTION:Candlelit votive Mass honoring the Blessed Virgin.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Paul family bulletin\
+ , Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/download.p
+ hp?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67Emp
+ tINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-fel6da8e0-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Overeaters Anonymous at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T200000
+LOCATION:Parish Office Room 2\, St. Paul the Apostle\, St. Paul the Apost
+ le\, Westerville\, OH
+DESCRIPTION:Meeting.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Paul family bulletin\, Dec 20\, 2026\, page 13. https://bulleti
+ ns.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3Bcb
+ PGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M
+ 4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-evee69f27-20261226@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Men's Bible Study at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261226T070000
+DTEND;TZID=America/New_York:20261226T080000
+LOCATION:St. Peter Room\, St. Paul the Apostle\, St. Paul the Apostle\, W
+ esterville\, OH
+DESCRIPTION:Men's Bible study.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 15. https
+ ://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U1
+ XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pO
+ IWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-lit61e44d-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
 LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
  le\, OH
-DESCRIPTION:Most crowded\; park in Moss Road lot if able.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: St. Paul family bulletin\, Dec
-  13\, 2026\, page 11. https://bulletins.discovermass.com/download.php?bu
- lletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfwT6EFCcHEpar%2BT
- wcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\nUnofficial. Check t
- he bulletin before you go.
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 11. http
+ s://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U
+ 1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5p
+ OIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-lit0becce-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Christmas Eve Mass
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Mass (No Incense)
 DTSTART;TZID=America/New_York:20261224T161500
 DTEND;TZID=America/New_York:20261224T171500
 LOCATION:Westerville North High School
-DESCRIPTION:Abundant parking and seating\; no incense.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: St. Paul family bulletin\, Dec 13
- \, 2026\, page 11. https://bulletins.discovermass.com/download.php?bulle
- tin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ
- 3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\nUnofficial. Check the 
- bulletin before you go.
+DESCRIPTION:Christmas Eve Mass at WNHS.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 
+ 11. https://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8l
+ HuRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnI
+ dy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-litf5bbfe-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261224T183000
 DTEND;TZID=America/New_York:20261224T193000
 LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
  le\, OH
 DESCRIPTION:Youth Choir music begins 6:00 PM.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Paul family bulletin\, Dec 13\, 2026\,
-  page 11. https://bulletins.discovermass.com/download.php?bulletin=NBGvf
- jpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG
- 7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\nUnofficial. Check the bulletin 
- before you go.
+ it is set to 1 hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\,
+  page 11. https://bulletins.discovermass.com/download.php?bulletin=tbIUp
+ 5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq
+ 2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-lit3eb72b-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Midnight Mass at St. Paul the Apostle
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Midnight Mass at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
 LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
  le\, OH
 DESCRIPTION:Adult Choir music begins 11:30 PM.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Paul family bulletin\, Dec 13\, 2026\
- , page 11. https://bulletins.discovermass.com/download.php?bulletin=NBGv
- fjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7k
- G7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\nUnofficial. Check the bulletin
-  before you go.
+  it is set to 1 hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\
+ , page 11. https://bulletins.discovermass.com/download.php?bulletin=tbIU
+ p5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4ml
+ q2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-lit3209e5-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
 LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
  le\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- aul family bulletin\, Dec 13\, 2026\, page 11. https://bulletins.discove
- rmass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq
- 0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy
- 8%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 11. http
+ s://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U
+ 1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5p
+ OIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-lit34cda2-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
 LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
  le\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- aul family bulletin\, Dec 13\, 2026\, page 11. https://bulletins.discove
- rmass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq
- 0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy
- 8%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 11. http
+ s://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U
+ 1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5p
+ OIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-litcdffac-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Christmas Day Mass at St. Paul the Apostle
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Day Mass (Noon) at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261225T120000
 DTEND;TZID=America/New_York:20261225T130000
 LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
  le\, OH
-DESCRIPTION:Noon Mass.\nEnd time not printed\, so it is set to 1 hour.\nS
- ource: St. Paul family bulletin\, Dec 13\, 2026\, page 11. https://bulle
- tins.discovermass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0
- MfEVxSYnpCCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4E
- W5YECIuAOIdy8%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 11. http
+ s://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U
+ 1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5p
+ OIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-lit46c8dc-20261231@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:New Year's Eve Mass (Holy Day) at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
+ le\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\
+ , page 11. https://bulletins.discovermass.com/download.php?bulletin=tbIU
+ p5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4ml
+ q2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-lit4ce3f3-20261231@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:New Year's Eve Mass (Holy Day) at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
+ le\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\
+ , page 11. https://bulletins.discovermass.com/download.php?bulletin=tbIU
+ p5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4ml
+ q2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-litbcb917-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:New Year's Day Mass (Holy Day) at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
+ le\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 11. 
+ https://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRG
+ t04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m
+ 1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-litc329bb-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:New Year's Day Mass (Holy Day) at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
+ le\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 11. 
+ https://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRG
+ t04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m
+ 1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Emmaus Road Scholarship Tax Credit Deadline
+DTSTAMP:20261217T015012Z
+SUMMARY:Emmaus Road Scholarship Goal Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-LOCATION:Giveandgetback.org
-DESCRIPTION:Designate St. Paul School before Dec 31.\nNo time printed.\nS
- ource: St. Paul family bulletin\, Dec 13\, 2026\, page 2. https://bullet
- ins.discovermass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0M
- fEVxSYnpCCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW
- 5YECIuAOIdy8%3D\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Paul Family of Parishes
+DESCRIPTION:Goal $500\,000 for St. Paul School\; giveandgetback.org.\nNo 
+ time printed.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 1
+ 2. https://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lH
+ uRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnId
+ y1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-you50bb4f-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:SEEK 2027 High School Youth
+DTSTAMP:20261217T015012Z
+SUMMARY:SEEK Youth Retreat
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-LOCATION:SEEK Conference
+LOCATION:St. Paul Family of Parishes
 DESCRIPTION:Jan 1-5\; scholarships available.\nNo time printed.\nSource: 
- St. Paul family bulletin\, Dec 13\, 2026\, page 14. https://bulletins.di
- scovermass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSY
- npCCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIu
- AOIdy8%3D\nUnofficial. Check the bulletin before you go.
+ St. Paul family bulletin\, Dec 20\, 2026\, page 14. https://bulletins.di
+ scovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3BcbPGVYU
+ oYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFf
+ M0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-dea0d7614-20270107@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:School Applications Open for 2027-2028
+DTSTART;TZID=America/New_York:20270107T080000
+DTEND;TZID=America/New_York:20270107T081500
+LOCATION:St. Paul Family of Parishes
+DESCRIPTION:Apply at stpaulk-8.org\; limited spots.\nSource: St. Paul fam
+ ily bulletin\, Dec 20\, 2026\, page 17. https://bulletins.discovermass.c
+ om/download.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx6
+ 9arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-fel3b3d3e-20270109@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Young Adult Trivia Night at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T200000
 LOCATION:Lower Level 3\, St. Paul the Apostle\, St. Paul the Apostle\, We
  sterville\, OH
-DESCRIPTION:Monthly socials\; RSVP online in advance.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Paul family bulletin\, Dec 13\
- , 2026\, page 14. https://bulletins.discovermass.com/download.php?bullet
- in=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3
- PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\nUnofficial. Check the b
- ulletin before you go.
+DESCRIPTION:Monthly young adult social.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 
+ 14. https://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8l
+ HuRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnI
+ dy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-evedaf601-20270109@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Give Blood Drive at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20270109T080000
 DTEND;TZID=America/New_York:20270109T140000
 LOCATION:Miller Hall\, St. Paul the Apostle\, St. Paul the Apostle\, West
  erville\, OH
-DESCRIPTION:Red Cross\; schedule at RedCrossBlood.org.\nSource: St. Paul 
- family bulletin\, Dec 13\, 2026\, page 15. https://bulletins.discovermas
- s.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2
- FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-8-eve4c1011-20270110@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Lessons and Carols Choir Concert at St. Paul the Apostle
-DTSTART;TZID=America/New_York:20270110T150000
-DTEND;TZID=America/New_York:20270110T160000
-LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
- le\, OH
-DESCRIPTION:Adult\, Youth Choirs\, Schola Cantorum\, Pontifical Brass.\nE
- nd time not printed\, so it is set to 1 hour.\nSource: St. Paul family b
- ulletin\, Dec 13\, 2026\, page 11. https://bulletins.discovermass.com/do
- wnload.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfwT6
- EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-8-you451971-20270116@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Snow Tubing Trip\, Grades 8-12 at St. Paul the Apostle
-DTSTART;TZID=America/New_York:20270116T090000
-DTEND;TZID=America/New_York:20270116T150000
-LOCATION:Parlors\; Snow Trails\, St. Paul the Apostle\, St. Paul the Apos
- tle\, Westerville\, OH
-DESCRIPTION:$38 per person\; RSVP by Jan 11.\nSource: St. Paul family bul
- letin\, Dec 13\, 2026\, page 14. https://bulletins.discovermass.com/down
- load.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfwT6EF
- CcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-8-adoc351f6-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Eucharistic Adoration at St. Paul the Apostle
-DTSTART;TZID=America/New_York:20261216T090000
-DTEND;TZID=America/New_York:20261216T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,FR;UNTIL=20270211T045959Z
-LOCATION:St. Joseph Chapel\, St. Paul the Apostle\, St. Paul the Apostle\
- , Westerville\, OH
-DESCRIPTION:Suspended Dec 24 to Jan 1\; resumes Jan 4.\nSource: St. Paul 
- family bulletin\, Dec 13\, 2026\, page 9. https://bulletins.discovermass
- .com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2F
- HTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-8-ado0d8f06-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Eucharistic Adoration at St. Paul the Apostle
-DTSTART;TZID=America/New_York:20261217T090000
-DTEND;TZID=America/New_York:20261217T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270211T045959Z
-LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
- le\, OH
-DESCRIPTION:Exposition in church\; not on Dec 24.\nSource: St. Paul famil
- y bulletin\, Dec 13\, 2026\, page 9. https://bulletins.discovermass.com/
- download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq0Q%2FHTEfw
- T6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy8%3D\nUnof
+DESCRIPTION:American Red Cross emergency blood need.\nSource: St. Paul fa
+ mily bulletin\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.
+ com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx
+ 69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnof
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-8-condb8923-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confessions at St. Paul the Apostle
-DTSTART;TZID=America/New_York:20261217T090000
-DTEND;TZID=America/New_York:20261217T093000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270211T045959Z
+UID:COL-8-eve96afe8-20270110@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Jesus and the Mass Talk at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20270110T180000
+DTEND;TZID=America/New_York:20270110T190000
+LOCATION:St. Peter Room\, St. Paul the Apostle\, St. Paul the Apostle\, W
+ esterville\, OH
+DESCRIPTION:Young adult sanctification series with Fr. Johnstone.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Paul family bullet
+ in\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67
+ EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-dea9ad1bd-20270111@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Snow Tubing RSVP Deadline at St. Paul the Apostle
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Westerville\, OH
+DESCRIPTION:Limited spots available.\nNo time printed.\nSource: St. Paul 
+ family bulletin\, Dec 20\, 2026\, page 14. https://bulletins.discovermas
+ s.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA6InXl
+ Fx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-you451971-20270116@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:High School Snow Tubing Trip at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T150000
+LOCATION:Parlors\, St. Paul the Apostle\, St. Paul the Apostle\, Westervi
+ lle\, OH
+DESCRIPTION:Grades 8-12\; $38 per person.\nSource: St. Paul family bullet
+ in\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67
+ EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-fel88c635-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Alcoholics Anonymous at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261220T180000
+DTEND;TZID=America/New_York:20261220T190000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+LOCATION:Parish Office Room 2\, St. Paul the Apostle\, St. Paul the Apost
+ le\, Westerville\, OH
+DESCRIPTION:Weekly Sunday meeting.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 15. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt
+ 04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1
+ Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-eve6efab8-20261221@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Church Cleaning Ministry at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261221T180000
+DTEND;TZID=America/New_York:20261221T190000
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270212T045959Z
+LOCATION:Narthex\, St. Paul the Apostle\, St. Paul the Apostle\, Westervi
+ lle\, OH
+DESCRIPTION:Help keep church clean\; student service hours.\nSource: St. 
+ Paul family bulletin\, Dec 20\, 2026\, page 15. https://bulletins.discov
+ ermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA
+ 6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-lit0a15e7-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Divine Mercy Chaplet at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261217T150000
+DTEND;TZID=America/New_York:20261217T160000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270212T045959Z
 LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
  le\, OH
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- t. Paul family bulletin\, Dec 13\, 2026\, page 9. https://bulletins.disc
- overmass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnp
- CCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAO
- Idy8%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Weekday devotion.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 1. https:/
+ /bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U1Xn
+ aRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIW
+ mkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-condb8923-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261217T090000
+DTEND;TZID=America/New_York:20261217T093000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Westerville\, OH
+DESCRIPTION:Not held Dec 24.\nEnd time not printed\, so it is set to 30 m
+ inutes.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 9. http
+ s://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U
+ 1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5p
+ OIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-con01c8d5-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confessions at St. Paul the Apostle
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261219T143000
 DTEND;TZID=America/New_York:20261219T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
-LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
- le\, OH
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- t. Paul family bulletin\, Dec 13\, 2026\, page 9. https://bulletins.disc
- overmass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnp
- CCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAO
- Idy8%3D\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Westerville\, OH
+DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
+  30 minutes.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 9.
+  https://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuR
+ Gt04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1
+ m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-8-con225102-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confessions at St. Paul the Apostle
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261220T090000
 DTEND;TZID=America/New_York:20261220T093000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
-LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
- le\, OH
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- t. Paul family bulletin\, Dec 13\, 2026\, page 9. https://bulletins.disc
- overmass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnp
- CCq0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAO
- Idy8%3D\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Westerville\, OH
+DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
+ 0 minutes.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, page 9. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt
+ 04U1XnaRyl3BcbPGVYUoYQA6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1
+ Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-8-eve7caef0-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Divine Mercy Chaplet at St. Paul the Apostle
-DTSTART;TZID=America/New_York:20261216T150000
-DTEND;TZID=America/New_York:20261216T160000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270211T045959Z
+UID:COL-8-adoc351f6-20261218@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Eucharistic Adoration at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261218T090000
+DTEND;TZID=America/New_York:20261218T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,FR;UNTIL=20270212T045959Z
+LOCATION:St. Joseph Chapel\, St. Paul the Apostle\, St. Paul the Apostle\
+ , Westerville\, OH
+DESCRIPTION:Exposition suspended Dec 24 to Jan 1.\nSource: St. Paul famil
+ y bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/
+ download.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQA6InXlFx69ar
+ xLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-8-ado0d8f06-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Eucharistic Adoration at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261217T090000
+DTEND;TZID=America/New_York:20261217T210000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
 LOCATION:Church\, St. Paul the Apostle\, St. Paul the Apostle\, Westervil
  le\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- aul family bulletin\, Dec 13\, 2026\, page 15. https://bulletins.discove
- rmass.com/download.php?bulletin=NBGvfjpCga73ZnRC4m08N%2Fa1G0MfEVxSYnpCCq
- 0Q%2FHTEfwT6EFCcHEpar%2BTwcZ3PuKGs7kG7j9K3jFKjJMxKERa7reUY4EW5YECIuAOIdy
- 8%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Exposition in church\; suspended Dec 24 to Jan 1.\nSource: St
+ . Paul family bulletin\, Dec 20\, 2026\, page 9. https://bulletins.disco
+ vermass.com/download.php?bulletin=tbIUp5Ljn8lHuRGt04U1XnaRyl3BcbPGVYUoYQ
+ A6InXlFx69arxLEci67EmptINgel5N%2F2q4mlq2ZlOnIdy1m1Y5pOIWmkQDWQ8M4YaFfM0%
+ 3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

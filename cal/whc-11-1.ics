@@ -23,4 +23,29 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-11-evef809c1-20261218@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Donut Sale
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+LOCATION:St. Augustine Family of Parishes
+DESCRIPTION:Benefits needy of Taylor County\; workers welcome.\nNo time p
+ rinted.\nSource: St. Augustine family bulletin\, Dec 13\, 2026\, page 2.
+  https://staugustinewv.org/download/bulletin-12-13-26/?wpdmdl=300&refres
+ h=6b2302d71c2181797456599\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-11-lit9d5660-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Vigil Mass at St. Elizabeth
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. Elizabeth\, St. Elizabeth\, Philippi\, OH
+DESCRIPTION:Christmas Eve vigil Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Augustine family bulletin\, Dec 13\, 2026\, pa
+ ge 2. https://staugustinewv.org/download/bulletin-12-13-26/?wpdmdl=300&r
+ efresh=6b2302d71c2181797456599\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
 END:VCALENDAR

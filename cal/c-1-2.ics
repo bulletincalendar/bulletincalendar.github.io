@@ -25,26 +25,39 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:C-1-lit668c6d-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
 LOCATION:St. Mary\, 7721 N Main St\, Camden\, OH 45311
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
- rancis of Assisi family bulletin\, Dec 13\, 2026\, page 6. https://files
- .ecatholic.com/22688/bulletins/20261213.pdf\nUnofficial. Check the bulle
- tin before you go.
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Francis of Assisi family bulletin\, Dec 20\, 2026\, 
+ page 6. https://files.ecatholic.com/22688/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-lit54077e-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
+DTSTAMP:20261217T015012Z
+SUMMARY:New Year's Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Mary\, 7721 N Main St\, Camden\, OH 45311
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
- rancis of Assisi family bulletin\, Dec 13\, 2026\, page 6. https://files
- .ecatholic.com/22688/bulletins/20261213.pdf\nUnofficial. Check the bulle
- tin before you go.
+DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Francis of Assisi family bulletin\, Dec 20
+ \, 2026\, page 6. https://files.ecatholic.com/22688/bulletins/20261220.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-con811a22-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261217T190000
+DTEND;TZID=America/New_York:20261217T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+LOCATION:St. Francis of Assisi Family of Parishes
+DESCRIPTION:Available during Thursday adoration.\nSource: St. Francis of 
+ Assisi family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic
+ .com/22688/bulletins/20261220.pdf\nUnofficial. Check the bulletin before
+  you go.
 END:VEVENT
 END:VCALENDAR

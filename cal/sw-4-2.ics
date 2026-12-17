@@ -24,181 +24,205 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:SW-4-fel00144f-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:St. Lawrence Bingo at St. Lawrence
+DTSTART;TZID=America/New_York:20261220T133000
+DTEND;TZID=America/New_York:20261220T143000
+LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn Bosco family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.di
+ scovermass.com/download.php?bulletin=vCCCL85ppa6zB0bEzvm4jlgOm1j1eNjfT9l
+ cK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGatYpgYhGJkZZIYizzmIYsZlGc7%2FIFV
+ g85Y%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SW-4-conb76056-20261221@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Advent Night of Reconciliation at St. Lawrence
+DTSTAMP:20261217T015012Z
+SUMMARY:Reconciliation at St. Lawrence
 DTSTART;TZID=America/New_York:20261221T170000
 DTEND;TZID=America/New_York:20261221T190000
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
-DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 13\, 2026\, page
-  3. https://bulletins.discovermass.com/download.php?bulletin=3%2Bk%2BSNN
- rTqT6URzdptNgN27u0Qxv6Klg%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SHo
- mJFdJUw8A8Xfn3hemgwI3nHvKlUSP4%3D\nUnofficial. Check the bulletin before
-  you go.
+DESCRIPTION:Special night of Reconciliation.\nSource: St. John Bosco fami
+ ly bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com
+ /download.php?bulletin=vCCCL85ppa6zB0bEzvm4jlgOm1j1eNjfT9lcK1QzDjzbBXD3i
+ dvBVKxHk%2BG1YRfOPhnmudLeGatYpgYhGJkZZIYizzmIYsZlGc7%2FIFVg85Y%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-4-fel6ea7b8-20261221@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:St. Lawrence Bingo at St. Lawrence
+DTSTART;TZID=America/New_York:20261221T190000
+DTEND;TZID=America/New_York:20261221T200000
+LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn Bosco family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.di
+ scovermass.com/download.php?bulletin=vCCCL85ppa6zB0bEzvm4jlgOm1j1eNjfT9l
+ cK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGatYpgYhGJkZZIYizzmIYsZlGc7%2FIFV
+ g85Y%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-4-dea421371-20261221@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Bulletin Deadline for January 3 Bulletin
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+LOCATION:St. John Bosco Family of Parishes
+DESCRIPTION:Send to Miranda Metz.\nNo time printed.\nSource: St. John Bos
+ co family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.discoverm
+ ass.com/download.php?bulletin=vCCCL85ppa6zB0bEzvm4jlgOm1j1eNjfT9lcK1QzDj
+ zbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGatYpgYhGJkZZIYizzmIYsZlGc7%2FIFVg85Y%3D
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-litb8ca7c-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn Bosco family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.di
- scovermass.com/download.php?bulletin=3%2Bk%2BSNNrTqT6URzdptNgN27u0Qxv6Kl
- g%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SHomJFdJUw8A8Xfn3hemgwI3nHv
- KlUSP4%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Carols and motets at 3:30 PM.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. John Bosco family bulletin\, Dec 20\, 2026
+ \, page 3. https://bulletins.discovermass.com/download.php?bulletin=vCCC
+ L85ppa6zB0bEzvm4jlgOm1j1eNjfT9lcK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGa
+ tYpgYhGJkZZIYizzmIYsZlGc7%2FIFVg85Y%3D\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-lit1d12c4-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Christmas Eve Mass at St. Lawrence
+DTSTAMP:20261217T015012Z
+SUMMARY:Mass at Night at St. Lawrence
 DTSTART;TZID=America/New_York:20261224T230000
 DTEND;TZID=America/New_York:20261225T000000
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn Bosco family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.di
- scovermass.com/download.php?bulletin=3%2Bk%2BSNNrTqT6URzdptNgN27u0Qxv6Kl
- g%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SHomJFdJUw8A8Xfn3hemgwI3nHv
- KlUSP4%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Carols and motets at 10:30 PM.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. John Bosco family bulletin\, Dec 20\, 202
+ 6\, page 3. https://bulletins.discovermass.com/download.php?bulletin=vCC
+ CL85ppa6zB0bEzvm4jlgOm1j1eNjfT9lcK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeG
+ atYpgYhGJkZZIYizzmIYsZlGc7%2FIFVg85Y%3D\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-litdd2762-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn Bosco family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.di
- scovermass.com/download.php?bulletin=3%2Bk%2BSNNrTqT6URzdptNgN27u0Qxv6Kl
- g%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SHomJFdJUw8A8Xfn3hemgwI3nHv
- KlUSP4%3D\nUnofficial. Check the bulletin before you go.
+ ohn Bosco family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.di
+ scovermass.com/download.php?bulletin=vCCCL85ppa6zB0bEzvm4jlgOm1j1eNjfT9l
+ cK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGatYpgYhGJkZZIYizzmIYsZlGc7%2FIFV
+ g85Y%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-4-fel7e6160-20261227@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:St. Lawrence Bingo at St. Lawrence
+DTSTART;TZID=America/New_York:20261227T133000
+DTEND;TZID=America/New_York:20261227T143000
+LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn Bosco family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.di
+ scovermass.com/download.php?bulletin=vCCCL85ppa6zB0bEzvm4jlgOm1j1eNjfT9l
+ cK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGatYpgYhGJkZZIYizzmIYsZlGc7%2FIFV
+ g85Y%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-4-lit80f91b-20261230@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Candlelight Mass at St. Lawrence
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
+DESCRIPTION:New time.\nEnd time not printed\, so it is set to 1 hour.\nSo
+ urce: St. John Bosco family bulletin\, Dec 20\, 2026\, page 7. https://b
+ ulletins.discovermass.com/download.php?bulletin=vCCCL85ppa6zB0bEzvm4jlgO
+ m1j1eNjfT9lcK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGatYpgYhGJkZZIYizzmIYs
+ ZlGc7%2FIFVg85Y%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-litbf5b90-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Mary\, Mother of God Mass at St. Lawrence
+DTSTAMP:20261217T015012Z
+SUMMARY:Mary\, Holy Mother of God Solemnity Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn Bosco family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.di
- scovermass.com/download.php?bulletin=3%2Bk%2BSNNrTqT6URzdptNgN27u0Qxv6Kl
- g%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SHomJFdJUw8A8Xfn3hemgwI3nHv
- KlUSP4%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-4-con3ac6ea-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confession at St. Lawrence
-DTSTART;TZID=America/New_York:20261222T123000
-DTEND;TZID=America/New_York:20261222T130000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
-LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- t. John Bosco family bulletin\, Dec 13\, 2026\, page 14. https://bulleti
- ns.discovermass.com/download.php?bulletin=3%2Bk%2BSNNrTqT6URzdptNgN27u0Q
- xv6Klg%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SHomJFdJUw8A8Xfn3hemgw
- I3nHvKlUSP4%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-4-con212692-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confession at St. Lawrence
-DTSTART;TZID=America/New_York:20261217T150000
-DTEND;TZID=America/New_York:20261217T160000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270211T045959Z
-LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
-DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 13\, 2026\, page
-  14. https://bulletins.discovermass.com/download.php?bulletin=3%2Bk%2BSN
- NrTqT6URzdptNgN27u0Qxv6Klg%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SH
- omJFdJUw8A8Xfn3hemgwI3nHvKlUSP4%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-4-conf17de7-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:First Friday Confession at St. Lawrence
-DTSTART;TZID=America/New_York:20270101T123000
-DTEND;TZID=America/New_York:20270101T130000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270211T045959Z
-LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- t. John Bosco family bulletin\, Dec 13\, 2026\, page 14. https://bulleti
- ns.discovermass.com/download.php?bulletin=3%2Bk%2BSNNrTqT6URzdptNgN27u0Q
- xv6Klg%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SHomJFdJUw8A8Xfn3hemgw
- I3nHvKlUSP4%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-4-cone63bbc-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confession at St. Lawrence
-DTSTART;TZID=America/New_York:20261219T150000
-DTEND;TZID=America/New_York:20261219T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
-LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
-DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 13\, 2026\, page
-  14. https://bulletins.discovermass.com/download.php?bulletin=3%2Bk%2BSN
- NrTqT6URzdptNgN27u0Qxv6Klg%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SH
- omJFdJUw8A8Xfn3hemgwI3nHvKlUSP4%3D\nUnofficial. Check the bulletin befor
- e you go.
+ ohn Bosco family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.di
+ scovermass.com/download.php?bulletin=vCCCL85ppa6zB0bEzvm4jlgOm1j1eNjfT9l
+ cK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGatYpgYhGJkZZIYizzmIYsZlGc7%2FIFV
+ g85Y%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-adoe3b7ea-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Eucharistic Adoration at St. Lawrence
 DTSTART;TZID=America/New_York:20261217T150000
 DTEND;TZID=America/New_York:20261217T170000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
-DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 13\, 2026\, page
-  8. https://bulletins.discovermass.com/download.php?bulletin=3%2Bk%2BSNN
- rTqT6URzdptNgN27u0Qxv6Klg%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SHo
- mJFdJUw8A8Xfn3hemgwI3nHvKlUSP4%3D\nUnofficial. Check the bulletin before
-  you go.
+DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
+  9. https://bulletins.discovermass.com/download.php?bulletin=vCCCL85ppa6
+ zB0bEzvm4jlgOm1j1eNjfT9lcK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGatYpgYhG
+ JkZZIYizzmIYsZlGc7%2FIFVg85Y%3D\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-4-fel74a007-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:St. Lawrence Bingo at St. Lawrence
-DTSTART;TZID=America/New_York:20261220T133000
-DTEND;TZID=America/New_York:20261220T143000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
+UID:SW-4-con3ac6ea-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Lawrence
+DTSTART;TZID=America/New_York:20261222T123000
+DTEND;TZID=America/New_York:20261222T130000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn Bosco family bulletin\, Dec 13\, 2026\, page 4. https://bulletins.di
- scovermass.com/download.php?bulletin=3%2Bk%2BSNNrTqT6URzdptNgN27u0Qxv6Kl
- g%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SHomJFdJUw8A8Xfn3hemgwI3nHv
- KlUSP4%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. John Bosco family bulletin\, Dec 20\, 2026\, page 14. https://bulleti
+ ns.discovermass.com/download.php?bulletin=vCCCL85ppa6zB0bEzvm4jlgOm1j1eN
+ jfT9lcK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGatYpgYhGJkZZIYizzmIYsZlGc7%
+ 2FIFVg85Y%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-4-fel91cce4-20261221@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:St. Lawrence Bingo at St. Lawrence
-DTSTART;TZID=America/New_York:20261221T190000
-DTEND;TZID=America/New_York:20261221T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270211T045959Z
+UID:SW-4-con212692-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Lawrence
+DTSTART;TZID=America/New_York:20261217T150000
+DTEND;TZID=America/New_York:20261217T160000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn Bosco family bulletin\, Dec 13\, 2026\, page 4. https://bulletins.di
- scovermass.com/download.php?bulletin=3%2Bk%2BSNNrTqT6URzdptNgN27u0Qxv6Kl
- g%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SHomJFdJUw8A8Xfn3hemgwI3nHv
- KlUSP4%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
+  14. https://bulletins.discovermass.com/download.php?bulletin=vCCCL85ppa
+ 6zB0bEzvm4jlgOm1j1eNjfT9lcK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGatYpgYh
+ GJkZZIYizzmIYsZlGc7%2FIFVg85Y%3D\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-4-you0aadc2-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:St. Lawrence Boy Scouts at St. Lawrence
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T203000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
-LOCATION:Heritage Hall Cafeteria\, St. Lawrence\, 3680 Warsaw Ave\, Cinci
- nnati\, OH 45205
-DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 13\, 2026\, page
-  14. https://bulletins.discovermass.com/download.php?bulletin=3%2Bk%2BSN
- NrTqT6URzdptNgN27u0Qxv6Klg%2FK3ourxu5kRAFiCKokgeXe1q2nQtAskiPaCT57atg1SH
- omJFdJUw8A8Xfn3hemgwI3nHvKlUSP4%3D\nUnofficial. Check the bulletin befor
- e you go.
+UID:SW-4-cone63bbc-20261219@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Lawrence
+DTSTART;TZID=America/New_York:20261219T150000
+DTEND;TZID=America/New_York:20261219T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
+DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
+  14. https://bulletins.discovermass.com/download.php?bulletin=vCCCL85ppa
+ 6zB0bEzvm4jlgOm1j1eNjfT9lcK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGatYpgYh
+ GJkZZIYizzmIYsZlGc7%2FIFVg85Y%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-4-conf17de7-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Lawrence
+DTSTART;TZID=America/New_York:20270101T123000
+DTEND;TZID=America/New_York:20270101T130000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270212T045959Z
+LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. John Bosco family bulletin\, Dec 20\, 2026\, page 14. https://bulleti
+ ns.discovermass.com/download.php?bulletin=vCCCL85ppa6zB0bEzvm4jlgOm1j1eN
+ jfT9lcK1QzDjzbBXD3idvBVKxHk%2BG1YRfOPhnmudLeGatYpgYhGJkZZIYizzmIYsZlGc7%
+ 2FIFVg85Y%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

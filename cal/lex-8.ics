@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LEX-8-deac23ca9-20261221@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Donation and Memorial Form Deadline at Holy Family
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
@@ -38,7 +38,7 @@ DESCRIPTION:Return form with suggested $15 donation.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-lit743376-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at Holy Family
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -50,7 +50,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-eve891ec9-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Cantata at Holy Family
 DTSTART;TZID=America/New_York:20261224T193000
 DTEND;TZID=America/New_York:20261224T203000
@@ -63,7 +63,7 @@ DESCRIPTION:Cantata before the 8:00 pm Mass.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-lit1eafca-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at Holy Family
 DTSTART;TZID=America/New_York:20261224T200000
 DTEND;TZID=America/New_York:20261224T210000
@@ -75,7 +75,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-lita0b217-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Midnight Mass at Holy Family
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -87,7 +87,7 @@ DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-lit998ab9-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at St. Lawrence Mission
 DTSTART;TZID=America/New_York:20261225T073000
 DTEND;TZID=America/New_York:20261225T083000
@@ -99,7 +99,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-lit1659cf-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at Holy Family
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
@@ -111,11 +111,11 @@ DESCRIPTION:Time not printed in bulletin.\nNo time printed.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-ado9ac142-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Adoration of the Blessed Sacrament at Holy Family
 DTSTART;TZID=America/New_York:20261222T090000
 DTEND;TZID=America/New_York:20261222T160000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
 LOCATION:Church\, Holy Family\, Holy Family\, Ashland\, OH
 DESCRIPTION:Tuesdays 9:00 am to 4:00 pm.\nSource: Holy Family\, Ashland f
  amily bulletin\, Dec 13\, 2026\, page 1. https://hfchurchashland.weebly.
@@ -124,11 +124,11 @@ DESCRIPTION:Tuesdays 9:00 am to 4:00 pm.\nSource: Holy Family\, Ashland f
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-con1987de-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Confession at Holy Family
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
 LOCATION:Church\, Holy Family\, Holy Family\, Ashland\, OH
 DESCRIPTION:Saturdays 3:00 to 3:45 p.m.\nSource: Holy Family\, Ashland fa
  mily bulletin\, Dec 13\, 2026\, page 1. https://hfchurchashland.weebly.c
@@ -137,11 +137,11 @@ DESCRIPTION:Saturdays 3:00 to 3:45 p.m.\nSource: Holy Family\, Ashland fa
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-eveeb07e8-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:COR Men's Prayer and Bible Study Group at Holy Family
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T190000
-RRULE:FREQ=MONTHLY;BYDAY=1TH,3TH;UNTIL=20270211T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH,3TH;UNTIL=20270212T045959Z
 LOCATION:Rectory Basement\, Holy Family\, Holy Family\, Ashland\, OH
 DESCRIPTION:Prayer\, Bible readings\, video\, fellowship for men.\nEnd ti
  me not printed\, so it is set to 1 hour.\nSource: Holy Family\, Ashland 
@@ -151,11 +151,11 @@ DESCRIPTION:Prayer\, Bible readings\, video\, fellowship for men.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-feld85ac5-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Knights of Columbus Monthly Meeting at Holy Family
 DTSTART;TZID=America/New_York:20261222T183000
 DTEND;TZID=America/New_York:20261222T193000
-RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270211T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270212T045959Z
 LOCATION:Holy Family\, Holy Family\, Ashland\, OH
 DESCRIPTION:Monthly meeting.\nEnd time not printed\, so it is set to 1 ho
  ur.\nSource: Holy Family\, Ashland family bulletin\, Dec 13\, 2026\, pag
@@ -164,11 +164,11 @@ DESCRIPTION:Monthly meeting.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-fel128605-20270114@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Knights of Columbus Social Meeting at Holy Family
 DTSTART;TZID=America/New_York:20270114T180000
 DTEND;TZID=America/New_York:20270114T190000
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270211T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270212T045959Z
 LOCATION:Holy Family\, Holy Family\, Ashland\, OH
 DESCRIPTION:Social meeting.\nEnd time not printed\, so it is set to 1 hou
  r.\nSource: Holy Family\, Ashland family bulletin\, Dec 13\, 2026\, page

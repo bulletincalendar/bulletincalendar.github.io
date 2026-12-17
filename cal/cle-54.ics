@@ -24,361 +24,378 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-54-eve5d4237-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:O.C.I.A.
-DTSTART;TZID=America/New_York:20261216T183000
-DTEND;TZID=America/New_York:20261216T193000
-LOCATION:St. Mary Conference Room
-DESCRIPTION:OCIA meeting.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 2026\, page 7. 
- https://files.ecatholic.com/21150/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-54-evedfbf80-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:SMS Band Concert
-DTSTART;TZID=America/New_York:20261216T190000
-DTEND;TZID=America/New_York:20261216T200000
-LOCATION:St. Mary Weigand Room
-DESCRIPTION:St. Mary School band concert.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\,
-  2026\, page 7. https://files.ecatholic.com/21150/bulletins/20261213.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-54-deab59ac4-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Dinner Items Sign-Up Deadline
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-LOCATION:Call Maryann 440-822-7925
-DESCRIPTION:Items for St. Elizabeth Center dinner Dec 19.\nNo time printe
- d.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 2026\, page 7
- . https://files.ecatholic.com/21150/bulletins/20261213.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-54-ado62aca4-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Eucharistic Adoration
-DTSTART;TZID=America/New_York:20261217T093000
-DTEND;TZID=America/New_York:20261217T113000
-LOCATION:St. Mary Lower Church
-DESCRIPTION:Adoration in Lower Church.\nSource: St. Agnes in Elyria famil
- y bulletin\, Dec 13\, 2026\, page 7. https://files.ecatholic.com/21150/b
- ulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-54-lita601a9-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Altar & Rosary Society Rosary and Benediction
-DTSTART;TZID=America/New_York:20261217T110000
-DTEND;TZID=America/New_York:20261217T120000
-LOCATION:St. Mary Lower Chapel
-DESCRIPTION:Followed by tureen luncheon and quilt raffle.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: St. Agnes in Elyria family bul
- letin\, Dec 13\, 2026\, page 7. https://files.ecatholic.com/21150/bullet
- ins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-54-evec6ad95-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:SMS Christmas Program
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T200000
-LOCATION:St. Mary Parish Hall
-DESCRIPTION:St. Mary School Christmas program.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec
-  13\, 2026\, page 7. https://files.ecatholic.com/21150/bulletins/2026121
- 3.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-54-eve8db2c8-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Table of Plenty Food Pantry Distribution at St. Agnes in Elyria
-DTSTART;TZID=America/New_York:20261219T100000
-DTEND;TZID=America/New_York:20261219T120000
-LOCATION:St. Agnes Drive-Through\, St. Agnes in Elyria\, St. Agnes in Ely
- ria\, Elyria\, OH
-DESCRIPTION:Drive-through distribution\; Elyria residents.\nSource: St. A
- gnes in Elyria family bulletin\, Dec 13\, 2026\, page 3. https://files.e
- catholic.com/21150/bulletins/20261213.pdf\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-54-eve49344d-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Dinner for St. Elizabeth Center
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-LOCATION:St. Elizabeth Center\, Lorain
-DESCRIPTION:Meal provided by St. Mary parishioners.\nNo time printed.\nSo
- urce: St. Agnes in Elyria family bulletin\, Dec 13\, 2026\, page 7. http
- s://files.ecatholic.com/21150/bulletins/20261213.pdf\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-54-fel4b8888-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Grief Support Group
-DTSTART;TZID=America/New_York:20261220T150000
-DTEND;TZID=America/New_York:20261220T160000
-LOCATION:In-Person 3Pm\; Virtual 5Pm\; Call 216-930-4866
-DESCRIPTION:Bereavement support group.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 20
- 26\, page 3. https://files.ecatholic.com/21150/bulletins/20261213.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-54-con5bad1c-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Cluster Communal Penance Service
+DTSTAMP:20261217T015012Z
+SUMMARY:Advent Communal Penance Service
 DTSTART;TZID=America/New_York:20261220T180000
 DTEND;TZID=America/New_York:20261220T183000
-LOCATION:St. Jude Church
-DESCRIPTION:Advent communal penance service.\nEnd time not printed\, so i
- t is set to 30 minutes.\nSource: St. Agnes in Elyria family bulletin\, D
- ec 13\, 2026\, page 3. https://files.ecatholic.com/21150/bulletins/20261
- 213.pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Jude Church\, Elyria
+DESCRIPTION:Cluster communal penance service with area parishes.\nEnd tim
+ e not printed\, so it is set to 30 minutes.\nSource: St. Agnes in Elyria
+  family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/2
+ 1150/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-54-evef23dff-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Catholic Cemeteries Grief Support Group
+DTSTART;TZID=America/New_York:20261220T150000
+DTEND;TZID=America/New_York:20261220T160000
+LOCATION:In-Person Meeting\; Virtual Option at 5Pm
+DESCRIPTION:In-person 3pm\; virtual option at 5pm\; no charge.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Agnes in Elyria famil
+ y bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/21150/b
+ ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-54-eved9d5c8-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Decorating Committee Prepares Church for Christmas at St. Agnes i
+ n Elyria
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\, OH
+DESCRIPTION:Help welcome after 10AM Mass.\nNo time printed.\nSource: St. 
+ Agnes in Elyria family bulletin\, Dec 20\, 2026\, page 3. https://files.
+ ecatholic.com/21150/bulletins/20261220.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-54-fel231f80-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Coffee and Donuts
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Weigand Room\, St. Mary
+DESCRIPTION:After 8:30 Mass.\nNo time printed.\nSource: St. Agnes in Elyr
+ ia family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com
+ /21150/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-54-eved0a9a3-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Pre-School P.S.R.
+DTSTART;TZID=America/New_York:20261220T103000
+DTEND;TZID=America/New_York:20261220T113000
+LOCATION:St. Joseph Building\, St. Mary
+DESCRIPTION:Pre-School religious education.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 20
+ \, 2026\, page 6. https://files.ecatholic.com/21150/bulletins/20261220.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-54-eveba25ec-20261221@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Helping Hands Ministry
+DTSTART;TZID=America/New_York:20261221T163000
+DTEND;TZID=America/New_York:20261221T173000
+LOCATION:Conference Room\, St. Mary
+DESCRIPTION:Helping Hands Ministry meeting.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 20
+ \, 2026\, page 6. https://files.ecatholic.com/21150/bulletins/20261220.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-54-ado2d55f6-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Eucharistic Adoration and Benediction at St. Agnes in Elyria
+DTSTART;TZID=America/New_York:20261222T093000
+DTEND;TZID=America/New_York:20261222T103000
+LOCATION:St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\, OH
+DESCRIPTION:Adoration with Benediction.\nSource: St. Agnes in Elyria fami
+ ly bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/21150/
+ bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-54-adobd2980-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:BEHOLD Adoration with Music
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+LOCATION:St. Joseph Church\, Avon Lake
+DESCRIPTION:Quo Vadis Young Adult Group\; all ages welcome.\nNo time prin
+ ted.\nSource: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, page
+  4. https://files.ecatholic.com/21150/bulletins/20261220.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-cond00f5d-20261223@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Reconciliation at St. Agnes in Elyria
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Agnes in Elyria
 DTSTART;TZID=America/New_York:20261223T093000
 DTEND;TZID=America/New_York:20261223T100000
-LOCATION:St. Agnes\, St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\,
-  OH
-DESCRIPTION:Advent/Christmas schedule.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\
- , 2026\, page 3. https://files.ecatholic.com/21150/bulletins/20261213.pd
- f\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\, OH
+DESCRIPTION:Confession before Christmas.\nSource: St. Agnes in Elyria fam
+ ily bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/21150
+ /bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-conc6cfd0-20261223@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Reconciliation
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261223T153000
 DTEND;TZID=America/New_York:20261223T170000
 LOCATION:St. Mary
-DESCRIPTION:Advent/Christmas schedule.\nSource: St. Agnes in Elyria famil
- y bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/21150/b
- ulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Confession before Christmas.\nSource: St. Agnes in Elyria fam
+ ily bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/21150
+ /bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-lit847836-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. Agnes in Elyria
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Agnes\, St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\,
-  OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 2026\, pa
- ge 3. https://files.ecatholic.com/21150/bulletins/20261213.pdf\nUnoffici
- al. Check the bulletin before you go.
+LOCATION:St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\, OH
+DESCRIPTION:Hymns at 3:40pm.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, page 
+ 2. https://files.ecatholic.com/21150/bulletins/20261220.pdf\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-54-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Christmas Eve Mass
+UID:CLE-54-eve1c02ea-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Shepherds and Angels Costume Distribution
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Weigand Room\, St. Mary
+DESCRIPTION:Ages 4-9\; costume pickup\; sign up at church office.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Agnes in Elyria fa
+ mily bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/2115
+ 0/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-54-litd8338b-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
 LOCATION:St. Mary
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 2026\, pa
- ge 3. https://files.ecatholic.com/21150/bulletins/20261213.pdf\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:Children may participate as shepherds\, angels\, and kings.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. Agnes in Ely
+ ria family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.co
+ m/21150/bulletins/20261220.pdf\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-litade0a5-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
 LOCATION:St. Mary
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 2026\, pa
- ge 3. https://files.ecatholic.com/21150/bulletins/20261213.pdf\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:Christmas Eve late Mass.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 20\, 2026
+ \, page 2. https://files.ecatholic.com/21150/bulletins/20261220.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-lit97595e-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at St. Agnes in Elyria
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Agnes\, St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\,
-  OH
+LOCATION:St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\, OH
 DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 2026\, pa
- ge 3. https://files.ecatholic.com/21150/bulletins/20261213.pdf\nUnoffici
+  hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, pa
+ ge 2. https://files.ecatholic.com/21150/bulletins/20261220.pdf\nUnoffici
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-lit015b9d-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
 LOCATION:St. Mary
 DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 2026\, pa
- ge 3. https://files.ecatholic.com/21150/bulletins/20261213.pdf\nUnoffici
+  hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, pa
+ ge 2. https://files.ecatholic.com/21150/bulletins/20261220.pdf\nUnoffici
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-lit868278-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
 LOCATION:St. Mary
 DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 2026\, pa
- ge 3. https://files.ecatholic.com/21150/bulletins/20261213.pdf\nUnoffici
+  hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, pa
+ ge 2. https://files.ecatholic.com/21150/bulletins/20261220.pdf\nUnoffici
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-fel65aa69-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Free Christmas Dinner
 DTSTART;TZID=America/New_York:20261225T120000
 DTEND;TZID=America/New_York:20261225T140000
-LOCATION:St. Mary Hall
-DESCRIPTION:Free meal\; volunteers call 440-775-1967.\nSource: St. Agnes 
- in Elyria family bulletin\, Dec 13\, 2026\, page 7. https://files.ecatho
- lic.com/21150/bulletins/20261213.pdf\nUnofficial. Check the bulletin bef
- ore you go.
+LOCATION:Parish Hall\, St. Mary
+DESCRIPTION:Free meal for anyone seeking a meal or fellowship.\nSource: S
+ t. Agnes in Elyria family bulletin\, Dec 20\, 2026\, page 6. https://fil
+ es.ecatholic.com/21150/bulletins/20261220.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-54-fel2afee2-20261227@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Coffee and Donuts
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Weigand Room\, St. Mary
+DESCRIPTION:After 8:30 Mass.\nNo time printed.\nSource: St. Agnes in Elyr
+ ia family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com
+ /21150/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-54-dea6e8373-20261230@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Deadline for 2026 Contributions
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:Church Office
+DESCRIPTION:Contributions for 2026 must be received by Wed Dec 30.\nNo ti
+ me printed.\nSource: St. Agnes in Elyria family bulletin\, Dec 20\, 2026
+ \, page 6. https://files.ecatholic.com/21150/bulletins/20261220.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-lit3929d1-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:New Year's Eve Vigil Mass at St. Agnes in Elyria
+DTSTAMP:20261217T015012Z
+SUMMARY:New Year's Eve Vigil Mass (Solemnity of Mary) at St. Agnes in Ely
+ ria
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Agnes\, St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\,
-  OH
-DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 20
- 26\, page 3. https://files.ecatholic.com/21150/bulletins/20261213.pdf\nU
- nofficial. Check the bulletin before you go.
+LOCATION:St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\, OH
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://files.ecatholic.com/21150/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-lit2ead0c-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:New Year's Eve Vigil Mass
+DTSTAMP:20261217T015012Z
+SUMMARY:New Year's Eve Vigil Mass (Solemnity of Mary)
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:St. Mary
-DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 20
- 26\, page 3. https://files.ecatholic.com/21150/bulletins/20261213.pdf\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://files.ecatholic.com/21150/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-litab03c2-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:New Year's Day Mass (Solemnity of Mary) at St. Agnes in Elyria
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Agnes\, St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\,
-  OH
-DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 2026\, pag
- e 3. https://files.ecatholic.com/21150/bulletins/20261213.pdf\nUnofficia
- l. Check the bulletin before you go.
+LOCATION:St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\, OH
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, p
+ age 2. https://files.ecatholic.com/21150/bulletins/20261220.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:New Year's Day Mass (Solemnity of Mary)
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:St. Mary
-DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 2026\, pag
- e 3. https://files.ecatholic.com/21150/bulletins/20261213.pdf\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, p
+ age 2. https://files.ecatholic.com/21150/bulletins/20261220.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-litfaa625-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:New Year's Day Mass (Solemnity of Mary)
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:St. Mary
-DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 13\, 2026\, pag
- e 3. https://files.ecatholic.com/21150/bulletins/20261213.pdf\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, p
+ age 2. https://files.ecatholic.com/21150/bulletins/20261220.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-54-dea6a0e19-20270113@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Sign-Up Deadline for St. Elizabeth Center Dinner
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+LOCATION:St. Agnes in Elyria Family of Parishes
+DESCRIPTION:Call Maryann 440-822-7925 to sign up.\nNo time printed.\nSour
+ ce: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, page 6. https:
+ //files.ecatholic.com/21150/bulletins/20261220.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-54-evef6a371-20270116@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Dinner for St. Elizabeth Center
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:St. Elizabeth Center\, Lorain
+DESCRIPTION:Parish-provided dinner\; call Maryann to help.\nNo time print
+ ed.\nSource: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, page 
+ 6. https://files.ecatholic.com/21150/bulletins/20261220.pdf\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-eve2282cc-20270123@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Table of Plenty Food Pantry Distribution at St. Agnes in Elyria
 DTSTART;TZID=America/New_York:20270123T100000
 DTEND;TZID=America/New_York:20270123T120000
-LOCATION:St. Agnes Drive-Through\, St. Agnes in Elyria\, St. Agnes in Ely
- ria\, Elyria\, OH
-DESCRIPTION:Drive-through distribution\; Elyria residents.\nSource: St. A
- gnes in Elyria family bulletin\, Dec 13\, 2026\, page 3. https://files.e
- catholic.com/21150/bulletins/20261213.pdf\nUnofficial. Check the bulleti
- n before you go.
+LOCATION:Drive-Through\, Enter on Bath St.\, St. Agnes in Elyria\, St. Ag
+ nes in Elyria\, Elyria\, OH
+DESCRIPTION:Elyria residents only\; walk-ups welcome\; gate opens 9:30.\n
+ Source: St. Agnes in Elyria family bulletin\, Dec 20\, 2026\, page 5. ht
+ tps://files.ecatholic.com/21150/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-54-lit7f7199-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Rosary at St. Agnes in Elyria
-DTSTART;TZID=America/New_York:20261216T083000
-DTEND;TZID=America/New_York:20261216T093000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE;UNTIL=20270211T045959Z
-LOCATION:St. Agnes\, St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\,
-  OH
-DESCRIPTION:Daily rosary before 9:00 AM Mass.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 
- 13\, 2026\, page 4. https://files.ecatholic.com/21150/bulletins/20261213
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-54-ado165bd8-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Eucharistic Adoration & Benediction at St. Agnes in Elyria
-DTSTART;TZID=America/New_York:20261222T093000
-DTEND;TZID=America/New_York:20261222T103000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
-LOCATION:St. Agnes\, St. Agnes in Elyria\, St. Agnes in Elyria\, Elyria\,
-  OH
-DESCRIPTION:Weekly Tuesday adoration and Benediction.\nSource: St. Agnes 
- in Elyria family bulletin\, Dec 13\, 2026\, page 4. https://files.ecatho
- lic.com/21150/bulletins/20261213.pdf\nUnofficial. Check the bulletin bef
- ore you go.
+UID:CLE-54-eved17d34-20270129@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Retrouvaille Program
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:St. Agnes in Elyria Family of Parishes
+DESCRIPTION:Marriage renewal weekend Jan 29-31\; call 216-509-0301.\nNo t
+ ime printed.\nSource: St. Agnes in Elyria family bulletin\, Dec 20\, 202
+ 6\, page 4. https://files.ecatholic.com/21150/bulletins/20261220.pdf\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-54-con8848f0-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Reconciliation
 DTSTART;TZID=America/New_York:20261219T153000
 DTEND;TZID=America/New_York:20261219T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
 LOCATION:St. Mary
-DESCRIPTION:Saturday confessions.\nSource: St. Agnes in Elyria family bul
- letin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/21150/bullet
- ins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:All Saturdays at St. Mary.\nSource: St. Agnes in Elyria famil
+ y bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/21150/b
+ ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-54-lit8d0e88-20270105@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+UID:CLE-54-eve262b5e-20270105@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:Rosary with Knights of Columbus
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
-RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270211T045959Z
-LOCATION:Knights of Columbus Hall\, 118 Kipling St
-DESCRIPTION:All parishioners invited to pray.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Agnes in Elyria family bulletin\, Dec 
- 13\, 2026\, page 3. https://files.ecatholic.com/21150/bulletins/20261213
- .pdf\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270212T045959Z
+LOCATION:Knights of Columbus Hall\, 118 Kipling St.
+DESCRIPTION:All parishioners invited to pray the rosary.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Agnes in Elyria family bull
+ etin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/21150/bulleti
+ ns/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

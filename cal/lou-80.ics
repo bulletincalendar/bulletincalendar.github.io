@@ -25,290 +25,311 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-80-litf7f7b1-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. Christopher
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
 DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Christopher family bulletin\, Dec 13\, 2026\, page 7
- . https://files.ecatholic.com/14471/bulletins/20261213.pdf\nUnofficial. 
+  hour.\nSource: St. Christopher family bulletin\, Dec 20\, 2026\, page 3
+ . https://files.ecatholic.com/14471/bulletins/20261220.pdf\nUnofficial. 
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-lit86d012-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. Christopher
 DTSTART;TZID=America/New_York:20261224T233000
 DTEND;TZID=America/New_York:20261225T003000
-LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
 DESCRIPTION:Music begins 11:00 pm.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. Christopher family bulletin\, Dec 13\, 2026\, pag
- e 7. https://files.ecatholic.com/14471/bulletins/20261213.pdf\nUnofficia
+ o 1 hour.\nSource: St. Christopher family bulletin\, Dec 20\, 2026\, pag
+ e 3. https://files.ecatholic.com/14471/bulletins/20261220.pdf\nUnofficia
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-lita54750-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at St. Christopher
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
 DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Christopher family bulletin\, Dec 13\, 2026\, page 7
- . https://files.ecatholic.com/14471/bulletins/20261213.pdf\nUnofficial. 
+  hour.\nSource: St. Christopher family bulletin\, Dec 20\, 2026\, page 3
+ . https://files.ecatholic.com/14471/bulletins/20261220.pdf\nUnofficial. 
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:LOU-80-lite22d39-20261231@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Vigil Mass\, Holy Day at St. Christopher
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
+DESCRIPTION:Vigil Mass for January 1 Holy Day.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Christopher family bulletin\, Dec 20\
+ , 2026\, page 5. https://files.ecatholic.com/14471/bulletins/20261220.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-80-litb263ab-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Holy Day Mass\, Solemnity of Mary\, Mother of God at St. Christop
+ her
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Christopher family bulletin\, Dec 20\, 2026\, pa
+ ge 5. https://files.ecatholic.com/14471/bulletins/20261220.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-80-evedf7753-20261228@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:St. Christopher Pantry Distribution Day at St. Christopher
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
+DESCRIPTION:Volunteers greatly appreciated.\nNo time printed.\nSource: St
+ . Christopher family bulletin\, Dec 20\, 2026\, page 5. https://files.ec
+ atholic.com/14471/bulletins/20261220.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:LOU-80-dea11f465-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Year-End Donation Deadline at St. Christopher
+DTSTAMP:20261217T015012Z
+SUMMARY:Deadline for 2026 End-Of-Year Donations at St. Christopher
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-LOCATION:Parish Office or Offering Basket\, St. Christopher\, St. Christo
- pher\, Radcliff\, OH
-DESCRIPTION:Donations must be received by this date.\nNo time printed.\nS
- ource: St. Christopher family bulletin\, Dec 13\, 2026\, page 7. https:/
- /files.ecatholic.com/14471/bulletins/20261213.pdf\nUnofficial. Check the
-  bulletin before you go.
+LOCATION:Parish Office or Offertory Basket\, St. Christopher\, St. Christ
+ opher\, Radcliff\, OH
+DESCRIPTION:Must be received by this date.\nNo time printed.\nSource: St.
+  Christopher family bulletin\, Dec 20\, 2026\, page 7. https://files.eca
+ tholic.com/14471/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-80-con0dcfc5-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Confession at St. Christopher
-DTSTART;TZID=America/New_York:20261220T093000
-DTEND;TZID=America/New_York:20261220T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
-LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
-DESCRIPTION:Every Sunday.\nSource: St. Christopher family bulletin\, Dec 
- 13\, 2026\, page 3. https://files.ecatholic.com/14471/bulletins/20261213
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-80-con62b6a8-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Confession at St. Christopher
-DTSTART;TZID=America/New_York:20261217T093000
-DTEND;TZID=America/New_York:20261217T100000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,TH,FR;UNTIL=20270211T045959Z
-LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
-DESCRIPTION:After Mass.\nStart time worked out from the Mass time printed
- .\nSource: St. Christopher family bulletin\, Dec 13\, 2026\, page 3. htt
- ps://files.ecatholic.com/14471/bulletins/20261213.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-80-con51342f-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Confession at St. Christopher
-DTSTART;TZID=America/New_York:20261216T164500
-DTEND;TZID=America/New_York:20261216T174500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
-LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
-DESCRIPTION:Wednesday confessions.\nSource: St. Christopher family bullet
- in\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/14471/bulletins
- /20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-80-con19f4bf-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Confession at St. Christopher
-DTSTART;TZID=America/New_York:20261219T144500
-DTEND;TZID=America/New_York:20261219T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
-LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
-DESCRIPTION:Or by appointment.\nSource: St. Christopher family bulletin\,
-  Dec 13\, 2026\, page 3. https://files.ecatholic.com/14471/bulletins/202
- 61213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-80-ado3f7645-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Eucharistic Holy Hour at St. Christopher
-DTSTART;TZID=America/New_York:20261216T170000
-DTEND;TZID=America/New_York:20261216T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
-LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
-DESCRIPTION:Holy hour in church.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Christopher family bulletin\, Dec 13\, 2026\, page 
- 6. https://files.ecatholic.com/14471/bulletins/20261213.pdf\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-80-ado291388-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Pilgrim Virgin Statue Adoration at St. Christopher
-DTSTART;TZID=America/New_York:20261216T090000
-DTEND;TZID=America/New_York:20261216T174500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
-LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
-DESCRIPTION:Two adorers per hour\; sign up in notebook.\nSource: St. Chri
- stopher family bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholi
- c.com/14471/bulletins/20261213.pdf\nUnofficial. Check the bulletin befor
- e you go.
+UID:LOU-80-evea29ae5-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Ora Et Ambulora (Pray and Walk) at St. Christopher
+DTSTART;TZID=America/New_York:20261217T160000
+DTEND;TZID=America/New_York:20261217T170000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270212T045959Z
+LOCATION:PLC Gym\, St. Christopher\, St. Christopher\, Radcliff\, OH
+DESCRIPTION:Pray and walk.\nSource: St. Christopher family bulletin\, Dec
+  20\, 2026\, page 6. https://files.ecatholic.com/14471/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-eved5a077-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:OCIA at St. Christopher
 DTSTART;TZID=America/New_York:20261222T180000
 DTEND;TZID=America/New_York:20261222T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
 LOCATION:Church Undercroft\, St. Christopher\, St. Christopher\, Radcliff
  \, OH
-DESCRIPTION:Inquiry for becoming Catholic.\nSource: St. Christopher famil
- y bulletin\, Dec 13\, 2026\, page 6. https://files.ecatholic.com/14471/b
- ulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-80-evea29ae5-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Ora Et Ambulora (Pray and Walk) at St. Christopher
-DTSTART;TZID=America/New_York:20261216T160000
-DTEND;TZID=America/New_York:20261216T170000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270211T045959Z
-LOCATION:PLC Gym\, St. Christopher\, St. Christopher\, Radcliff\, OH
-DESCRIPTION:Pray and walk.\nSource: St. Christopher family bulletin\, Dec
-  13\, 2026\, page 6. https://files.ecatholic.com/14471/bulletins/2026121
- 3.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Order of Christian Initiation of Adults.\nSource: St. Christo
+ pher family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.c
+ om/14471/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-you29ec3c-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Trail Life Troop KY-1225 at St. Christopher
 DTSTART;TZID=America/New_York:20261222T180000
 DTEND;TZID=America/New_York:20261222T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
 LOCATION:Parish Life Center\, St. Christopher\, St. Christopher\, Radclif
  f\, OH
-DESCRIPTION:Contact Mike Henderson 270-307-3537.\nSource: St. Christopher
-  family bulletin\, Dec 13\, 2026\, page 6. https://files.ecatholic.com/1
- 4471/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you g
- o.
+DESCRIPTION:Scouting program for youth.\nSource: St. Christopher family b
+ ulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/14471/bull
+ etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-80-evea1c811-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Catechism in a Year at St. Christopher
-DTSTART;TZID=America/New_York:20261216T163000
-DTEND;TZID=America/New_York:20261216T173000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
-LOCATION:PLC/Youth Room\, St. Christopher\, St. Christopher\, Radcliff\, 
- OH
-DESCRIPTION:Catechism in a Year.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Christopher family bulletin\, Dec 13\, 2026\, page 
- 6. https://files.ecatholic.com/14471/bulletins/20261213.pdf\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-80-felaedaf4-20261218@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Widows' Ministry at St. Christopher
-DTSTART;TZID=America/New_York:20261218T110000
-DTEND;TZID=America/New_York:20261218T120000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270211T045959Z
-LOCATION:Parish Life Center Youth Room\, St. Christopher\, St. Christophe
- r\, Radcliff\, OH
-DESCRIPTION:Bring own lunch.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: St. Christopher family bulletin\, Dec 13\, 2026\, page 7. h
- ttps://files.ecatholic.com/14471/bulletins/20261213.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-80-evee549dc-20270106@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Our Lady of Perpetual Help Devotion at St. Christopher
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270210
-LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
-DESCRIPTION:Follows 6 pm Mass\; potluck in Undercroft.\nNo time printed.\
- nSource: St. Christopher family bulletin\, Dec 13\, 2026\, page 6. https
- ://files.ecatholic.com/14471/bulletins/20261213.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-80-you810179-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:AHG at St. Christopher
+UID:LOU-80-evef450d8-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:AHG Meeting at St. Christopher
 DTSTART;TZID=America/New_York:20261222T180000
 DTEND;TZID=America/New_York:20261222T190000
-RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270211T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270212T045959Z
 LOCATION:Parish Life Center\, St. Christopher\, St. Christopher\, Radclif
  f\, OH
 DESCRIPTION:Contact ahgtroop1225@gmail.com.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: St. Christopher family bulletin\, Dec 13\, 2
- 026\, page 6. https://files.ecatholic.com/14471/bulletins/20261213.pdf\n
+  is set to 1 hour.\nSource: St. Christopher family bulletin\, Dec 20\, 2
+ 026\, page 6. https://files.ecatholic.com/14471/bulletins/20261220.pdf\n
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-80-eveb3d043-20270110@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Confraternity of Sts. Francis and Clare at St. Christopher
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270210
-LOCATION:Formation Room\, Undercroft\, St. Christopher\, St. Christopher\
- , Radcliff\, OH
-DESCRIPTION:Follows 11 am Mass.\nNo time printed.\nSource: St. Christophe
- r family bulletin\, Dec 13\, 2026\, page 6. https://files.ecatholic.com/
- 14471/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you 
- go.
+UID:LOU-80-you475971-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Catechism in a Year at St. Christopher
+DTSTART;TZID=America/New_York:20261223T163000
+DTEND;TZID=America/New_York:20261223T173000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+LOCATION:PLC/Youth Room\, St. Christopher\, St. Christopher\, Radcliff\, 
+ OH
+DESCRIPTION:Weekly catechism class.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Christopher family bulletin\, Dec 20\, 2026\, pa
+ ge 6. https://files.ecatholic.com/14471/bulletins/20261220.pdf\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-80-eveb27d8e-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Our Lady of Perpetual Help Chapter of the Dominican Laity at St. 
- Christopher
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270210
-LOCATION:Formation Room\, Undercroft\, St. Christopher\, St. Christopher\
- , Radcliff\, OH
-DESCRIPTION:Follows 6 pm Mass.\nNo time printed.\nSource: St. Christopher
-  family bulletin\, Dec 13\, 2026\, page 6. https://files.ecatholic.com/1
- 4471/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you g
- o.
+UID:LOU-80-ado3f7645-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Wednesday Eucharistic Holy Hour at St. Christopher
+DTSTART;TZID=America/New_York:20261223T170000
+DTEND;TZID=America/New_York:20261223T180000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
+DESCRIPTION:Every Wednesday holy hour.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Christopher family bulletin\, Dec 20\, 2026\,
+  page 6. https://files.ecatholic.com/14471/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-80-fel0d48a9-20270119@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Young at Heart Fellowship at St. Christopher
-DTSTART;TZID=America/New_York:20270119T123000
-DTEND;TZID=America/New_York:20270119T133000
-RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270211T045959Z
-LOCATION:Church Undercroft\, St. Christopher\, St. Christopher\, Radcliff
- \, OH
-DESCRIPTION:Listed as fall meetings.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Christopher family bulletin\, Dec 13\, 2026\, p
- age 6. https://files.ecatholic.com/14471/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+UID:LOU-80-ado291388-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Eucharistic Adoration at St. Christopher
+DTSTART;TZID=America/New_York:20261223T090000
+DTEND;TZID=America/New_York:20261223T174500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
+DESCRIPTION:Adorers signed up hourly\; two per hour.\nSource: St. Christo
+ pher family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.c
+ om/14471/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-80-litb3e955-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+UID:LOU-80-con51342f-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Christopher
+DTSTART;TZID=America/New_York:20261223T164500
+DTEND;TZID=America/New_York:20261223T174500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
+DESCRIPTION:Wednesday confession times.\nSource: St. Christopher family b
+ ulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/14471/bull
+ etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-80-con19f4bf-20261219@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Christopher
+DTSTART;TZID=America/New_York:20261219T144500
+DTEND;TZID=America/New_York:20261219T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
+DESCRIPTION:Saturday confession times.\nSource: St. Christopher family bu
+ lletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/14471/bulle
+ tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-80-con0dcfc5-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Christopher
+DTSTART;TZID=America/New_York:20261220T093000
+DTEND;TZID=America/New_York:20261220T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
+DESCRIPTION:Every Sunday.\nSource: St. Christopher family bulletin\, Dec 
+ 20\, 2026\, page 3. https://files.ecatholic.com/14471/bulletins/20261220
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-80-con7430a3-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Christopher
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,TH,FR;UNTIL=20270211
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
+DESCRIPTION:After Mass\; 9:30-10:00 am.\nNo time printed.\nSource: St. Ch
+ ristopher family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatho
+ lic.com/14471/bulletins/20261220.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-80-felaedaf4-20261218@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Widows Ministry at St. Christopher
+DTSTART;TZID=America/New_York:20261218T110000
+DTEND;TZID=America/New_York:20261218T120000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270212T045959Z
+LOCATION:Parish Life Center Youth Room\, St. Christopher\, St. Christophe
+ r\, Radcliff\, OH
+DESCRIPTION:Bring your own lunch.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Christopher family bulletin\, Dec 20\, 2026\, page
+  7. https://files.ecatholic.com/14471/bulletins/20261220.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-80-youe2dfcd-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Religious Education at St. Christopher
+DTSTART;TZID=America/New_York:20261220T091500
+DTEND;TZID=America/New_York:20261220T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+LOCATION:Parish Life Center\, St. Christopher\, St. Christopher\, Radclif
+ f\, OH
+DESCRIPTION:Pre-K through high school classes.\nSource: St. Christopher f
+ amily bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/144
+ 71/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-80-felf309d8-20270104@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Knights of Columbus Meeting at St. Christopher
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270212T045959Z
+LOCATION:Parish Life Center\, St. Christopher\, St. Christopher\, Radclif
+ f\, OH
+DESCRIPTION:Refreshments at 5 pm\; men 18 and older.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Christopher family bulletin\, D
+ ec 20\, 2026\, page 5. https://files.ecatholic.com/14471/bulletins/20261
+ 220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-80-eve56b4d1-20270111@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Rosary for Vocations (Zoom)
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270212T045959Z
+LOCATION:Zoom
+DESCRIPTION:Saint Serra Club of Louisville online.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Christopher family bulletin\, Dec
+  20\, 2026\, page 5. https://files.ecatholic.com/14471/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-80-eve53e38f-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:First Friday Devotion to the Sacred Heart at St. Christopher
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270210
-LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270211
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
 DESCRIPTION:Follows 9 am Mass.\nNo time printed.\nSource: St. Christopher
-  family bulletin\, Dec 13\, 2026\, page 6. https://files.ecatholic.com/1
- 4471/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you g
+  family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/1
+ 4471/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you g
  o.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-80-lit4e3225-20270102@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+UID:LOU-80-eve492531-20270102@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:First Saturday Devotion to the Immaculate Heart at St. Christophe
  r
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270210
-LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, OH
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270211
+LOCATION:St. Christopher\, St. Christopher\, Radcliff\, OH
 DESCRIPTION:Follows 4 pm Mass.\nNo time printed.\nSource: St. Christopher
-  family bulletin\, Dec 13\, 2026\, page 6. https://files.ecatholic.com/1
- 4471/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you g
+  family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/1
+ 4471/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you g
  o.
 END:VEVENT
 END:VCALENDAR

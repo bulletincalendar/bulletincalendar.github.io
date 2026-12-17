@@ -24,293 +24,265 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-10-condf951f-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Advent Penance Service
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-LOCATION:Our Lady of Grace\, Noblesville
-DESCRIPTION:Time not legible in bulletin.\nNo time printed.\nSource: Sacr
- ed Heart of Jesus\, Cicero family bulletin\, Dec 13\, 2026\, page 2. htt
- ps://files.ecatholic.com/17559/bulletins/20261213.pdf\nUnofficial. Check
-  the bulletin before you go.
+UID:LAF-10-litebb4a3-20261221@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Monthly Anointing of the Sick at Sacred Heart of Jesus\, Cicero
+DTSTART;TZID=America/New_York:20261221T183000
+DTEND;TZID=America/New_York:20261221T193000
+LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
+ , Cicero\, Cicero\, OH
+DESCRIPTION:Monthly\, after Mass.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 2
+ 0\, 2026\, page 3. https://files.ecatholic.com/17559/bulletins/20261220.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-10-conbf7439-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+UID:LAF-10-cona8f296-20261221@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:Advent Penance Service
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-LOCATION:Holy Spirit\, Geist/Fishers
-DESCRIPTION:Time not legible in bulletin.\nNo time printed.\nSource: Sacr
- ed Heart of Jesus\, Cicero family bulletin\, Dec 13\, 2026\, page 2. htt
- ps://files.ecatholic.com/17559/bulletins/20261213.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-10-con19c6a6-20261221@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Advent Penance Service
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTART;TZID=America/New_York:20261221T180000
+DTEND;TZID=America/New_York:20261221T183000
 LOCATION:Our Lady of Mt. Carmel\, Carmel
-DESCRIPTION:Time not legible in bulletin.\nNo time printed.\nSource: Sacr
- ed Heart of Jesus\, Cicero family bulletin\, Dec 13\, 2026\, page 2. htt
- ps://files.ecatholic.com/17559/bulletins/20261213.pdf\nUnofficial. Check
-  the bulletin before you go.
+DESCRIPTION:Advent penance service at another parish.\nEnd time not print
+ ed\, so it is set to 30 minutes.\nSource: Sacred Heart of Jesus\, Cicero
+  family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/1
+ 7559/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-10-con294d13-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+UID:LAF-10-con3e7f75-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:Advent Penance Service
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+DTSTART;TZID=America/New_York:20261222T180000
+DTEND;TZID=America/New_York:20261222T183000
 LOCATION:St. Maria Goretti\, Westfield
-DESCRIPTION:Time not legible in bulletin.\nNo time printed.\nSource: Sacr
- ed Heart of Jesus\, Cicero family bulletin\, Dec 13\, 2026\, page 2. htt
- ps://files.ecatholic.com/17559/bulletins/20261213.pdf\nUnofficial. Check
-  the bulletin before you go.
+DESCRIPTION:Advent penance service at another parish.\nEnd time not print
+ ed\, so it is set to 30 minutes.\nSource: Sacred Heart of Jesus\, Cicero
+  family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/1
+ 7559/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-10-evecbf203-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Decorate for Christmas at Sacred Heart of Jesus\, Cicero
+DTSTART;TZID=America/New_York:20261222T100000
+DTEND;TZID=America/New_York:20261222T110000
+LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
+ , Cicero\, Cicero\, OH
+DESCRIPTION:Parish decorating for Christmas.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bulle
+ tin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/17559/bulletin
+ s/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-lit10beee-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Christmas Eve Mass at Sacred Heart of Jesus\, Cicero
+DTSTAMP:20261217T015012Z
+SUMMARY:Mass with Cor Cantus at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
 LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
  , Cicero\, Cicero\, OH
 DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 13\
- , 2026\, page 4. https://files.ecatholic.com/17559/bulletins/20261213.pd
+  hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 20\
+ , 2026\, page 3. https://files.ecatholic.com/17559/bulletins/20261220.pd
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-lita40ae6-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261224T171500
 DTEND;TZID=America/New_York:20261224T181500
 LOCATION:Parish Hall\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of J
  esus\, Cicero\, Cicero\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 13\
- , 2026\, page 4. https://files.ecatholic.com/17559/bulletins/20261213.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Christmas Eve Mass in Parish Hall.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bul
+ letin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/17559/bullet
+ ins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-lit6c1c72-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Christmas Eve Mass at Sacred Heart of Jesus\, Cicero
+DTSTAMP:20261217T015012Z
+SUMMARY:Mass with Adult Choir at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261224T203000
 DTEND;TZID=America/New_York:20261224T213000
-LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
- , Cicero\, OH
+LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
+ , Cicero\, Cicero\, OH
 DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 13\
- , 2026\, page 4. https://files.ecatholic.com/17559/bulletins/20261213.pd
+  hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 20\
+ , 2026\, page 3. https://files.ecatholic.com/17559/bulletins/20261220.pd
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-lit22d1f9-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Midnight Mass at Sacred Heart of Jesus\, Cicero
+DTSTAMP:20261217T015012Z
+SUMMARY:Candlelight Mass at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
- , Cicero\, OH
-DESCRIPTION:Christmas Mass.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 13\, 20
- 26\, page 4. https://files.ecatholic.com/17559/bulletins/20261213.pdf\nU
- nofficial. Check the bulletin before you go.
+LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
+ , Cicero\, Cicero\, OH
+DESCRIPTION:Christmas Day midnight Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\
+ , Dec 20\, 2026\, page 3. https://files.ecatholic.com/17559/bulletins/20
+ 261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-lit7524de-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
- , Cicero\, OH
+LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
+ , Cicero\, Cicero\, OH
 DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 13\
- , 2026\, page 4. https://files.ecatholic.com/17559/bulletins/20261213.pd
+  hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 20\
+ , 2026\, page 3. https://files.ecatholic.com/17559/bulletins/20261220.pd
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-litbb20a2-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Christmas Day Mass at Sacred Heart of Jesus\, Cicero
+DTSTAMP:20261217T015012Z
+SUMMARY:Solemn Mass at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261225T170000
 DTEND;TZID=America/New_York:20261225T180000
-LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
- , Cicero\, OH
-DESCRIPTION:No music.\nEnd time not printed\, so it is set to 1 hour.\nSo
- urce: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 13\, 2026\, p
- age 4. https://files.ecatholic.com/17559/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
+ , Cicero\, Cicero\, OH
+DESCRIPTION:Christmas Day Solemn Mass.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, 
+ Dec 20\, 2026\, page 3. https://files.ecatholic.com/17559/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-litc2e3fd-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Vigil Mass\, Mary Mother of God at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
  , Cicero\, OH
 DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 13
- \, 2026\, page 4. https://files.ecatholic.com/17559/bulletins/20261213.p
+ 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 20
+ \, 2026\, page 4. https://files.ecatholic.com/17559/bulletins/20261220.p
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-10-lit422c36-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Holy Day Mass at Sacred Heart of Jesus\, Cicero
-DTSTART;TZID=America/New_York:20270101T085000
-DTEND;TZID=America/New_York:20270101T095000
-LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
- , Cicero\, OH
-DESCRIPTION:Holy Day of Obligation\; Mary Mother of God.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: Sacred Heart of Jesus\, Cicero 
- family bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/17
- 559/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-10-lit78f0db-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Holy Day Mass at Sacred Heart of Jesus\, Cicero
-DTSTART;TZID=America/New_York:20270101T120000
-DTEND;TZID=America/New_York:20270101T130000
-LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
- , Cicero\, OH
-DESCRIPTION:Holy Day of Obligation\; Mary Mother of God.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: Sacred Heart of Jesus\, Cicero 
- family bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/17
- 559/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-10-deadf2d25-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Year-End Giving Deadline at Sacred Heart of Jesus\, Cicero
+DTSTAMP:20261217T015012Z
+SUMMARY:2026 Tax Contributions Deadline at Sacred Heart of Jesus\, Cicero
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-LOCATION:Parish Office\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of
-  Jesus\, Cicero\, Cicero\, OH
-DESCRIPTION:2026 contributions for taxes due.\nNo time printed.\nSource: 
- Sacred Heart of Jesus\, Cicero family bulletin\, Dec 13\, 2026\, page 6.
-  https://files.ecatholic.com/17559/bulletins/20261213.pdf\nUnofficial. C
- heck the bulletin before you go.
+LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
+ , Cicero\, OH
+DESCRIPTION:Cash\, checks\, electronic giving needed by Dec 31.\nNo time 
+ printed.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 2
+ 0\, 2026\, page 6. https://files.ecatholic.com/17559/bulletins/20261220.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-10-dea66f507-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:CMA Pledge Deadline at Sacred Heart of Jesus\, Cicero
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Parish Office\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of
-  Jesus\, Cicero\, Cicero\, OH
-DESCRIPTION:Fulfill Catholic Ministries Appeal pledge.\nNo time printed.\
- nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 13\, 2026\
- , page 6. https://files.ecatholic.com/17559/bulletins/20261213.pdf\nUnof
- ficial. Check the bulletin before you go.
+UID:LAF-10-litc2f863-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:First Friday Devotions at Sacred Heart of Jesus\, Cicero
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
+ , Cicero\, OH
+DESCRIPTION:11am devotion cancelled\; 7pm held.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bu
+ lletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/17559/bulle
+ tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-10-cona42317-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Reconciliation at Sacred Heart of Jesus\, Cicero
-DTSTART;TZID=America/New_York:20261216T170000
-DTEND;TZID=America/New_York:20261216T174500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
-LOCATION:Reconciliation Chapel\, Sacred Heart of Jesus\, Cicero\, Sacred 
- Heart of Jesus\, Cicero\, Cicero\, OH
-DESCRIPTION:Every Wednesday.\nSource: Sacred Heart of Jesus\, Cicero fami
- ly bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/17559/
- bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+UID:LAF-10-lit37394b-20270104@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Holy Day Mass at Sacred Heart of Jesus\, Cicero
+DTSTART;TZID=America/New_York:20270104T085000
+DTEND;TZID=America/New_York:20270104T095000
+LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
+ , Cicero\, OH
+DESCRIPTION:Mary Mother of God holy day Mass.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bull
+ etin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/17559/bulleti
+ ns/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-10-lit3faf97-20270104@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Holy Day Mass at Sacred Heart of Jesus\, Cicero
+DTSTART;TZID=America/New_York:20270104T120000
+DTEND;TZID=America/New_York:20270104T130000
+LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
+ , Cicero\, OH
+DESCRIPTION:Mary Mother of God holy day Mass.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bull
+ etin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/17559/bulleti
+ ns/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-10-eve73b7b6-20270109@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Chili Supper at Sacred Heart of Jesus\, Cicero
+DTSTART;TZID=America/New_York:20270109T180000
+DTEND;TZID=America/New_York:20270109T200000
+LOCATION:Parish Hall\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of J
+ esus\, Cicero\, Cicero\, OH
+DESCRIPTION:Hosted by Knights of Columbus.\nSource: Sacred Heart of Jesus
+ \, Cicero family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatho
+ lic.com/17559/bulletins/20261220.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-conc09c0b-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Reconciliation at Sacred Heart of Jesus\, Cicero
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261219T153000
 DTEND;TZID=America/New_York:20261219T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
 LOCATION:Reconciliation Chapel\, Sacred Heart of Jesus\, Cicero\, Sacred 
  Heart of Jesus\, Cicero\, Cicero\, OH
 DESCRIPTION:Every Saturday.\nSource: Sacred Heart of Jesus\, Cicero famil
- y bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/17559/b
- ulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+ y bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/17559/b
+ ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-10-cona42317-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at Sacred Heart of Jesus\, Cicero
+DTSTART;TZID=America/New_York:20261223T170000
+DTEND;TZID=America/New_York:20261223T174500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+LOCATION:Reconciliation Chapel\, Sacred Heart of Jesus\, Cicero\, Sacred 
+ Heart of Jesus\, Cicero\, Cicero\, OH
+DESCRIPTION:Every Wednesday.\nSource: Sacred Heart of Jesus\, Cicero fami
+ ly bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/17559/
+ bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-ado65efe4-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Adoration at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261222T090000
 DTEND;TZID=America/New_York:20261222T100000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
 LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
  , Cicero\, Cicero\, OH
 DESCRIPTION:Every Tuesday.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 13\, 202
- 6\, page 3. https://files.ecatholic.com/17559/bulletins/20261213.pdf\nUn
+ .\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 20\, 202
+ 6\, page 3. https://files.ecatholic.com/17559/bulletins/20261220.pdf\nUn
  official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-10-eve8427e0-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Bible Study at Sacred Heart of Jesus\, Cicero
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T210000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+UID:LAF-10-lit4f853c-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:First Friday Devotions at Sacred Heart of Jesus\, Cicero
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270212T045959Z
 LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
  , Cicero\, OH
-DESCRIPTION:Begins January 12\, 2027.\nSource: Sacred Heart of Jesus\, Ci
- cero family bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.c
- om/17559/bulletins/20261213.pdf\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-10-eve931e4c-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Bible Study at Sacred Heart of Jesus\, Cicero
-DTSTART;TZID=America/New_York:20261216T090000
-DTEND;TZID=America/New_York:20261216T110000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
-LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
- , Cicero\, OH
-DESCRIPTION:Begins January 13\, 2027.\nSource: Sacred Heart of Jesus\, Ci
- cero family bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.c
- om/17559/bulletins/20261213.pdf\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-10-evef9ad39-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Adult Choir Rehearsal at Sacred Heart of Jesus\, Cicero
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270211T045959Z
-LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
- , Cicero\, Cicero\, OH
-DESCRIPTION:Choir rehearsal Thursdays.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, 
- Dec 13\, 2026\, page 7. https://files.ecatholic.com/17559/bulletins/2026
- 1213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-10-evea9f695-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Rosary at Sacred Heart of Jesus\, Cicero
-DTSTART;TZID=America/New_York:20261220T100000
-DTEND;TZID=America/New_York:20261220T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
-LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
- , Cicero\, Cicero\, OH
-DESCRIPTION:Coffee and donuts after 8:00 and 10:30 Masses.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: Sacred Heart of Jesus\, Cicer
- o family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/
- 17559/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Monthly 11am devotion.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 
+ 20\, 2026\, page 1. https://files.ecatholic.com/17559/bulletins/20261220
+ .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

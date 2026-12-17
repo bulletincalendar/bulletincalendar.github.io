@@ -24,260 +24,270 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-54-deaa0bbc5-20261218@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Catholic Food Pantry Christmas Bags Drop-Off Deadline
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-LOCATION:St. Mary's
-DESCRIPTION:Accepting Christmas bag items until December 18.\nNo time pri
- nted.\nSource: St. John the Evangelist family bulletin\, Dec 13\, 2026\,
-  page 7. https://bulletins.discovermass.com/download.php?bulletin=dqkkWk
- BLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2FMgl0P2tqmPFUXOBToJR27bmMxN0m2%2B
- 6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D\nUnofficial. Check the bulletin
-  before you go.
+UID:TOL-54-conacd130-20261221@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20261221T071500
+DTEND;TZID=America/New_York:20261221T074500
+LOCATION:St. Mary
+DESCRIPTION:Pre-Christmas confessions\, St. Mary parish.\nSource: St. Joh
+ n the Evangelist family bulletin\, Dec 20\, 2026\, page 3. https://bulle
+ tins.discovermass.com/download.php?bulletin=i54hhnsa%2FUnvQcicw5c97bPVQh
+ ZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBwsmuvHbq4ndJZdQC4FkGTE
+ u7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-54-confe30ed-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Day of Grace Confessions
+DTSTART;TZID=America/New_York:20261222T071500
+DTEND;TZID=America/New_York:20261222T190000
+LOCATION:St. Mary
+DESCRIPTION:Priest at start of each hour\; pauses for Masses.\nSource: St
+ . John the Evangelist family bulletin\, Dec 20\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=i54hhnsa%2FUnvQcicw5c97
+ bPVQhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBwsmuvHbq4ndJZdQC4
+ FkGTEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-54-con64e7b7-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Advent Days of Grace Reconciliation at St. John the Evangelist
+DTSTAMP:20261217T015012Z
+SUMMARY:Advent Reconciliation Day of Grace at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261222T080000
 DTEND;TZID=America/New_York:20261222T190000
-LOCATION:St. John the Evangelist\, St. John the Evangelist\, Defiance\, O
- H
-DESCRIPTION:Confessions each hour\; priests at start of hour.\nSource: St
- . John the Evangelist family bulletin\, Dec 13\, 2026\, page 2. https://
- bulletins.discovermass.com/download.php?bulletin=dqkkWkBLI9RjFcGMQ5EBNtn
- pT2dKmI7UpzkQs2ZBWGn%2FMgl0P2tqmPFUXOBToJR27bmMxN0m2%2B6otJ4tSIh2l%2FHel
- f%2BEfHD4Rmv4mNJCUfk%3D\nUnofficial. Check the bulletin before you go.
+LOCATION:Church\, St. John the Evangelist\, St. John the Evangelist\, Def
+ iance\, OH
+DESCRIPTION:Confessions each hour\; Fr. Dave or Fr. Kevin.\nSource: St. J
+ ohn the Evangelist family bulletin\, Dec 20\, 2026\, page 4. https://bul
+ letins.discovermass.com/download.php?bulletin=i54hhnsa%2FUnvQcicw5c97bPV
+ QhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBwsmuvHbq4ndJZdQC4FkG
+ TEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-54-litb6c4ea-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Holy Cross Chapel
+DESCRIPTION:St. Mary parish.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. John the Evangelist family bulletin\, Dec 20\, 2026\, p
+ age 3. https://bulletins.discovermass.com/download.php?bulletin=i54hhnsa
+ %2FUnvQcicw5c97bPVQhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBws
+ muvHbq4ndJZdQC4FkGTEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-54-lit963f97-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261224T163000
 DTEND;TZID=America/New_York:20261224T173000
-LOCATION:St. John the Evangelist\, St. John the Evangelist\, Defiance\, O
- H
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. John the Evangelist family bulletin\, Dec 13\, 2026\
- , page 3. https://bulletins.discovermass.com/download.php?bulletin=dqkkW
- kBLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2FMgl0P2tqmPFUXOBToJR27bmMxN0m2%2
- B6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D\nUnofficial. Check the bulleti
- n before you go.
+LOCATION:Church\, St. John the Evangelist\, St. John the Evangelist\, Def
+ iance\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn the Evangelist family bulletin\, Dec 20\, 2026\, page 4. https://bul
+ letins.discovermass.com/download.php?bulletin=i54hhnsa%2FUnvQcicw5c97bPV
+ QhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBwsmuvHbq4ndJZdQC4FkG
+ TEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-54-litd6f282-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:Holy Cross Chapel
+DESCRIPTION:St. Mary parish.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. John the Evangelist family bulletin\, Dec 20\, 2026\, p
+ age 3. https://bulletins.discovermass.com/download.php?bulletin=i54hhnsa
+ %2FUnvQcicw5c97bPVQhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBws
+ muvHbq4ndJZdQC4FkGTEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-54-lita9becb-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T200000
-LOCATION:St. John the Evangelist\, St. John the Evangelist\, Defiance\, O
- H
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. John the Evangelist family bulletin\, Dec 13\, 2026\
- , page 3. https://bulletins.discovermass.com/download.php?bulletin=dqkkW
- kBLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2FMgl0P2tqmPFUXOBToJR27bmMxN0m2%2
- B6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D\nUnofficial. Check the bulleti
- n before you go.
+LOCATION:Church\, St. John the Evangelist\, St. John the Evangelist\, Def
+ iance\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn the Evangelist family bulletin\, Dec 20\, 2026\, page 4. https://bul
+ letins.discovermass.com/download.php?bulletin=i54hhnsa%2FUnvQcicw5c97bPV
+ QhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBwsmuvHbq4ndJZdQC4FkG
+ TEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-54-lit7b2a58-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261224T230000
 DTEND;TZID=America/New_York:20261225T000000
-LOCATION:St. John the Evangelist\, St. John the Evangelist\, Defiance\, O
- H
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. John the Evangelist family bulletin\, Dec 13\, 2026\
- , page 3. https://bulletins.discovermass.com/download.php?bulletin=dqkkW
- kBLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2FMgl0P2tqmPFUXOBToJR27bmMxN0m2%2
- B6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D\nUnofficial. Check the bulleti
- n before you go.
+LOCATION:Church\, St. John the Evangelist\, St. John the Evangelist\, Def
+ iance\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn the Evangelist family bulletin\, Dec 20\, 2026\, page 4. https://bul
+ letins.discovermass.com/download.php?bulletin=i54hhnsa%2FUnvQcicw5c97bPV
+ QhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBwsmuvHbq4ndJZdQC4FkG
+ TEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-54-lit784235-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Mass
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Holy Cross Chapel
+DESCRIPTION:St. Mary parish.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. John the Evangelist family bulletin\, Dec 20\, 2026\, p
+ age 3. https://bulletins.discovermass.com/download.php?bulletin=i54hhnsa
+ %2FUnvQcicw5c97bPVQhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBws
+ muvHbq4ndJZdQC4FkGTEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-54-lit9a3dfd-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. John the Evangelist\, St. John the Evangelist\, Defiance\, O
- H
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. John the Evangelist family bulletin\, Dec 13\, 2026\
- , page 3. https://bulletins.discovermass.com/download.php?bulletin=dqkkW
- kBLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2FMgl0P2tqmPFUXOBToJR27bmMxN0m2%2
- B6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D\nUnofficial. Check the bulleti
- n before you go.
+LOCATION:Church\, St. John the Evangelist\, St. John the Evangelist\, Def
+ iance\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn the Evangelist family bulletin\, Dec 20\, 2026\, page 4. https://bul
+ letins.discovermass.com/download.php?bulletin=i54hhnsa%2FUnvQcicw5c97bPV
+ QhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBwsmuvHbq4ndJZdQC4FkG
+ TEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-54-lit5e21dc-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:Holy Cross Chapel
+DESCRIPTION:St. Mary parish.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. John the Evangelist family bulletin\, Dec 20\, 2026\, p
+ age 3. https://bulletins.discovermass.com/download.php?bulletin=i54hhnsa
+ %2FUnvQcicw5c97bPVQhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBws
+ muvHbq4ndJZdQC4FkGTEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-54-dea3d7c01-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:End-Of-Year Tax-Deductible Donation Deadline at St. John the Evan
- gelist
+DTSTAMP:20261217T015012Z
+SUMMARY:Tax-Deductible Donations Deadline at St. John the Evangelist
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 LOCATION:Parish Office\, St. John the Evangelist\, St. John the Evangelis
  t\, Defiance\, OH
-DESCRIPTION:Postmarked or received by December 31 for 2026.\nNo time prin
- ted.\nSource: St. John the Evangelist family bulletin\, Dec 13\, 2026\, 
- page 2. https://bulletins.discovermass.com/download.php?bulletin=dqkkWkB
- LI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2FMgl0P2tqmPFUXOBToJR27bmMxN0m2%2B6
- otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Postmarked or received by Dec 31.\nNo time printed.\nSource: 
+ St. John the Evangelist family bulletin\, Dec 20\, 2026\, page 2. https:
+ //bulletins.discovermass.com/download.php?bulletin=i54hhnsa%2FUnvQcicw5c
+ 97bPVQhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBwsmuvHbq4ndJZdQ
+ C4FkGTEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-54-lit571743-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Feast of the Holy Family Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T100000
-LOCATION:St. John the Evangelist\, St. John the Evangelist\, Defiance\, O
- H
-DESCRIPTION:Holiday Mass schedule.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. John the Evangelist family bulletin\, Dec 13\, 20
- 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=dq
- kkWkBLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2FMgl0P2tqmPFUXOBToJR27bmMxN0m
- 2%2B6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D\nUnofficial. Check the bull
- etin before you go.
+LOCATION:Church\, St. John the Evangelist\, St. John the Evangelist\, Def
+ iance\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn the Evangelist family bulletin\, Dec 20\, 2026\, page 4. https://bul
+ letins.discovermass.com/download.php?bulletin=i54hhnsa%2FUnvQcicw5c97bPV
+ QhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBwsmuvHbq4ndJZdQC4FkG
+ TEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-54-lit6594b6-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Solemnity of Mary Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. John the Evangelist\, St. John the Evangelist\, Defiance\, O
- H
-DESCRIPTION:Holiday Mass schedule.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. John the Evangelist family bulletin\, Dec 13\, 20
- 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=dq
- kkWkBLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2FMgl0P2tqmPFUXOBToJR27bmMxN0m
- 2%2B6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-54-con224cd1-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Reconciliation at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261217T174500
-DTEND;TZID=America/New_York:20261217T181500
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270211T045959Z
-LOCATION:St. John the Evangelist\, St. John the Evangelist\, Defiance\, O
- H
-DESCRIPTION:Regular weekly confession.\nSource: St. John the Evangelist f
- amily bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discovermass.
- com/download.php?bulletin=dqkkWkBLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2F
- Mgl0P2tqmPFUXOBToJR27bmMxN0m2%2B6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-54-con9ddebc-20261218@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Reconciliation at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261218T081500
-DTEND;TZID=America/New_York:20261218T084500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270211T045959Z
-LOCATION:St. John the Evangelist\, St. John the Evangelist\, Defiance\, O
- H
-DESCRIPTION:Regular weekly confession.\nSource: St. John the Evangelist f
- amily bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discovermass.
- com/download.php?bulletin=dqkkWkBLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2F
- Mgl0P2tqmPFUXOBToJR27bmMxN0m2%2B6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-54-con928d2a-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Reconciliation at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261219T160000
-DTEND;TZID=America/New_York:20261219T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
-LOCATION:St. John the Evangelist\, St. John the Evangelist\, Defiance\, O
- H
-DESCRIPTION:Regular weekly confession.\nSource: St. John the Evangelist f
- amily bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discovermass.
- com/download.php?bulletin=dqkkWkBLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2F
- Mgl0P2tqmPFUXOBToJR27bmMxN0m2%2B6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-54-con8dcf2e-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Reconciliation at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261220T091500
-DTEND;TZID=America/New_York:20261220T094500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
-LOCATION:St. John the Evangelist\, St. John the Evangelist\, Defiance\, O
- H
-DESCRIPTION:Regular weekly confession.\nSource: St. John the Evangelist f
- amily bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discovermass.
- com/download.php?bulletin=dqkkWkBLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2F
- Mgl0P2tqmPFUXOBToJR27bmMxN0m2%2B6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-54-ado658d43-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Eucharistic Adoration at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261216T183000
-DTEND;TZID=America/New_York:20261216T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
 LOCATION:Church\, St. John the Evangelist\, St. John the Evangelist\, Def
  iance\, OH
-DESCRIPTION:Sacred visit any time during the hour.\nSource: St. John the 
- Evangelist family bulletin\, Dec 13\, 2026\, page 4. https://bulletins.d
- iscovermass.com/download.php?bulletin=dqkkWkBLI9RjFcGMQ5EBNtnpT2dKmI7Upz
- kQs2ZBWGn%2FMgl0P2tqmPFUXOBToJR27bmMxN0m2%2B6otJ4tSIh2l%2FHelf%2BEfHD4Rm
- v4mNJCUfk%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn the Evangelist family bulletin\, Dec 20\, 2026\, page 4. https://bul
+ letins.discovermass.com/download.php?bulletin=i54hhnsa%2FUnvQcicw5c97bPV
+ QhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBwsmuvHbq4ndJZdQC4FkG
+ TEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-54-eveaddeb9-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Tuesday Bible Study at St. John the Evangelist
+UID:TOL-54-ado4b82e2-20270104@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Adoration Chapel Reopens
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+LOCATION:St. Isidore\, Bend Site
+DESCRIPTION:Closed for holidays until this date.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. John the Evangelist family bulletin
+ \, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/download.p
+ hp?bulletin=i54hhnsa%2FUnvQcicw5c97bPVQhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96g
+ N7iaOjGodxG5WjeEnBwsmuvHbq4ndJZdQC4FkGTEu7dYrG37juvZMr4%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-54-evefc54b9-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Tuesday Bible Study
 DTSTART;TZID=America/New_York:20261222T093000
 DTEND;TZID=America/New_York:20261222T103000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
-LOCATION:St. Luke Room\, St. John the Evangelist\, St. John the Evangelis
- t\, Defiance\, OH
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
+LOCATION:St. Luke Room
 DESCRIPTION:All are welcome.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: St. John the Evangelist family bulletin\, Dec 13\, 2026\, p
- age 4. https://bulletins.discovermass.com/download.php?bulletin=dqkkWkBL
- I9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2FMgl0P2tqmPFUXOBToJR27bmMxN0m2%2B6o
- tJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D\nUnofficial. Check the bulletin b
+ ur.\nSource: St. John the Evangelist family bulletin\, Dec 20\, 2026\, p
+ age 3. https://bulletins.discovermass.com/download.php?bulletin=i54hhnsa
+ %2FUnvQcicw5c97bPVQhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBws
+ muvHbq4ndJZdQC4FkGTEu7dYrG37juvZMr4%3D\nUnofficial. Check the bulletin b
  efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-54-eve9b0e26-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Friendly Hands Prayer Shawl Group at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261216T120000
-DTEND;TZID=America/New_York:20261216T130000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
-LOCATION:St. Luke Room\, St. John the Evangelist\, St. John the Evangelis
- t\, Defiance\, OH
-DESCRIPTION:Knitters and crocheters welcome.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. John the Evangelist family bulletin\, D
- ec 13\, 2026\, page 4. https://bulletins.discovermass.com/download.php?b
- ulletin=dqkkWkBLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2FMgl0P2tqmPFUXOBToJ
- R27bmMxN0m2%2B6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D\nUnofficial. Chec
- k the bulletin before you go.
+UID:TOL-54-eve4c251d-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Friendly Hands Prayer Shawl Group
+DTSTART;TZID=America/New_York:20261223T120000
+DTEND;TZID=America/New_York:20261223T130000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+LOCATION:St. Luke Room
+DESCRIPTION:For knitters and crocheters.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. John the Evangelist family bulletin\, Dec 2
+ 0\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bulle
+ tin=i54hhnsa%2FUnvQcicw5c97bPVQhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGo
+ dxG5WjeEnBwsmuvHbq4ndJZdQC4FkGTEu7dYrG37juvZMr4%3D\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-54-eve3eeb94-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Beacon of God's Love Prayer Group at St. John the Evangelist
+UID:TOL-54-ado288366-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T193000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+LOCATION:Church
+DESCRIPTION:Sacred visit any time during the hour.\nSource: St. John the 
+ Evangelist family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.d
+ iscovermass.com/download.php?bulletin=i54hhnsa%2FUnvQcicw5c97bPVQhZPSIIv
+ Y%2FElB%2BvKdCi6jG1Q%2F96gN7iaOjGodxG5WjeEnBwsmuvHbq4ndJZdQC4FkGTEu7dYrG
+ 37juvZMr4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-54-eve8a17f9-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Beacon of God's Love Prayer Group
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270211T045959Z
-LOCATION:St. Mark Room\, St. John the Evangelist\, St. John the Evangelis
- t\, Defiance\, OH
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+LOCATION:St. Mark Room
 DESCRIPTION:Contact Sandy Diehl 419-770-0057.\nEnd time not printed\, so 
  it is set to 1 hour.\nSource: St. John the Evangelist family bulletin\, 
- Dec 13\, 2026\, page 4. https://bulletins.discovermass.com/download.php?
- bulletin=dqkkWkBLI9RjFcGMQ5EBNtnpT2dKmI7UpzkQs2ZBWGn%2FMgl0P2tqmPFUXOBTo
- JR27bmMxN0m2%2B6otJ4tSIh2l%2FHelf%2BEfHD4Rmv4mNJCUfk%3D\nUnofficial. Che
+ Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
+ bulletin=i54hhnsa%2FUnvQcicw5c97bPVQhZPSIIvY%2FElB%2BvKdCi6jG1Q%2F96gN7i
+ aOjGodxG5WjeEnBwsmuvHbq4ndJZdQC4FkGTEu7dYrG37juvZMr4%3D\nUnofficial. Che
  ck the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

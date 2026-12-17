@@ -23,4 +23,97 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-21-con008df0-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Advent Reconciliation Service at Epiphany of the Lord
+DTSTART;TZID=America/New_York:20261217T170000
+DTEND;TZID=America/New_York:20261217T173000
+LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
+DESCRIPTION:Bilingual\; Fr. Rusiri and Fr. Escalante hear confessions.\nE
+ nd time not printed\, so it is set to 30 minutes.\nSource: Epiphany of t
+ he Lord family bulletin\, Dec 13\, 2026\, page 7. https://epiphanychurch
+ moorefield.org/download/december-13-2026/?wpdmdl=335&refresh=6b230307f0a
+ b51797456647\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-21-eveb4bdf7-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Decorating the Church for Christmas at Epiphany of the Lord
+DTSTART;TZID=America/New_York:20261223T110000
+DTEND;TZID=America/New_York:20261223T120000
+LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
+DESCRIPTION:Spanish insert says Tue Dec 22\, 5:00 p.m.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Epiphany of the Lord family bulle
+ tin\, Dec 13\, 2026\, page 6. https://epiphanychurchmoorefield.org/downl
+ oad/december-13-2026/?wpdmdl=335&refresh=6b230307f0ab51797456647\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-21-litb4dc68-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Mass (Vigil of the Nativity) at Epiphany of the Lor
+ d
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
+DESCRIPTION:Bilingual.\nEnd time not printed\, so it is set to 1 hour.\nS
+ ource: Epiphany of the Lord family bulletin\, Dec 13\, 2026\, page 7. ht
+ tps://epiphanychurchmoorefield.org/download/december-13-2026/?wpdmdl=335
+ &refresh=6b230307f0ab51797456647\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-21-lit644be6-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Day Mass (Nativity of the Lord) at Epiphany of the Lord
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
+DESCRIPTION:English.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: Epiphany of the Lord family bulletin\, Dec 13\, 2026\, page 7. http
+ s://epiphanychurchmoorefield.org/download/december-13-2026/?wpdmdl=335&r
+ efresh=6b230307f0ab51797456647\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-21-litecc70d-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:New Year's Day Mass (Solemnity of Mary) at Epiphany of the Lord
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
+DESCRIPTION:Bilingual.\nEnd time not printed\, so it is set to 1 hour.\nS
+ ource: Epiphany of the Lord family bulletin\, Dec 13\, 2026\, page 7. ht
+ tps://epiphanychurchmoorefield.org/download/december-13-2026/?wpdmdl=335
+ &refresh=6b230307f0ab51797456647\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-21-ado89bdc5-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Adoration at Epiphany of the Lord
+DTSTART;TZID=America/New_York:20261217T110000
+DTEND;TZID=America/New_York:20261217T120000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
+DESCRIPTION:Followed by Noon Mass.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Epiphany of the Lord family bulletin\, Dec 13\, 2026\
+ , page 1. https://epiphanychurchmoorefield.org/download/december-13-2026
+ /?wpdmdl=335&refresh=6b230307f0ab51797456647\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-21-conef87bd-20261219@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Reconciliation at Epiphany of the Lord
+DTSTART;TZID=America/New_York:20261219T150000
+DTEND;TZID=America/New_York:20261219T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
+DESCRIPTION:Or by appointment.\nSource: Epiphany of the Lord family bulle
+ tin\, Dec 13\, 2026\, page 1. https://epiphanychurchmoorefield.org/downl
+ oad/december-13-2026/?wpdmdl=335&refresh=6b230307f0ab51797456647\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

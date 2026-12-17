@@ -23,4 +23,106 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-45-lit1f8484-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Mass at St. Jude
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Jude family bulletin\, Nov 29\, 2026\, page 3. https
+ ://stjudewv.com/download/november-29-2026/?wpdmdl=11534&refresh=6b2303b1
+ ab1a51797456817\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-45-lit98b648-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Day Mass at St. Jude
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Jude family bulletin\, Nov 29\, 2026\, page 3. https
+ ://stjudewv.com/download/november-29-2026/?wpdmdl=11534&refresh=6b2303b1
+ ab1a51797456817\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-45-lit453c6c-20261231@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Solemnity of Mary Mass at St. Jude
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
+DESCRIPTION:Printed as January 31st\; weekday fits Dec 31.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Jude family bulletin\, No
+ v 29\, 2026\, page 3. https://stjudewv.com/download/november-29-2026/?wp
+ dmdl=11534&refresh=6b2303b1ab1a51797456817\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-45-lit986cd5-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Solemnity of Mary Mass at St. Jude
+DTSTART;TZID=America/New_York:20270101T210000
+DTEND;TZID=America/New_York:20270101T220000
+LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
+DESCRIPTION:Solemnity of Mary Mass.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Jude family bulletin\, Nov 29\, 2026\, page 3. h
+ ttps://stjudewv.com/download/november-29-2026/?wpdmdl=11534&refresh=6b23
+ 03b1ab1a51797456817\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-45-lit1841de-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Solemnity of Mary Mass at St. Jude
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T180000
+LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
+DESCRIPTION:Solemnity of Mary Mass.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Jude family bulletin\, Nov 29\, 2026\, page 3. h
+ ttps://stjudewv.com/download/november-29-2026/?wpdmdl=11534&refresh=6b23
+ 03b1ab1a51797456817\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-45-concaac7b-20261219@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Reconciliation at St. Jude
+DTSTART;TZID=America/New_York:20261219T153000
+DTEND;TZID=America/New_York:20261219T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Jude family bulletin\, Nov 29
+ \, 2026\, page 1. https://stjudewv.com/download/november-29-2026/?wpdmdl
+ =11534&refresh=6b2303b1ab1a51797456817\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-45-evedbfe63-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Rosary at St. Jude
+DTSTART;TZID=America/New_York:20261222T110000
+DTEND;TZID=America/New_York:20261222T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
+LOCATION:Parish Hall or Fatima Shrine\, St. Jude\, St. Jude\, Glen Dale\,
+  OH
+DESCRIPTION:Weather permitting.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Jude family bulletin\, Nov 29\, 2026\, page 1. https
+ ://stjudewv.com/download/november-29-2026/?wpdmdl=11534&refresh=6b2303b1
+ ab1a51797456817\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-45-you0e24c7-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:PSR (Parish School of Religion) at St. Jude
+DTSTART;TZID=America/New_York:20261220T100000
+DTEND;TZID=America/New_York:20261220T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
+DESCRIPTION:Grades K-12\, September through April.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Jude family bulletin\, Nov 29\, 2
+ 026\, page 1. https://stjudewv.com/download/november-29-2026/?wpdmdl=115
+ 34&refresh=6b2303b1ab1a51797456817\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
 END:VCALENDAR

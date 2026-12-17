@@ -23,4 +23,17 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-38-con2a8674-20261219@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confession at St. Bernard Chapel
+DTSTART;TZID=America/New_York:20261219T163000
+DTEND;TZID=America/New_York:20261219T170000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+LOCATION:St. Bernard Chapel\, St. Bernard Chapel\, Snowshoe\, OH
+DESCRIPTION:Also before each Eucharist\, or by appointment.\nSource: St. 
+ John Neumann family bulletin\, Dec 13\, 2026\, page 2. https://pocahonta
+ scatholic.org/download/bulletin-13-december-2026/?wpdmdl=406&refresh=6b2
+ 303ae39ae21797456814\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

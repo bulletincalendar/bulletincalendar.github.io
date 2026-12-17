@@ -24,186 +24,156 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-56-adoaaf05e-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Adoration at St. James the Less
-DTSTART;TZID=America/New_York:20261216T120000
-DTEND;TZID=America/New_York:20261216T200000
-LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
-DESCRIPTION:Eucharistic adoration.\nSource: St. James the Less family bul
- letin\, Dec 13\, 2026\, page 2. https://bulletins.discovermass.com/downl
- oad.php?bulletin=rhEwy69y9vEgMRW7rTRaXF6wsYAaaCBoHT9zVdMsqT4Ct783%2B9aWb
- 85hibn7wR2QlgfEZYfJdJRKfmQ27GmD9%2BlHUzGBHx4uQts2WprTQlY%3D\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-56-ado853d67-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Holy Hour & Confessions at St. James the Less
-DTSTART;TZID=America/New_York:20261216T190000
-DTEND;TZID=America/New_York:20261216T200000
-LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
-DESCRIPTION:Holy hour followed by confessions.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. James the Less family bulletin\, Dec 
- 13\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
- etin=rhEwy69y9vEgMRW7rTRaXF6wsYAaaCBoHT9zVdMsqT4Ct783%2B9aWb85hibn7wR2Ql
- gfEZYfJdJRKfmQ27GmD9%2BlHUzGBHx4uQts2WprTQlY%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-56-eve4fbdc6-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Church Christmas Decorating at St. James the Less
+DTSTAMP:20261217T015012Z
+SUMMARY:Church Decorating at St. James the Less
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-LOCATION:Church\, St. James the Less\, St. James the Less\, Columbus\, OH
-DESCRIPTION:Help needed\; begins after 12:30 PM Mass.\nNo time printed.\n
- Source: St. James the Less family bulletin\, Dec 13\, 2026\, page 3. htt
- ps://bulletins.discovermass.com/download.php?bulletin=rhEwy69y9vEgMRW7rT
- RaXF6wsYAaaCBoHT9zVdMsqT4Ct783%2B9aWb85hibn7wR2QlgfEZYfJdJRKfmQ27GmD9%2B
- lHUzGBHx4uQts2WprTQlY%3D\nUnofficial. Check the bulletin before you go.
+LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:Help needed\; after 12:30 Mass.\nNo time printed.\nSource: St
+ . James the Less family bulletin\, Dec 20\, 2026\, page 3. https://bulle
+ tins.discovermass.com/download.php?bulletin=4tgvmBrMFcDlQc%2BB7BgK14tsDl
+ S%2Bq7FWK%2BEaq3FgHbJZv4AV3xyWW4uxjIlSeoGpavfFE6KoEO7G%2FSWuijvmOyIvHCSx
+ 4muR3A9L3r1tdoU%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-56-con2a8ca6-20261221@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Confessions at St. James the Less
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T193000
 LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
-DESCRIPTION:Christmas confessions until done.\nEnd time not printed\, so 
- it is set to 30 minutes.\nSource: St. James the Less family bulletin\, D
- ec 13\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
- ulletin=rhEwy69y9vEgMRW7rTRaXF6wsYAaaCBoHT9zVdMsqT4Ct783%2B9aWb85hibn7wR
- 2QlgfEZYfJdJRKfmQ27GmD9%2BlHUzGBHx4uQts2WprTQlY%3D\nUnofficial. Check th
- e bulletin before you go.
+DESCRIPTION:Confessions until done.\nEnd time not printed\, so it is set 
+ to 30 minutes.\nSource: St. James the Less family bulletin\, Dec 20\, 20
+ 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=4t
+ gvmBrMFcDlQc%2BB7BgK14tsDlS%2Bq7FWK%2BEaq3FgHbJZv4AV3xyWW4uxjIlSeoGpavfF
+ E6KoEO7G%2FSWuijvmOyIvHCSx4muR3A9L3r1tdoU%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-con8df0ad-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confessions at St. James the Less
+DTSTART;TZID=America/New_York:20261222T180000
+DTEND;TZID=America/New_York:20261222T183000
+LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:Followed by Spanish Mass.\nEnd time not printed\, so it is se
+ t to 30 minutes.\nSource: St. James the Less family bulletin\, Dec 20\, 
+ 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
+ 4tgvmBrMFcDlQc%2BB7BgK14tsDlS%2Bq7FWK%2BEaq3FgHbJZv4AV3xyWW4uxjIlSeoGpav
+ fFE6KoEO7G%2FSWuijvmOyIvHCSx4muR3A9L3r1tdoU%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-ado102174-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Adoration at St. James the Less
+DTSTART;TZID=America/New_York:20261223T120000
+DTEND;TZID=America/New_York:20261223T200000
+LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:Eucharistic adoration.\nSource: St. James the Less family bul
+ letin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=4tgvmBrMFcDlQc%2BB7BgK14tsDlS%2Bq7FWK%2BEaq3FgHbJZv4AV3
+ xyWW4uxjIlSeoGpavfFE6KoEO7G%2FSWuijvmOyIvHCSx4muR3A9L3r1tdoU%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-ado64fd5d-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Holy Hour & Confessions at St. James the Less
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T200000
+LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:Holy hour followed by confessions.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. James the Less family bulletin\, Dec 
+ 20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
+ etin=4tgvmBrMFcDlQc%2BB7BgK14tsDlS%2Bq7FWK%2BEaq3FgHbJZv4AV3xyWW4uxjIlSe
+ oGpavfFE6KoEO7G%2FSWuijvmOyIvHCSx4muR3A9L3r1tdoU%3D\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-56-lit5be3ac-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Christmas Eve Mass (English) at St. James the Less
+DTSTAMP:20261217T015012Z
+SUMMARY:CHRISTMAS MASS - English at St. James the Less
 DTSTART;TZID=America/New_York:20261224T173000
 DTEND;TZID=America/New_York:20261224T183000
 LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
-DESCRIPTION:English Christmas Eve Mass.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. James the Less family bulletin\, Dec 13\, 20
- 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=rh
- Ewy69y9vEgMRW7rTRaXF6wsYAaaCBoHT9zVdMsqT4Ct783%2B9aWb85hibn7wR2QlgfEZYfJ
- dJRKfmQ27GmD9%2BlHUzGBHx4uQts2WprTQlY%3D\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. James the Less family bulletin\, Dec 20\, 2026\, pag
+ e 2. https://bulletins.discovermass.com/download.php?bulletin=4tgvmBrMFc
+ DlQc%2BB7BgK14tsDlS%2Bq7FWK%2BEaq3FgHbJZv4AV3xyWW4uxjIlSeoGpavfFE6KoEO7G
+ %2FSWuijvmOyIvHCSx4muR3A9L3r1tdoU%3D\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-56-lit06ab59-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Misa de Noche Buena (Español) at St. James the Less
+DTSTAMP:20261217T015012Z
+SUMMARY:CHRISTMAS MASS - Español at St. James the Less
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T200000
 LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
-DESCRIPTION:Spanish Christmas Eve Mass.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. James the Less family bulletin\, Dec 13\, 20
- 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=rh
- Ewy69y9vEgMRW7rTRaXF6wsYAaaCBoHT9zVdMsqT4Ct783%2B9aWb85hibn7wR2QlgfEZYfJ
- dJRKfmQ27GmD9%2BlHUzGBHx4uQts2WprTQlY%3D\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Misa de Noche Buena.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. James the Less family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://bulletins.discovermass.com/download.php?bulletin=4tgvmBrMF
+ cDlQc%2BB7BgK14tsDlS%2Bq7FWK%2BEaq3FgHbJZv4AV3xyWW4uxjIlSeoGpavfFE6KoEO7
+ G%2FSWuijvmOyIvHCSx4muR3A9L3r1tdoU%3D\nUnofficial. Check the bulletin be
+ fore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-56-lit1a1071-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Christmas Day Mass (English) at St. James the Less
+DTSTAMP:20261217T015012Z
+SUMMARY:CHRISTMAS MASS - English at St. James the Less
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
 LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
-DESCRIPTION:English Christmas Day Mass.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. James the Less family bulletin\, Dec 13\, 20
- 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=rh
- Ewy69y9vEgMRW7rTRaXF6wsYAaaCBoHT9zVdMsqT4Ct783%2B9aWb85hibn7wR2QlgfEZYfJ
- dJRKfmQ27GmD9%2BlHUzGBHx4uQts2WprTQlY%3D\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. James the Less family bulletin\, Dec 20\, 2026\, pag
+ e 2. https://bulletins.discovermass.com/download.php?bulletin=4tgvmBrMFc
+ DlQc%2BB7BgK14tsDlS%2Bq7FWK%2BEaq3FgHbJZv4AV3xyWW4uxjIlSeoGpavfFE6KoEO7G
+ %2FSWuijvmOyIvHCSx4muR3A9L3r1tdoU%3D\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-56-lit854c1e-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Día de Navidad Mass (Español) at St. James the Less
+DTSTAMP:20261217T015012Z
+SUMMARY:CHRISTMAS MASS - Español at St. James the Less
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
 LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
-DESCRIPTION:Spanish Christmas Day Mass.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. James the Less family bulletin\, Dec 13\, 20
- 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=rh
- Ewy69y9vEgMRW7rTRaXF6wsYAaaCBoHT9zVdMsqT4Ct783%2B9aWb85hibn7wR2QlgfEZYfJ
- dJRKfmQ27GmD9%2BlHUzGBHx4uQts2WprTQlY%3D\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Christmas Day Mass in Spanish.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. James the Less family bulletin\, Dec 20\,
+  2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin
+ =4tgvmBrMFcDlQc%2BB7BgK14tsDlS%2Bq7FWK%2BEaq3FgHbJZv4AV3xyWW4uxjIlSeoGpa
+ vfFE6KoEO7G%2FSWuijvmOyIvHCSx4muR3A9L3r1tdoU%3D\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-56-conc8f6f5-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+UID:COL-56-con478e99-20261226@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:Confessions at St. James the Less
-DTSTART;TZID=America/New_York:20261222T180000
-DTEND;TZID=America/New_York:20261222T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T161500
 LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
-DESCRIPTION:Regular Tuesday confessions (Martes).\nSource: St. James the 
- Less family bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discove
- rmass.com/download.php?bulletin=rhEwy69y9vEgMRW7rTRaXF6wsYAaaCBoHT9zVdMs
- qT4Ct783%2B9aWb85hibn7wR2QlgfEZYfJdJRKfmQ27GmD9%2BlHUzGBHx4uQts2WprTQlY%
- 3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Saturday confessions.\nSource: St. James the Less family bull
+ etin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=4tgvmBrMFcDlQc%2BB7BgK14tsDlS%2Bq7FWK%2BEaq3FgHbJZv4AV3x
+ yWW4uxjIlSeoGpavfFE6KoEO7G%2FSWuijvmOyIvHCSx4muR3A9L3r1tdoU%3D\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-56-con310693-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confessions at St. James the Less
-DTSTART;TZID=America/New_York:20261216T190000
-DTEND;TZID=America/New_York:20261216T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
-LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
-DESCRIPTION:Regular Wednesday confessions (Miércoles).\nSource: St. James
-  the Less family bulletin\, Dec 13\, 2026\, page 1. https://bulletins.di
- scovermass.com/download.php?bulletin=rhEwy69y9vEgMRW7rTRaXF6wsYAaaCBoHT9
- zVdMsqT4Ct783%2B9aWb85hibn7wR2QlgfEZYfJdJRKfmQ27GmD9%2BlHUzGBHx4uQts2Wpr
- TQlY%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-56-con5c07f3-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confessions at St. James the Less
-DTSTART;TZID=America/New_York:20261219T151500
-DTEND;TZID=America/New_York:20261219T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
-LOCATION:St. James the Less\, St. James the Less\, Columbus\, OH
-DESCRIPTION:Regular Saturday confessions (Sábado).\nSource: St. James the
-  Less family bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discov
- ermass.com/download.php?bulletin=rhEwy69y9vEgMRW7rTRaXF6wsYAaaCBoHT9zVdM
- sqT4Ct783%2B9aWb85hibn7wR2QlgfEZYfJdJRKfmQ27GmD9%2BlHUzGBHx4uQts2WprTQlY
- %3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-56-eve8352c6-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+UID:COL-56-eve8352c6-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:Bible Study: St. Mark's Gospel at St. James the Less
-DTSTART;TZID=America/New_York:20261216T100000
-DTEND;TZID=America/New_York:20261216T110000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
+DTSTART;TZID=America/New_York:20261223T100000
+DTEND;TZID=America/New_York:20261223T110000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
 LOCATION:Ministry Center\, St. James the Less\, St. James the Less\, Colu
  mbus\, OH
-DESCRIPTION:Jan 13–Feb 10\; books $15\; sign up at office.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: St. James the Less family bul
- letin\, Dec 13\, 2026\, page 2. https://bulletins.discovermass.com/downl
- oad.php?bulletin=rhEwy69y9vEgMRW7rTRaXF6wsYAaaCBoHT9zVdMsqT4Ct783%2B9aWb
- 85hibn7wR2QlgfEZYfJdJRKfmQ27GmD9%2BlHUzGBHx4uQts2WprTQlY%3D\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-56-dea2b1d86-20261221@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Bulletin Deadline at St. James the Less
-DTSTART;TZID=America/New_York:20261221T150000
-DTEND;TZID=America/New_York:20261221T151500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270211T045959Z
-LOCATION:Parish Office\, St. James the Less\, St. James the Less\, Columb
- us\, OH
-DESCRIPTION:Submit in writing by 3:00 PM.\nSource: St. James the Less fam
- ily bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discovermass.co
- m/download.php?bulletin=rhEwy69y9vEgMRW7rTRaXF6wsYAaaCBoHT9zVdMsqT4Ct783
- %2B9aWb85hibn7wR2QlgfEZYfJdJRKfmQ27GmD9%2BlHUzGBHx4uQts2WprTQlY%3D\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Jan 13 to Feb 10\; study books $15.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. James the Less family bulletin\, Dec
+  20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bul
+ letin=4tgvmBrMFcDlQc%2BB7BgK14tsDlS%2Bq7FWK%2BEaq3FgHbJZv4AV3xyWW4uxjIlS
+ eoGpavfFE6KoEO7G%2FSWuijvmOyIvHCSx4muR3A9L3r1tdoU%3D\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

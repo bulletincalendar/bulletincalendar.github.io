@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LEX-55-con6327e5-20261218@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Advent Penance Service at St. Peter Claver
 DTSTART;TZID=America/New_York:20261218T173000
 DTEND;TZID=America/New_York:20261218T190000
@@ -37,7 +37,7 @@ DESCRIPTION:Reconciliation offered at St. Peter Claver.\nSource: St. Pete
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-55-dea00c135-20261218@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Outreach Family Submission Deadline at St. Peter Claver
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -49,7 +49,7 @@ DESCRIPTION:Last day to submit families to church office.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-55-dea5a4b17-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Kroger Gift Card Donation Deadline at St. Peter Claver
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -61,7 +61,7 @@ DESCRIPTION:Last day to submit Kroger cards or donations.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-55-eve1db8ab-20261223@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Outreach Card Distribution at St. Peter Claver
 DTSTART;TZID=America/New_York:20261223T100000
 DTEND;TZID=America/New_York:20261223T150000
@@ -73,7 +73,7 @@ DESCRIPTION:Cards distributed to listed families.\nSource: St. Peter Clav
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-55-lit01cb9f-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. Peter Claver
 DTSTART;TZID=America/New_York:20261224T163000
 DTEND;TZID=America/New_York:20261224T173000
@@ -85,7 +85,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-55-litfca42e-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at St. Peter Claver
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -96,12 +96,12 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-55-conc4ec8f-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+UID:LEX-55-conc4ec8f-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:Confessions at St. Peter Claver
-DTSTART;TZID=America/New_York:20261216T163000
-DTEND;TZID=America/New_York:20261216T164500
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270211T045959Z
+DTSTART;TZID=America/New_York:20261222T163000
+DTEND;TZID=America/New_York:20261222T164500
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270212T045959Z
 LOCATION:St. Peter Claver\, St. Peter Claver\, Lexington\, OH
 DESCRIPTION:Regular weekly confession times.\nSource: St. Peter Claver fa
  mily bulletin\, Dec 6\, 2026\, page 2. https://spclex.org/wp-content/upl
@@ -110,11 +110,11 @@ DESCRIPTION:Regular weekly confession times.\nSource: St. Peter Claver fa
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-55-cond70e0f-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Confessions at St. Peter Claver
 DTSTART;TZID=America/New_York:20261220T091500
 DTEND;TZID=America/New_York:20261220T094500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
 LOCATION:St. Peter Claver\, St. Peter Claver\, Lexington\, OH
 DESCRIPTION:Regular Sunday confession.\nSource: St. Peter Claver family b
  ulletin\, Dec 6\, 2026\, page 2. https://spclex.org/wp-content/uploads/2
@@ -123,11 +123,11 @@ DESCRIPTION:Regular Sunday confession.\nSource: St. Peter Claver family b
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-55-cone088b8-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Confessions at St. Peter Claver
 DTSTART;TZID=America/New_York:20261219T154500
 DTEND;TZID=America/New_York:20261219T161500
-RRULE:FREQ=MONTHLY;BYDAY=1SA,2SA,3SA;UNTIL=20270211T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA,2SA,3SA;UNTIL=20270212T045959Z
 LOCATION:St. Peter Claver\, St. Peter Claver\, Lexington\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Peter Claver family
   bulletin\, Dec 6\, 2026\, page 2. https://spclex.org/wp-content/uploads
@@ -136,11 +136,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Peter Claver family
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-55-eve8c15b7-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Bible Study at St. Peter Claver
 DTSTART;TZID=America/New_York:20261217T174500
 DTEND;TZID=America/New_York:20261217T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
 LOCATION:St. Peter Claver\, St. Peter Claver\, Lexington\, OH
 DESCRIPTION:Regular weekly Bible study.\nSource: St. Peter Claver family 
  bulletin\, Dec 6\, 2026\, page 4. https://spclex.org/wp-content/uploads/
@@ -148,12 +148,12 @@ DESCRIPTION:Regular weekly Bible study.\nSource: St. Peter Claver family
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-55-youac9e48-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+UID:LEX-55-youac9e48-20270106@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:CCD/CYO at St. Peter Claver
-DTSTART;TZID=America/New_York:20261216T180000
-DTEND;TZID=America/New_York:20261216T190000
-RRULE:FREQ=MONTHLY;BYDAY=1WE,3WE;UNTIL=20270211T045959Z
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+RRULE:FREQ=MONTHLY;BYDAY=1WE,3WE;UNTIL=20270212T045959Z
 LOCATION:St. Peter Claver\, St. Peter Claver\, Lexington\, OH
 DESCRIPTION:Religious education for youth.\nSource: St. Peter Claver fami
  ly bulletin\, Dec 6\, 2026\, page 4. https://spclex.org/wp-content/uploa

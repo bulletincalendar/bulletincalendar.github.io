@@ -24,33 +24,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:COL-51-litebdeac-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Santa Misa at Shrine of Our Lady of Guadalupe
-DTSTART;TZID=America/New_York:20261216T190000
-DTEND;TZID=America/New_York:20261216T200000
-LOCATION:Shrine of Our Lady of Guadalupe\, Shrine of Our Lady of Guadalup
- e\, Columbus\, OH
-DESCRIPTION:Mass at 7:00 PM.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: Shrine of Our Lady of Guadalupe\, Star of the New Evangeliz
- ation family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.
- com/30387/bulletins/20261213.pdf\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-51-fele61c2d-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Grupos de Emaús (Grupo de San José) at Shrine of Our Lady of Guad
- alupe
-DTSTART;TZID=America/New_York:20261216T193000
-DTEND;TZID=America/New_York:20261216T203000
-LOCATION:Shrine of Our Lady of Guadalupe\, Shrine of Our Lady of Guadalup
- e\, Columbus\, OH
-DESCRIPTION:Emaús groups after Mass.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: Shrine of Our Lady of Guadalupe\, Star of the New E
- vangelization family bulletin\, Dec 13\, 2026\, page 1. https://files.ec
- atholic.com/30387/bulletins/20261213.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
 END:VCALENDAR

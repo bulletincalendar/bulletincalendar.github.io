@@ -24,227 +24,432 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-2-ado85be14-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:24 Hour Eucharistic Adoration at St. John the Baptist
-DTSTART;TZID=America/New_York:20261216T180000
-DTEND;TZID=America/New_York:20261216T190000
+UID:SW-2-dea36a00b-20261221@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Holiday Bulletin Articles Due (January 3 Issue) at St. John the B
+ aptist
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+LOCATION:Parish Office\, St. John the Baptist\, 10010 Carolina Trace Rd\,
+  Harrison\, OH 45030
+DESCRIPTION:Articles for January 3 bulletin.\nNo time printed.\nSource: S
+ t. John the Baptist family bulletin\, Dec 20\, 2026\, page 3. https://bu
+ lletins.discovermass.com/download.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcR
+ ac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5Pgk
+ Za5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-con07c303-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Reconciliation & Fatima Holy Hour at St. John the Baptist
+DTSTART;TZID=America/New_York:20261222T080000
+DTEND;TZID=America/New_York:20261222T083000
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
-DESCRIPTION:Ends with Benediction Thursday before the 6 p.m. Mass.\nEnd t
- ime not printed\, so it is set to 1 hour.\nSource: St. John the Baptist 
- family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.discovermass
- .com/download.php?bulletin=2BnWmfG8bFTRLRIMSE8gGC2AUAi%2BiAVqwnhpNtez8X%
- 2Bi7lryCd7Ya2NSXTehFkMxd%2Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\
+DESCRIPTION:Morning reconciliation and Fatima holy hour.\nEnd time not pr
+ inted\, so it is set to 30 minutes.\nSource: St. John the Baptist family
+  bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8t
+ cJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\
  nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-2-youc648a9-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:OCIC at St. John the Baptist
-DTSTART;TZID=America/New_York:20261216T183000
-DTEND;TZID=America/New_York:20261216T193000
+UID:SW-2-eve4df891-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Advent Study at St. John the Baptist
+DTSTART;TZID=America/New_York:20261222T100000
+DTEND;TZID=America/New_York:20261222T110000
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn the Baptist family bulletin\, Dec 13\, 2026\, page 3. https://bullet
- ins.discovermass.com/download.php?bulletin=2BnWmfG8bFTRLRIMSE8gGC2AUAi%2
- BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NSXTehFkMxd%2Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt
- 5Q8lqLgfUawc%3D\nUnofficial. Check the bulletin before you go.
+ ohn the Baptist family bulletin\, Dec 20\, 2026\, page 3. https://bullet
+ ins.discovermass.com/download.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g
+ 8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a
+ 3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-2-eveb8e138-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Discipleship at St. John the Baptist
-DTSTART;TZID=America/New_York:20261216T183000
-DTEND;TZID=America/New_York:20261216T193000
+UID:SW-2-con7051a9-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Reconciliation at St. John the Baptist
+DTSTART;TZID=America/New_York:20261222T181500
+DTEND;TZID=America/New_York:20261222T184500
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
-DESCRIPTION:Adult formation.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: St. John the Baptist family bulletin\, Dec 13\, 2026\, page
-  3. https://bulletins.discovermass.com/download.php?bulletin=2BnWmfG8bFT
- RLRIMSE8gGC2AUAi%2BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NSXTehFkMxd%2Fw8fAw8XiEAY
- eDZuX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\nUnofficial. Check the bulletin before
-  you go.
+DESCRIPTION:Evening reconciliation.\nEnd time not printed\, so it is set 
+ to 30 minutes.\nSource: St. John the Baptist family bulletin\, Dec 20\, 
+ 2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin=
+ fFNSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7i
+ WrwSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-2-eveb5f57a-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:OCIA at St. John the Baptist
-DTSTART;TZID=America/New_York:20261217T183000
-DTEND;TZID=America/New_York:20261217T193000
-LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
- 5030
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn the Baptist family bulletin\, Dec 13\, 2026\, page 3. https://bullet
- ins.discovermass.com/download.php?bulletin=2BnWmfG8bFTRLRIMSE8gGC2AUAi%2
- BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NSXTehFkMxd%2Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt
- 5Q8lqLgfUawc%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-2-eve2adefb-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Men's CRHP Formation at St. John the Baptist
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T200000
+UID:SW-2-eve51999f-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Bible Study - Adult Formation at St. John the Baptist
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T200000
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn the Baptist family bulletin\, Dec 13\, 2026\, page 3. https://bullet
- ins.discovermass.com/download.php?bulletin=2BnWmfG8bFTRLRIMSE8gGC2AUAi%2
- BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NSXTehFkMxd%2Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt
- 5Q8lqLgfUawc%3D\nUnofficial. Check the bulletin before you go.
+ ohn the Baptist family bulletin\, Dec 20\, 2026\, page 3. https://bullet
+ ins.discovermass.com/download.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g
+ 8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a
+ 3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-2-evedbbe7d-20261218@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Advent Concert with Mike Davis at St. John the Baptist
-DTSTART;TZID=America/New_York:20261218T190000
-DTEND;TZID=America/New_York:20261218T200000
+UID:SW-2-eve005ce6-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Discipleship - Adult Formation at St. John the Baptist
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T193000
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
-DESCRIPTION:Free admission\; freewill donations accepted.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: St. John the Baptist family bu
- lletin\, Dec 13\, 2026\, page 5. https://bulletins.discovermass.com/down
- load.php?bulletin=2BnWmfG8bFTRLRIMSE8gGC2AUAi%2BiAVqwnhpNtez8X%2Bi7lryCd
- 7Ya2NSXTehFkMxd%2Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn the Baptist family bulletin\, Dec 20\, 2026\, page 3. https://bullet
+ ins.discovermass.com/download.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g
+ 8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a
+ 3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-2-dea46754b-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Sharing Tree Gifts Due at St. John the Baptist
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:SW-2-litc38116-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Vigil Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
-DESCRIPTION:Wrapped with original tag\; due after the 11:15 a.m. Mass.\nN
- o time printed.\nSource: St. John the Baptist family bulletin\, Dec 13\,
-  2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin
- =2BnWmfG8bFTRLRIMSE8gGC2AUAi%2BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NSXTehFkMxd%2
- Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\nUnofficial. Check the bul
- letin before you go.
+DESCRIPTION:Pro populo\; overflow parking at Neidhard-Minges Funeral Home
+ .\nEnd time not printed\, so it is set to 1 hour.\nSource: St. John the 
+ Baptist family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disc
+ overmass.com/download.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg
+ 5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%
+ 2BJzpCXmhY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-litc66715-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261224T173000
+DTEND;TZID=America/New_York:20261224T183000
+LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
+ 5030
+DESCRIPTION:Pro populo.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. John the Baptist family bulletin\, Dec 20\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=fFNSGKrjnIy%2FND
+ l%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2do
+ m%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-lit42f261-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Midnight Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
+ 5030
+DESCRIPTION:Prelude begins 11:30 p.m.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. John the Baptist family bulletin\, Dec 20\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=fF
+ NSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWr
+ wSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-lit04e19d-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Day Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
+ 5030
+DESCRIPTION:Pro populo.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. John the Baptist family bulletin\, Dec 20\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=fFNSGKrjnIy%2FND
+ l%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2do
+ m%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-lit5d2481-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Day Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
+ 5030
+DESCRIPTION:Pro populo.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. John the Baptist family bulletin\, Dec 20\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=fFNSGKrjnIy%2FND
+ l%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2do
+ m%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-litd783d4-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Day Mass [ES] at St. John the Baptist
+DTSTART;TZID=America/New_York:20261225T130000
+DTEND;TZID=America/New_York:20261225T140000
+LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
+ 5030
+DESCRIPTION:Pro populo.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. John the Baptist family bulletin\, Dec 20\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=fFNSGKrjnIy%2FND
+ l%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2do
+ m%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-con70656a-20261226@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Reconciliation at St. John the Baptist
+DTSTART;TZID=America/New_York:20261226T080000
+DTEND;TZID=America/New_York:20261226T083000
+LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
+ 5030
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. John the Baptist family bulletin\, Dec 20\, 2026\, page 3. https://bu
+ lletins.discovermass.com/download.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcR
+ ac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5Pgk
+ Za5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-eve71f63b-20261226@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Bountiful Hearts Meal at St. John the Baptist
+DTSTART;TZID=America/New_York:20261226T110000
+DTEND;TZID=America/New_York:20261226T120000
+LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
+ 5030
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn the Baptist family bulletin\, Dec 20\, 2026\, page 3. https://bullet
+ ins.discovermass.com/download.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g
+ 8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a
+ 3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Retrouvaille Weekend
+DTSTAMP:20261217T015012Z
+SUMMARY:Cincinnati Retrouvaille Weekend (January 8-10)
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-LOCATION:Cincinnati
-DESCRIPTION:For struggling marriages\, Jan 8 to 10\; HelpOurMarriage.org 
- or 513-286-3013.\nNo time printed.\nSource: St. John the Baptist family 
- bulletin\, Dec 13\, 2026\, page 9. https://bulletins.discovermass.com/do
- wnload.php?bulletin=2BnWmfG8bFTRLRIMSE8gGC2AUAi%2BiAVqwnhpNtez8X%2Bi7lry
- Cd7Ya2NSXTehFkMxd%2Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\nUnoffi
- cial. Check the bulletin before you go.
+LOCATION:St. John the Baptist Family of Parishes
+DESCRIPTION:Helps troubled marriages\; HelpOurMarriage.org.\nNo time prin
+ ted.\nSource: St. John the Baptist family bulletin\, Dec 20\, 2026\, pag
+ e 9. https://bulletins.discovermass.com/download.php?bulletin=fFNSGKrjnI
+ y%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgq
+ bvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-2-conf0afc3-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confession at St. John the Baptist
-DTSTART;TZID=America/New_York:20261222T080000
-DTEND;TZID=America/New_York:20261222T083000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
-LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
- 5030
-DESCRIPTION:Until finished.\nEnd time not printed\, so it is set to 30 mi
- nutes.\nSource: St. John the Baptist family bulletin\, Dec 13\, 2026\, p
- age 1. https://bulletins.discovermass.com/download.php?bulletin=2BnWmfG8
- bFTRLRIMSE8gGC2AUAi%2BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NSXTehFkMxd%2Fw8fAw8Xi
- EAYeDZuX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\nUnofficial. Check the bulletin bef
- ore you go.
+UID:SW-2-you079844-20270110@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:High School Youth Meeting at St. John the Baptist
+DTSTART;TZID=America/New_York:20270110T183000
+DTEND;TZID=America/New_York:20270110T193000
+LOCATION:Youth Room\, St. John the Baptist\, 10010 Carolina Trace Rd\, Ha
+ rrison\, OH 45030
+DESCRIPTION:Adoration in church\, games\, snacks.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. John the Baptist family bulletin\,
+  Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/download.php
+ ?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6Ud
+ qrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-2-cone7a48a-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confession at St. John the Baptist
-DTSTART;TZID=America/New_York:20261222T181500
-DTEND;TZID=America/New_York:20261222T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
-LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
- 5030
-DESCRIPTION:Source: St. John the Baptist family bulletin\, Dec 13\, 2026\
- , page 1. https://bulletins.discovermass.com/download.php?bulletin=2BnWm
- fG8bFTRLRIMSE8gGC2AUAi%2BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NSXTehFkMxd%2Fw8fAw
- 8XiEAYeDZuX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\nUnofficial. Check the bulletin 
- before you go.
+UID:SW-2-fel4d1067-20270112@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Valle Escondido Dinner Night
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+LOCATION:Valle Escondido\, 10933 New Haven Rd.
+DESCRIPTION:Proceeds support 8th grade DC trip and graduation.\nNo time p
+ rinted.\nSource: St. John the Baptist family bulletin\, Dec 20\, 2026\, 
+ page 6. https://bulletins.discovermass.com/download.php?bulletin=fFNSGKr
+ jnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7
+ Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulle
+ tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-2-con1e527a-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Confession at St. John the Baptist
-DTSTART;TZID=America/New_York:20261219T080000
-DTEND;TZID=America/New_York:20261219T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
-LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
- 5030
-DESCRIPTION:Source: St. John the Baptist family bulletin\, Dec 13\, 2026\
- , page 1. https://bulletins.discovermass.com/download.php?bulletin=2BnWm
- fG8bFTRLRIMSE8gGC2AUAi%2BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NSXTehFkMxd%2Fw8fAw
- 8XiEAYeDZuX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\nUnofficial. Check the bulletin 
- before you go.
+UID:SW-2-eve61ead1-20270114@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Preschool and Kindergarten Parent Information Evening
+DTSTART;TZID=America/New_York:20270114T183000
+DTEND;TZID=America/New_York:20270114T193000
+LOCATION:School Cafeteria
+DESCRIPTION:Teachers\, enrollment\, tuition\, EdChoice scholarship.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: St. John the Baptist
+  family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermas
+ s.com/download.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXuf
+ c9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCX
+ mhY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-eve7881b9-20270119@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confirmation Practice at St. John the Baptist
+DTSTART;TZID=America/New_York:20270119T190000
+DTEND;TZID=America/New_York:20270119T200000
+LOCATION:New Church\, St. John the Baptist\, 10010 Carolina Trace Rd\, Ha
+ rrison\, OH 45030
+DESCRIPTION:Candidates bring their sponsor.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. John the Baptist family bulletin\, Dec 2
+ 0\, 2026\, page 7. https://bulletins.discovermass.com/download.php?bulle
+ tin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6
+ oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-fel9a953f-20270201@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Valle Escondido Dinner Night
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+LOCATION:Valle Escondido\, 10933 New Haven Rd.
+DESCRIPTION:All day\; proceeds support 8th grade DC trip.\nNo time printe
+ d.\nSource: St. John the Baptist family bulletin\, Dec 20\, 2026\, page 
+ 6. https://bulletins.discovermass.com/download.php?bulletin=fFNSGKrjnIy%
+ 2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbv
+ c2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-youdd7571-20270207@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Winter Jam (High School Youth)
+DTSTART;TZID=America/New_York:20270207T160000
+DTEND;TZID=America/New_York:20270207T170000
+LOCATION:Heritage Bank Center\, Downtown Cincinnati
+DESCRIPTION:$15 cash at door\; RSVP Jonathan Schaefer.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. John the Baptist family bulle
+ tin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9
+ mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-eve8e79d5-20261221@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Catholic in Recovery: Family and Friends at St. John the Baptist
+DTSTAMP:20261217T015012Z
+SUMMARY:Catholic in Recovery: Friends & Family at St. John the Baptist
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270212T045959Z
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
-DESCRIPTION:Support group\; contact Irvin at 812-209-8340.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: St. John the Baptist family b
- ulletin\, Dec 13\, 2026\, page 9. https://bulletins.discovermass.com/dow
- nload.php?bulletin=2BnWmfG8bFTRLRIMSE8gGC2AUAi%2BiAVqwnhpNtez8X%2Bi7lryC
- d7Ya2NSXTehFkMxd%2Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Support group for family and friends.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. John the Baptist family bulletin\,
+  Dec 20\, 2026\, page 9. https://bulletins.discovermass.com/download.php
+ ?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6Ud
+ qrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-2-eveed5191-20261221@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Catholic in Recovery: General Addiction at St. John the Baptist
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270212T045959Z
 LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
  5030
-DESCRIPTION:12-step group\; contact Jill at 812-571-3070.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: St. John the Baptist family bu
- lletin\, Dec 13\, 2026\, page 9. https://bulletins.discovermass.com/down
- load.php?bulletin=2BnWmfG8bFTRLRIMSE8gGC2AUAi%2BiAVqwnhpNtez8X%2Bi7lryCd
- 7Ya2NSXTehFkMxd%2Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\nUnoffici
+DESCRIPTION:12-Step group.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. John the Baptist family bulletin\, Dec 20\, 2026\, page 9
+ . https://bulletins.discovermass.com/download.php?bulletin=fFNSGKrjnIy%2
+ FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc
+ 2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-conf0afc3-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confessions at St. John the Baptist
+DTSTART;TZID=America/New_York:20261222T080000
+DTEND;TZID=America/New_York:20261222T083000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
+LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
+ 5030
+DESCRIPTION:Until finished.\nEnd time not printed\, so it is set to 30 mi
+ nutes.\nSource: St. John the Baptist family bulletin\, Dec 20\, 2026\, p
+ age 2. https://bulletins.discovermass.com/download.php?bulletin=fFNSGKrj
+ nIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Z
+ gqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-cone7a48a-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confessions at St. John the Baptist
+DTSTART;TZID=America/New_York:20261222T181500
+DTEND;TZID=America/New_York:20261222T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
+LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
+ 5030
+DESCRIPTION:Reconciliation.\nSource: St. John the Baptist family bulletin
+ \, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.p
+ hp?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6
+ UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnoffici
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-2-youbc0a78-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:PSR Classes at St. John the Baptist
-DTSTART;TZID=America/New_York:20261220T095000
-DTEND;TZID=America/New_York:20261220T105000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
-LOCATION:St. John's School\, St. John the Baptist\, 10010 Carolina Trace 
- Rd\, Harrison\, OH 45030
-DESCRIPTION:Grades 1 to 6.\nSource: St. John the Baptist family bulletin\
- , Dec 13\, 2026\, page 8. https://bulletins.discovermass.com/download.ph
- p?bulletin=2BnWmfG8bFTRLRIMSE8gGC2AUAi%2BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NSX
- TehFkMxd%2Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\nUnofficial. Che
- ck the bulletin before you go.
+UID:SW-2-con1e527a-20261219@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confessions at St. John the Baptist
+DTSTART;TZID=America/New_York:20261219T080000
+DTEND;TZID=America/New_York:20261219T090000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
+ 5030
+DESCRIPTION:Saturday reconciliation.\nSource: St. John the Baptist family
+  bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8t
+ cJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-2-you4b4e72-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:PSR Jr. High Classes at St. John the Baptist
+UID:SW-2-ado2f9bd7-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Adoration Chapel at St. John the Baptist
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270211
+LOCATION:Adoration Chapel\, St. John the Baptist\, 10010 Carolina Trace R
+ d\, Harrison\, OH 45030
+DESCRIPTION:Available 24/7\; call office for evening access.\nNo time pri
+ nted.\nSource: St. John the Baptist family bulletin\, Dec 20\, 2026\, pa
+ ge 2. https://bulletins.discovermass.com/download.php?bulletin=fFNSGKrjn
+ Iy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zg
+ qbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-eve8607dd-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:PSR Grades 1-6 at St. John the Baptist
+DTSTART;TZID=America/New_York:20261220T095000
+DTEND;TZID=America/New_York:20261220T105000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
+ 5030
+DESCRIPTION:Classes resume January 10.\nSource: St. John the Baptist fami
+ ly bulletin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com
+ /download.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS
+ 8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-2-eve5b3c48-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:PSR Grades 7-8 at St. John the Baptist
 DTSTART;TZID=America/New_York:20261220T184500
 DTEND;TZID=America/New_York:20261220T201500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
-LOCATION:St. John's School\, St. John the Baptist\, 10010 Carolina Trace 
- Rd\, Harrison\, OH 45030
-DESCRIPTION:Grades 7 and 8.\nSource: St. John the Baptist family bulletin
- \, Dec 13\, 2026\, page 8. https://bulletins.discovermass.com/download.p
- hp?bulletin=2BnWmfG8bFTRLRIMSE8gGC2AUAi%2BiAVqwnhpNtez8X%2Bi7lryCd7Ya2NS
- XTehFkMxd%2Fw8fAw8XiEAYeDZuX2MoWqcvtkVlwt5Q8lqLgfUawc%3D\nUnofficial. Ch
- eck the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+LOCATION:St. John the Baptist\, 10010 Carolina Trace Rd\, Harrison\, OH 4
+ 5030
+DESCRIPTION:Classes resume January 10.\nSource: St. John the Baptist fami
+ ly bulletin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com
+ /download.php?bulletin=fFNSGKrjnIy%2FNDl%2FzrJcRac6g8FmUJKbg5diAXufc9rlS
+ 8tcJ%2B9mw6UdqrkUq6oq7iWrwSNm7Zgqbvc2dom%2Fd5PgkZa5a3pA%2BU%2BJzpCXmhY%3
+ D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

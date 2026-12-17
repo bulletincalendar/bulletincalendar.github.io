@@ -24,234 +24,329 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-40-you18113d-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Faith Formation Classes at St. Michael the Archangel
-DTSTART;TZID=America/New_York:20261216T180000
-DTEND;TZID=America/New_York:20261216T190000
-LOCATION:SMS and Gym\, St. Michael the Archangel\, St. Michael the Archan
- gel\, Schererville\, OH
-DESCRIPTION:Faith formation classes.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 13\
- , 2026\, page 10. https://stmichaelparish.life/wp-content/uploads/2026-D
- ecember-13-Final-Email.pdf\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-40-lit5e2a2f-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Advent Evening Prayer at St. Michael the Archangel
-DTSTART;TZID=America/New_York:20261216T190000
-DTEND;TZID=America/New_York:20261216T200000
-LOCATION:Church\, St. Michael the Archangel\, St. Michael the Archangel\,
-  Schererville\, OH
-DESCRIPTION:Advent evening prayer.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 13\, 
- 2026\, page 10. https://stmichaelparish.life/wp-content/uploads/2026-Dec
- ember-13-Final-Email.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-40-litbbc676-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Anointing Mass at St. Michael the Archangel
-DTSTART;TZID=America/New_York:20261219T080000
-DTEND;TZID=America/New_York:20261219T090000
-LOCATION:Chapel\, St. Michael the Archangel\, St. Michael the Archangel\,
-  Schererville\, OH
-DESCRIPTION:Anointing Mass.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: St. Michael the Archangel family bulletin\, Dec 13\, 2026\, 
- page 4. https://stmichaelparish.life/wp-content/uploads/2026-December-13
- -Final-Email.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-40-con428927-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Confessions at St. Michael the Archangel
-DTSTART;TZID=America/New_York:20261219T153000
-DTEND;TZID=America/New_York:20261219T163000
-LOCATION:Chapel\, St. Michael the Archangel\, St. Michael the Archangel\,
-  Schererville\, OH
-DESCRIPTION:Saturday confession time.\nSource: St. Michael the Archangel 
- family bulletin\, Dec 13\, 2026\, page 10. https://stmichaelparish.life/
- wp-content/uploads/2026-December-13-Final-Email.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-40-you164b29-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Radiate Oplatki Sales at St. Michael the Archangel
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-LOCATION:Gathering Space\, St. Michael the Archangel\, St. Michael the Ar
- changel\, Schererville\, OH
-DESCRIPTION:Before and after 5:00 PM Mass.\nNo time printed.\nSource: St.
-  Michael the Archangel family bulletin\, Dec 13\, 2026\, page 10. https:
- //stmichaelparish.life/wp-content/uploads/2026-December-13-Final-Email.p
- df\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-40-deaae8923-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Advent Project Ornament Drop-Off Deadline at St. Michael the Arch
- angel
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Church Gift Boxes\, St. Michael the Archangel\, St. Michael the 
- Archangel\, Schererville\, OH
-DESCRIPTION:Bring donation and ornament back to Church.\nNo time printed.
- \nSource: St. Michael the Archangel family bulletin\, Dec 13\, 2026\, pa
- ge 4. https://stmichaelparish.life/wp-content/uploads/2026-December-13-F
- inal-Email.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-40-you234400-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+UID:GRY-40-eve087778-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:Faith Formation Sunday Family Class at St. Michael the Archangel
 DTSTART;TZID=America/New_York:20261220T093000
 DTEND;TZID=America/New_York:20261220T103000
 LOCATION:SMS Gym\, St. Michael the Archangel\, St. Michael the Archangel\
  , Schererville\, OH
 DESCRIPTION:Sunday family class.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 13\, 20
- 26\, page 10. https://stmichaelparish.life/wp-content/uploads/2026-Decem
- ber-13-Final-Email.pdf\nUnofficial. Check the bulletin before you go.
+ 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 20
+ 26\, page 11. https://stmichaelparish.life/wp-content/uploads/2026-Decec
+ ember-20-Final-Email.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-eve01c5d7-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:OCIA at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261220T093000
+DTEND;TZID=America/New_York:20261220T103000
+LOCATION:SE and SW Rooms\, St. Michael the Archangel\, St. Michael the Ar
+ changel\, Schererville\, OH
+DESCRIPTION:OCIA session.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Michael the Archangel family bulletin\, Dec 20\, 2026\, pa
+ ge 11. https://stmichaelparish.life/wp-content/uploads/2026-Dececember-2
+ 0-Final-Email.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-40-you2e0c6f-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Radiate Oplatki Sales at St. Michael the Archangel
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 LOCATION:Gathering Space\, St. Michael the Archangel\, St. Michael the Ar
  changel\, Schererville\, OH
-DESCRIPTION:After all Masses.\nNo time printed.\nSource: St. Michael the 
- Archangel family bulletin\, Dec 13\, 2026\, page 6. https://stmichaelpar
- ish.life/wp-content/uploads/2026-December-13-Final-Email.pdf\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:Sales after all Masses\; last weekend.\nNo time printed.\nSou
+ rce: St. Michael the Archangel family bulletin\, Dec 20\, 2026\, page 11
+ . https://stmichaelparish.life/wp-content/uploads/2026-Dececember-20-Fin
+ al-Email.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-40-conaceb8f-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Vietnamese Confessions and Mass at St. Michael the Archangel
+DTSTAMP:20261217T015012Z
+SUMMARY:Vietnamese Confessions and Masses at St. Michael the Archangel
 DTSTART;TZID=America/New_York:20261220T170000
 DTEND;TZID=America/New_York:20261220T173000
 LOCATION:Church\, St. Michael the Archangel\, St. Michael the Archangel\,
   Schererville\, OH
-DESCRIPTION:Vietnamese confessions and Mass.\nEnd time not printed\, so i
- t is set to 30 minutes.\nSource: St. Michael the Archangel family bullet
- in\, Dec 13\, 2026\, page 10. https://stmichaelparish.life/wp-content/up
- loads/2026-December-13-Final-Email.pdf\nUnofficial. Check the bulletin b
- efore you go.
+DESCRIPTION:Vietnamese confessions and Masses.\nEnd time not printed\, so
+  it is set to 30 minutes.\nSource: St. Michael the Archangel family bull
+ etin\, Dec 20\, 2026\, page 11. https://stmichaelparish.life/wp-content/
+ uploads/2026-Dececember-20-Final-Email.pdf\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-40-deaa97d62-20270103@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Good Samaritan Christmas Card Donations End at St. Michael the Ar
- changel
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-LOCATION:Sunday Offering\, Parish Drop Box\, Gathering Space\, St. Michae
- l the Archangel\, St. Michael the Archangel\, Schererville\, OH
-DESCRIPTION:Donations collected through January 3.\nNo time printed.\nSou
- rce: St. Michael the Archangel family bulletin\, Dec 13\, 2026\, page 4.
-  https://stmichaelparish.life/wp-content/uploads/2026-December-13-Final-
- Email.pdf\nUnofficial. Check the bulletin before you go.
+UID:GRY-40-condb2321-20261221@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Advent Evening Penance Service at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261221T190000
+DTEND;TZID=America/New_York:20261221T193000
+LOCATION:Church\, St. Michael the Archangel\, St. Michael the Archangel\,
+  Schererville\, OH
+DESCRIPTION:Advent evening penance service.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Michael the Archangel family bulleti
+ n\, Dec 20\, 2026\, page 11. https://stmichaelparish.life/wp-content/upl
+ oads/2026-Dececember-20-Final-Email.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-40-dea35aacf-20270110@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Who Am I to Judge Sign-Ups at St. Michael the Archangel
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-LOCATION:Gathering Space\, St. Michael the Archangel\, St. Michael the Ar
- changel\, Schererville\, OH
-DESCRIPTION:Sign-ups after Masses Jan 2-3 and 9-10\; $15 study guide.\nNo
-  time printed.\nSource: St. Michael the Archangel family bulletin\, Dec 
- 13\, 2026\, page 6. https://stmichaelparish.life/wp-content/uploads/2026
- -December-13-Final-Email.pdf\nUnofficial. Check the bulletin before you 
+UID:GRY-40-lita8db84-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Mass and Our Lady of Perpetual Help Devotion at St. Michael the A
+ rchangel
+DTSTART;TZID=America/New_York:20261222T070000
+DTEND;TZID=America/New_York:20261222T080000
+LOCATION:Chapel\, St. Michael the Archangel\, St. Michael the Archangel\,
+  Schererville\, OH
+DESCRIPTION:Tuesday Mass with OLPH devotion.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Michael the Archangel family bulletin\,
+  Dec 20\, 2026\, page 11. https://stmichaelparish.life/wp-content/upload
+ s/2026-Dececember-20-Final-Email.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-felee999a-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Senior GEMS Gameday at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261222T100000
+DTEND;TZID=America/New_York:20261222T110000
+LOCATION:St. Patrick Hall\, St. Michael the Archangel\, St. Michael the A
+ rchangel\, Schererville\, OH
+DESCRIPTION:Senior GEMS gameday.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 20
+ 26\, page 11. https://stmichaelparish.life/wp-content/uploads/2026-Decec
+ ember-20-Final-Email.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-lit9c577d-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Vigil Mass at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:Church\, St. Michael the Archangel\, St. Michael the Archangel\,
+  Schererville\, OH
+DESCRIPTION:Christmas Eve vigil Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20
+ \, 2026\, page 11. https://stmichaelparish.life/wp-content/uploads/2026-
+ Dececember-20-Final-Email.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-lit45d180-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Lessons and Carols at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261224T230000
+DTEND;TZID=America/New_York:20261225T000000
+LOCATION:Church\, St. Michael the Archangel\, St. Michael the Archangel\,
+  Schererville\, OH
+DESCRIPTION:Christmas Eve lessons and carols.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Michael the Archangel family bulletin\
+ , Dec 20\, 2026\, page 11. https://stmichaelparish.life/wp-content/uploa
+ ds/2026-Dececember-20-Final-Email.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-lit237327-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Midnight Mass at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Church\, St. Michael the Archangel\, St. Michael the Archangel\,
+  Schererville\, OH
+DESCRIPTION:Christmas Midnight Mass.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\
+ , 2026\, page 11. https://stmichaelparish.life/wp-content/uploads/2026-D
+ ececember-20-Final-Email.pdf\nUnofficial. Check the bulletin before you 
  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-40-eve02d29f-20270111@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Theology Uncorked with Fr. Zachary Glick at St. Michael the Archa
- ngel
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+UID:GRY-40-lit20889c-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Mass at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T083000
+LOCATION:Church\, St. Michael the Archangel\, St. Michael the Archangel\,
+  Schererville\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
+ 6\, page 11. https://stmichaelparish.life/wp-content/uploads/2026-Decece
+ mber-20-Final-Email.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-lit54d710-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Mass at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:Church\, St. Michael the Archangel\, St. Michael the Archangel\,
+  Schererville\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
+ 6\, page 11. https://stmichaelparish.life/wp-content/uploads/2026-Decece
+ mber-20-Final-Email.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-lit42297c-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Bilingual Christmas Mass at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261225T113000
+DTEND;TZID=America/New_York:20261225T123000
+LOCATION:Church\, St. Michael the Archangel\, St. Michael the Archangel\,
+  Schererville\, OH
+DESCRIPTION:Bilingual Christmas Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20
+ \, 2026\, page 11. https://stmichaelparish.life/wp-content/uploads/2026-
+ Dececember-20-Final-Email.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-confe9d10-20261226@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Confessions at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+LOCATION:Chapel\, St. Michael the Archangel\, St. Michael the Archangel\,
+  Schererville\, OH
+DESCRIPTION:Extra confession time.\nSource: St. Michael the Archangel fam
+ ily bulletin\, Dec 20\, 2026\, page 11. https://stmichaelparish.life/wp-
+ content/uploads/2026-Dececember-20-Final-Email.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-eve318ccb-20261227@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:OCIA at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261227T093000
+DTEND;TZID=America/New_York:20261227T103000
+LOCATION:SE and SW Rooms\, St. Michael the Archangel\, St. Michael the Ar
+ changel\, Schererville\, OH
+DESCRIPTION:OCIA session.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Michael the Archangel family bulletin\, Dec 20\, 2026\, pa
+ ge 11. https://stmichaelparish.life/wp-content/uploads/2026-Dececember-2
+ 0-Final-Email.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-fel33133e-20261228@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Thank You Reception for Ministry and Parish Volunteers at St. Mic
+ hael the Archangel
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
 LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Schererv
  ille\, OH
-DESCRIPTION:Save the date\; more information to follow.\nNo time printed.
- \nSource: St. Michael the Archangel family bulletin\, Dec 13\, 2026\, pa
- ge 5. https://stmichaelparish.life/wp-content/uploads/2026-December-13-F
- inal-Email.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Thank-you reception for volunteers.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Michael the Archangel family bulleti
+ n\, Dec 20\, 2026\, page 11. https://stmichaelparish.life/wp-content/upl
+ oads/2026-Dececember-20-Final-Email.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-deaa97d62-20270103@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Trim a Tree for Good Samaritan Ministry at St. Michael the Archan
+ gel
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Gathering Space or Parish Drop Box\, St. Michael the Archangel\,
+  St. Michael the Archangel\, Schererville\, OH
+DESCRIPTION:Christmas card donations collected through Jan 3.\nNo time pr
+ inted.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
+ 6\, page 6. https://stmichaelparish.life/wp-content/uploads/2026-Dececem
+ ber-20-Final-Email.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-dea07810f-20270106@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Keep Christ in Christmas Art Contest Deadline at St. Michael the 
+ Archangel
+DTSTART;TZID=America/New_York:20270106T150000
+DTEND;TZID=America/New_York:20270106T151500
+LOCATION:School Main Office or Parish Office\, St. Michael the Archangel\
+ , St. Michael the Archangel\, Schererville\, OH
+DESCRIPTION:Drawings due for K of C contest.\nSource: St. Michael the Arc
+ hangel family bulletin\, Dec 20\, 2026\, page 8. https://stmichaelparish
+ .life/wp-content/uploads/2026-Dececember-20-Final-Email.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-evefba6eb-20270111@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Theology Uncorked at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20270111T180000
+DTEND;TZID=America/New_York:20270111T190000
+LOCATION:St. Patrick Hall\, St. Michael the Archangel\, St. Michael the A
+ rchangel\, Schererville\, OH
+DESCRIPTION:Fr. Zach talk\; sign-up required.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Michael the Archangel family bulletin\
+ , Dec 20\, 2026\, page 6. https://stmichaelparish.life/wp-content/upload
+ s/2026-Dececember-20-Final-Email.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-you0a4f22-20270116@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Youth Basketball Free Throw Contest
+DTSTART;TZID=America/New_York:20270116T073000
+DTEND;TZID=America/New_York:20270116T113000
+LOCATION:St. John Evangelist School Gym\, St. John
+DESCRIPTION:K of C free throw contest for ages 9-14.\nSource: St. Michael
+  the Archangel family bulletin\, Dec 20\, 2026\, page 9. https://stmicha
+ elparish.life/wp-content/uploads/2026-Dececember-20-Final-Email.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-40-evebf510d-20270120@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Who Am I to Judge? at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20270120T190000
+DTEND;TZID=America/New_York:20270120T203000
+LOCATION:St. Patrick Hall\, St. Michael the Archangel\, St. Michael the A
+ rchangel\, Schererville\, OH
+DESCRIPTION:Edward Sri series\; weekly through March 17.\nSource: St. Mic
+ hael the Archangel family bulletin\, Dec 20\, 2026\, page 7. https://stm
+ ichaelparish.life/wp-content/uploads/2026-Dececember-20-Final-Email.pdf\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-40-fel8d5db3-20270123@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Annual Soup or Chili Dinner at St. Michael the Archangel
+DTSTAMP:20261217T015012Z
+SUMMARY:Annual Soup & Chili Cook-Off at St. Michael the Archangel
 DTSTART;TZID=America/New_York:20270123T180000
 DTEND;TZID=America/New_York:20270123T200000
 LOCATION:St. Michael Parish Hall\, St. Michael the Archangel\, St. Michae
  l the Archangel\, Schererville\, OH
-DESCRIPTION:$10 per person\; chili contest\; entries due 5:30 PM.\nSource
- : St. Michael the Archangel family bulletin\, Dec 13\, 2026\, page 9. ht
- tps://stmichaelparish.life/wp-content/uploads/2026-December-13-Final-Ema
- il.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Crockpot entries due by 5:30 PM.\nSource: St. Michael the Arc
+ hangel family bulletin\, Dec 20\, 2026\, page 8. https://stmichaelparish
+ .life/wp-content/uploads/2026-Dececember-20-Final-Email.pdf\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-40-adoefb4e0-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+UID:GRY-40-adoefb4e0-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:Eucharistic Adoration at St. Michael the Archangel
-DTSTART;TZID=America/New_York:20261216T130000
-DTEND;TZID=America/New_York:20261216T160000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
+DTSTART;TZID=America/New_York:20261223T130000
+DTEND;TZID=America/New_York:20261223T160000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
 LOCATION:Chapel\, St. Michael the Archangel\, St. Michael the Archangel\,
   Schererville\, OH
-DESCRIPTION:Weekly Wednesday adoration in the Chapel.\nSource: St. Michae
- l the Archangel family bulletin\, Dec 13\, 2026\, page 4. https://stmich
- aelparish.life/wp-content/uploads/2026-December-13-Final-Email.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-40-eve5b2d31-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Catholic Bible Study at St. Michael the Archangel
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270210
-LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Schererv
- ille\, OH
-DESCRIPTION:Weekly Wednesday Bible study\; no time printed.\nNo time prin
- ted.\nSource: St. Michael the Archangel family bulletin\, Dec 13\, 2026\
- , page 2. https://stmichaelparish.life/wp-content/uploads/2026-December-
- 13-Final-Email.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Weekly adoration\; Advent Wednesdays.\nSource: St. Michael th
+ e Archangel family bulletin\, Dec 20\, 2026\, page 4. https://stmichaelp
+ arish.life/wp-content/uploads/2026-Dececember-20-Final-Email.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-40-con6854e5-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Sacrament of Penance at St. Michael the Archangel
 DTSTART;TZID=America/New_York:20261219T153000
 DTEND;TZID=America/New_York:20261219T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
-LOCATION:Chapel\, St. Michael the Archangel\, St. Michael the Archangel\,
-  Schererville\, OH
-DESCRIPTION:Regular Saturday confession time.\nSource: St. Michael the Ar
- changel family bulletin\, Dec 13\, 2026\, page 2. https://stmichaelparis
- h.life/wp-content/uploads/2026-December-13-Final-Email.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-40-eve749bf2-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:Who Am I to Judge? (Edward Sri) at St. Michael the Archangel
-DTSTART;TZID=America/New_York:20261216T190000
-DTEND;TZID=America/New_York:20261216T203000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
-LOCATION:St. Patrick Hall\, St. Michael the Archangel\, St. Michael the A
- rchangel\, Schererville\, OH
-DESCRIPTION:Eight weekly sessions\, Jan 20 through Mar 17\, 2027.\nSource
- : St. Michael the Archangel family bulletin\, Dec 13\, 2026\, page 6. ht
- tps://stmichaelparish.life/wp-content/uploads/2026-December-13-Final-Ema
- il.pdf\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Schererv
+ ille\, OH
+DESCRIPTION:Regular Saturday confession times.\nSource: St. Michael the A
+ rchangel family bulletin\, Dec 20\, 2026\, page 2. https://stmichaelpari
+ sh.life/wp-content/uploads/2026-Dececember-20-Final-Email.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

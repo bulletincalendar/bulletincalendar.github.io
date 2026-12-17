@@ -23,4 +23,28 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-35-eveb7295d-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Church Decorating at Sacred Heart Mission
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Sacred Heart Mission\, Sacred Heart Mission\, Salem\, OH
+DESCRIPTION:After Mass\; all help appreciated.\nNo time printed.\nSource:
+  St. James the Apostle family bulletin\, Dec 13\, 2026\, page 1. https:/
+ /stjamesparishclarksburg.org/download/dec-13-2026/?wpdmdl=1343&refresh=6
+ b23039b3dc671797456795\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-35-eve369f48-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Caroling
+DTSTART;TZID=America/New_York:20261220T133000
+DTEND;TZID=America/New_York:20261220T150000
+LOCATION:St. James the Apostle Family of Parishes
+DESCRIPTION:Religious education\; location not printed.\nSource: St. Jame
+ s the Apostle family bulletin\, Dec 13\, 2026\, page 1. https://stjamesp
+ arishclarksburg.org/download/dec-13-2026/?wpdmdl=1343&refresh=6b23039b3d
+ c671797456795\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

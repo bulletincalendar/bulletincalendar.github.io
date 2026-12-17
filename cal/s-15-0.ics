@@ -24,54 +24,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-15-felae72c4-20261217@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Parish Christmas Social
-DTSTART;TZID=America/New_York:20261217T160000
-DTEND;TZID=America/New_York:20261217T170000
-LOCATION:Grove Park Grille\, 6735 Kellogg Rd
-DESCRIPTION:Begins around 4 p.m.\; bring a gift for the $20 Secret Santa.
- \nEnd time not printed\, so it is set to 1 hour.\nSource: Jesuit Parish 
- Family family bulletin\, Dec 13\, 2026\, page 2. https://stxchurch.org/w
- p-content/uploads/2026/12/2026-12-13.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-15-lit78835a-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:World Day of Peace Mass
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:Church of the Resurrection\, 1619 California Ave\, Bond Hill
-DESCRIPTION:Multicultural Mass with Fr. Damian\; reception follows.\nEnd 
- time not printed\, so it is set to 1 hour.\nSource: Jesuit Parish Family
-  family bulletin\, Dec 13\, 2026\, page 3. https://stxchurch.org/wp-cont
- ent/uploads/2026/12/2026-12-13.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-15-dea78b627-20270111@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Winter Retreat Registration Deadline
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-LOCATION:Jesuit Parish Family Family of Parishes
-DESCRIPTION:Register by scanning the QR code in the bulletin.\nNo time pr
- inted.\nSource: Jesuit Parish Family family bulletin\, Dec 13\, 2026\, p
- age 3. https://stxchurch.org/wp-content/uploads/2026/12/2026-12-13.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-15-eve5803d8-20270122@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:Parish Family Winter Retreat at St. Robert Bellarmine
+DTSTAMP:20261217T015012Z
+SUMMARY:Jesuit Parish Family Winter Retreat at St. Robert Bellarmine
 DTSTART;TZID=America/New_York:20270122T190000
 DTEND;TZID=America/New_York:20270122T203000
-LOCATION:St. Robert Bellarmine\, 3801 St Francis Xavier Way\, Cincinnati\
- , OH 45207
-DESCRIPTION:Theme: Creating Space for Jesus to Dwell in Our Hearts and Ho
- mes.\nSource: Jesuit Parish Family family bulletin\, Dec 13\, 2026\, pag
- e 3. https://stxchurch.org/wp-content/uploads/2026/12/2026-12-13.pdf\nUn
- official. Check the bulletin before you go.
+LOCATION:Bellarmine Chapel\, St. Robert Bellarmine\, 3801 St Francis Xavi
+ er Way\, Cincinnati\, OH 45207
+DESCRIPTION:Friday session\; welcomes Church of the Resurrection members.
+ \nSource: Jesuit Parish Family family bulletin\, Dec 20\, 2026\, page 2.
+  https://stxchurch.org/wp-content/uploads/2026/12/2026-12-20.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -23,4 +23,30 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-18-lit53f0a6-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Rosary for World Peace at Christ the King
+DTSTART;TZID=America/New_York:20261220T103500
+DTEND;TZID=America/New_York:20261220T113500
+LOCATION:Christ the King\, Christ the King\, Dunbar\, OH
+DESCRIPTION:Led by Betsy Green.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Christ the King family bulletin\, Dec 13\, 2026\, page 3
+ . https://triparishwv.org/download/december-13-2026-bulletin/?wpdmdl=231
+ 0&refresh=6b23030287bec1797456642\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-18-eve432edb-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Food Pantry Donation: Canned Tomatoes\, Sauce or Paste
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Christ the King Family of Parishes
+DESCRIPTION:Bring items on December 20 for Food Pantry.\nNo time printed.
+ \nSource: Christ the King family bulletin\, Dec 13\, 2026\, page 3. http
+ s://triparishwv.org/download/december-13-2026-bulletin/?wpdmdl=2310&refr
+ esh=6b23030287bec1797456642\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
 END:VCALENDAR

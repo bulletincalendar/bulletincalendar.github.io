@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-22-eveb229b1-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
-SUMMARY:OCIA: The Bible & the Sacraments at Sacred Heart
-DTSTART;TZID=America/New_York:20261216T183000
-DTEND;TZID=America/New_York:20261216T200000
-LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
-DESCRIPTION:Week 14\; contact Katie Wise for more information.\nSource: S
- acred Heart family bulletin\, Dec 13\, 2026\, page 3. https://files.ecat
- holic.com/5289/bulletins/20261213.pdf\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LEX-22-ado1948f1-20261218@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Eucharistic Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20261218T090000
 DTEND;TZID=America/New_York:20261218T180000
@@ -48,7 +36,7 @@ DESCRIPTION:Sign-up in the lobby.\nSource: Sacred Heart family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-eve2944da-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:The Inn That Had No Room at Sacred Heart
 DTSTART;TZID=America/New_York:20261220T180000
 DTEND;TZID=America/New_York:20261220T190000
@@ -60,7 +48,7 @@ DESCRIPTION:Musical drama\; refreshments 5:00 PM\, all welcome.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-conbd5738-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Advent Penance Service at Sacred Heart
 DTSTART;TZID=America/New_York:20261222T183000
 DTEND;TZID=America/New_York:20261222T190000
@@ -72,7 +60,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-lit30106e-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -84,7 +72,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-lit267dfb-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Vigil Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261224T210000
 DTEND;TZID=America/New_York:20261224T220000
@@ -96,7 +84,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-lit18fd95-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -108,7 +96,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-dea47ca5c-20261230@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Food Drop-Off for Williamsburg Food Giveaway
 DTSTART;TZID=America/New_York:20261230T154500
 DTEND;TZID=America/New_York:20261230T160000
@@ -120,7 +108,7 @@ DESCRIPTION:Needs fried potatoes and dessert for 30 people.\nSource: Sacr
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-lit480ea8-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:New Year's Eve Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T220000
 DTEND;TZID=America/New_York:20261231T230000
@@ -131,12 +119,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-22-youcfd2ba-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+UID:LEX-22-youcfd2ba-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:Youth Group at Sacred Heart
-DTSTART;TZID=America/New_York:20261216T183000
-DTEND;TZID=America/New_York:20261216T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T193000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
 LOCATION:Gym\, Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:Middle and high school students welcome.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 
@@ -145,11 +133,11 @@ DESCRIPTION:Middle and high school students welcome.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-con3c81bc-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Sacrament of Reconciliation at Sacred Heart
 DTSTART;TZID=America/New_York:20261219T151500
 DTEND;TZID=America/New_York:20261219T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 13\, 2026\, page 1
  . https://files.ecatholic.com/5289/bulletins/20261213.pdf\nUnofficial. C
@@ -157,11 +145,11 @@ DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 13\, 2026\, page 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-con57b14e-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Sacrament of Reconciliation at Sacred Heart
 DTSTART;TZID=America/New_York:20261220T084500
 DTEND;TZID=America/New_York:20261220T094500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:Also by appointment.\nSource: Sacred Heart family bulletin\, 
  Dec 13\, 2026\, page 1. https://files.ecatholic.com/5289/bulletins/20261
@@ -169,11 +157,11 @@ DESCRIPTION:Also by appointment.\nSource: Sacred Heart family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-adod72fe5-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Eucharistic Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20261220T084500
 DTEND;TZID=America/New_York:20261220T094500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 13\, 2026\, page 1
  . https://files.ecatholic.com/5289/bulletins/20261213.pdf\nUnofficial. C
@@ -181,11 +169,11 @@ DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 13\, 2026\, page 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-ado285e35-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Eucharistic Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T180000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270211T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270212T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:First Fridays adoration.\nSource: Sacred Heart family bulleti
  n\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/5289/bulletins/2
@@ -193,11 +181,11 @@ DESCRIPTION:First Fridays adoration.\nSource: Sacred Heart family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-ado2f0bfc-20261218@bulletin-to-calendar
-DTSTAMP:20261216T221037Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Eucharistic Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20261218T090000
 DTEND;TZID=America/New_York:20261218T180000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270211T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270212T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:Third Fridays adoration.\nSource: Sacred Heart family bulleti
  n\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/5289/bulletins/2

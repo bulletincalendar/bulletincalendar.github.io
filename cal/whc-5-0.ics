@@ -23,4 +23,113 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-5-eveba3317-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Cleaners Needed to Freshen Church
+DTSTART;TZID=America/New_York:20261217T090000
+DTEND;TZID=America/New_York:20261217T100000
+LOCATION:Annunciation of Our Lord Family of Parishes
+DESCRIPTION:Bring mop\, rags\, cleaners\; many hands.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Annunciation of Our Lord family bu
+ lletin\, Dec 13\, 2026\, page 1. https://aoolsa.org/download/december-13
+ -2026/?wpdmdl=1256&refresh=6b2302cf77d721797456591\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-5-youf27cdb-20261217@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:AOOL Young Adult Group at Annunciation of Our Lord
+DTSTART;TZID=America/New_York:20261217T183000
+DTEND;TZID=America/New_York:20261217T193000
+LOCATION:Annunciation of Our Lord\, Annunciation of Our Lord\, Fort Ashby
+ \, OH
+DESCRIPTION:Young Adult Group meets.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Annunciation of Our Lord family bulletin\, Dec 13\,
+  2026\, page 1. https://aoolsa.org/download/december-13-2026/?wpdmdl=125
+ 6&refresh=6b2302cf77d721797456591\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-5-cona83fb1-20261219@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Sacrament of Reconciliation at Annunciation of Our Lord
+DTSTART;TZID=America/New_York:20261219T160000
+DTEND;TZID=America/New_York:20261219T163000
+LOCATION:Annunciation of Our Lord\, Annunciation of Our Lord\, Fort Ashby
+ \, OH
+DESCRIPTION:Before 4:30 PM Mass.\nStart time worked out from the Mass tim
+ e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
+ Annunciation of Our Lord family bulletin\, Dec 13\, 2026\, page 1. https
+ ://aoolsa.org/download/december-13-2026/?wpdmdl=1256&refresh=6b2302cf77d
+ 721797456591\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-5-dea5cef4c-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Giving Tree Gifts Due
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Annunciation of Our Lord Family of Parishes
+DESCRIPTION:Gifts delivered December 21.\nNo time printed.\nSource: Annun
+ ciation of Our Lord family bulletin\, Dec 13\, 2026\, page 1. https://ao
+ olsa.org/download/december-13-2026/?wpdmdl=1256&refresh=6b2302cf77d72179
+ 7456591\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-5-lit9748b8-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Mass at Annunciation of Our Lord
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Annunciation of Our Lord\, Annunciation of Our Lord\, Fort Ashby
+ \, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Annunciation of Our Lord family bulletin\, Dec 13\, 2026
+ \, page 1. https://aoolsa.org/download/december-13-2026/?wpdmdl=1256&ref
+ resh=6b2302cf77d721797456591\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-5-lite8d61f-20261225@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Day Mass at Annunciation of Our Lord
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Annunciation of Our Lord\, Annunciation of Our Lord\, Fort Ashby
+ \, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Annunciation of Our Lord family bulletin\, Dec 13\, 2026
+ \, page 1. https://aoolsa.org/download/december-13-2026/?wpdmdl=1256&ref
+ resh=6b2302cf77d721797456591\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-5-lite3185f-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:New Year's Day Mass at Annunciation of Our Lord
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Annunciation of Our Lord\, Annunciation of Our Lord\, Fort Ashby
+ \, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Annunciation of Our Lord family bulletin\, Dec 13\, 2026\, pa
+ ge 1. https://aoolsa.org/download/december-13-2026/?wpdmdl=1256&refresh=
+ 6b2302cf77d721797456591\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-5-con7f84b1-20261219@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Sacrament of Reconciliation at Annunciation of Our Lord
+DTSTART;TZID=America/New_York:20261219T160000
+DTEND;TZID=America/New_York:20261219T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+LOCATION:Annunciation of Our Lord\, Annunciation of Our Lord\, Fort Ashby
+ \, OH
+DESCRIPTION:Before Saturday Mass.\nStart time worked out from the Mass ti
+ me printed.\nSource: Annunciation of Our Lord family bulletin\, Dec 13\,
+  2026\, page 1. https://aoolsa.org/download/december-13-2026/?wpdmdl=125
+ 6&refresh=6b2302cf77d721797456591\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
 END:VCALENDAR

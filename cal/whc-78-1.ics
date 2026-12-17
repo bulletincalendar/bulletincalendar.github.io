@@ -24,4 +24,18 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-78-lit7b27d2-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Mass at Our Lady of Seven Dolors Mission
+DTSTART;TZID=America/New_York:20261224T213000
+DTEND;TZID=America/New_York:20261224T223000
+LOCATION:Our Lady of Seven Dolors Mission\, Our Lady of Seven Dolors Miss
+ ion\, Triadelphia\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
+ incent de Paul family bulletin\, Dec 13\, 2026\, page 5. https://saintvi
+ ncentparish.org/download/svdp-bulletin-2026-12-13-3rd-sunday-of-advent/?
+ wpdmdl=14766&refresh=6b2304bfbc0fc1797457087\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
 END:VCALENDAR

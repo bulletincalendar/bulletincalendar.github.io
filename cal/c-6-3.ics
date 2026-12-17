@@ -23,16 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:C-6-eve5d4237-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
-SUMMARY:NAMI Family and Friends Free Seminar
-DTSTART;TZID=America/New_York:20261216T183000
-DTEND;TZID=America/New_York:20261216T203000
-LOCATION:St. Stephen Family of Parishes
-DESCRIPTION:Free online seminar\; register at nami-bc.org/class-registrat
- ion.\nSource: St. Stephen family bulletin\, Dec 13\, 2026\, page 7. http
- s://files.ecatholic.com/38715/bulletins/20261213.pdf\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
 END:VCALENDAR

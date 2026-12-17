@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:STB-12-lit707a3f-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. Gabriel
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -38,7 +38,7 @@ DESCRIPTION:Holiday Mass schedule.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-lit44c3b9-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at St. Gabriel
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -51,7 +51,7 @@ DESCRIPTION:Holiday Mass schedule.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-lit720e85-20270101@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:New Year's Day Mass at St. Gabriel
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -64,7 +64,7 @@ DESCRIPTION:Holiday Mass schedule.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:2026 Diocesan Parish Share Campaign
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -77,7 +77,7 @@ DESCRIPTION:Gifts accepted through December 31.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-feld990a2-20270103@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Parish Epiphany Pot Luck
 DTSTART;TZID=America/New_York:20270103T130000
 DTEND;TZID=America/New_York:20270103T140000
@@ -91,11 +91,11 @@ DESCRIPTION:Both parishes invited\; bring side dish or dessert.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-cond1533d-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Confession at St. Gabriel
 DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T144500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
 LOCATION:St. Gabriel\, St. Gabriel\, Minerva\, OH
 DESCRIPTION:Other times by request.\nSource: St. Gabriel Minerva and St. 
  Francis Xavier Malvern family bulletin\, Dec 6\, 2026\, page 2. http://w
@@ -104,11 +104,11 @@ DESCRIPTION:Other times by request.\nSource: St. Gabriel Minerva and St.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-evedd789d-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:OCIA Meetings
 DTSTART;TZID=America/New_York:20261222T190000
 DTEND;TZID=America/New_York:20261222T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
 LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
  ishes
 DESCRIPTION:Invitation to the Catholic faith\; contact Fr. Cinson.\nEnd t
@@ -119,11 +119,11 @@ DESCRIPTION:Invitation to the Catholic faith\; contact Fr. Cinson.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-you4e1841-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Parish School of Religion (K-6) at St. Gabriel
 DTSTART;TZID=America/New_York:20261220T090000
 DTEND;TZID=America/New_York:20261220T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
 LOCATION:SG Upper Classroom Area\, St. Gabriel\, St. Gabriel\, Minerva\, 
  OH
 DESCRIPTION:Contact Casey Milano 330-936-2236.\nSource: St. Gabriel Miner
@@ -133,11 +133,11 @@ DESCRIPTION:Contact Casey Milano 330-936-2236.\nSource: St. Gabriel Miner
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-youed97f0-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Confirmation Class
 DTSTART;TZID=America/New_York:20261220T090000
 DTEND;TZID=America/New_York:20261220T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
 LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
  ishes
 DESCRIPTION:Meets in Annex classroom\; contact Casey Milano.\nSource: St.
@@ -147,11 +147,11 @@ DESCRIPTION:Meets in Annex classroom\; contact Casey Milano.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-dead804c2-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/New_York:20261222T120000
 DTEND;TZID=America/New_York:20261222T121500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
 LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
  ishes
 DESCRIPTION:Items submitted in writing to parish office.\nSource: St. Gab

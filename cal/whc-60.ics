@@ -23,4 +23,70 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-60-evecc10a9-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Decorating of Sanctuary at Our Lady of the Hills
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Sanctuary\, Our Lady of the Hills\, Our Lady of the Hills\, Elkv
+ iew\, OH
+DESCRIPTION:Help decorate sanctuary after Mass.\nNo time printed.\nSource
+ : Our Lady of the Hills family bulletin\, Dec 20\, 2026\, page 4. https:
+ //ourladyofthehills.com/download/bulletin-december-20-2026/?wpdmdl=2327&
+ refresh=6b2303e04e8a61797456864\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-60-lit727f62-20261224@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Christmas Eve Mass at Our Lady of the Hills
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Our Lady of the Hills\, Our Lady of the Hills\, Elkview\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of the Hills family bulletin\, Dec 20\, 2026\, 
+ page 2. https://ourladyofthehills.com/download/bulletin-december-20-2026
+ /?wpdmdl=2327&refresh=6b2303e04e8a61797456864\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-60-lit03ee12-20270101@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:New Years Day Mass at Our Lady of the Hills
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:Our Lady of the Hills\, Our Lady of the Hills\, Elkview\, OH
+DESCRIPTION:New Years Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of the Hills family bulletin\, Dec 20\, 2026\, 
+ page 4. https://ourladyofthehills.com/download/bulletin-december-20-2026
+ /?wpdmdl=2327&refresh=6b2303e04e8a61797456864\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-60-concca2ee-20261222@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Reconciliation at Our Lady of the Hills
+DTSTART;TZID=America/New_York:20261222T170000
+DTEND;TZID=America/New_York:20261222T171500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
+LOCATION:Our Lady of the Hills\, Our Lady of the Hills\, Elkview\, OH
+DESCRIPTION:Weekly confession.\nSource: Our Lady of the Hills family bull
+ etin\, Dec 20\, 2026\, page 1. https://ourladyofthehills.com/download/bu
+ lletin-december-20-2026/?wpdmdl=2327&refresh=6b2303e04e8a61797456864\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-60-adoaf26b5-20270105@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Eucharistic Adoration at Our Lady of the Hills
+DTSTART;TZID=America/New_York:20270105T163000
+DTEND;TZID=America/New_York:20270105T173000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270212T045959Z
+LOCATION:Our Lady of the Hills\, Our Lady of the Hills\, Elkview\, OH
+DESCRIPTION:First Tuesday monthly.\nSource: Our Lady of the Hills family 
+ bulletin\, Dec 20\, 2026\, page 1. https://ourladyofthehills.com/downloa
+ d/bulletin-december-20-2026/?wpdmdl=2327&refresh=6b2303e04e8a61797456864
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

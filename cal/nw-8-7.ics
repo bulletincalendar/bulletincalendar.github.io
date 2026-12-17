@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-8-lit0e4bd8-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at Holy Redeemer
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -37,7 +37,7 @@ DESCRIPTION:Livestreamed.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-litc5e0d0-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at Holy Redeemer
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -49,7 +49,7 @@ DESCRIPTION:Livestreamed.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-lit691663-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at Holy Redeemer
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -61,7 +61,7 @@ DESCRIPTION:Livestreamed.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Mass and Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -73,7 +73,7 @@ DESCRIPTION:Holy Mass at 6:30 PM.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-dea876fae-20270122@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Mercer County Right to Life Essay Contest Deadline
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -85,7 +85,7 @@ DESCRIPTION:Essays by email\; grades 9 to 12.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-eve4f6103-20270212@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Adult Life in the Spirit Retreat
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -97,23 +97,23 @@ DESCRIPTION:February 12 to 14.\nNo time printed.\nSource: Christ Our Ligh
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-con0abe97-20261221@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Confession at Holy Redeemer
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T184500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270212T045959Z
 LOCATION:Holy Redeemer\, 120 S Eastmoor Dr\, New Bremen\, OH 45869
 DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 20\, 2026\, pa
  ge 3. https://container.parishesonline.com/bulletins/14/1857/20261220B.p
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-8-conddc192-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+UID:NW-8-conddc192-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:Confession at Holy Redeemer
-DTSTART;TZID=America/New_York:20261216T110000
-DTEND;TZID=America/New_York:20261216T114500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
+DTSTART;TZID=America/New_York:20261223T110000
+DTEND;TZID=America/New_York:20261223T114500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
 LOCATION:Holy Redeemer\, 120 S Eastmoor Dr\, New Bremen\, OH 45869
 DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 20\, 2026\, pa
  ge 3. https://container.parishesonline.com/bulletins/14/1857/20261220B.p
@@ -121,11 +121,11 @@ DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 20\, 2026\, pa
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-con87ce9f-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Confession at Holy Redeemer
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
 LOCATION:Holy Redeemer\, 120 S Eastmoor Dr\, New Bremen\, OH 45869
 DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 20\, 2026\, pa
  ge 3. https://container.parishesonline.com/bulletins/14/1857/20261220B.p
@@ -133,11 +133,11 @@ DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 20\, 2026\, pa
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-ado8f9c6e-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Eucharistic Adoration at Holy Redeemer
 DTSTART;TZID=America/New_York:20261222T073000
 DTEND;TZID=America/New_York:20261222T205000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
 LOCATION:Holy Redeemer\, 120 S Eastmoor Dr\, New Bremen\, OH 45869
 DESCRIPTION:Exposition within 7:30AM Mass\, Benediction 8:50PM.\nSource: 
  Christ Our Light family bulletin\, Dec 20\, 2026\, page 4. https://conta

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-7-lit90b086-20261224@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Eve Mass at St. Michael
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -37,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-litc096df-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at St. Michael
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -49,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-litdb0347-20261225@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Christmas Day Mass at St. Michael
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -61,7 +61,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-eve7ae962-20270117@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Baptism Preparation Class at St. Michael
 DTSTART;TZID=America/New_York:20270117T153000
 DTEND;TZID=America/New_York:20270117T170000
@@ -73,7 +73,7 @@ DESCRIPTION:Required before baptism.\nSource: St. Joseph\, Pillar of Fami
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-eve38e18b-20270206@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Ladies Welcome Retreat at St. Michael
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -85,12 +85,12 @@ DESCRIPTION:Overnight retreat\; spots limited.\nNo time printed.\nSource:
  nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-7-adof1dcee-20261216@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+UID:NW-7-adof1dcee-20261223@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
 SUMMARY:Adoration at St. Michael
-DTSTART;TZID=America/New_York:20261216T082500
-DTEND;TZID=America/New_York:20261216T210000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270211T045959Z
+DTSTART;TZID=America/New_York:20261223T082500
+DTEND;TZID=America/New_York:20261223T210000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
 LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
 DESCRIPTION:Exposition after 8:25 AM Mass\; reposition at 9 PM.\nSource: 
  St. Joseph\, Pillar of Families family bulletin\, Dec 20\, 2026\, page 2
@@ -99,11 +99,11 @@ DESCRIPTION:Exposition after 8:25 AM Mass\; reposition at 9 PM.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-con0e5a57-20261222@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20261222T170000
 DTEND;TZID=America/New_York:20261222T174500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
 LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
 DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Dec
   20\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/1
@@ -111,11 +111,11 @@ DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-con74cb83-20261219@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
 LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
 DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Dec
   20\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/1
@@ -123,11 +123,11 @@ DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-conac7147-20261220@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20261220T101500
 DTEND;TZID=America/New_York:20261220T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
 LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
 DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Dec
   20\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/1
@@ -135,11 +135,11 @@ DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-you660234-20261218@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:Friday Breakfast Club at St. Michael
 DTSTART;TZID=America/New_York:20261218T070000
 DTEND;TZID=America/New_York:20261218T074500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270212T045959Z
 LOCATION:St. Mike's Place\, St. Michael\, 33 Elm St\, Fort Loramie\, OH 4
  5845
 DESCRIPTION:High school students\; donuts and Scripture.\nSource: St. Jos
@@ -149,11 +149,11 @@ DESCRIPTION:High school students\; donuts and Scripture.\nSource: St. Jos
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-eve4cc31a-20261221@bulletin-to-calendar
-DTSTAMP:20261216T221036Z
+DTSTAMP:20261217T015012Z
 SUMMARY:GriefShare Support Group at St. Michael
 DTSTART;TZID=America/New_York:20261221T183000
 DTEND;TZID=America/New_York:20261221T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270211T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270212T045959Z
 LOCATION:Parish Office Center\, Fort Loramie\, St. Michael\, 33 Elm St\, 
  Fort Loramie\, OH 45845
 DESCRIPTION:Mondays Jan 4 to Mar 15\, 2027\; $25.\nSource: St. Joseph\, P

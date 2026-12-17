@@ -23,4 +23,57 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-18-evec2301f-20261219@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Free Soup Kitchen at St. Patrick Mission
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T130000
+LOCATION:St. Patrick Mission\, St. Patrick Mission\, Bancroft\, OH
+DESCRIPTION:Collecting breakfast cereal and kids' soup for Poca food pant
+ ry.\nSource: Christ the King family bulletin\, Dec 13\, 2026\, page 4. h
+ ttps://triparishwv.org/download/december-13-2026-bulletin/?wpdmdl=2310&r
+ efresh=6b23030287bec1797456642\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-18-lit8efd07-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Rosary at St. Patrick Mission
+DTSTART;TZID=America/New_York:20261220T074000
+DTEND;TZID=America/New_York:20261220T084000
+LOCATION:St. Patrick Mission\, St. Patrick Mission\, Bancroft\, OH
+DESCRIPTION:Led by Lisa Bailey.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Christ the King family bulletin\, Dec 13\, 2026\, page 4
+ . https://triparishwv.org/download/december-13-2026-bulletin/?wpdmdl=231
+ 0&refresh=6b23030287bec1797456642\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-18-eve432edb-20261220@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Food Pantry Donation: Canned Tomatoes\, Sauce or Paste
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Christ the King Family of Parishes
+DESCRIPTION:Bring items on December 20 for Food Pantry.\nNo time printed.
+ \nSource: Christ the King family bulletin\, Dec 13\, 2026\, page 3. http
+ s://triparishwv.org/download/december-13-2026-bulletin/?wpdmdl=2310&refr
+ esh=6b23030287bec1797456642\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-18-eve4ae3f8-20270113@bulletin-to-calendar
+DTSTAMP:20261217T015012Z
+SUMMARY:Gabriel Project Walk-In Service at St. Patrick Mission
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270211
+LOCATION:St. Patrick Mission\, St. Patrick Mission\, Bancroft\, OH
+DESCRIPTION:Free diapers\, wipes\, clothes\, baby essentials.\nNo time pr
+ inted.\nSource: Christ the King family bulletin\, Dec 13\, 2026\, page 4
+ . https://triparishwv.org/download/december-13-2026-bulletin/?wpdmdl=231
+ 0&refresh=6b23030287bec1797456642\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
 END:VCALENDAR
