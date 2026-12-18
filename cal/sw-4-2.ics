@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SW-4-fel00144f-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:St. Lawrence Bingo at St. Lawrence
 DTSTART;TZID=America/New_York:20261220T133000
 DTEND;TZID=America/New_York:20261220T143000
@@ -38,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-conb76056-20261221@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Reconciliation at St. Lawrence
 DTSTART;TZID=America/New_York:20261221T170000
 DTEND;TZID=America/New_York:20261221T190000
@@ -51,7 +51,7 @@ DESCRIPTION:Special night of Reconciliation.\nSource: St. John Bosco fami
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-fel6ea7b8-20261221@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:St. Lawrence Bingo at St. Lawrence
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T200000
@@ -64,7 +64,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-dea421371-20261221@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Bulletin Deadline for January 3 Bulletin
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
@@ -77,7 +77,7 @@ DESCRIPTION:Send to Miranda Metz.\nNo time printed.\nSource: St. John Bos
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-litb8ca7c-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -91,7 +91,7 @@ DESCRIPTION:Carols and motets at 3:30 PM.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-lit1d12c4-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Mass at Night at St. Lawrence
 DTSTART;TZID=America/New_York:20261224T230000
 DTEND;TZID=America/New_York:20261225T000000
@@ -105,7 +105,7 @@ DESCRIPTION:Carols and motets at 10:30 PM.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-litdd2762-20261225@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Day Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -118,7 +118,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-fel7e6160-20261227@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:St. Lawrence Bingo at St. Lawrence
 DTSTART;TZID=America/New_York:20261227T133000
 DTEND;TZID=America/New_York:20261227T143000
@@ -131,7 +131,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-lit80f91b-20261230@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Candlelight Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
@@ -144,7 +144,7 @@ DESCRIPTION:New time.\nEnd time not printed\, so it is set to 1 hour.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-litbf5b90-20270101@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Mary\, Holy Mother of God Solemnity Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -156,12 +156,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
  g85Y%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-4-adoe3b7ea-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+UID:SW-4-adoe3b7ea-20261224@bulletin-to-calendar
+DTSTAMP:20261218T122417Z
 SUMMARY:Eucharistic Adoration at St. Lawrence
-DTSTART;TZID=America/New_York:20261217T150000
-DTEND;TZID=America/New_York:20261217T170000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T170000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
 DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
   9. https://bulletins.discovermass.com/download.php?bulletin=vCCCL85ppa6
@@ -171,11 +171,11 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-con3ac6ea-20261222@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20261222T123000
 DTEND;TZID=America/New_York:20261222T130000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213T045959Z
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. John Bosco family bulletin\, Dec 20\, 2026\, page 14. https://bulleti
@@ -184,12 +184,12 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  2FIFVg85Y%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-4-con212692-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+UID:SW-4-con212692-20261224@bulletin-to-calendar
+DTSTAMP:20261218T122417Z
 SUMMARY:Confession at St. Lawrence
-DTSTART;TZID=America/New_York:20261217T150000
-DTEND;TZID=America/New_York:20261217T160000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
 DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
   14. https://bulletins.discovermass.com/download.php?bulletin=vCCCL85ppa
@@ -199,11 +199,11 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-cone63bbc-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
 DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
   14. https://bulletins.discovermass.com/download.php?bulletin=vCCCL85ppa
@@ -213,11 +213,11 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-conf17de7-20270101@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20270101T123000
 DTEND;TZID=America/New_York:20270101T130000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270212T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270213T045959Z
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. John Bosco family bulletin\, Dec 20\, 2026\, page 14. https://bulleti

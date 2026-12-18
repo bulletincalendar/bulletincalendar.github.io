@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:C-1-lit67bd9e-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -37,7 +37,7 @@ DESCRIPTION:Children's Choir.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-lit6a26a5-20261231@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:New Year's Eve Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -49,7 +49,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-fel0fb66d-20261229@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Community Dinner at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261229T163000
 DTEND;TZID=America/New_York:20261229T173000
@@ -61,11 +61,11 @@ DESCRIPTION:Free monthly community dinner.\nSource: St. Francis of Assisi
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-evee51e80-20261223@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Patriotic Rosary at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261223T100000
 DTEND;TZID=America/New_York:20261223T110000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270213T045959Z
 LOCATION:St. John the Evangelist\, 400 N Spring St\, New Paris\, OH 45347
 DESCRIPTION:Every Wednesday.\nEnd time not printed\, so it is set to 1 ho
  ur.\nSource: St. Francis of Assisi family bulletin\, Dec 20\, 2026\, pag
@@ -74,23 +74,23 @@ DESCRIPTION:Every Wednesday.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-ado9d1b58-20270114@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Eucharistic Adoration at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T200000
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270212T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270213T045959Z
 LOCATION:St. John the Evangelist\, 400 N Spring St\, New Paris\, OH 45347
 DESCRIPTION:Family friendly.\nSource: St. Francis of Assisi family bullet
  in\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/22688/bulletins
  /20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-1-con811a22-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+UID:C-1-con811a22-20261224@bulletin-to-calendar
+DTSTAMP:20261218T122417Z
 SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
 LOCATION:St. Francis of Assisi Family of Parishes
 DESCRIPTION:Available during Thursday adoration.\nSource: St. Francis of 
  Assisi family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic

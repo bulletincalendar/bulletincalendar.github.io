@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-74-lit9f35ee-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Wreaths Across America Mass at St. Sebastian
 DTSTART;TZID=America/New_York:20261219T120000
 DTEND;TZID=America/New_York:20261219T130000
@@ -39,7 +39,7 @@ DESCRIPTION:Followed by wreath laying ceremony.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-74-lita760f6-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Mass at St. Sebastian
 DTSTART;TZID=America/New_York:20261224T230000
 DTEND;TZID=America/New_York:20261225T000000
@@ -51,7 +51,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-74-lit572a04-20261225@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Day Mass at St. Sebastian
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -63,7 +63,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-74-lita4618a-20270101@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Solemnity of the Blessed Virgin Mary at St. Sebastian
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -76,11 +76,11 @@ DESCRIPTION:Solemnity of the Blessed Virgin Mary.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-74-ado7f3839-20261218@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Holy Hour/Rosary/Confession at St. Sebastian
 DTSTART;TZID=America/New_York:20261218T090000
 DTEND;TZID=America/New_York:20261218T100000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270213T045959Z
 LOCATION:St. Sebastian\, St. Sebastian\, St. Sebastian\, Kingwood\, OH
 DESCRIPTION:Weekly holy hour\, rosary\, and confession.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: St. Sebastian family bulletin\, 
@@ -90,12 +90,12 @@ DESCRIPTION:Weekly holy hour\, rosary\, and confession.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-74-lit05205f-20270101@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:First Friday Devotion\, Consecration to the Sacred Heart of Jesus
   at St. Sebastian
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270212T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270213T045959Z
 LOCATION:St. Sebastian\, St. Sebastian\, St. Sebastian\, Kingwood\, OH
 DESCRIPTION:Consecration to the Sacred Heart of Jesus.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: St. Sebastian family bulletin\, D

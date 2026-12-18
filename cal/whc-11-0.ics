@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-11-cone33c0f-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Communal Penance Service at St. Augustine
-DTSTART;TZID=America/New_York:20261217T180000
-DTEND;TZID=America/New_York:20261217T183000
-LOCATION:St. Augustine\, St. Augustine\, Grafton\, OH
-DESCRIPTION:Area priests assist Fr. Ray with reconciliation.\nEnd time no
- t printed\, so it is set to 30 minutes.\nSource: St. Augustine family bu
- lletin\, Dec 13\, 2026\, page 2. https://staugustinewv.org/download/bull
- etin-12-13-26/?wpdmdl=300&refresh=6b2302d71c2181797456599\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-11-evef809c1-20261218@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Donut Sale
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -50,7 +37,7 @@ DESCRIPTION:Benefits needy of Taylor County\; workers welcome.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-11-dea02cbdf-20261218@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Poinsettia Donation Deadline at St. Augustine
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -63,7 +50,7 @@ DESCRIPTION:Donations by weekly collection\; flowers due Dec 20.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-11-evea9b264-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Decorate Church at St. Augustine
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T110000
@@ -76,7 +63,7 @@ DESCRIPTION:Volunteers needed immediately after Mass.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-11-lit8fe69a-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Mass at St. Augustine
 DTSTART;TZID=America/New_York:20261224T214500
 DTEND;TZID=America/New_York:20261224T224500
@@ -88,7 +75,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-11-litdaba6f-20261225@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Day Mass at St. Augustine
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -101,7 +88,7 @@ DESCRIPTION:Solemnity of the Nativity.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-11-lit26fc5b-20270101@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Solemnity of Mary Mass at St. Augustine
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000

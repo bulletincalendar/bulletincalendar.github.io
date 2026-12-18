@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-6-eve17e9cd-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Finance Committee Meeting at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261217T180000
-DTEND;TZID=America/New_York:20261217T190000
-LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Milan\, OH
-DESCRIPTION:Listed as "Thru Dec 17th"\; exact dates unclear.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: St. Charles Borromeo family
-  bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/14105/bu
- lletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-6-evee19fef-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Parish Council Meeting at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T200000
-LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Milan\, OH
-DESCRIPTION:Listed as "Thru Dec 17th"\; exact dates unclear.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: St. Charles Borromeo family
-  bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/14105/bu
- lletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-6-eveed6289-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Project Gift Pickup and Delivery
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T120000
@@ -61,11 +37,11 @@ DESCRIPTION:Contact Debby Johnson 812-212-2822.\nSource: St. Charles Borr
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-con4b8070-20261223@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270213T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Milan\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo fami
  ly bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/14105/
@@ -73,11 +49,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo fami
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-cond73ac4-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261219T160000
 DTEND;TZID=America/New_York:20261219T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Milan\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo fami
  ly bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/14105/
@@ -85,11 +61,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo fami
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado6c2de1-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261220T000000
 DTEND;TZID=America/New_York:20261220T010000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas\, Sunman
 DESCRIPTION:Open adoration hour\; contact Jennifer 812-584-5073.\nSource:
   St. Charles Borromeo family bulletin\, Dec 13\, 2026\, page 2. https://
@@ -98,11 +74,11 @@ DESCRIPTION:Open adoration hour\; contact Jennifer 812-584-5073.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado649be6-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261220T010000
 DTEND;TZID=America/New_York:20261220T020000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas\, Sunman
 DESCRIPTION:Open adoration hour\; contact Jennifer 812-584-5073.\nSource:
   St. Charles Borromeo family bulletin\, Dec 13\, 2026\, page 2. https://
@@ -111,11 +87,11 @@ DESCRIPTION:Open adoration hour\; contact Jennifer 812-584-5073.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-adof71ac2-20261221@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261221T080000
 DTEND;TZID=America/New_York:20261221T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270213T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas\, Sunman
 DESCRIPTION:Open adoration hour\; contact Jennifer 812-584-5073.\nSource:
   St. Charles Borromeo family bulletin\, Dec 13\, 2026\, page 2. https://
@@ -124,11 +100,11 @@ DESCRIPTION:Open adoration hour\; contact Jennifer 812-584-5073.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado27a7f0-20261221@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261221T140000
 DTEND;TZID=America/New_York:20261221T150000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270213T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas\, Sunman
 DESCRIPTION:Open adoration hour\; contact Jennifer 812-584-5073.\nSource:
   St. Charles Borromeo family bulletin\, Dec 13\, 2026\, page 2. https://
@@ -137,11 +113,11 @@ DESCRIPTION:Open adoration hour\; contact Jennifer 812-584-5073.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-adoc56181-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261219T010000
 DTEND;TZID=America/New_York:20261219T020000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas\, Sunman
 DESCRIPTION:Open adoration hour\; contact Jennifer 812-584-5073.\nSource:
   St. Charles Borromeo family bulletin\, Dec 13\, 2026\, page 2. https://
@@ -150,11 +126,11 @@ DESCRIPTION:Open adoration hour\; contact Jennifer 812-584-5073.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado3ce987-20270109@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270109T170000
 DTEND;TZID=America/New_York:20270109T190000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,5SA;UNTIL=20270212T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA,5SA;UNTIL=20270213T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas\, Sunman
 DESCRIPTION:Adoration on 2nd and 5th Saturdays\; contact Jennifer 812-584
  -5073.\nSource: St. Charles Borromeo family bulletin\, Dec 13\, 2026\, p

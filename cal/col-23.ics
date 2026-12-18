@@ -25,56 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-23-eve55f8f5-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:St. Rose Choir Practice at St. Rose of Lima
-DTSTART;TZID=America/New_York:20261217T180000
-DTEND;TZID=America/New_York:20261217T190000
-LOCATION:St. Rose of Lima\, St. Rose of Lima\, New Lexington\, OH
-DESCRIPTION:Choir practice.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Perry County Consortium Catholic Parishes family bulletin\, 
- Dec 13\, 2026\, page 2. https://files.ecatholic.com/3036/bulletins/20261
- 213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-23-evef1ed67-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:OCIA
-DTSTART;TZID=America/New_York:20261217T183000
-DTEND;TZID=America/New_York:20261217T193000
-LOCATION:LL/PCC
-DESCRIPTION:OCIA meeting.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Perry County Consortium Catholic Parishes family bulletin\, De
- c 13\, 2026\, page 2. https://files.ecatholic.com/3036/bulletins/2026121
- 3.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-23-con3802a9-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Confessions at St. Patrick
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-LOCATION:St. Patrick\, St. Patrick\, Junction City\, OH
-DESCRIPTION:After 8:00 a.m. Mass during Advent.\nNo time printed.\nSource
- : Perry County Consortium Catholic Parishes family bulletin\, Dec 13\, 2
- 026\, page 2. https://files.ecatholic.com/3036/bulletins/20261213.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-23-deac74f22-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Bulletin Submission Deadline
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-LOCATION:Perry County Consortium Catholic Parishes Family of Parishes
-DESCRIPTION:Bulletin for 12/27/26.\nNo time printed.\nSource: Perry Count
- y Consortium Catholic Parishes family bulletin\, Dec 13\, 2026\, page 4.
-  https://files.ecatholic.com/3036/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-23-eve3e957a-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Women's Ministry
 DTSTART;TZID=America/New_York:20261219T080000
 DTEND;TZID=America/New_York:20261219T093000
@@ -86,7 +38,7 @@ DESCRIPTION:Women's Ministry meeting.\nSource: Perry County Consortium Ca
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-23-youacbf83-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:St. Patrick Children's Choir Practice at St. Patrick
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -98,7 +50,7 @@ DESCRIPTION:After 8:30 a.m. Mass.\nNo time printed.\nSource: Perry County
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-23-dea3db6b8-20261223@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Bulletin Submission Deadline
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
@@ -110,7 +62,7 @@ DESCRIPTION:Bulletin for 1/3/27.\nNo time printed.\nSource: Perry County
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-23-eve50766c-20270119@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Intercessory Prayer Team Gathering
 DTSTART;TZID=America/New_York:20270119T180000
 DTEND;TZID=America/New_York:20270119T190000
@@ -122,11 +74,11 @@ DESCRIPTION:Join us.\nEnd time not printed\, so it is set to 1 hour.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-23-adod30090-20261223@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Holy Hour at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261223T171500
 DTEND;TZID=America/New_York:20261223T181500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270213T045959Z
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, New Lexington\, OH
 DESCRIPTION:Mass follows at 6:30 p.m.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: Perry County Consortium Catholic Parishes family b
@@ -135,11 +87,11 @@ DESCRIPTION:Mass follows at 6:30 p.m.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-23-you64f14e-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:PSR at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261220T094500
 DTEND;TZID=America/New_York:20261220T111500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
 LOCATION:St. Rose School Building\, St. Rose of Lima\, St. Rose of Lima\,
   New Lexington\, OH
 DESCRIPTION:No PSR Dec 27 or Jan 3.\nSource: Perry County Consortium Cath
@@ -149,11 +101,11 @@ DESCRIPTION:No PSR Dec 27 or Jan 3.\nSource: Perry County Consortium Cath
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-23-con588f58-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at St. Patrick
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270211
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212
 LOCATION:St. Patrick\, St. Patrick\, Junction City\, OH
 DESCRIPTION:Before weekend Mass or by appointment.\nNo time printed.\nSou
  rce: Perry County Consortium Catholic Parishes family bulletin\, Dec 13\
@@ -162,11 +114,11 @@ DESCRIPTION:Before weekend Mass or by appointment.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-23-con61f043-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at St. Rose of Lima
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270211
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270212
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, New Lexington\, OH
 DESCRIPTION:Before weekend Mass or by appointment.\nNo time printed.\nSou
  rce: Perry County Consortium Catholic Parishes family bulletin\, Dec 13\
@@ -175,11 +127,11 @@ DESCRIPTION:Before weekend Mass or by appointment.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-23-con0b0c3e-20270102@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270211
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270212
 LOCATION:Perry County Consortium Catholic Parishes Family of Parishes
 DESCRIPTION:First full weekend of month\, before Masses.\nNo time printed
  .\nSource: Perry County Consortium Catholic Parishes family bulletin\, D
@@ -188,11 +140,11 @@ DESCRIPTION:First full weekend of month\, before Masses.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-23-conb57129-20270103@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270211
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270212
 LOCATION:Perry County Consortium Catholic Parishes Family of Parishes
 DESCRIPTION:First full weekend of month\, before Masses.\nNo time printed
  .\nSource: Perry County Consortium Catholic Parishes family bulletin\, D
@@ -201,11 +153,11 @@ DESCRIPTION:First full weekend of month\, before Masses.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-23-eveaee913-20261222@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Surviving Divorce
 DTSTART;TZID=America/New_York:20261222T183000
 DTEND;TZID=America/New_York:20261222T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213T045959Z
 LOCATION:St. Mary Spirit Center\, Lancaster
 DESCRIPTION:Jan 5–Mar 23\; register by Jan 4.\nSource: Perry County Conso
  rtium Catholic Parishes family bulletin\, Dec 13\, 2026\, page 5. https:

@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-16-adof95a1b-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Eucharistic Exposition & Adoration
-DTSTART;TZID=America/New_York:20261217T110000
-DTEND;TZID=America/New_York:20261217T120000
-LOCATION:St. Bernard
-DESCRIPTION:Exposition and adoration at St. Bernard.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 
- 13\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
- etin=ljZ5V3yPSRU4SP%2BpH1YB8XfGMsRmQ2zXg%2B7L6vfhcm0mv5ZvbaIMi3fdr4q0aib
- e2YZQfZtIAs5VfqLicZhDN2Hz0%2BTsFERL4HmLx1ODXhA%3D\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-16-evef22529-20270117@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:OCIA Session Begins
 DTSTART;TZID=America/New_York:20270117T120000
 DTEND;TZID=America/New_York:20270117T130000
@@ -51,12 +37,12 @@ DESCRIPTION:New OCIA session starts\; contact Donna Wenstrup.\nSource: Di
  x1ODXhA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-16-conebe18b-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+UID:COV-16-conebe18b-20261218@bulletin-to-calendar
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at Divine Mercy
-DTSTART;TZID=America/New_York:20261217T180000
-DTEND;TZID=America/New_York:20261217T181000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270212T045959Z
+DTSTART;TZID=America/New_York:20261218T180000
+DTEND;TZID=America/New_York:20261218T181000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270213T045959Z
 LOCATION:Divine Mercy\, Divine Mercy\, Bellevue\, OH
 DESCRIPTION:Weekday confessions\; or by appointment.\nSource: Divine Merc
  y family bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discoverma
@@ -66,11 +52,11 @@ DESCRIPTION:Weekday confessions\; or by appointment.\nSource: Divine Merc
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-16-ado3f2303-20261223@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Adoration at Divine Mercy
 DTSTART;TZID=America/New_York:20261223T150000
 DTEND;TZID=America/New_York:20261223T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270213T045959Z
 LOCATION:Divine Mercy\, Divine Mercy\, Bellevue\, OH
 DESCRIPTION:Eucharistic adoration.\nSource: Divine Mercy family bulletin\
  , Dec 13\, 2026\, page 1. https://bulletins.discovermass.com/download.ph
@@ -80,11 +66,11 @@ DESCRIPTION:Eucharistic adoration.\nSource: Divine Mercy family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-16-con6696c4-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at Divine Mercy
 DTSTART;TZID=America/New_York:20261219T171500
 DTEND;TZID=America/New_York:20261219T173500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
 LOCATION:Divine Mercy\, Divine Mercy\, Bellevue\, OH
 DESCRIPTION:Saturday confessions.\nSource: Divine Mercy family bulletin\,
   Dec 13\, 2026\, page 1. https://bulletins.discovermass.com/download.php
@@ -94,11 +80,11 @@ DESCRIPTION:Saturday confessions.\nSource: Divine Mercy family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-16-con840641-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at Divine Mercy
 DTSTART;TZID=America/New_York:20261220T070000
 DTEND;TZID=America/New_York:20261220T072000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
 LOCATION:Divine Mercy\, Divine Mercy\, Bellevue\, OH
 DESCRIPTION:Sunday confessions.\nSource: Divine Mercy family bulletin\, D
  ec 13\, 2026\, page 1. https://bulletins.discovermass.com/download.php?b
@@ -108,11 +94,11 @@ DESCRIPTION:Sunday confessions.\nSource: Divine Mercy family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-16-con33cd9b-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at Divine Mercy
 DTSTART;TZID=America/New_York:20261220T103000
 DTEND;TZID=America/New_York:20261220T105000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
 LOCATION:Divine Mercy\, Divine Mercy\, Bellevue\, OH
 DESCRIPTION:Sunday confessions.\nSource: Divine Mercy family bulletin\, D
  ec 13\, 2026\, page 1. https://bulletins.discovermass.com/download.php?b
@@ -121,12 +107,12 @@ DESCRIPTION:Sunday confessions.\nSource: Divine Mercy family bulletin\, D
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-16-ado651267-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+UID:COV-16-ado651267-20261224@bulletin-to-calendar
+DTSTAMP:20261218T122417Z
 SUMMARY:Adoration
-DTSTART;TZID=America/New_York:20261217T110000
-DTEND;TZID=America/New_York:20261217T120000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+DTSTART;TZID=America/New_York:20261224T110000
+DTEND;TZID=America/New_York:20261224T120000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
 LOCATION:St. Bernard
 DESCRIPTION:Weekly adoration at St. Bernard.\nSource: Divine Mercy family
   bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discovermass.com/d
@@ -135,12 +121,12 @@ DESCRIPTION:Weekly adoration at St. Bernard.\nSource: Divine Mercy family
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-16-conf1b0af-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+UID:COV-16-conf1b0af-20261224@bulletin-to-calendar
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions
-DTSTART;TZID=America/New_York:20261217T113000
-DTEND;TZID=America/New_York:20261217T120000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+DTSTART;TZID=America/New_York:20261224T113000
+DTEND;TZID=America/New_York:20261224T120000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
 LOCATION:St. Bernard
 DESCRIPTION:Thursday confessions at St. Bernard.\nSource: Divine Mercy fa
  mily bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discovermass.c
@@ -150,11 +136,11 @@ DESCRIPTION:Thursday confessions at St. Bernard.\nSource: Divine Mercy fa
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-16-conf058c9-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions
 DTSTART;TZID=America/New_York:20261219T151500
 DTEND;TZID=America/New_York:20261219T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
 LOCATION:St. Bernard
 DESCRIPTION:Saturday confessions at St. Bernard.\nSource: Divine Mercy fa
  mily bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discovermass.c
@@ -164,11 +150,11 @@ DESCRIPTION:Saturday confessions at St. Bernard.\nSource: Divine Mercy fa
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-16-con0a4fa5-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions
 DTSTART;TZID=America/New_York:20261220T084500
 DTEND;TZID=America/New_York:20261220T090500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
 LOCATION:St. Bernard
 DESCRIPTION:Sunday confessions at St. Bernard.\nSource: Divine Mercy fami
  ly bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discovermass.com
@@ -178,11 +164,11 @@ DESCRIPTION:Sunday confessions at St. Bernard.\nSource: Divine Mercy fami
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-16-evea771f0-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:AA Meeting
 DTSTART;TZID=America/New_York:20261219T190000
 DTEND;TZID=America/New_York:20261219T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU,SA;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,SA;UNTIL=20270213T045959Z
 LOCATION:St. Bernard Hall
 DESCRIPTION:AA meeting.\nEnd time not printed\, so it is set to 1 hour.\n
  Source: Divine Mercy family bulletin\, Dec 13\, 2026\, page 1. https://b
@@ -192,11 +178,11 @@ DESCRIPTION:AA meeting.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-16-eved81e57-20270104@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:St. Vincent de Paul Meeting
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270212T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270213T045959Z
 LOCATION:SVDP Meeting Room
 DESCRIPTION:Monthly SVDP meeting.\nEnd time not printed\, so it is set to
   1 hour.\nSource: Divine Mercy family bulletin\, Dec 13\, 2026\, page 1.

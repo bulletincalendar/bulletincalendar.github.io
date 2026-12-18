@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-7-conca29ca-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Confessions at St. Francis of Assisi
-DTSTART;TZID=America/New_York:20261217T183000
-DTEND;TZID=America/New_York:20261217T190000
-LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Toronto\, OH
-DESCRIPTION:Confession scheduled this week.\nEnd time not printed\, so it
-  is set to 30 minutes.\nSource: Toronto Roman Catholic Parishes family b
- ulletin\, Dec 13\, 2026\, page 1. https://www.sfsjtoronto.com/wp-content
- /uploads/2026/12/December-13-2026-Third-Sunday-of-Advent-.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:STB-7-con56c2da-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at St. Joseph
 DTSTART;TZID=America/New_York:20261219T103000
 DTEND;TZID=America/New_York:20261219T110000
@@ -51,7 +38,7 @@ DESCRIPTION:Saturday confession scheduled this week.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-7-lit9b916c-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Vespers & Benediction at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20261220T180000
 DTEND;TZID=America/New_York:20261220T190000
@@ -64,7 +51,7 @@ DESCRIPTION:Vespers followed by Benediction.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-7-con7a631f-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at St. Francis of Assisi
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -76,7 +63,7 @@ DESCRIPTION:Directly following Vespers.\nNo time printed.\nSource: Toront
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-7-eve5d9688-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Choir Practice at St. Francis of Assisi
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221

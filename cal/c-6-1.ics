@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:C-6-eve891313-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Bible Study at Queen of Peace
-DTSTART;TZID=America/New_York:20261217T090000
-DTEND;TZID=America/New_York:20261217T100000
-LOCATION:Queen of Peace\, 2550 Millville Ave\, Hamilton\, OH 45013
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
- tephen family bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic
- .com/38715/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-eve8c56b0-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Bingo at Queen of Peace
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T200000
-LOCATION:Queen of Peace\, 2550 Millville Ave\, Hamilton\, OH 45013
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
- tephen family bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic
- .com/38715/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:C-6-felaa298a-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Social Justice Cookie Sale at Queen of Peace
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T150000
@@ -61,7 +37,7 @@ DESCRIPTION:Homemade cookies and candies sold by the pound.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:C-6-fel2725cf-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Social Justice Cookie Sale at Queen of Peace
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221

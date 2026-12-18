@@ -24,26 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-38-evef2898d-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Community Dinner at St. John Neumann
-DTSTART;TZID=America/New_York:20261217T170000
-DTEND;TZID=America/New_York:20261217T183000
-LOCATION:Marlinton Presbyterian Church\, St. John Neumann\, St. John Neum
- ann\, Marlinton\, OH
-DESCRIPTION:Free\, open to public\; Christmas dinner with baked ham.\nSou
- rce: St. John Neumann family bulletin\, Dec 13\, 2026\, page 2. https://
- pocahontascatholic.org/download/bulletin-13-december-2026/?wpdmdl=406&re
- fresh=6b2303ae39ae21797456814\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-38-con2a8674-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confession at St. Bernard Chapel
 DTSTART;TZID=America/New_York:20261219T163000
 DTEND;TZID=America/New_York:20261219T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
 LOCATION:St. Bernard Chapel\, St. Bernard Chapel\, Snowshoe\, OH
 DESCRIPTION:Also before each Eucharist\, or by appointment.\nSource: St. 
  John Neumann family bulletin\, Dec 13\, 2026\, page 2. https://pocahonta

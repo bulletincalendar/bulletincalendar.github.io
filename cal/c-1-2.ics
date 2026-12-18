@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:C-1-lit668c6d-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -37,7 +37,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-lit54077e-20261231@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:New Year's Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -48,12 +48,12 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-1-con811a22-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+UID:C-1-con811a22-20261224@bulletin-to-calendar
+DTSTAMP:20261218T122417Z
 SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
 LOCATION:St. Francis of Assisi Family of Parishes
 DESCRIPTION:Available during Thursday adoration.\nSource: St. Francis of 
  Assisi family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic

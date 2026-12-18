@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-44-lit0701c5-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:MHS Mass
-DTSTART;TZID=America/New_York:20261217T104000
-DTEND;TZID=America/New_York:20261217T114000
-LOCATION:Madonna High School
-DESCRIPTION:Mass with Fr. Gerald.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Joseph the Worker family bulletin\, Dec 13\, 2026\
- , page 3. https://stjoeweirton.org/download/december-13-2026/?wpdmdl=294
- 5&refresh=6b2303aeb09131797456814\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-44-eve788e65-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Grade School Christmas Showcase and Christmas Concert with Carrie
-  Oliver-Shultz at St. Joseph the Worker
-DTSTART;TZID=America/New_York:20261217T180000
-DTEND;TZID=America/New_York:20261217T190000
-LOCATION:Grade School Gymnasium\, St. Joseph the Worker\, St. Joseph the 
- Worker\, Weirton\, OH
-DESCRIPTION:Free admission\; donations at door\; doors 5:15 PM.\nEnd time
-  not printed\, so it is set to 1 hour.\nSource: St. Joseph the Worker fa
- mily bulletin\, Dec 13\, 2026\, page 6. https://stjoeweirton.org/downloa
- d/december-13-2026/?wpdmdl=2945&refresh=6b2303aeb09131797456814\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-44-con48c94d-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261219T120000
 DTEND;TZID=America/New_York:20261219T123000
@@ -66,7 +38,7 @@ DESCRIPTION:Saturday confession listed for December 19.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-eve49344d-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Weirton Community Christmas Takeout Dinner
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
@@ -79,7 +51,7 @@ DESCRIPTION:Traditional holiday takeout meal\; order by online form.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-conf7ae4b-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20261220T160000
 DTEND;TZID=America/New_York:20261220T163000
@@ -92,7 +64,7 @@ DESCRIPTION:Extra Sunday confessions listed for December 20.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-eve2cbd32-20270105@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Impact of God Book Club
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T193000
@@ -104,7 +76,7 @@ DESCRIPTION:Six-session book club\; register with Marie Hosdil.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-litd28dff-20270109@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Spanish Mass at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T100000
@@ -117,7 +89,7 @@ DESCRIPTION:Monthly Holy Mass in Spanish\; confessions before and after.\
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-felc90f9f-20270118@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Prayer Shawl Group at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20270118T160000
 DTEND;TZID=America/New_York:20270118T170000
@@ -131,7 +103,7 @@ DESCRIPTION:Crochet group\; contact Mary Velegol at 304-723-4225.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-eve50766c-20270119@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Impact of God Book Club
 DTSTART;TZID=America/New_York:20270119T180000
 DTEND;TZID=America/New_York:20270119T193000
@@ -143,7 +115,7 @@ DESCRIPTION:Six-session book club\; register with Marie Hosdil.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-eve10ecb1-20270202@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Impact of God Book Club
 DTSTART;TZID=America/New_York:20270202T180000
 DTEND;TZID=America/New_York:20270202T193000
@@ -154,12 +126,12 @@ DESCRIPTION:Six-session book club\; register with Marie Hosdil.\nSource:
  b09131797456814\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-44-ado1e66e8-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+UID:WHC-44-ado1e66e8-20261218@bulletin-to-calendar
+DTSTAMP:20261218T122417Z
 SUMMARY:Eucharistic Adoration at St. Joseph the Worker
-DTSTART;TZID=America/New_York:20261217T080000
-DTEND;TZID=America/New_York:20261217T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270212T045959Z
+DTSTART;TZID=America/New_York:20261218T080000
+DTEND;TZID=America/New_York:20261218T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270213T045959Z
 LOCATION:Adoration Chapel\, St. Joseph the Worker\, St. Joseph the Worker
  \, Weirton\, OH
 DESCRIPTION:Adoration open Monday through Saturday.\nSource: St. Joseph t
@@ -169,11 +141,11 @@ DESCRIPTION:Adoration open Monday through Saturday.\nSource: St. Joseph t
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-con456e96-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Sacrament of Reconciliation at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20261220T160000
 DTEND;TZID=America/New_York:20261220T164500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
 LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, OH
 DESCRIPTION:Sunday confessions.\nSource: St. Joseph the Worker family bul
  letin\, Dec 13\, 2026\, page 1. https://stjoeweirton.org/download/decemb
@@ -181,12 +153,12 @@ DESCRIPTION:Sunday confessions.\nSource: St. Joseph the Worker family bul
  ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-44-con65c51c-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+UID:WHC-44-con65c51c-20261224@bulletin-to-calendar
+DTSTAMP:20261218T122417Z
 SUMMARY:Sacrament of Reconciliation at St. Joseph the Worker
-DTSTART;TZID=America/New_York:20261217T073000
-DTEND;TZID=America/New_York:20261217T080000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+DTSTART;TZID=America/New_York:20261224T073000
+DTEND;TZID=America/New_York:20261224T080000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
 LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, OH
 DESCRIPTION:Page 2 lists end time as 8:30 am.\nSource: St. Joseph the Wor
  ker family bulletin\, Dec 13\, 2026\, page 1. https://stjoeweirton.org/d
@@ -195,11 +167,11 @@ DESCRIPTION:Page 2 lists end time as 8:30 am.\nSource: St. Joseph the Wor
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-con849ca6-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Sacrament of Reconciliation
 DTSTART;TZID=America/New_York:20261219T120000
 DTEND;TZID=America/New_York:20261219T130000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
 LOCATION:Sacred Heart of Mary
 DESCRIPTION:Saturday confessions at Sacred Heart of Mary.\nSource: St. Jo
  seph the Worker family bulletin\, Dec 13\, 2026\, page 1. https://stjoew

@@ -24,56 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-24-con7ebfce-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Confessions
-DTSTART;TZID=America/New_York:20261217T080000
-DTEND;TZID=America/New_York:20261217T090000
-LOCATION:St. Mary (Wakeman)
-DESCRIPTION:Days of Grace.\nSource: Our Lady of Lourdes family bulletin\,
-  Dec 13\, 2026\, page 3. https://ourladyoflourdesnewlondon.weebly.com/up
- loads/7/7/1/5/77158409/12-13-26.pdf\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-24-con66bdc1-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Confessions
-DTSTART;TZID=America/New_York:20261217T093000
-DTEND;TZID=America/New_York:20261217T103000
-LOCATION:St. Mary (Wakeman)
-DESCRIPTION:Days of Grace.\nSource: Our Lady of Lourdes family bulletin\,
-  Dec 13\, 2026\, page 3. https://ourladyoflourdesnewlondon.weebly.com/up
- loads/7/7/1/5/77158409/12-13-26.pdf\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-24-con0b1679-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Confessions
-DTSTART;TZID=America/New_York:20261217T120000
-DTEND;TZID=America/New_York:20261217T130000
-LOCATION:St. Mary (Wakeman)
-DESCRIPTION:Days of Grace.\nSource: Our Lady of Lourdes family bulletin\,
-  Dec 13\, 2026\, page 3. https://ourladyoflourdesnewlondon.weebly.com/up
- loads/7/7/1/5/77158409/12-13-26.pdf\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-24-conbd44d9-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Confessions
-DTSTART;TZID=America/New_York:20261217T173000
-DTEND;TZID=America/New_York:20261217T193000
-LOCATION:St. Mary (Wakeman)
-DESCRIPTION:Days of Grace.\nSource: Our Lady of Lourdes family bulletin\,
-  Dec 13\, 2026\, page 3. https://ourladyoflourdesnewlondon.weebly.com/up
- loads/7/7/1/5/77158409/12-13-26.pdf\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-24-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -85,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-24-lit159e40-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -97,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-24-lit894f0d-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T230000
 DTEND;TZID=America/New_York:20261225T000000
@@ -109,7 +61,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-24-lit20e288-20261225@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Day Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -121,7 +73,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-24-litf62377-20261225@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -133,7 +85,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-24-lit90c60a-20270101@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -146,7 +98,7 @@ DESCRIPTION:Friday\; no vigil Masses on 12/31.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-24-lit78835a-20270101@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -159,7 +111,7 @@ DESCRIPTION:Friday\; no vigil Masses on 12/31.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-24-evec99304-20270117@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:North Coast Right to Life: Program
 DTSTART;TZID=America/New_York:20270117T144000
 DTEND;TZID=America/New_York:20270117T154000
@@ -172,7 +124,7 @@ DESCRIPTION:Program before march to courthouse.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-24-eve13cd06-20270117@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:North Coast Right to Life March
 DTSTART;TZID=America/New_York:20270117T150000
 DTEND;TZID=America/New_York:20270117T160000
@@ -185,11 +137,11 @@ DESCRIPTION:Contact John Hug\, 419-681-2728.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-24-ado3df9df-20261223@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Eucharistic Adoration at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261223T080000
 DTEND;TZID=America/New_York:20261223T230000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270213T045959Z
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, New London\, OH
 DESCRIPTION:Presence of Our Lord\; begins after 8 am Mass.\nSource: Our L
  ady of Lourdes family bulletin\, Dec 13\, 2026\, page 3. https://ourlady
@@ -198,11 +150,11 @@ DESCRIPTION:Presence of Our Lord\; begins after 8 am Mass.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-24-con292871-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Reconciliation at Our Lady of Lourdes
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,SA,SU;UNTIL=20270211
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,SA,SU;UNTIL=20270212
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, New London\, OH
 DESCRIPTION:Half hour before weekday and weekend Masses.\nNo time printed
  .\nSource: Our Lady of Lourdes family bulletin\, Dec 13\, 2026\, page 1.

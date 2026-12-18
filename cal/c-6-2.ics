@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:C-6-eve190391-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Blood Drive at St. Julie Billiart
-DTSTART;TZID=America/New_York:20261217T160000
-DTEND;TZID=America/New_York:20261217T190000
-LOCATION:Fenmont\, St. Julie Billiart\, 224 Dayton St\, Hamilton\, OH 450
- 11
-DESCRIPTION:Appointments preferred at donortime.com.\nSource: St. Stephen
-  family bulletin\, Dec 13\, 2026\, page 7. https://files.ecatholic.com/3
- 8715/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
 UID:C-6-felee246f-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Coffee Hour at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T110000
@@ -51,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
 END:VEVENT
 BEGIN:VEVENT
 UID:C-6-eve72ee72-20270116@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Platicas Pre-Bautismales at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270116T130000
 DTEND;TZID=America/New_York:20270116T160000
@@ -64,11 +51,11 @@ DESCRIPTION:Spanish baptism preparation for parents and godparents\; no c
 END:VEVENT
 BEGIN:VEVENT
 UID:C-6-fel8f3682-20270110@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Second Sunday Family Evening at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270110T170000
 DTEND;TZID=America/New_York:20270110T180000
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270212T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270213T045959Z
 LOCATION:St. Julie Billiart\, 224 Dayton St\, Hamilton\, OH 45011
 DESCRIPTION:Prayer\, potluck and fellowship\; all ages welcome.\nEnd time
   not printed\, so it is set to 1 hour.\nSource: St. Stephen family bulle

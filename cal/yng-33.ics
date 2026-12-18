@@ -24,35 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-33-fele65347-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:St. Peter K of C Meeting at St. John Neumann Parish
-DTSTART;TZID=America/New_York:20261217T183000
-DTEND;TZID=America/New_York:20261217T193000
-LOCATION:St. Peter Hall\, St. John Neumann Parish\, St. John Neumann Pari
- sh\, Mogadore\, OH
-DESCRIPTION:Knights of Columbus meeting.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. John Neumann Parish family bulletin\, Dec 1
- 3\, 2026\, page 2. https://files.ecatholic.com/2736/documents/2026/12/Bu
- lletins%202026%20-%20%2012-13%2022%20Sun%20Advent.pdf?t=1796921061000\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-33-con2a0c0f-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Communal Penance Service
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T193000
-LOCATION:Our Lady of Perpetual Help\, Aurora
-DESCRIPTION:Second communal penance service.\nEnd time not printed\, so i
- t is set to 30 minutes.\nSource: St. John Neumann Parish family bulletin
- \, Dec 13\, 2026\, page 3. https://files.ecatholic.com/2736/documents/20
- 26/12/Bulletins%202026%20-%20%2012-13%2022%20Sun%20Advent.pdf?t=17969210
- 61000\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-33-eve41b09d-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Wreaths Across America at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20261219T080000
 DTEND;TZID=America/New_York:20261219T090000
@@ -66,7 +39,7 @@ DESCRIPTION:Wreaths Across America event.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-you319e4c-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Youth Group at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20261220T180000
 DTEND;TZID=America/New_York:20261220T190000
@@ -80,7 +53,7 @@ DESCRIPTION:Sunday youth group.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-dea3db6b8-20261223@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Right to Life Bus Reservation Deadline
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
@@ -93,7 +66,7 @@ DESCRIPTION:Reserve seat for National March for Life bus.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-litcbb15a-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Mass at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -107,7 +80,7 @@ DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-litc54ea6-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Mass at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -121,7 +94,7 @@ DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-liteb0955-20261225@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Day Mass at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -135,7 +108,7 @@ DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-dea918f12-20261227@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Epiphany Ticket Deadline at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20261227T235900
 DTEND;TZID=America/New_York:20261228T001400
@@ -149,7 +122,7 @@ DESCRIPTION:Last day to purchase Epiphany tickets.\nSource: St. John Neum
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-litd0dd20-20261231@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Vigil of Mary\, Mother of God at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -163,7 +136,7 @@ DESCRIPTION:New Year's Eve Vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-eve50121c-20270109@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Epiphany Dinner Dance at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20270109T180000
 DTEND;TZID=America/New_York:20270109T220000
@@ -177,7 +150,7 @@ DESCRIPTION:Semi-formal\, 21+\, $50 per person\, live band.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-evec87cdb-20270122@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:National March for Life Bus Trip
 DTSTART;TZID=America/New_York:20270122T080000
 DTEND;TZID=America/New_York:20270122T090000
@@ -190,11 +163,11 @@ DESCRIPTION:Red Eye bus trip\; departs January 21.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-con0a4b06-20261223@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Reconciliation at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20261223T083000
 DTEND;TZID=America/New_York:20261223T090000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270213T045959Z
 LOCATION:St. Peter Church\, St. John Neumann Parish\, St. John Neumann Pa
  rish\, Mogadore\, OH
 DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
@@ -205,11 +178,11 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-conb644ac-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Reconciliation at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
 LOCATION:St. Joseph Church\, St. John Neumann Parish\, St. John Neumann P
  arish\, Mogadore\, OH
 DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
@@ -220,11 +193,11 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-ado9bac7e-20270120@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Exposition of the Blessed Sacrament at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20270120T093000
 DTEND;TZID=America/New_York:20270120T103000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270212T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270213T045959Z
 LOCATION:St. Peter Church\, St. John Neumann Parish\, St. John Neumann Pa
  rish\, Mogadore\, OH
 DESCRIPTION:Third Wednesday exposition.\nEnd time not printed\, so it is 
@@ -235,11 +208,11 @@ DESCRIPTION:Third Wednesday exposition.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-adoa5ba07-20270107@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Exposition of the Blessed Sacrament at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270212T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270213T045959Z
 LOCATION:St. Joseph Church\, St. John Neumann Parish\, St. John Neumann P
  arish\, Mogadore\, OH
 DESCRIPTION:First Thursday exposition.\nEnd time not printed\, so it is s

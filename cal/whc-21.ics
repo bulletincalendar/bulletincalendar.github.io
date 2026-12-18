@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-21-con008df0-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Advent Reconciliation Service at Epiphany of the Lord
-DTSTART;TZID=America/New_York:20261217T170000
-DTEND;TZID=America/New_York:20261217T173000
-LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
-DESCRIPTION:Bilingual\; Fr. Rusiri and Fr. Escalante hear confessions.\nE
- nd time not printed\, so it is set to 30 minutes.\nSource: Epiphany of t
- he Lord family bulletin\, Dec 13\, 2026\, page 7. https://epiphanychurch
- moorefield.org/download/december-13-2026/?wpdmdl=335&refresh=6b230307f0a
- b51797456647\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-21-eveb4bdf7-20261223@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Decorating the Church for Christmas at Epiphany of the Lord
 DTSTART;TZID=America/New_York:20261223T110000
 DTEND;TZID=America/New_York:20261223T120000
@@ -51,7 +38,7 @@ DESCRIPTION:Spanish insert says Tue Dec 22\, 5:00 p.m.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-21-litb4dc68-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Mass (Vigil of the Nativity) at Epiphany of the Lor
  d
 DTSTART;TZID=America/New_York:20261224T170000
@@ -65,7 +52,7 @@ DESCRIPTION:Bilingual.\nEnd time not printed\, so it is set to 1 hour.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-21-lit644be6-20261225@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Day Mass (Nativity of the Lord) at Epiphany of the Lord
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -78,7 +65,7 @@ DESCRIPTION:English.\nEnd time not printed\, so it is set to 1 hour.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-21-litecc70d-20270101@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:New Year's Day Mass (Solemnity of Mary) at Epiphany of the Lord
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -90,12 +77,12 @@ DESCRIPTION:Bilingual.\nEnd time not printed\, so it is set to 1 hour.\nS
  you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-21-ado89bdc5-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+UID:WHC-21-ado89bdc5-20261224@bulletin-to-calendar
+DTSTAMP:20261218T122417Z
 SUMMARY:Adoration at Epiphany of the Lord
-DTSTART;TZID=America/New_York:20261217T110000
-DTEND;TZID=America/New_York:20261217T120000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+DTSTART;TZID=America/New_York:20261224T110000
+DTEND;TZID=America/New_York:20261224T120000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
 LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
 DESCRIPTION:Followed by Noon Mass.\nEnd time not printed\, so it is set t
  o 1 hour.\nSource: Epiphany of the Lord family bulletin\, Dec 13\, 2026\
@@ -105,11 +92,11 @@ DESCRIPTION:Followed by Noon Mass.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-21-conef87bd-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Reconciliation at Epiphany of the Lord
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
 LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
 DESCRIPTION:Or by appointment.\nSource: Epiphany of the Lord family bulle
  tin\, Dec 13\, 2026\, page 1. https://epiphanychurchmoorefield.org/downl

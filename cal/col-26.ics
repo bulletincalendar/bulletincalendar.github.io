@@ -24,43 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-26-fel427613-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Widows' Christmas Party/Dinner
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-LOCATION:Our Lady\, Queen of the Apostles Family of Parishes
-DESCRIPTION:Widows\, priests\, and Sisters celebrate Jesus' birthday.\nNo
-  time printed.\nSource: Our Lady\, Queen of the Apostles family bulletin
- \, Dec 13\, 2026\, page 7. https://files.ecatholic.com/2414/bulletins/20
- 261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-26-eve0541e9-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:True Vine Outreach at St. Mary
-DTSTART;TZID=America/New_York:20261217T090000
-DTEND;TZID=America/New_York:20261217T103000
-LOCATION:Office Building\, St. Mary\, St. Mary\, Chillicothe\, OH
-DESCRIPTION:Outreach ministry.\nSource: Our Lady\, Queen of the Apostles 
- family bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/24
- 14/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-26-fel598b5a-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
-SUMMARY:Stitchers Knitting
-DTSTART;TZID=America/New_York:20261217T100000
-DTEND;TZID=America/New_York:20261217T110000
-LOCATION:Library
-DESCRIPTION:Knitting group.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Our Lady\, Queen of the Apostles family bulletin\, Dec 13\, 
- 2026\, page 4. https://files.ecatholic.com/2414/bulletins/20261213.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-26-lit31c112-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Rorate Caeli Mass at St. Peter
 DTSTART;TZID=America/New_York:20261219T070000
 DTEND;TZID=America/New_York:20261219T080000
@@ -73,7 +38,7 @@ DESCRIPTION:Ad orientem Mass in candlelight before sunrise.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-eve896aba-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Food for Families Distribution
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T110000
@@ -86,7 +51,7 @@ DESCRIPTION:Monthly food distribution for Ross County families.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-eve772690-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Wreaths Across America
 DTSTART;TZID=America/New_York:20261219T120000
 DTEND;TZID=America/New_York:20261219T130000
@@ -98,7 +63,7 @@ DESCRIPTION:St. Margaret Cemetery.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-lit95577e-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Rosary at St. Mary
 DTSTART;TZID=America/New_York:20261220T093000
 DTEND;TZID=America/New_York:20261220T103000
@@ -110,7 +75,7 @@ DESCRIPTION:Rosary before Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-felfcf02a-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Breakfast & Bible in a Year at St. Mary
 DTSTART;TZID=America/New_York:20261220T110000
 DTEND;TZID=America/New_York:20261220T120000
@@ -122,7 +87,7 @@ DESCRIPTION:Breakfast and Bible study.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-youd6b87d-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:The Well Youth Group Advent Party at St. Peter
 DTSTART;TZID=America/New_York:20261220T180000
 DTEND;TZID=America/New_York:20261220T190000
@@ -134,7 +99,7 @@ DESCRIPTION:Youth group Advent party.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-you820a52-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Youth Choir Music at St. Peter
 DTSTART;TZID=America/New_York:20261224T153000
 DTEND;TZID=America/New_York:20261224T163000
@@ -147,7 +112,7 @@ DESCRIPTION:Youth choir sings before Christmas Eve Vigil Mass.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-lit5be40d-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Vigil Mass at St. Peter
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -159,7 +124,7 @@ DESCRIPTION:Christmas Eve Vigil Mass.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Catholic Man of the Year Nominations Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -171,7 +136,7 @@ DESCRIPTION:Online nomination form due December 31.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-fel029fc4-20270129@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Clergy Who Cook
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T190000
@@ -184,7 +149,7 @@ DESCRIPTION:Walter Commons\, St. Charles Preparatory School\, Columbus.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Catholic Man of the Year Luncheon
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -196,11 +161,11 @@ DESCRIPTION:Columbus St. Patrick Church\; Bishop Fernandes presents award
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-concf7c20-20261221@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at St. Peter
 DTSTART;TZID=America/New_York:20261221T163000
 DTEND;TZID=America/New_York:20261221T170000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270213T045959Z
 LOCATION:St. Peter\, St. Peter\, Chillicothe\, OH
 DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: Our Lady\, Queen of the Apostles family bulletin\, De
@@ -209,11 +174,11 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-adoe58baa-20261222@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261222T060000
 DTEND;TZID=America/New_York:20261222T070000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213T045959Z
 LOCATION:Our Lady\, Queen of the Apostles Family of Parishes
 DESCRIPTION:Continues until 5:00 p.m. Thursday.\nEnd time not printed\, s
  o it is set to 1 hour.\nSource: Our Lady\, Queen of the Apostles family 
@@ -222,11 +187,11 @@ DESCRIPTION:Continues until 5:00 p.m. Thursday.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-conb9e1be-20261223@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261223T164500
 DTEND;TZID=America/New_York:20261223T171500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270213T045959Z
 LOCATION:St. Mary\, St. Mary\, Waverly\, OH
 DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: Our Lady\, Queen of the Apostles family bulletin\, De
@@ -235,11 +200,11 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-eve71a5ac-20261223@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Choir Practice at St. Mary
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270213T045959Z
 LOCATION:Choir Loft\, St. Mary\, St. Mary\, Chillicothe\, OH
 DESCRIPTION:Music ministry practice\; all welcome.\nEnd time not printed\
  , so it is set to 1 hour.\nSource: Our Lady\, Queen of the Apostles fami
@@ -248,11 +213,11 @@ DESCRIPTION:Music ministry practice\; all welcome.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-adoe586d3-20261223@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Holy Hour
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270213T045959Z
 LOCATION:Our Lady\, Queen of the Apostles Family of Parishes
 DESCRIPTION:Wednesday holy hour.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: Our Lady\, Queen of the Apostles family bulletin\, Dec 
@@ -260,12 +225,12 @@ DESCRIPTION:Wednesday holy hour.\nEnd time not printed\, so it is set to
  pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-26-con05c754-20261217@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+UID:COL-26-con05c754-20261224@bulletin-to-calendar
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at St. Mary
-DTSTART;TZID=America/New_York:20261217T084500
-DTEND;TZID=America/New_York:20261217T091500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+DTSTART;TZID=America/New_York:20261224T084500
+DTEND;TZID=America/New_York:20261224T091500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
 LOCATION:St. Mary\, St. Mary\, Chillicothe\, OH
 DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: Our Lady\, Queen of the Apostles family bulletin\, De
@@ -274,11 +239,11 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-adoadda05-20261218@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261218T090000
 DTEND;TZID=America/New_York:20261218T170000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270213T045959Z
 LOCATION:Our Lady\, Queen of the Apostles Family of Parishes
 DESCRIPTION:Friday adoration until 5:00 p.m.\nSource: Our Lady\, Queen of
   the Apostles family bulletin\, Dec 13\, 2026\, page 1. https://files.ec
@@ -287,11 +252,11 @@ DESCRIPTION:Friday adoration until 5:00 p.m.\nSource: Our Lady\, Queen of
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-con04df07-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261219T153000
 DTEND;TZID=America/New_York:20261219T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
 LOCATION:St. Mary\, St. Mary\, Chillicothe\, OH
 DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: Our Lady\, Queen of the Apostles family bulletin\, De
@@ -300,11 +265,11 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-you744d0a-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:The Well High School Youth Group at St. Peter
 DTSTART;TZID=America/New_York:20261220T180000
 DTEND;TZID=America/New_York:20261220T200000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
 LOCATION:Bosco Room\, St. Peter\, St. Peter\, Chillicothe\, OH
 DESCRIPTION:Every Sunday\, September through April.\nSource: Our Lady\, Q
  ueen of the Apostles family bulletin\, Dec 13\, 2026\, page 4. https://f
@@ -313,11 +278,11 @@ DESCRIPTION:Every Sunday\, September through April.\nSource: Our Lady\, Q
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-con28871d-20270102@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confessions at St. Peter
 DTSTART;TZID=America/New_York:20270102T091500
 DTEND;TZID=America/New_York:20270102T094500
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270212T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270213T045959Z
 LOCATION:St. Peter\, St. Peter\, Chillicothe\, OH
 DESCRIPTION:First Saturday confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Our Lady\, Queen of the Apostles family bulle
@@ -326,11 +291,11 @@ DESCRIPTION:First Saturday confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-ado96c91d-20270102@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Holy Hour
 DTSTART;TZID=America/New_York:20270102T091500
 DTEND;TZID=America/New_York:20270102T101500
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270212T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270213T045959Z
 LOCATION:Our Lady\, Queen of the Apostles Family of Parishes
 DESCRIPTION:First Saturday holy hour.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: Our Lady\, Queen of the Apostles family bulletin\,

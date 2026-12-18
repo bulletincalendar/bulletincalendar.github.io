@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:STB-12-litbc00f1-20261224@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Christmas Eve Mass at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T200000
@@ -38,7 +38,7 @@ DESCRIPTION:Holiday Mass schedule.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-lit0eec65-20261231@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:New Year's Eve Mass at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -51,7 +51,7 @@ DESCRIPTION:Holiday Mass schedule.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:2026 Diocesan Parish Share Campaign
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -64,7 +64,7 @@ DESCRIPTION:Gifts accepted through December 31.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-feld990a2-20270103@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Parish Epiphany Pot Luck
 DTSTART;TZID=America/New_York:20270103T130000
 DTEND;TZID=America/New_York:20270103T140000
@@ -78,11 +78,11 @@ DESCRIPTION:Both parishes invited\; bring side dish or dessert.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-conaabe7c-20261219@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confession at St. Francis Xavier
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270211
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Malvern\, OH
 DESCRIPTION:30 minutes before 5pm Mass when time allows.\nNo time printed
  .\nSource: St. Gabriel Minerva and St. Francis Xavier Malvern family bul
@@ -91,11 +91,11 @@ DESCRIPTION:30 minutes before 5pm Mass when time allows.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-evedd789d-20261222@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:OCIA Meetings
 DTSTART;TZID=America/New_York:20261222T190000
 DTEND;TZID=America/New_York:20261222T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213T045959Z
 LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
  ishes
 DESCRIPTION:Invitation to the Catholic faith\; contact Fr. Cinson.\nEnd t
@@ -106,11 +106,11 @@ DESCRIPTION:Invitation to the Catholic faith\; contact Fr. Cinson.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-youed97f0-20261220@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Confirmation Class
 DTSTART;TZID=America/New_York:20261220T090000
 DTEND;TZID=America/New_York:20261220T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
 LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
  ishes
 DESCRIPTION:Meets in Annex classroom\; contact Casey Milano.\nSource: St.
@@ -120,11 +120,11 @@ DESCRIPTION:Meets in Annex classroom\; contact Casey Milano.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-dead804c2-20261222@bulletin-to-calendar
-DTSTAMP:20261217T165037Z
+DTSTAMP:20261218T122417Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/New_York:20261222T120000
 DTEND;TZID=America/New_York:20261222T121500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270212T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213T045959Z
 LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
  ishes
 DESCRIPTION:Items submitted in writing to parish office.\nSource: St. Gab
