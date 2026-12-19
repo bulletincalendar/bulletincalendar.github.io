@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-68-fel7c7595-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Bake Sale at Sacred Heart
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
@@ -37,7 +37,7 @@ DESCRIPTION:St. Anne's Altar Society\; after Mass.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-fel4d1276-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Bake Sale at Sacred Heart
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -49,7 +49,7 @@ DESCRIPTION:St. Anne's Altar Society\; after Mass.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-eveb751f1-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Zero A.D. the Birth of Christ Private Showing
 DTSTART;TZID=America/New_York:20261220T160000
 DTEND;TZID=America/New_York:20261220T170000
@@ -62,7 +62,7 @@ DESCRIPTION:Private showing for parishioners\; $10 adult\, $8 child\; fre
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-youf969e1-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Mass Rehearsal at Sacred Heart
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -75,7 +75,7 @@ DESCRIPTION:No Faith Formation\; brief rehearsal after Mass.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-litdf50d4-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Children's Christmas Eve Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -88,7 +88,7 @@ DESCRIPTION:Children's Christmas Eve Mass.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-lit0cfe8f-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Mass During the Night at Sacred Heart
 DTSTART;TZID=America/New_York:20261224T210000
 DTEND;TZID=America/New_York:20261224T220000
@@ -101,7 +101,7 @@ DESCRIPTION:Christmas Mass During the Night.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-litb94ceb-20261225@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Day Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -114,7 +114,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-youb7aba8-20270110@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Faith Formation Session and Children's Mass Rehearsal at Sacred H
  eart
 DTSTART;VALUE=DATE:20270110
@@ -127,7 +127,7 @@ DESCRIPTION:Regular session and rehearsal.\nNo time printed.\nSource: Sac
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-fel39b33a-20270114@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:St. Anne's Altar Society Meeting at Sacred Heart
 DTSTART;TZID=America/New_York:20270114T100000
 DTEND;TZID=America/New_York:20270114T110000
@@ -140,7 +140,7 @@ DESCRIPTION:Next meeting of Altar Society.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-you083e8c-20270117@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Children's Mass and Faith Formation Session at Sacred Heart
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -152,7 +152,7 @@ DESCRIPTION:Children's Mass and regular session.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-you03d884-20270124@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Faith Formation Session at Sacred Heart
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -164,7 +164,7 @@ DESCRIPTION:Regular session.\nNo time printed.\nSource: Sacred Heart fami
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-you873e58-20270131@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Faith Formation Session at Sacred Heart
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -176,11 +176,11 @@ DESCRIPTION:Regular session.\nNo time printed.\nSource: Sacred Heart fami
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-coneca5df-20261223@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T173000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270214T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Bluefield\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 13\, 2026\
@@ -190,11 +190,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-con0aac4d-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261219T174500
 DTEND;TZID=America/New_York:20261219T181500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Bluefield\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 13\, 2026\
@@ -204,11 +204,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-conb0894e-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261220T083000
 DTEND;TZID=America/New_York:20261220T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Bluefield\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 13\, 2026\
@@ -218,11 +218,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-eve580e47-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Centering Prayer Group at Sacred Heart
 DTSTART;TZID=America/New_York:20261220T170000
 DTEND;TZID=America/New_York:20261220T180000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Bluefield\, OH
 DESCRIPTION:Silent contemplative prayer gathering.\nEnd time not printed\
  , so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 13
@@ -232,11 +232,11 @@ DESCRIPTION:Silent contemplative prayer gathering.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-fele52770-20261221@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Silver-Liners Line Dancing at Sacred Heart
 DTSTART;TZID=America/New_York:20261221T100000
 DTEND;TZID=America/New_York:20261221T110000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270214T045959Z
 LOCATION:School Gym\, Sacred Heart\, Sacred Heart\, Bluefield\, OH
 DESCRIPTION:Bring bag lunch\; lunch together after class.\nEnd time not p
  rinted\, so it is set to 1 hour.\nSource: Sacred Heart family bulletin\,
@@ -246,11 +246,11 @@ DESCRIPTION:Bring bag lunch\; lunch together after class.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-adob95f0f-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261222T170000
 DTEND;TZID=America/New_York:20261222T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
 LOCATION:Princeton
 DESCRIPTION:Eucharistic adoration before 6 PM Mass.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 1
@@ -260,11 +260,11 @@ DESCRIPTION:Eucharistic adoration before 6 PM Mass.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-con8848f0-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261219T153000
 DTEND;TZID=America/New_York:20261219T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:Princeton
 DESCRIPTION:Regular weekly confession before 4 PM Mass.\nEnd time not pri
  nted\, so it is set to 30 minutes.\nSource: Sacred Heart family bulletin
@@ -274,11 +274,11 @@ DESCRIPTION:Regular weekly confession before 4 PM Mass.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-con03f4ac-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261220T103000
 DTEND;TZID=America/New_York:20261220T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
 LOCATION:Princeton
 DESCRIPTION:Regular weekly confession before 11 AM Mass.\nEnd time not pr
  inted\, so it is set to 30 minutes.\nSource: Sacred Heart family bulleti

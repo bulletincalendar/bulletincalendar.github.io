@@ -25,20 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-3-fela0ac23-20261218@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
-SUMMARY:Parish Board Game Night
-DTSTART;TZID=America/New_York:20261218T180000
-DTEND;TZID=America/New_York:20261218T190000
-LOCATION:Athens Catholic Community Family of Parishes
-DESCRIPTION:Parish game night.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: Athens Catholic Community family bulletin\, Dec 13\, 2026
- \, page 2. https://files.ecatholic.com/2848/bulletins/20261213.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:STB-3-eve3e957a-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Saturday Morning Men's Group
 DTSTART;TZID=America/New_York:20261219T080000
 DTEND;TZID=America/New_York:20261219T090000
@@ -50,7 +38,7 @@ DESCRIPTION:Men's group meeting.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-felb4208a-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:CWC Cinnamon Rolls Sale
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
@@ -62,7 +50,7 @@ DESCRIPTION:Available after Masses\; CWC fundraiser.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-fel231f80-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:CWC Cinnamon Rolls Sale
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -74,35 +62,35 @@ DESCRIPTION:Available after Masses\; CWC fundraiser.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-ado096298-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Adoration Hours
 DTSTART;TZID=America/New_York:20261224T130000
 DTEND;TZID=America/New_York:20261224T171500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Weekly adoration hours.\nSource: Athens Catholic Community fa
  mily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/2848
  /bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:STB-3-ado260c92-20261218@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+UID:STB-3-ado260c92-20261225@bulletin-to-calendar
+DTSTAMP:20261219T150508Z
 SUMMARY:Adoration Hours
-DTSTART;TZID=America/New_York:20261218T110000
-DTEND;TZID=America/New_York:20261218T120000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270213T045959Z
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270214T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Weekly adoration hours.\nSource: Athens Catholic Community fa
  mily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/2848
  /bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:STB-3-cone624cd-20261218@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+UID:STB-3-cone624cd-20261225@bulletin-to-calendar
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261218T110000
-DTEND;TZID=America/New_York:20261218T113000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270213T045959Z
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T113000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270214T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Regular weekly confession\; also by appointment.\nEnd time no
  t printed\, so it is set to 30 minutes.\nSource: Athens Catholic Communi
@@ -112,11 +100,11 @@ DESCRIPTION:Regular weekly confession\; also by appointment.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-con44d9b1-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T110000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Regular weekly confession\; also by appointment.\nSource: Ath
  ens Catholic Community family bulletin\, Dec 13\, 2026\, page 1. https:/
@@ -125,11 +113,11 @@ DESCRIPTION:Regular weekly confession\; also by appointment.\nSource: Ath
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-conbc8eda-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261219T160000
 DTEND;TZID=America/New_York:20261219T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Regular weekly confession\; also by appointment.\nSource: Ath
  ens Catholic Community family bulletin\, Dec 13\, 2026\, page 1. https:/
@@ -138,11 +126,11 @@ DESCRIPTION:Regular weekly confession\; also by appointment.\nSource: Ath
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-con93d256-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261220T170000
 DTEND;TZID=America/New_York:20261220T174500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Cancelled until week of Jan 10.\nSource: Athens Catholic Comm
  unity family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.

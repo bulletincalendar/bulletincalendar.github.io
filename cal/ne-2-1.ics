@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-2-eveedc210-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Church Decorating at St. Bernard
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -37,7 +37,7 @@ DESCRIPTION:After the 8:30 a.m. Mass\; helpers from any parish welcome.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-eve903040-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Church Decorating at St. Bernard
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
@@ -49,7 +49,7 @@ DESCRIPTION:After the 9:00 a.m. Mass\; helpers from any parish welcome.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-dea5cef4c-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:SVdP Giving Tree Donations Due
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -60,12 +60,12 @@ DESCRIPTION:Diapers\, wipes and full-size sanitary products\; return item
  1213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-2-con9f1e0c-20261218@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+UID:NE-2-con9f1e0c-20261221@bulletin-to-calendar
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at St. Bernard
-DTSTART;TZID=America/New_York:20261218T093000
-DTEND;TZID=America/New_York:20261218T100000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,FR;UNTIL=20270213T045959Z
+DTSTART;TZID=America/New_York:20261221T093000
+DTEND;TZID=America/New_York:20261221T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,FR;UNTIL=20270214T045959Z
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
 DESCRIPTION:After the 9 a.m. Mass\; through Dec 31\, new times Jan 1.\nSt
  art time worked out from the Mass time printed.\nEnd time not printed\, 
@@ -75,11 +75,11 @@ DESCRIPTION:After the 9 a.m. Mass\; through Dec 31\, new times Jan 1.\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-con3c3421-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261219T153000
 DTEND;TZID=America/New_York:20261219T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
 DESCRIPTION:Through Dec 31\; new weekday schedule from Jan 1 on page 4.\n
  Source: St. Rose family bulletin\, Dec 13\, 2026\, page 2. https://files
@@ -88,11 +88,11 @@ DESCRIPTION:Through Dec 31\; new weekday schedule from Jan 1 on page 4.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-adob6082b-20270103@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Eucharistic Adoration at St. Bernard
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270213T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270214T045959Z
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
 DESCRIPTION:First Sunday of the month.\nSource: St. Rose family bulletin\
  , Dec 13\, 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20
@@ -100,11 +100,11 @@ DESCRIPTION:First Sunday of the month.\nSource: St. Rose family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-con707a8e-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
 DESCRIPTION:New schedule from Jan 1\; before the 6 p.m. Mass.\nEnd time n
  ot printed\, so it is set to 30 minutes.\nSource: St. Rose family bullet
@@ -113,11 +113,11 @@ DESCRIPTION:New schedule from Jan 1\; before the 6 p.m. Mass.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-evec19907-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Men's Prayer and Study Group at St. Bernard
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T103000
-RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270213T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270214T045959Z
 LOCATION:Metzdorf Hall\, St. Bernard\, 910 Lagonda Ave\, Springfield\, OH
   45503
 DESCRIPTION:Source: St. Rose family bulletin\, Dec 13\, 2026\, page 8. ht
@@ -126,11 +126,11 @@ DESCRIPTION:Source: St. Rose family bulletin\, Dec 13\, 2026\, page 8. ht
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-litae0ebc-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Schoenstatt Rosary (Spanish) at St. Bernard
 DTSTART;TZID=America/New_York:20261220T150000
 DTEND;TZID=America/New_York:20261220T160000
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270213T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270214T045959Z
 LOCATION:Metzdorf Hall\, St. Bernard\, 910 Lagonda Ave\, Springfield\, OH
   45503
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. R
@@ -140,11 +140,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. R
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-eve9052d3-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Bible Study (Spanish) at St. Bernard
 DTSTART;TZID=America/New_York:20261222T100000
 DTEND;TZID=America/New_York:20261222T110000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
 LOCATION:Metzdorf Hall\, St. Bernard\, 910 Lagonda Ave\, Springfield\, OH
   45503
 DESCRIPTION:Contact Aileen Dundon\, 937-215-0765.\nEnd time not printed\,
@@ -154,11 +154,11 @@ DESCRIPTION:Contact Aileen Dundon\, 937-215-0765.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-eve80672f-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Exodus 90 Meeting at St. Bernard
 DTSTART;TZID=America/New_York:20261219T080000
 DTEND;TZID=America/New_York:20261219T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:Metzdorf Hall\, St. Bernard\, 910 Lagonda Ave\, Springfield\, OH
   45503
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. R

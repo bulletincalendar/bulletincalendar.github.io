@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-97-con726407-20261221@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Advent Confession at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T183000
@@ -41,7 +41,7 @@ DESCRIPTION:Advent confessions.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-coneed09c-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Advent Confession at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20261222T170000
 DTEND;TZID=America/New_York:20261222T173000
@@ -55,7 +55,7 @@ DESCRIPTION:Advent confessions.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-lit8c47a0-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Vigil Mass at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -70,7 +70,7 @@ DESCRIPTION:Christmas Eve vigil Mass.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-lit8f7d1d-20261225@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Day Mass at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -84,7 +84,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-litd7d37c-20261225@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Day Mass at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -99,7 +99,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-dea7a55bf-20270210@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Return Signed Liturgical Minister Policy Forms
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -114,11 +114,11 @@ DESCRIPTION:Forms due to sacristy.\nNo time printed.\nSource: St. Frances
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-ado020f6e-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Adoration at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20261222T080000
 DTEND;TZID=America/New_York:20261222T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
 LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Elyria Township\, OH
 DESCRIPTION:Tuesdays 8 AM to 5 PM.\nSource: St. Frances Xavier Cabrini\, 
  St. Vincent De Paul\, Elyria Township family bulletin\, Dec 20\, 2026\, 
@@ -129,11 +129,11 @@ DESCRIPTION:Tuesdays 8 AM to 5 PM.\nSource: St. Frances Xavier Cabrini\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-cone86812-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Reconciliation at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:St. Frances Xavier Cabrini\, St. Frances Xavier Cabrini\, Lorain
  \, OH
 DESCRIPTION:Saturday reconciliation.\nSource: St. Frances Xavier Cabrini\
@@ -145,11 +145,11 @@ DESCRIPTION:Saturday reconciliation.\nSource: St. Frances Xavier Cabrini\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-cone5d6a3-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Reconciliation at St. Vincent De Paul
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270212
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213
 LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Elyria Township\, OH
 DESCRIPTION:After 8 AM Mass only\, starting Jan 1 2027.\nNo time printed.
  \nSource: St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Town
@@ -160,11 +160,11 @@ DESCRIPTION:After 8 AM Mass only\, starting Jan 1 2027.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-fel309f04-20261221@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Big Book Discussion at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261221T103000
 DTEND;TZID=America/New_York:20261221T113000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270214T045959Z
 LOCATION:Cabrini Hall\, St. Frances Xavier Cabrini\, St. Frances Xavier C
  abrini\, Lorain\, OH
 DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
@@ -176,11 +176,11 @@ DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-fel832a02-20261221@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Big Book Discussion at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261221T193000
 DTEND;TZID=America/New_York:20261221T203000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270214T045959Z
 LOCATION:Cabrini Hall\, St. Frances Xavier Cabrini\, St. Frances Xavier C
  abrini\, Lorain\, OH
 DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
@@ -192,11 +192,11 @@ DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-fel6842d3-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Big Book Discussion at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261222T103000
 DTEND;TZID=America/New_York:20261222T113000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
 LOCATION:Cabrini Hall\, St. Frances Xavier Cabrini\, St. Frances Xavier C
  abrini\, Lorain\, OH
 DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
@@ -208,11 +208,11 @@ DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-feldcff50-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Big Book Discussion at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261224T103000
 DTEND;TZID=America/New_York:20261224T113000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
 LOCATION:Cabrini Hall\, St. Frances Xavier Cabrini\, St. Frances Xavier C
  abrini\, Lorain\, OH
 DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
@@ -223,12 +223,12 @@ DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
  kW2HW0z6WB2qA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-97-fel2ac73a-20261218@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+UID:CLE-97-fel2ac73a-20261225@bulletin-to-calendar
+DTSTAMP:20261219T150508Z
 SUMMARY:Big Book Discussion at St. Frances Xavier Cabrini
-DTSTART;TZID=America/New_York:20261218T103000
-DTEND;TZID=America/New_York:20261218T113000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270213T045959Z
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270214T045959Z
 LOCATION:Cabrini Hall\, St. Frances Xavier Cabrini\, St. Frances Xavier C
  abrini\, Lorain\, OH
 DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
@@ -240,11 +240,11 @@ DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-fel37ba69-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:AA Meeting at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:Cabrini Hall\, St. Frances Xavier Cabrini\, St. Frances Xavier C
  abrini\, Lorain\, OH
 DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
@@ -256,11 +256,11 @@ DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-fel995ddb-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:AA Meeting at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261220T150000
 DTEND;TZID=America/New_York:20261220T160000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
 LOCATION:Cabrini Hall\, St. Frances Xavier Cabrini\, St. Frances Xavier C
  abrini\, Lorain\, OH
 DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i

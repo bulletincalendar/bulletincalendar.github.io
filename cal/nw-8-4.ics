@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-8-lit1dd23e-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Mass at St. Augustine
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -37,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-lit62d4a9-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Mass at St. Augustine
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -49,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-litc5eb59-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Mass at St. Augustine
 DTSTART;TZID=America/New_York:20261224T193000
 DTEND;TZID=America/New_York:20261224T203000
@@ -61,7 +61,7 @@ DESCRIPTION:Livestreamed.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-lita28332-20261225@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Day Mass at St. Augustine
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -73,7 +73,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Chris
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-lit8c11fb-20261225@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Day Mass at St. Augustine
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -85,7 +85,7 @@ DESCRIPTION:Livestreamed.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-evede5ef2-20270112@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Baptism Preparation Class at St. Augustine
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
@@ -97,7 +97,7 @@ DESCRIPTION:Register with the parish office.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-you92f969-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Jesus Night Christmas Party at St. Augustine
 DTSTART;TZID=America/New_York:20261220T173000
 DTEND;TZID=America/New_York:20261220T203000
@@ -110,7 +110,7 @@ DESCRIPTION:All high school students\; Winter Olympics.\nSource: Christ O
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Mass and Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -122,7 +122,7 @@ DESCRIPTION:Holy Mass at 6:30 PM.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-dea876fae-20270122@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Mercer County Right to Life Essay Contest Deadline
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -134,7 +134,7 @@ DESCRIPTION:Essays by email\; grades 9 to 12.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-eve4f6103-20270212@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Adult Life in the Spirit Retreat
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -146,11 +146,11 @@ DESCRIPTION:February 12 to 14.\nNo time printed.\nSource: Christ Our Ligh
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-con13b7fd-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at St. Augustine
 DTSTART;TZID=America/New_York:20261224T120000
 DTEND;TZID=America/New_York:20261224T123000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
 LOCATION:St. Augustine\, 48 N Hanover St\, Minster\, OH 45865
 DESCRIPTION:After the 12:00 PM Mass.\nStart time worked out from the Mass
   time printed.\nEnd time not printed\, so it is set to 30 minutes.\nSour
@@ -159,12 +159,12 @@ DESCRIPTION:After the 12:00 PM Mass.\nStart time worked out from the Mass
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-8-conb6968c-20261218@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+UID:NW-8-conb6968c-20261225@bulletin-to-calendar
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at St. Augustine
-DTSTART;TZID=America/New_York:20261218T080000
-DTEND;TZID=America/New_York:20261218T083000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270213T045959Z
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T083000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270214T045959Z
 LOCATION:St. Augustine\, 48 N Hanover St\, Minster\, OH 45865
 DESCRIPTION:After the 8:00 AM Mass.\nStart time worked out from the Mass 
  time printed.\nEnd time not printed\, so it is set to 30 minutes.\nSourc
@@ -174,11 +174,11 @@ DESCRIPTION:After the 8:00 AM Mass.\nStart time worked out from the Mass
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-con775ff5-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at St. Augustine
 DTSTART;TZID=America/New_York:20261219T154500
 DTEND;TZID=America/New_York:20261219T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:St. Augustine\, 48 N Hanover St\, Minster\, OH 45865
 DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 20\, 2026\, pa
  ge 3. https://container.parishesonline.com/bulletins/14/1857/20261220B.p
@@ -186,11 +186,11 @@ DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 20\, 2026\, pa
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-ado24d936-20261221@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Eucharistic Adoration at St. Augustine
 DTSTART;TZID=America/New_York:20261221T090000
 DTEND;TZID=America/New_York:20261221T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270214T045959Z
 LOCATION:St. Augustine\, 48 N Hanover St\, Minster\, OH 45865
 DESCRIPTION:Benediction 7:45PM\, not on holy days or holidays.\nSource: C
  hrist Our Light family bulletin\, Dec 20\, 2026\, page 4. https://contai

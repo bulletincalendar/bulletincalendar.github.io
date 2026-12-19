@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SW-4-eve41c4c7-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Reverse Raffle Ticket Sales at St. Teresa of Avila
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -39,7 +39,7 @@ DESCRIPTION:Early bird winners each month.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-con8790e4-20261221@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Reconciliation at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T210000
@@ -52,7 +52,7 @@ DESCRIPTION:Special night of Reconciliation.\nSource: St. John Bosco fami
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-dea421371-20261221@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Bulletin Deadline for January 3 Bulletin
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
@@ -65,7 +65,7 @@ DESCRIPTION:Send to Miranda Metz.\nNo time printed.\nSource: St. John Bos
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-ado1cff76-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Holy Hour of the Dying at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261222T073000
 DTEND;TZID=America/New_York:20261222T083000
@@ -79,7 +79,7 @@ DESCRIPTION:Follows Tuesday 7 AM Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-felaa8489-20261223@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:AA at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T190000
@@ -93,7 +93,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-lit93ddd1-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Mass at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261224T153000
 DTEND;TZID=America/New_York:20261224T163000
@@ -107,7 +107,7 @@ DESCRIPTION:Carols at 3:10 PM.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-litddf586-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Mass at Night at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -121,7 +121,7 @@ DESCRIPTION:Carols at 9:30 PM.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-lit670c1c-20261225@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Day Mass at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -134,7 +134,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-lite8c50d-20270101@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Mary\, Holy Mother of God Solemnity Mass at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T080000
@@ -147,7 +147,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-eve268242-20270131@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Open House for New Families at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270131T100000
 DTEND;TZID=America/New_York:20270131T120000
@@ -160,12 +160,12 @@ DESCRIPTION:Prek-8 school open house.\nSource: St. John Bosco family bull
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-4-eve5812d0-20261218@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+UID:SW-4-eve5812d0-20261225@bulletin-to-calendar
+DTSTAMP:20261219T150508Z
 SUMMARY:Men's Friday Prayer Group at St. Teresa of Avila
-DTSTART;TZID=America/New_York:20261218T060000
-DTEND;TZID=America/New_York:20261218T070000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270213T045959Z
+DTSTART;TZID=America/New_York:20261225T060000
+DTEND;TZID=America/New_York:20261225T070000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270214T045959Z
 LOCATION:Undercroft\, St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnat
  i\, OH 45238
 DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
@@ -176,11 +176,11 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-ado106b6d-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Eucharistic Adoration at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnati\, OH 45238
 DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
   9. https://bulletins.discovermass.com/download.php?bulletin=vCCCL85ppa6
@@ -190,11 +190,11 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-ado71030c-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Holy Hour of the Dying at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261222T073000
 DTEND;TZID=America/New_York:20261222T083000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
 LOCATION:St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnati\, OH 45238
 DESCRIPTION:Follows 7 AM Mass.\nEnd time not printed\, so it is set to 1 
  hour.\nSource: St. John Bosco family bulletin\, Dec 20\, 2026\, page 8. 
@@ -205,11 +205,11 @@ DESCRIPTION:Follows 7 AM Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-con9f8e11-20261221@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261221T073000
 DTEND;TZID=America/New_York:20261221T080000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270214T045959Z
 LOCATION:St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnati\, OH 45238
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. John Bosco family bulletin\, Dec 20\, 2026\, page 14. https://bulleti
@@ -219,11 +219,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-conf96d14-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnati\, OH 45238
 DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
   14. https://bulletins.discovermass.com/download.php?bulletin=vCCCL85ppa
@@ -233,11 +233,11 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-con863419-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261219T141500
 DTEND;TZID=America/New_York:20261219T151500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnati\, OH 45238
 DESCRIPTION:Source: St. John Bosco family bulletin\, Dec 20\, 2026\, page
   14. https://bulletins.discovermass.com/download.php?bulletin=vCCCL85ppa

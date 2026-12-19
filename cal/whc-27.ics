@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-27-eveec6bf5-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Dinner at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20261219T180000
 DTEND;TZID=America/New_York:20261219T190000
@@ -38,7 +38,7 @@ DESCRIPTION:Christmas dinner for parish.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-27-fela54eb2-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Parish Family Christmas Night at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20261219T180000
 DTEND;TZID=America/New_York:20261219T190000
@@ -51,7 +51,7 @@ DESCRIPTION:Parish family fellowship evening\; transportation available.\
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-27-litdd8d6e-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Blessing of Nativity Sets at St. Francis of Assisi
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -63,7 +63,7 @@ DESCRIPTION:After 11:00am Mass\; bring a figurine.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-27-litb0953e-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Mass with the Children at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -76,7 +76,7 @@ DESCRIPTION:Family Christmas Eve Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-27-lit4ad3ca-20261225@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Midnight Mass at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -88,7 +88,7 @@ DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-27-lit241421-20261225@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Day Mass at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -101,7 +101,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-27-lit779cc4-20261231@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Year-End Adoration & Thanksgiving Mass at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T190000
@@ -113,7 +113,7 @@ DESCRIPTION:New Year's Eve service.\nSource: St. Francis of Assisi family
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-27-litf43b95-20270101@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:New Year's Day Mass at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -125,12 +125,12 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
  ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-27-adoabbdf3-20261218@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+UID:WHC-27-adoabbdf3-20261225@bulletin-to-calendar
+DTSTAMP:20261219T150508Z
 SUMMARY:Adoration at St. Francis of Assisi
-DTSTART;TZID=America/New_York:20261218T170000
-DTEND;TZID=America/New_York:20261218T180000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270213T045959Z
+DTSTART;TZID=America/New_York:20261225T170000
+DTEND;TZID=America/New_York:20261225T180000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270214T045959Z
 LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, St. Albans\, OH
 DESCRIPTION:Weekly Friday adoration.\nEnd time not printed\, so it is set
   to 1 hour.\nSource: St. Francis of Assisi family bulletin\, Dec 13\, 20
@@ -140,11 +140,11 @@ DESCRIPTION:Weekly Friday adoration.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-27-con5b4a65-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20261219T160000
 DTEND;TZID=America/New_York:20261219T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, St. Albans\, OH
 DESCRIPTION:Weekly Saturday confession.\nEnd time not printed\, so it is 
  set to 30 minutes.\nSource: St. Francis of Assisi family bulletin\, Dec 
@@ -154,11 +154,11 @@ DESCRIPTION:Weekly Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-27-ado2ef835-20270101@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Adoration at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T180000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270213T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270214T045959Z
 LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, St. Albans\, OH
 DESCRIPTION:First Friday adoration\, noon to 6pm.\nSource: St. Francis of
   Assisi family bulletin\, Dec 13\, 2026\, page 2. https://stfranciswv.or

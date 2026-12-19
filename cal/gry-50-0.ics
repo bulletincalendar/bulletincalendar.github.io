@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-50-conb1b2ca-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Holy Hour/Confessions at Holy Spirit
 DTSTART;TZID=America/New_York:20261222T180000
 DTEND;TZID=America/New_York:20261222T183000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy Hour with confessions offered.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-eve6cff5f-20261223@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Adult Choir at Holy Spirit
 DTSTART;TZID=America/New_York:20261223T173000
 DTEND;TZID=America/New_York:20261223T183000
@@ -53,7 +53,7 @@ DESCRIPTION:Winfield calendar event.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-lit71372c-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -67,7 +67,7 @@ DESCRIPTION:Worship led by Youth Music Ministry.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-lit11ef37-20261225@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Day Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -81,11 +81,11 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-ado42a328-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Adoration at Holy Spirit
 DTSTART;TZID=America/New_York:20261222T073000
 DTEND;TZID=America/New_York:20261222T082500
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270214T045959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, OH
 DESCRIPTION:Before weekday Masses.\nStart time worked out from the Mass t
  ime printed.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026\, page
@@ -96,11 +96,11 @@ DESCRIPTION:Before weekday Masses.\nStart time worked out from the Mass t
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-ado3dba99-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Adoration at Holy Spirit
 DTSTART;TZID=America/New_York:20261224T074500
 DTEND;TZID=America/New_York:20261224T081500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, OH
 DESCRIPTION:Before 8:30 am Mass.\nStart time worked out from the Mass tim
  e printed.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026\, page 2
@@ -111,11 +111,11 @@ DESCRIPTION:Before 8:30 am Mass.\nStart time worked out from the Mass tim
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-adoc6b136-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Holy Hour at Holy Spirit
 DTSTART;TZID=America/New_York:20261222T180000
 DTEND;TZID=America/New_York:20261222T190000
-RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270213T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270214T045959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, OH
 DESCRIPTION:Holy Hour at 6 pm.\nEnd time not printed\, so it is set to 1 
  hour.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026\, page 2. htt

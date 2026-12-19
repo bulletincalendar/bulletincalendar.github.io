@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-66-eve94b28d-20261218@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
-SUMMARY:Movie Night: The Muppets Christmas Carol at Sts. Peter and Paul
-DTSTART;TZID=America/New_York:20261218T183000
-DTEND;TZID=America/New_York:20261218T193000
-LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Oak Hill\, OH
-DESCRIPTION:Family movie night\, bring a comfy chair.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: Sts. Peter and Paul family bulleti
- n\, Dec 13\, 2026\, page 2. https://stsppcatholic.org/download/december-
- 13-2026/?wpdmdl=1675&refresh=6b230438d87f61797456952\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-66-conea1ca6-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Advent Penance Service at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261220T150000
 DTEND;TZID=America/New_York:20261220T153000
@@ -51,7 +38,7 @@ DESCRIPTION:Communal penance service for Advent.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-66-lit41338b-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Children's Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261224T163000
 DTEND;TZID=America/New_York:20261224T173000
@@ -64,7 +51,7 @@ DESCRIPTION:Children's Mass on Christmas Eve.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-66-litf5fefe-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Midnight Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261224T233000
 DTEND;TZID=America/New_York:20261225T003000
@@ -77,7 +64,7 @@ DESCRIPTION:Midnight Mass on Christmas Eve.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-66-lite9adbb-20261225@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Day Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -90,7 +77,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-66-litf75248-20270101@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:New Year Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -103,11 +90,11 @@ DESCRIPTION:New Year Mass\, Friday January 1.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-66-adoe10d83-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Eucharistic Adoration at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Oak Hill\, OH
 DESCRIPTION:Come spend time with the Lord.\nSource: Sts. Peter and Paul f
  amily bulletin\, Dec 13\, 2026\, page 7. https://stsppcatholic.org/downl
@@ -116,11 +103,11 @@ DESCRIPTION:Come spend time with the Lord.\nSource: Sts. Peter and Paul f
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-66-felf7d5ab-20261227@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Evangelization Social at Sts. Peter and Paul
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270212
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270213
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Oak Hill\, OH
 DESCRIPTION:Social and fellowship after Mass.\nNo time printed.\nSource: 
  Sts. Peter and Paul family bulletin\, Dec 13\, 2026\, page 8. https://st
@@ -129,11 +116,11 @@ DESCRIPTION:Social and fellowship after Mass.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-66-concd3336-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confession at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261219T161500
 DTEND;TZID=America/New_York:20261219T171500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Oak Hill\, OH
 DESCRIPTION:Sacrament of Reconciliation every Saturday.\nSource: Sts. Pet
  er and Paul family bulletin\, Dec 13\, 2026\, page 1. https://stsppcatho
@@ -142,11 +129,11 @@ DESCRIPTION:Sacrament of Reconciliation every Saturday.\nSource: Sts. Pet
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-66-evebb9bd4-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Adult Bible Study at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261220T091500
 DTEND;TZID=America/New_York:20261220T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Oak Hill\, OH
 DESCRIPTION:Adult faith study on Sundays.\nSource: Sts. Peter and Paul fa
  mily bulletin\, Dec 13\, 2026\, page 2. https://stsppcatholic.org/downlo

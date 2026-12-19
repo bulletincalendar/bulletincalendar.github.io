@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-46-con1480f5-20261218@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
-SUMMARY:Confessions at St. Joseph
-DTSTART;TZID=America/New_York:20261218T183000
-DTEND;TZID=America/New_York:20261218T190000
-LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Roanoke\, OH
-DESCRIPTION:Advent confessions.\nEnd time not printed\, so it is set to 3
- 0 minutes.\nSource: St. Joseph\, Roanoke family bulletin\, Dec 13\, 2026
- \, page 4. https://irp.cdn-website.com/e866c4b2/files/uploaded/Bulletin+
- 12-13-26.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-46-youecfd0b-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Religious Education Classes
 DTSTART;TZID=America/New_York:20261220T074500
 DTEND;TZID=America/New_York:20261220T090000
@@ -49,7 +37,7 @@ DESCRIPTION:Religious education classes.\nSource: St. Joseph\, Roanoke fa
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-46-you3a31ed-20261220@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Religious Education Classes at St. Joseph
 DTSTART;TZID=America/New_York:20261220T093000
 DTEND;TZID=America/New_York:20261220T104500
@@ -61,7 +49,7 @@ DESCRIPTION:Religious education classes.\nSource: St. Joseph\, Roanoke fa
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-46-adofc5fb0-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Eucharistic Adoration at St. Joseph
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
@@ -73,7 +61,7 @@ DESCRIPTION:After 8am Mass until 6pm.\nNo time printed.\nSource: St. Jose
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-46-lit6a3719-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -85,7 +73,7 @@ DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-46-litd6f282-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -97,7 +85,7 @@ DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-46-lit9ae8ab-20261224@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -109,7 +97,7 @@ DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-46-litd43ad5-20261225@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Christmas Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -121,7 +109,7 @@ DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-46-lit4bc51e-20261231@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:New Year's Eve Mass
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -133,7 +121,7 @@ DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-46-lit984399-20270101@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:New Year's Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -145,11 +133,11 @@ DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-46-eve1c446b-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Knit Chicks at St. Joseph
 DTSTART;TZID=America/New_York:20261222T130000
 DTEND;TZID=America/New_York:20261222T150000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
 LOCATION:St. Joseph Basement\, St. Joseph\, St. Joseph\, Roanoke\, OH
 DESCRIPTION:Making warm items for shelters and missions.\nSource: St. Jos
  eph\, Roanoke family bulletin\, Dec 13\, 2026\, page 4. https://irp.cdn-
@@ -158,11 +146,11 @@ DESCRIPTION:Making warm items for shelters and missions.\nSource: St. Jos
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-46-conb040f9-20261219@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Confessions at St. Joseph
 DTSTART;TZID=America/New_York:20261219T151500
 DTEND;TZID=America/New_York:20261219T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
 LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Roanoke\, OH
 DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
  30 minutes.\nSource: St. Joseph\, Roanoke family bulletin\, Dec 13\, 202
@@ -171,11 +159,11 @@ DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-46-ado448b8d-20261222@bulletin-to-calendar
-DTSTAMP:20261218T122417Z
+DTSTAMP:20261219T150508Z
 SUMMARY:Adoration of the Blessed Sacrament at St. Joseph
 DTSTART;TZID=America/New_York:20261222T083000
 DTEND;TZID=America/New_York:20261222T180000
-RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270213T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270214T045959Z
 LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Roanoke\, OH
 DESCRIPTION:Fourth Tuesday of the month.\nSource: St. Joseph\, Roanoke fa
  mily bulletin\, Dec 13\, 2026\, page 1. https://irp.cdn-website.com/e866
