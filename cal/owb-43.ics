@@ -24,44 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:OWB-43-eve59c3b9-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Adult Scripture Study at St. Columba
-DTSTART;TZID=America/New_York:20261220T093000
-DTEND;TZID=America/New_York:20261220T103000
-LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
-DESCRIPTION:Sunday adult scripture study.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Columba family bulletin\, Dec 20\, 2026\, 
- page 4. https://files.ecatholic.com/15043/bulletins/20261220.pdf\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-43-eve11d4f0-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Church Decorating at St. Columba
-DTSTART;TZID=America/New_York:20261220T093000
-DTEND;TZID=America/New_York:20261220T103000
-LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
-DESCRIPTION:Church decorating for Christmas.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Columba family bulletin\, Dec 20\, 2026
- \, page 4. https://files.ecatholic.com/15043/bulletins/20261220.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-43-eveb54606-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Church Decorating
-DTSTART;TZID=America/New_York:20261220T113000
-DTEND;TZID=America/New_York:20261220T123000
-LOCATION:Immaculate Conception
-DESCRIPTION:Church decorating for Christmas.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Columba family bulletin\, Dec 20\, 2026
- \, page 4. https://files.ecatholic.com/15043/bulletins/20261220.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:OWB-43-adoacc077-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261222T070000
 DTEND;TZID=America/New_York:20261222T173000
@@ -72,7 +36,7 @@ DESCRIPTION:Tuesday adoration.\nSource: St. Columba family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-43-lit0b0a33-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Family Mass at St. Columba
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -84,7 +48,7 @@ DESCRIPTION:Choir sings from 4:30 pm.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-43-litade0a5-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -96,7 +60,7 @@ DESCRIPTION:Choir begins 9:30 pm.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-43-lit208aae-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -108,7 +72,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-43-eveb767af-20261227@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adult Class at St. Columba
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
@@ -120,7 +84,7 @@ DESCRIPTION:Sunday adult class.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-43-lit42c7b5-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Columba
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -132,7 +96,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-43-lit9718b7-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000

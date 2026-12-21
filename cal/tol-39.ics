@@ -24,93 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-39-conc4ecf5-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Confessions at St. Augustine
-DTSTART;TZID=America/New_York:20261219T153000
-DTEND;TZID=America/New_York:20261219T160000
-LOCATION:St. Augustine\, St. Augustine\, Napoleon\, OH
-DESCRIPTION:Confession before installation Mass.\nEnd time not printed\, 
- so it is set to 30 minutes.\nSource: St. Augustine family bulletin\, Dec
-  13\, 2026\, page 6. https://www.staugie.net/app/download/16899386/Weekl
- y+Bulletin+-+121326.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-39-lit918cad-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Rosary at St. Augustine
-DTSTART;TZID=America/New_York:20261219T155500
-DTEND;TZID=America/New_York:20261219T165500
-LOCATION:St. Augustine\, St. Augustine\, Napoleon\, OH
-DESCRIPTION:Prayed before 4:30 Mass.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Augustine family bulletin\, Dec 13\, 2026\, pag
- e 6. https://www.staugie.net/app/download/16899386/Weekly+Bulletin+-+121
- 326.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-39-litc865f2-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Installation of Fr. Mike as Pastor at St. Augustine
-DTSTART;TZID=America/New_York:20261219T163000
-DTEND;TZID=America/New_York:20261219T173000
-LOCATION:St. Augustine\, St. Augustine\, Napoleon\, OH
-DESCRIPTION:Installation of Fr. Mike as Pastor by Bishop Thomas.\nEnd tim
- e not printed\, so it is set to 1 hour.\nSource: St. Augustine family bu
- lletin\, Dec 13\, 2026\, page 3. https://www.staugie.net/app/download/16
- 899386/Weekly+Bulletin+-+121326.pdf\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-39-felc22af9-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Refreshments After Installation Mass at St. Augustine
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-LOCATION:Ministry Center\, St. Augustine\, St. Augustine\, Napoleon\, OH
-DESCRIPTION:Simple refreshments and snacks following Mass.\nNo time print
- ed.\nSource: St. Augustine family bulletin\, Dec 13\, 2026\, page 3. htt
- ps://www.staugie.net/app/download/16899386/Weekly+Bulletin+-+121326.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-39-eve230151-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:St. Vincent de Paul Collection at St. Augustine
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-LOCATION:St. Augustine\, St. Augustine\, Napoleon\, OH
-DESCRIPTION:Collection\; time not printed.\nNo time printed.\nSource: St.
-  Augustine family bulletin\, Dec 13\, 2026\, page 6. https://www.staugie
- .net/app/download/16899386/Weekly+Bulletin+-+121326.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-39-con8a3c38-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Confessions at St. Augustine
-DTSTART;TZID=America/New_York:20261220T130000
-DTEND;TZID=America/New_York:20261220T150000
-LOCATION:St. Augustine\, St. Augustine\, Napoleon\, OH
-DESCRIPTION:Sunday confession time.\nSource: St. Augustine family bulleti
- n\, Dec 13\, 2026\, page 6. https://www.staugie.net/app/download/1689938
- 6/Weekly+Bulletin+-+121326.pdf\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-39-eve0d769a-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:St. Vincent de Paul Collection at St. Augustine
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:St. Augustine\, St. Augustine\, Napoleon\, OH
-DESCRIPTION:Collection\; time not printed.\nNo time printed.\nSource: St.
-  Augustine family bulletin\, Dec 13\, 2026\, page 6. https://www.staugie
- .net/app/download/16899386/Weekly+Bulletin+-+121326.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-39-evea5c15c-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:SEEK Conference Columbus
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -122,7 +37,7 @@ DESCRIPTION:Five-day Catholic conference\; register at seek.focus.org.\nN
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-39-eve6bf2f1-20270122@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Toledo Walleye Game: Share Your Faith
 DTSTART;TZID=America/New_York:20270122T191500
 DTEND;TZID=America/New_York:20270122T201500
@@ -135,11 +50,11 @@ DESCRIPTION:Diocese of Toledo outing vs Cincinnati Cyclones\; tickets $13
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-39-evebb178d-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Millions of Monicas
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T190000
-RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270214T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270216T045959Z
 LOCATION:St. Patrick Catholic Church\, Bryan
 DESCRIPTION:Mothers pray for holiness and children's return to Church.\nS
  ource: St. Augustine family bulletin\, Dec 13\, 2026\, page 4. https://w
@@ -148,11 +63,11 @@ DESCRIPTION:Mothers pray for holiness and children's return to Church.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-39-adoa7ec15-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Friday Adoration at St. Augustine
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270213
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270215
 LOCATION:St. Augustine\, St. Augustine\, Napoleon\, OH
 DESCRIPTION:Begins after 8:45 Mass\; Benediction 5:30 pm.\nNo time printe
  d.\nSource: St. Augustine family bulletin\, Dec 13\, 2026\, page 5. http
@@ -161,11 +76,11 @@ DESCRIPTION:Begins after 8:45 Mass\; Benediction 5:30 pm.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-39-eve33120e-20270113@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Alzheimer's Association Caregiver Support Group
 DTSTART;TZID=America/New_York:20270113T110000
 DTEND;TZID=America/New_York:20270113T120000
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270214T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270216T045959Z
 LOCATION:Henry County Senior Center\, 203 Rohrs St.\, Napoleon
 DESCRIPTION:Dementia caregiver support\; registration required monthly.\n
  Source: St. Augustine family bulletin\, Dec 13\, 2026\, page 5. https://

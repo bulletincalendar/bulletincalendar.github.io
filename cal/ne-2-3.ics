@@ -24,27 +24,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-2-eve95ead3-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Church Decorating at St. Joseph
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:NE-2-litbde967-20270101@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Solemnity of Mary Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Joseph\, 801 Kenton St\, Springfield\, OH 45505
-DESCRIPTION:After the 8:00 a.m. Mass\; helpers from any parish welcome.\n
- No time printed.\nSource: St. Rose family bulletin\, Dec 13\, 2026\, pag
- e 5. https://files.ecatholic.com/37798/bulletins/20261213.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-dea5cef4c-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:SVdP Giving Tree Donations Due
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:St. Rose Family of Parishes
-DESCRIPTION:Diapers\, wipes and full-size sanitary products\; return item
- s under the tree.\nNo time printed.\nSource: St. Rose family bulletin\, 
- Dec 13\, 2026\, page 5. https://files.ecatholic.com/37798/bulletins/2026
- 1213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Rose family bulletin\, Dec 20\, 2026\, page
+  5. https://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

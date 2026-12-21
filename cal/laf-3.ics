@@ -24,25 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-3-eve6fa74e-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Annual Christmas Decorating at Church of the Blessed Sacrament
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
- t\, West Lafayette\, OH
-DESCRIPTION:Immediately following 11:00am Mass\; volunteers welcome.\nNo 
- time printed.\nSource: Church of the Blessed Sacrament family bulletin\,
-  Dec 6\, 2026\, page 3. https://files.ecatholic.com/3075/bulletins/20261
- 206.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-3-cond02e71-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
   Sacrament\, West Lafayette\, OH
 DESCRIPTION:Regular weekly confession.\nSource: Church of the Blessed Sac
@@ -52,11 +39,11 @@ DESCRIPTION:Regular weekly confession.\nSource: Church of the Blessed Sac
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-conbd5e74-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
 LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
   Sacrament\, West Lafayette\, OH
 DESCRIPTION:Begins 6:00 PM\, continues until all are heard.\nEnd time not
@@ -66,12 +53,12 @@ DESCRIPTION:Begins 6:00 PM\, continues until all are heard.\nEnd time not
  you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-3-concbac72-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:LAF-3-concbac72-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation at Church of the Blessed Sacrament
-DTSTART;TZID=America/New_York:20261219T153000
-DTEND;TZID=America/New_York:20261219T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T170000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
   Sacrament\, West Lafayette\, OH
 DESCRIPTION:Regular weekly confession.\nSource: Church of the Blessed Sac
@@ -80,12 +67,12 @@ DESCRIPTION:Regular weekly confession.\nSource: Church of the Blessed Sac
  ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-3-ado0aa3ae-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:LAF-3-ado0aa3ae-20261221@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Perpetual Adoration at Church of the Blessed Sacrament
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270213
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270215
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, West Lafayette\, OH
 DESCRIPTION:Available 24/7 at adorationpro.org/bswl.\nNo time printed.\nS
@@ -95,12 +82,12 @@ DESCRIPTION:Available 24/7 at adorationpro.org/bswl.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-ado03b2c3-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Holy Hour (Eucharistic Adoration) at Church of the Blessed Sacram
  ent
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270214T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, West Lafayette\, OH
 DESCRIPTION:First Friday of the month.\nEnd time not printed\, so it is s

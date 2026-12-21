@@ -24,245 +24,317 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-31-eveffcd8a-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Las Posadas at Church of the Blessed Sacrament
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:School Cafeteria\, Church of the Blessed Sacrament\, Church of t
- he Blessed Sacrament\, Newark\, OH
-DESCRIPTION:Procession from church to cafeteria after 1:00 p.m. Mass\; pi
- ñata for children.\nNo time printed.\nSource: Church of the Blessed Sacr
- ament family bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.
- com/2776/bulletins/20261213.pdf\nUnofficial. Check the bulletin before y
+UID:COL-31-ado699c8d-20261221@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Eucharistic Adoration at Church of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20261221T120000
+DTEND;TZID=America/New_York:20261221T180000
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, Newark\, OH
+DESCRIPTION:Special Monday adoration.\nSource: Church of the Blessed Sacr
+ ament family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.
+ com/2776/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
  ou go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-ado87f041-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Advent Evening Prayer and Adoration at Church of the Blessed Sacr
- ament
+DTSTAMP:20261221T031833Z
+SUMMARY:Advent Evening Prayer\, Adoration and Benediction at Church of th
+ e Blessed Sacrament
 DTSTART;TZID=America/New_York:20261222T190000
 DTEND;TZID=America/New_York:20261222T200000
-LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
- t\, Newark\, OH
-DESCRIPTION:Led by Deacon Patrick\; Benediction and Holy Hour.\nSource: C
- hurch of the Blessed Sacrament family bulletin\, Dec 13\, 2026\, page 4.
-  https://files.ecatholic.com/2776/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+LOCATION:Church\, Church of the Blessed Sacrament\, Church of the Blessed
+  Sacrament\, Newark\, OH
+DESCRIPTION:Led by Deacon Patrick\; Holy Hour.\nSource: Church of the Ble
+ ssed Sacrament family bulletin\, Dec 20\, 2026\, page 4. https://files.e
+ catholic.com/2776/bulletins/20261220.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-31-eve4d9601-20261223@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Church Decorating at Church of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20261223T090000
+DTEND;TZID=America/New_York:20261223T100000
+LOCATION:Church\, Church of the Blessed Sacrament\, Church of the Blessed
+  Sacrament\, Newark\, OH
+DESCRIPTION:Help put up indoor and outdoor Christmas decorations.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: Church of the Blessed 
+ Sacrament family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatho
+ lic.com/2776/bulletins/20261220.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-31-evedad5e1-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Children's Choir and Carols at Church of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20261224T153000
+DTEND;TZID=America/New_York:20261224T163000
+LOCATION:Church\, Church of the Blessed Sacrament\, Church of the Blessed
+  Sacrament\, Newark\, OH
+DESCRIPTION:Parish office closes at noon that day.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Church of the Blessed Sacrament famil
+ y bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/2776/bu
+ lletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-lit8354f4-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Eve Mass at Church of the Blessed Sacrament
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Vigil Mass at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
- t\, Newark\, OH
+LOCATION:Church\, Church of the Blessed Sacrament\, Church of the Blessed
+  Sacrament\, Newark\, OH
 DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Church of the Blessed Sacrament family bulletin\, Dec 13
- \, 2026\, page 4. https://files.ecatholic.com/2776/bulletins/20261213.pd
+  hour.\nSource: Church of the Blessed Sacrament family bulletin\, Dec 20
+ \, 2026\, page 3. https://files.ecatholic.com/2776/bulletins/20261220.pd
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-lit9214a4-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Eve Mass at Church of the Blessed Sacrament
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Vigil Mass at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261224T183000
 DTEND;TZID=America/New_York:20261224T193000
-LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
- t\, Newark\, OH
+LOCATION:Church\, Church of the Blessed Sacrament\, Church of the Blessed
+  Sacrament\, Newark\, OH
 DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Church of the Blessed Sacrament family bulletin\, Dec 13
- \, 2026\, page 4. https://files.ecatholic.com/2776/bulletins/20261213.pd
+  hour.\nSource: Church of the Blessed Sacrament family bulletin\, Dec 20
+ \, 2026\, page 3. https://files.ecatholic.com/2776/bulletins/20261220.pd
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-litdef42c-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Eve Mass at Church of the Blessed Sacrament
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Vigil Mass at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
- t\, Newark\, OH
+LOCATION:Church\, Church of the Blessed Sacrament\, Church of the Blessed
+  Sacrament\, Newark\, OH
 DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Church of the Blessed Sacrament family bulletin\, Dec 13
- \, 2026\, page 4. https://files.ecatholic.com/2776/bulletins/20261213.pd
+  hour.\nSource: Church of the Blessed Sacrament family bulletin\, Dec 20
+ \, 2026\, page 3. https://files.ecatholic.com/2776/bulletins/20261220.pd
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-litc0db29-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Day Mass at Church of the Blessed Sacrament
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Mass at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
- t\, Newark\, OH
+LOCATION:Church\, Church of the Blessed Sacrament\, Church of the Blessed
+  Sacrament\, Newark\, OH
 DESCRIPTION:Christmas Day Mass in English.\nEnd time not printed\, so it 
  is set to 1 hour.\nSource: Church of the Blessed Sacrament family bullet
- in\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/2776/bulletins/
- 20261213.pdf\nUnofficial. Check the bulletin before you go.
+ in\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/2776/bulletins/
+ 20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-lit2c4c22-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Day Mass at Church of the Blessed Sacrament
+DTSTAMP:20261221T031833Z
+SUMMARY:Misa de Navidad en Español at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
- t\, Newark\, OH
-DESCRIPTION:Christmas Day Mass en Español.\nEnd time not printed\, so it 
+LOCATION:Church\, Church of the Blessed Sacrament\, Church of the Blessed
+  Sacrament\, Newark\, OH
+DESCRIPTION:Christmas Day Mass in Spanish.\nEnd time not printed\, so it 
  is set to 1 hour.\nSource: Church of the Blessed Sacrament family bullet
- in\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/2776/bulletins/
- 20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-31-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Emmaus Road Scholarship Donation Deadline
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Online (QR Code)
-DESCRIPTION:Donate before end of 2026 for Ohio tax credit.\nNo time print
- ed.\nSource: Church of the Blessed Sacrament family bulletin\, Dec 13\, 
- 2026\, page 6. https://files.ecatholic.com/2776/bulletins/20261213.pdf\n
- Unofficial. Check the bulletin before you go.
+ in\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/2776/bulletins/
+ 20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-deafcded6-20270103@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Annual Giving Tree Items Due at Church of the Blessed Sacrament
+DTSTAMP:20261221T031833Z
+SUMMARY:Giving Tree Items Due at Church of the Blessed Sacrament
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 LOCATION:Church Vestibule\, Church of the Blessed Sacrament\, Church of t
  he Blessed Sacrament\, Newark\, OH
-DESCRIPTION:Return unwrapped donated items under the Giving Tree.\nNo tim
- e printed.\nSource: Church of the Blessed Sacrament family bulletin\, De
- c 13\, 2026\, page 6. https://files.ecatholic.com/2776/bulletins/2026121
- 3.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Return unwrapped donated items under the Tree by Sunday.\nNo 
+ time printed.\nSource: Church of the Blessed Sacrament family bulletin\,
+  Dec 20\, 2026\, page 6. https://files.ecatholic.com/2776/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-31-eve20c623-20270107@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:A Biblical Walk Through the Mass at Church of the Blessed Sacrame
+ nt
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:Marian Room\, Church of the Blessed Sacrament\, Church of the Bl
+ essed Sacrament\, Newark\, OH
+DESCRIPTION:Five-session Bible study after Mass\; led by Julie Goletz.\nN
+ o time printed.\nSource: Church of the Blessed Sacrament family bulletin
+ \, Dec 20\, 2026\, page 6. https://files.ecatholic.com/2776/bulletins/20
+ 261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-31-eve9308fd-20270114@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:A Biblical Walk Through the Mass at Church of the Blessed Sacrame
+ nt
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+LOCATION:Marian Room\, Church of the Blessed Sacrament\, Church of the Bl
+ essed Sacrament\, Newark\, OH
+DESCRIPTION:Five-session Bible study after Mass\; led by Julie Goletz.\nN
+ o time printed.\nSource: Church of the Blessed Sacrament family bulletin
+ \, Dec 20\, 2026\, page 6. https://files.ecatholic.com/2776/bulletins/20
+ 261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-31-eve518152-20270121@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:A Biblical Walk Through the Mass at Church of the Blessed Sacrame
+ nt
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+LOCATION:Marian Room\, Church of the Blessed Sacrament\, Church of the Bl
+ essed Sacrament\, Newark\, OH
+DESCRIPTION:Five-session Bible study after Mass\; led by Julie Goletz.\nN
+ o time printed.\nSource: Church of the Blessed Sacrament family bulletin
+ \, Dec 20\, 2026\, page 6. https://files.ecatholic.com/2776/bulletins/20
+ 261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-31-eve36e1f2-20270128@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:A Biblical Walk Through the Mass at Church of the Blessed Sacrame
+ nt
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+LOCATION:Marian Room\, Church of the Blessed Sacrament\, Church of the Bl
+ essed Sacrament\, Newark\, OH
+DESCRIPTION:Five-session Bible study after Mass\; led by Julie Goletz.\nN
+ o time printed.\nSource: Church of the Blessed Sacrament family bulletin
+ \, Dec 20\, 2026\, page 6. https://files.ecatholic.com/2776/bulletins/20
+ 261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-31-eve033fb2-20270204@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:A Biblical Walk Through the Mass at Church of the Blessed Sacrame
+ nt
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+LOCATION:Marian Room\, Church of the Blessed Sacrament\, Church of the Bl
+ essed Sacrament\, Newark\, OH
+DESCRIPTION:Final session of Bible study after Mass.\nNo time printed.\nS
+ ource: Church of the Blessed Sacrament family bulletin\, Dec 20\, 2026\,
+  page 6. https://files.ecatholic.com/2776/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-adofab3d9-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261221T120000
 DTEND;TZID=America/New_York:20261221T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
-DESCRIPTION:English adoration.\nSource: Church of the Blessed Sacrament f
- amily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/277
- 6/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Adoration of the Blessed Sacrament.\nSource: Church of the Bl
+ essed Sacrament family bulletin\, Dec 20\, 2026\, page 2. https://files.
+ ecatholic.com/2776/bulletins/20261220.pdf\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-ado7c5da8-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261222T170000
 DTEND;TZID=America/New_York:20261222T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
-DESCRIPTION:English adoration.\nSource: Church of the Blessed Sacrament f
- amily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/277
- 6/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Adoration of the Blessed Sacrament.\nSource: Church of the Bl
+ essed Sacrament family bulletin\, Dec 20\, 2026\, page 2. https://files.
+ ecatholic.com/2776/bulletins/20261220.pdf\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-ado050e69-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261223T090000
 DTEND;TZID=America/New_York:20261223T230000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
-DESCRIPTION:English adoration.\nSource: Church of the Blessed Sacrament f
- amily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/277
- 6/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Adoration of the Blessed Sacrament.\nSource: Church of the Bl
+ essed Sacrament family bulletin\, Dec 20\, 2026\, page 2. https://files.
+ ecatholic.com/2776/bulletins/20261220.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-31-con338dd8-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Reconciliation in English at Church of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, Newark\, OH
+DESCRIPTION:Weekly English confession.\nSource: Church of the Blessed Sac
+ rament family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic
+ .com/2776/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-con2d0267-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Reconciliation at Church of the Blessed Sacrament
+DTSTAMP:20261221T031833Z
+SUMMARY:Reconciliation in English at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
-DESCRIPTION:English reconciliation.\nSource: Church of the Blessed Sacram
- ent family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.co
- m/2776/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-31-con338dd8-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Reconciliation at Church of the Blessed Sacrament
-DTSTART;TZID=America/New_York:20261219T153000
-DTEND;TZID=America/New_York:20261219T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
-LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
- t\, Newark\, OH
-DESCRIPTION:English reconciliation.\nSource: Church of the Blessed Sacram
- ent family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.co
- m/2776/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-31-eve547dc4-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:A Biblical Walk Through the Mass at Church of the Blessed Sacrame
- nt
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270213
-LOCATION:Marian Room\, Church of the Blessed Sacrament\, Church of the Bl
- essed Sacrament\, Newark\, OH
-DESCRIPTION:Five-session Mass study\, Jan 7 to Feb 4\, led by Julie Golet
- z.\nNo time printed.\nSource: Church of the Blessed Sacrament family bul
- letin\, Dec 13\, 2026\, page 6. https://files.ecatholic.com/2776/bulleti
- ns/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Weekly English confession.\nSource: Church of the Blessed Sac
+ rament family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic
+ .com/2776/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-concd1a22-20270103@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation in Spanish at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20270103T140000
 DTEND;TZID=America/New_York:20270103T143000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270214T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270216T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
 DESCRIPTION:First Sunday of the month.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Church of the Blessed Sacrament family bullet
- in\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/2776/bulletins/
- 20261213.pdf\nUnofficial. Check the bulletin before you go.
+ in\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/2776/bulletins/
+ 20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-conae10da-20270114@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation in Spanish at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20270114T180000
 DTEND;TZID=America/New_York:20270114T183000
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270214T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270216T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
 DESCRIPTION:Second Thursday of the month.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: Church of the Blessed Sacrament family bul
- letin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/2776/bulleti
- ns/20261213.pdf\nUnofficial. Check the bulletin before you go.
+ letin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/2776/bulleti
+ ns/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-ado1a40c7-20270114@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adoration in Spanish at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20270114T183000
 DTEND;TZID=America/New_York:20270114T193000
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270214T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270216T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
-DESCRIPTION:Second Thursday of the month.\nSource: Church of the Blessed 
- Sacrament family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatho
- lic.com/2776/bulletins/20261213.pdf\nUnofficial. Check the bulletin befo
- re you go.
+DESCRIPTION:Second Thursday of the month.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Church of the Blessed Sacrament family bulleti
+ n\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/2776/bulletins/2
+ 0261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

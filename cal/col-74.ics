@@ -24,79 +24,140 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-74-lit5df975-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:OCIA Reception into Full Communion (Mass) at St. Matthew the Apos
- tle
-DTSTART;TZID=America/New_York:20261220T120000
-DTEND;TZID=America/New_York:20261220T130000
+UID:COL-74-lit5da987-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Mass at St. Matthew the Apostle
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
 LOCATION:St. Matthew the Apostle\, St. Matthew the Apostle\, Gahanna\, OH
-DESCRIPTION:Eight candidates and catechumens received into the Church.\nE
+DESCRIPTION:Mass intentions: Marcia Jackson\, Bernadette Weisenberger.\nE
  nd time not printed\, so it is set to 1 hour.\nSource: St. Matthew famil
- y bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/22157/b
- ulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+ y bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/22157/b
+ ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-74-lit3425bb-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Mass at St. Matthew the Apostle
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+LOCATION:St. Matthew the Apostle\, St. Matthew the Apostle\, Gahanna\, OH
+DESCRIPTION:Mass intentions: Michael & Frances DiCarlo\, Tom Zaino Family
+ .\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Matthew f
+ amily bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/221
+ 57/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-74-lit04ca31-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Mass at St. Matthew the Apostle
+DTSTART;TZID=America/New_York:20261224T210000
+DTEND;TZID=America/New_York:20261224T220000
+LOCATION:St. Matthew the Apostle\, St. Matthew the Apostle\, Gahanna\, OH
+DESCRIPTION:Mass intention: For Saint Matthew Parishioners\, Fr. Walter T
+ uscano.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mat
+ thew family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.c
+ om/22157/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-74-litc1c6b2-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Day Mass at St. Matthew the Apostle
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Matthew the Apostle\, St. Matthew the Apostle\, Gahanna\, OH
+DESCRIPTION:Mass intention: Richie Montesi/Elizabeth Pizzurro.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Matthew family bullet
+ in\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/22157/bulletins
+ /20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-74-deaff6a03-20261231@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Year-End Endowment Gift Deadline at St. Matthew the Apostle
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Matthew the Apostle\, St. Matthew the Apostle\, Gahanna\, OH
+DESCRIPTION:Contribute before Dec 31 for 2026 tax benefits.\nNo time prin
+ ted.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page 4. http
+ s://files.ecatholic.com/22157/bulletins/20261220.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-74-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Catholic Man of the Year Nominations Close
+DTSTAMP:20261221T031833Z
+SUMMARY:Catholic Man of the Year Nomination Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 LOCATION:Online Nomination Form
-DESCRIPTION:Nominations accepted through this date.\nNo time printed.\nSo
- urce: St. Matthew family bulletin\, Dec 13\, 2026\, page 6. https://file
- s.ecatholic.com/22157/bulletins/20261213.pdf\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Nominations for 2027 Diocese of Columbus Catholic Man of the 
+ Year.\nNo time printed.\nSource: St. Matthew family bulletin\, Dec 20\, 
+ 2026\, page 6. https://files.ecatholic.com/22157/bulletins/20261220.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-74-adod52c31-20270103@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Call to Prayer for Our Nation at St. Matthew the Apostle
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T160000
+LOCATION:Adoration Chapel\, St. Matthew the Apostle\, St. Matthew the Apo
+ stle\, Gahanna\, OH
+DESCRIPTION:Hour of prayer for nation\, leaders\, journalists\, and socia
+ l media.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Ma
+ tthew family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.
+ com/22157/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-74-feld2fa08-20270106@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:St. Matthew Book Club
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 LOCATION:Jade Bowl (135 N. Stygler Road\, Gahanna)
 DESCRIPTION:Discussing From Prodigal to Priest by Fr. Goyo Hidalgo.\nNo t
- ime printed.\nSource: St. Matthew family bulletin\, Dec 13\, 2026\, page
-  4. https://files.ecatholic.com/22157/bulletins/20261213.pdf\nUnofficial
+ ime printed.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page
+  4. https://files.ecatholic.com/22157/bulletins/20261220.pdf\nUnofficial
  . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:COL-74-evee38226-20270129@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Second Annual St. Matthew Men's Retreat at St. Matthew the Apostl
+ e
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:St. Matthew the Apostle\, St. Matthew the Apostle\, Gahanna\, OH
+DESCRIPTION:Retreat runs January 29-31\, 2027.\nNo time printed.\nSource:
+  St. Matthew family bulletin\, Dec 20\, 2026\, page 5. https://files.eca
+ tholic.com/22157/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-74-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Catholic Man of the Year Luncheon
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 LOCATION:St. Matthew Family of Parishes
 DESCRIPTION:Bishop Earl Fernandes awards 2027 Catholic Man of the Year.\n
- No time printed.\nSource: St. Matthew family bulletin\, Dec 13\, 2026\, 
- page 6. https://files.ecatholic.com/22157/bulletins/20261213.pdf\nUnoffi
+ No time printed.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, 
+ page 6. https://files.ecatholic.com/22157/bulletins/20261220.pdf\nUnoffi
  cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-74-ado02948f-20270115@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Rosary for the Sick & Homebound at St. Matthew the Apostle
-DTSTART;TZID=America/New_York:20270115T140000
-DTEND;TZID=America/New_York:20270115T150000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270214T045959Z
-LOCATION:Adoration Chapel\, St. Matthew the Apostle\, St. Matthew the Apo
- stle\, Gahanna\, OH
-DESCRIPTION:Prayer for sick and homebound parishioners.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Matthew family bulletin\, De
- c 13\, 2026\, page 3. https://files.ecatholic.com/22157/bulletins/202612
- 13.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-74-ado8929ee-20270113@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:St. Dymphna Devotional Prayer Hour
+DTSTAMP:20261221T031833Z
+SUMMARY:Devotional Prayer Hour for Mental Health (St. Dymphna)
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270213
-LOCATION:St. Joseph Cathedral\, 212 E. Broad Street
-DESCRIPTION:Follows 5:00 p.m. Exposition\; relic of St. Dymphna.\nNo time
-  printed.\nSource: St. Matthew family bulletin\, Dec 13\, 2026\, page 6.
-  https://files.ecatholic.com/22157/bulletins/20261213.pdf\nUnofficial. C
- heck the bulletin before you go.
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270215
+LOCATION:St. Joseph Cathedral (212 E. Broad Street)
+DESCRIPTION:Relic exposition and prayer hour for mental health healing.\n
+ No time printed.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, 
+ page 6. https://files.ecatholic.com/22157/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

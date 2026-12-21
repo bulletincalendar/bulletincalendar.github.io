@@ -25,64 +25,101 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-20-litd0d80b-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T200000
 DTEND;TZID=America/New_York:20261224T210000
-LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
+LOCATION:Church\, St. Joseph\, St. Joseph\, Sugar Grove\, OH
 DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Bernadette family bulletin\, Dec 13\, 2026\, page 3.
-  https://files.ecatholic.com/11858/bulletins/20261213.pdf\nUnofficial. C
+  hour.\nSource: St. Bernadette family bulletin\, Dec 20\, 2026\, page 4.
+  https://files.ecatholic.com/11858/bulletins/20261220.pdf\nUnofficial. C
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-lita5971d-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
+LOCATION:Church\, St. Joseph\, St. Joseph\, Sugar Grove\, OH
 DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Bernadette family bulletin\, Dec 13\, 2026\, page 3.
-  https://files.ecatholic.com/11858/bulletins/20261213.pdf\nUnofficial. C
+  hour.\nSource: St. Bernadette family bulletin\, Dec 20\, 2026\, page 4.
+  https://files.ecatholic.com/11858/bulletins/20261220.pdf\nUnofficial. C
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-20-con6241cf-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:COL-20-lit7499b0-20261231@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:New Year's Eve Vigil Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Sugar Grove\, OH
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Bernadette family bulletin\, Dec 20\, 2026\, page 4. https:/
+ /files.ecatholic.com/11858/bulletins/20261220.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-20-litd5f74e-20270101@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:New Year's Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Sugar Grove\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Bernadette family bulletin\, Dec 20\,
+  2026\, page 4. https://files.ecatholic.com/11858/bulletins/20261220.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-20-ado59d83c-20261221@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Church Open for Prayer at St. Joseph
+DTSTART;TZID=America/New_York:20261221T120000
+DTEND;TZID=America/New_York:20261221T130000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270216T045959Z
+LOCATION:Church\, St. Joseph\, St. Joseph\, Sugar Grove\, OH
+DESCRIPTION:Silent prayer\, all welcome.\nSource: St. Bernadette family b
+ ulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/11858/bull
+ etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-20-con6241cf-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261220T073000
-DTEND;TZID=America/New_York:20261220T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
-DESCRIPTION:Sunday confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Bernadette family bulletin\, Dec 13\, 2026\, page
-  2. https://files.ecatholic.com/11858/bulletins/20261213.pdf\nUnofficial
- . Check the bulletin before you go.
+DTSTART;TZID=America/New_York:20261227T073000
+DTEND;TZID=America/New_York:20261227T080000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+LOCATION:Confessional\, St. Joseph\, St. Joseph\, Sugar Grove\, OH
+DESCRIPTION:Regular Sunday confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Bernadette family bulletin\, Dec 20\, 202
+ 6\, page 2. https://files.ecatholic.com/11858/bulletins/20261220.pdf\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-conbb1506-20270105@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270105T113000
 DTEND;TZID=America/New_York:20270105T120000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270214T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270216T045959Z
+LOCATION:Confessional\, St. Joseph\, St. Joseph\, Sugar Grove\, OH
 DESCRIPTION:First Tuesday confession.\nEnd time not printed\, so it is se
- t to 30 minutes.\nSource: St. Bernadette family bulletin\, Dec 13\, 2026
- \, page 2. https://files.ecatholic.com/11858/bulletins/20261213.pdf\nUno
+ t to 30 minutes.\nSource: St. Bernadette family bulletin\, Dec 20\, 2026
+ \, page 2. https://files.ecatholic.com/11858/bulletins/20261220.pdf\nUno
  fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-adocf480e-20270107@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Holy Hour at St. Joseph
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270213
-LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
-DESCRIPTION:After NOON Mass.\nNo time printed.\nSource: St. Bernadette fa
- mily bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/1185
- 8/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270215
+LOCATION:Church\, St. Joseph\, St. Joseph\, Sugar Grove\, OH
+DESCRIPTION:Held after NOON Mass.\nNo time printed.\nSource: St. Bernadet
+ te family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com
+ /11858/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 END:VCALENDAR

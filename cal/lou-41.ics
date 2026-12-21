@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-41-eve41611d-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Q&A with Father Steven at St. Lawrence
-DTSTART;TZID=America/New_York:20261220T091500
-DTEND;TZID=America/New_York:20261220T101500
-LOCATION:Music Room\, St. Lawrence\, St. Lawrence\, Louisville\, OH
-DESCRIPTION:Stump the pastor with Catholic questions.\nSource: St. Lawren
- ce family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discoverm
- ass.com/download.php?bulletin=aBWuhTbO4YuwQus%2F0d9AB0srX%2B2jfID8RTqg1B
- kbBWYvieVGhScb72lMkjYeoFR%2Fdzk1l1Zjwr6xyhajENdOx5Qd8kbY4zqQr%2BGXSHEY5B
- c%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-41-fel9b763c-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Parish Council Christmas Celebration at St. Lawrence
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
@@ -51,7 +38,7 @@ DESCRIPTION:Parish Council Christmas celebration.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-41-fele68829-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Senior Club at St. Lawrence
 DTSTART;TZID=America/New_York:20261223T100000
 DTEND;TZID=America/New_York:20261223T140000
@@ -64,7 +51,7 @@ DESCRIPTION:Senior Club gathering.\nSource: St. Lawrence family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-41-litda2b8b-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Vigil Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -78,7 +65,7 @@ DESCRIPTION:Christmas Vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-41-lit323c9a-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Night Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -92,7 +79,7 @@ DESCRIPTION:Christmas Night Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-41-lit133fd2-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -106,7 +93,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-41-lit93f7d1-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:New Year's Eve Vigil Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -120,7 +107,7 @@ DESCRIPTION:New Year's Eve Vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-41-lit3725ff-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:New Year's Day Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -134,11 +121,11 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-41-con8a490e-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation at St. Lawrence
 DTSTART;TZID=America/New_York:20261222T163000
 DTEND;TZID=America/New_York:20261222T172000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:St. Lawrence\, St. Lawrence\, Louisville\, OH
 DESCRIPTION:Every Tuesday.\nSource: St. Lawrence family bulletin\, Dec 20
  \, 2026\, page 4. https://bulletins.discovermass.com/download.php?bullet
@@ -147,12 +134,12 @@ DESCRIPTION:Every Tuesday.\nSource: St. Lawrence family bulletin\, Dec 20
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-41-con2327d2-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:LOU-41-con2327d2-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation at St. Lawrence
-DTSTART;TZID=America/New_York:20261219T160000
-DTEND;TZID=America/New_York:20261219T165000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T165000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Lawrence\, St. Lawrence\, Louisville\, OH
 DESCRIPTION:Every Saturday.\nSource: St. Lawrence family bulletin\, Dec 2
  0\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bulle
@@ -162,11 +149,11 @@ DESCRIPTION:Every Saturday.\nSource: St. Lawrence family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-41-ado847ee2-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at St. Lawrence
 DTSTART;TZID=America/New_York:20261223T120000
 DTEND;TZID=America/New_York:20261223T130000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:Chapel\, St. Lawrence\, St. Lawrence\, Louisville\, OH
 DESCRIPTION:Wednesday in the Chapel.\nSource: St. Lawrence family bulleti
  n\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/download.

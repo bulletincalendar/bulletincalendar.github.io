@@ -24,30 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-70-eve896aba-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:SVDP Food Pantry
-DTSTART;TZID=America/New_York:20261219T100000
-DTEND;TZID=America/New_York:20261219T120000
-LOCATION:Parish
-DESCRIPTION:St. Vincent de Paul food pantry.\nSource: Holy Spirit family 
- bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/38329/bul
- letins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-70-evef23dff-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Baptism Class
-DTSTART;TZID=America/New_York:20261220T150000
-DTEND;TZID=America/New_York:20261220T160000
-LOCATION:Parish Office
-DESCRIPTION:Sign-up required\; newborn to age 6.\nSource: Holy Spirit fam
- ily bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/38329
- /bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-70-eve01ff0c-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Solstice December Labyrinth Walk
 DTSTART;TZID=America/New_York:20261222T190000
 DTEND;TZID=America/New_York:20261222T203000
@@ -58,7 +36,7 @@ DESCRIPTION:$5.00 per person.\nSource: Holy Spirit family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -70,7 +48,7 @@ DESCRIPTION:Student singers\, bell choir\; prelude 3:40 p.m.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-litd6eca4-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T200000
 DTEND;TZID=America/New_York:20261224T210000
@@ -82,7 +60,7 @@ DESCRIPTION:Parish choir\, trumpet\, organ\; prelude 7:40 p.m.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-lit208aae-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -94,7 +72,7 @@ DESCRIPTION:Carols at 9:40 a.m.\; congregational singing.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-eveb006e4-20261228@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Early Learners Adventures
 DTSTART;TZID=America/New_York:20261228T100000
 DTEND;TZID=America/New_York:20261228T110000
@@ -106,7 +84,7 @@ DESCRIPTION:Ages 3-6\; $5.00 per person to $15.00 per family.\nSource: Ho
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-eve8e5bc5-20261228@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Outside Adventures
 DTSTART;TZID=America/New_York:20261228T130000
 DTEND;TZID=America/New_York:20261228T150000
@@ -117,7 +95,7 @@ DESCRIPTION:$5.00 per person to $15.00 per family.\nSource: Holy Spirit f
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-eve1b1b0a-20261230@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:A Quiet Morning at Shepherd's Corner
 DTSTART;TZID=America/New_York:20261230T070000
 DTEND;TZID=America/New_York:20261230T110000
@@ -128,7 +106,7 @@ DESCRIPTION:Adults only\; $5.00 per person.\nSource: Holy Spirit family b
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-eve756e65-20261230@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Gingerbread Joy
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -140,7 +118,7 @@ DESCRIPTION:Start 1:00 or 2:00 p.m.\; $5.00 per person.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Catholic Man of the Year Nominations Due
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -152,7 +130,7 @@ DESCRIPTION:Online nominations through this date.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:New Year's Day Mass
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -164,7 +142,7 @@ DESCRIPTION:Volunteers needed\; sign up in sacristy.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Catholic Man of the Year Luncheon
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -176,23 +154,23 @@ DESCRIPTION:Diocese of Columbus luncheon with Bishop Fernandes.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-ado608b13-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T120000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
 LOCATION:Church
 DESCRIPTION:Weekly adoration each Friday.\nSource: Holy Spirit family bul
  letin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/38329/bullet
  ins/20261213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-70-con15c3ae-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:COL-70-con15c3ae-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation
-DTSTART;TZID=America/New_York:20261219T150000
-DTEND;TZID=America/New_York:20261219T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:Church
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Holy Spirit family bulletin\, Dec 13\, 2026\,

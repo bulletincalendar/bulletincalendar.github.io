@@ -24,25 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-56-lit3b37ca-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Advent Sunday Vespers
-DTSTART;TZID=America/New_York:20261220T160000
-DTEND;TZID=America/New_York:20261220T170000
-LOCATION:Cathedral of the Immaculate Conception\, Fort Wayne
-DESCRIPTION:Choral Vespers led by Fr. Francis Chukwuma\; Mass at 5:00 PM.
- \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary of th
- e Assumption\, Decatur family bulletin\, Dec 13\, 2026\, page 6. https:/
- /irp.cdn-website.com/be7b5a7b/files/uploaded/bulletin-2026-12-13.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-56-con8af23c-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261221T170000
 DTEND;TZID=America/New_York:20261221T173000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU;UNTIL=20270216T045959Z
 LOCATION:St. Mary of the Assumption\, St. Mary of the Assumption\, Decatu
  r\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
@@ -53,11 +40,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-56-cona1da5a-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261224T184500
 DTEND;TZID=America/New_York:20261224T191500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
 LOCATION:St. Mary of the Assumption\, St. Mary of the Assumption\, Decatu
  r\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
@@ -67,12 +54,12 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  fore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-56-con86ca77-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:FWSB-56-con86ca77-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Mary of the Assumption
-DTSTART;TZID=America/New_York:20261219T084500
-DTEND;TZID=America/New_York:20261219T091500
-RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261225T084500
+DTEND;TZID=America/New_York:20261225T091500
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270216T045959Z
 LOCATION:St. Mary of the Assumption\, St. Mary of the Assumption\, Decatu
  r\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-9-litcda38d-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20261224T163000
 DTEND;TZID=America/New_York:20261224T173000
@@ -37,7 +37,7 @@ DESCRIPTION:Caroling begins 30 minutes before.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-lit0ad701-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -49,7 +49,7 @@ DESCRIPTION:Caroling begins 30 minutes before.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-lit732fd8-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -61,7 +61,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Saint
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-lit0c4c46-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -73,7 +73,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-lit02063a-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Mary\, Mother of God Mass at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -84,12 +84,12 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
  0B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-9-con6a7df2-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:NE-9-con6a7df2-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at Our Lady of Good Hope
-DTSTART;TZID=America/New_York:20261219T154500
-DTEND;TZID=America/New_York:20261219T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T154500
+DTEND;TZID=America/New_York:20261226T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:Our Lady of Good Hope\, 6 S 3rd St\, Miamisburg\, OH 45342
 DESCRIPTION:Source: Saint John Paul II family bulletin\, Dec 20\, 2026\, 
  page 2. https://container.parishesonline.com/bulletins/14/1793/20261220B
@@ -97,11 +97,11 @@ DESCRIPTION:Source: Saint John Paul II family bulletin\, Dec 20\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-adod6a4d2-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Exposition at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20261221T173000
 DTEND;TZID=America/New_York:20261221T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
 LOCATION:Our Lady of Good Hope\, 6 S 3rd St\, Miamisburg\, OH 45342
 DESCRIPTION:Source: Saint John Paul II family bulletin\, Dec 20\, 2026\, 
  page 2. https://container.parishesonline.com/bulletins/14/1793/20261220B

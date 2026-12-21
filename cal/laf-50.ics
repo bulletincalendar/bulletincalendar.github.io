@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LAF-50-lit021759-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass (Bilingual) at St. Mary
 DTSTART;TZID=America/New_York:20261224T193000
 DTEND;TZID=America/New_York:20261224T203000
@@ -37,7 +37,7 @@ DESCRIPTION:Bilingual Christmas Eve Mass.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-50-litc6ccd4-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -49,7 +49,7 @@ DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-50-lit48ecda-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Holy Day Vigil Mass\, Mary Mother of God at St. Mary
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -61,7 +61,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-50-ado1d269d-20270104@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adoration at St. Mary
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -73,11 +73,11 @@ DESCRIPTION:After 8:00 am Mass\, one hour.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-50-con745ea4-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261223T184500
 DTEND;TZID=America/New_York:20261223T191500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:St. Mary\, St. Mary\, Union City\, OH
 DESCRIPTION:Also offered at Immaculate Conception.\nSource: St. Mary\, Un
  ion City family bulletin\, Dec 20\, 2026\, page 7. https://files.ecathol
@@ -86,11 +86,11 @@ DESCRIPTION:Also offered at Immaculate Conception.\nSource: St. Mary\, Un
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-50-evef3ecfa-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Hispanic Prayer & Bible Study at St. Mary
 DTSTART;TZID=America/New_York:20261222T190000
 DTEND;TZID=America/New_York:20261222T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:St. Mary\, St. Mary\, Union City\, OH
 DESCRIPTION:Hosted by Hispanic leaders.\nEnd time not printed\, so it is 
  set to 1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec 20\,
@@ -99,11 +99,11 @@ DESCRIPTION:Hosted by Hispanic leaders.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-50-adobb0e10-20270104@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20270104T083000
 DTEND;TZID=America/New_York:20270104T093000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270214T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270216T045959Z
 LOCATION:St. Mary\, St. Mary\, Union City\, OH
 DESCRIPTION:First Monday of the month.\nSource: St. Mary\, Union City fam
  ily bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.com/17000

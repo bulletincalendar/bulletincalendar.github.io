@@ -24,446 +24,410 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-6-eveb93ba6-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Decorate St. Teresa for Christmas at St. Teresa of the Infant Jes
- us
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
- 5318
-DESCRIPTION:Join after 7:30 a.m. Mass\; help needed.\nNo time printed.\nS
- ource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, page 8. http
- s://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-dead72f21-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Giving Tree Gifts Due at Transfiguration
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
-DESCRIPTION:No time printed.\nSource: Our Lady of Fatima family bulletin\
- , Dec 13\, 2026\, page 7. https://files.ecatholic.com/2912/bulletins/202
- 61213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-deaf514a7-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Bethany Center Drive Items Due at St. Mary
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
-DESCRIPTION:Hand warmers\, gloves\, new toys\, canned goods\, paper produ
- cts.\nNo time printed.\nSource: Our Lady of Fatima family bulletin\, Dec
-  13\, 2026\, page 7. https://files.ecatholic.com/2912/bulletins/20261213
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-deafe3df7-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Bethany Center Drive Items Due at St. Boniface
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
-DESCRIPTION:Hand warmers\, gloves\, new toys\, canned goods\, paper produ
- cts.\nNo time printed.\nSource: Our Lady of Fatima family bulletin\, Dec
-  13\, 2026\, page 7. https://files.ecatholic.com/2912/bulletins/20261213
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit1fe78b-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Eve Mass at Transfiguration
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Fatima family bulletin\, Dec 13\, 2026\, page 5. https://files.ec
- atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-litb5c8bb-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Day Mass at Transfiguration
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Fatima family bulletin\, Dec 13\, 2026\, page 5. https://files.ec
- atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-6-litbe2859-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Patrick
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
 LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
-DESCRIPTION:Doors open at 2 p.m.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, pa
- ge 5. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit59096d-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Eve Mass at St. Patrick
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Fatima family bulletin\, Dec 13\, 2026\, page 5. https://files.ec
- atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit3d517d-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Midnight Mass at St. Patrick
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
-DESCRIPTION:With incense.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, page 5. h
- ttps://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit359866-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Day Mass at St. Patrick
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Fatima family bulletin\, Dec 13\, 2026\, page 5. https://files.ec
- atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Fr. Jacob Schmiesing\; doors open 2:00 PM.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Our Lady of Fatima family bulleti
+ n\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/2912/bulletins/2
+ 0261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-lit1a7586-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Boniface
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
 LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Fatima family bulletin\, Dec 13\, 2026\, page 5. https://files.ec
- atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit0abb4c-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Day Mass at St. Boniface
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Fatima family bulletin\, Dec 13\, 2026\, page 5. https://files.ec
- atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-litfe4592-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Fatima family bulletin\, Dec 13\, 2026\, page 5. https://files.ec
- atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lite31ef5-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
-DESCRIPTION:With incense.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, page 5. h
- ttps://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit66eec8-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Day Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Fatima family bulletin\, Dec 13\, 2026\, page 5. https://files.ec
- atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Fr. Steve Shoup.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, page 5
+ . https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-litb237d3-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Teresa of the Infant Jesus
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
 LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
  5318
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Fatima family bulletin\, Dec 13\, 2026\, page 5. https://files.ec
- atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Fr. Jim Duell.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, page 5. 
+ https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-litdf9d50-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Day Mass at St. Teresa of the Infant Jesus
+UID:NW-6-lit59096d-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:Fr. Dan Hess.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, page 5. h
+ ttps://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit1fe78b-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Mass at Transfiguration
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
+DESCRIPTION:Fr. John MacQuarrie.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, pa
+ ge 5. https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-litfe4592-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
+DESCRIPTION:Fr. Eric Bowman.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, page 5
+ . https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lite31ef5-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
+DESCRIPTION:Fr. Eric Bowman\; includes incense.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec
+  20\, 2026\, page 5. https://files.ecatholic.com/2912/bulletins/20261220
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit3d517d-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:Midnight Mass\; Fr. Jacob Schmiesing\; includes incense.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: Our Lady of Fatima 
+ family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/29
+ 12/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit66eec8-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
+DESCRIPTION:Fr. Eric Bowman.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, page 5
+ . https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-litb5c8bb-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Day Mass at Transfiguration
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
- 5318
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Fatima family bulletin\, Dec 13\, 2026\, page 5. https://files.ec
- atholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-eve37f1b4-20261228@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Quilt Raffle Drawing at St. Boniface
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-LOCATION:St. Boniface BINGO\, St. Boniface\, 310 S Downing St\, Piqua\, O
- H 45356
-DESCRIPTION:Need not be present to win.\nNo time printed.\nSource: Our La
- dy of Fatima family bulletin\, Dec 13\, 2026\, page 8. https://files.eca
- tholic.com/2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit21c7a3-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Mary\, Mother of God Vigil Mass at Transfiguration
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
 LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
-DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, page 5.
-  https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:Fr. John MacQuarrie.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, pa
+ ge 5. https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-lit0c3190-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Mary\, Mother of God Mass at Transfiguration
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
-DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, page 5.
-  https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-litfebdf5-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Patrick
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
+UID:NW-6-lit359866-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Day Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
 LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
-DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, page 5.
-  https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:Fr. Dan Hess.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, page 5. h
+ ttps://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-litc1ff47-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Mary\, Mother of God Mass at St. Patrick
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
-DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, page 5.
-  https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+UID:NW-6-lit0abb4c-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Day Mass at St. Boniface
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
+DESCRIPTION:Fr. Jacob Schmiesing.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, p
+ age 5. https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-lite4d61b-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Boniface
+DTSTAMP:20261221T031833Z
+SUMMARY:Solemnity of Mary Mass at St. Boniface
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
-DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, page 5.
-  https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\,
+  page 5. https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-lit1909f0-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Mary\, Mother of God Mass at St. Mary
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
-DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, page 5.
-  https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+UID:NW-6-lit21c7a3-20261231@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Solemnity of Mary Mass at Transfiguration
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\,
+  page 5. https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-litfebdf5-20261231@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Solemnity of Mary Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\,
+  page 5. https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-litc35d0e-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Mary\, Mother of God Mass at St. Teresa of the Infant Jesus
+DTSTAMP:20261221T031833Z
+SUMMARY:Solemnity of Mary Mass at St. Teresa of the Infant Jesus
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
  5318
-DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, page 5.
-  https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\,
+  page 5. https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit1909f0-20270101@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Solemnity of Mary Mass at St. Mary
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\,
+  page 5. https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit0c3190-20270101@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Solemnity of Mary Mass at Transfiguration
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\,
+  page 5. https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-litc1ff47-20270101@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Solemnity of Mary Mass at St. Patrick
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\,
+  page 5. https://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-youc8ec7e-20270117@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Teen Movie Night at St. Patrick
 DTSTART;TZID=America/New_York:20270117T183000
 DTEND;TZID=America/New_York:20270117T193000
 LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
-DESCRIPTION:Pajamas\, cozy chair or blanket\; movie and games.\nEnd time 
- not printed\, so it is set to 1 hour.\nSource: Our Lady of Fatima family
-  bulletin\, Dec 13\, 2026\, page 7. https://files.ecatholic.com/2912/bul
- letins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:PJs\, cozy chair or blanket\, movie and games.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: Our Lady of Fatima family bul
+ letin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/2912/bulleti
+ ns/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-evedd5e09-20270118@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:St. Vincent de Paul Monthly Meeting at St. Patrick
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T200000
+LOCATION:St. Patrick Parish Center Upstairs Boardroom\, St. Patrick\, 409
+  E Main St\, Troy\, OH 45373
+DESCRIPTION:Monthly meeting\; visitors welcome.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec
+  20\, 2026\, page 6. https://files.ecatholic.com/2912/bulletins/20261220
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-dea332c9f-20270131@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Deadline: St. Mary Festival Coordinator at St. Mary
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Church Office\, St. Mary\, 528 Broadway\, Piqua\, OH 45356
+DESCRIPTION:Contact church office by end of January.\nNo time printed.\nS
+ ource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, page 7. http
+ s://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-con86c162-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Boniface
 DTSTART;TZID=America/New_York:20261221T111500
 DTEND;TZID=America/New_York:20261221T114500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
 LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
-DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, 
- page 1. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Advent 2026 schedule.\nSource: Our Lady of Fatima family bull
+ etin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/2912/bulletin
+ s/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-con3d5b33-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Teresa of the Infant Jesus
 DTSTART;TZID=America/New_York:20261222T160000
 DTEND;TZID=America/New_York:20261222T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
  5318
-DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, 
- page 1. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Advent 2026 schedule.\nSource: Our Lady of Fatima family bull
+ etin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/2912/bulletin
+ s/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-con530beb-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Patrick
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T184500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
-DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, 
- page 1. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Advent 2026 schedule.\nSource: Our Lady of Fatima family bull
+ etin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/2912/bulletin
+ s/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-con5ca63a-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at Transfiguration
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T184500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
 LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
-DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, 
- page 1. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Advent 2026 schedule.\nSource: Our Lady of Fatima family bull
+ etin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/2912/bulletin
+ s/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-con8e1c45-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:NW-6-con8e1c45-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20261219T091500
-DTEND;TZID=America/New_York:20261219T094500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T091500
+DTEND;TZID=America/New_York:20261226T094500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
-DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, 
- page 1. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Advent 2026 schedule.\nSource: Our Lady of Fatima family bull
+ etin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/2912/bulletin
+ s/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-con68a5c4-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:NW-6-con68a5c4-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Patrick
-DTSTART;TZID=America/New_York:20261219T160000
-DTEND;TZID=America/New_York:20261219T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
-DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, 
- page 1. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Advent 2026 schedule.\nSource: Our Lady of Fatima family bull
+ etin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/2912/bulletin
+ s/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-ado1a5ce6-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at St. Patrick
 DTSTART;TZID=America/New_York:20261223T083000
 DTEND;TZID=America/New_York:20261223T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
-DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, 
- page 1. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Weekly adoration.\nSource: Our Lady of Fatima family bulletin
+ \, Dec 20\, 2026\, page 1. https://files.ecatholic.com/2912/bulletins/20
+ 261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-adod533c1-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at Transfiguration
 DTSTART;TZID=America/New_York:20261224T090000
 DTEND;TZID=America/New_York:20261224T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
 LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
-DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 13\, 2026\, 
- page 1. https://files.ecatholic.com/2912/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Weekly adoration.\nSource: Our Lady of Fatima family bulletin
+ \, Dec 20\, 2026\, page 1. https://files.ecatholic.com/2912/bulletins/20
+ 261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-feldf3055-20270114@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Knights of Columbus Council 3873 at St. Patrick
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270213
-LOCATION:Parish Center\, Room 6\, St. Patrick\, 409 E Main St\, Troy\, OH
-  45373
-DESCRIPTION:Time not printed.\nNo time printed.\nSource: Our Lady of Fati
- ma family bulletin\, Dec 13\, 2026\, page 8. https://files.ecatholic.com
- /2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you 
- go.
+UID:NW-6-adoce1cdf-20261221@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Adoration Chapel at St. Boniface
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270215
+LOCATION:St. Clare Adoration Chapel\, St. Boniface\, 310 S Downing St\, P
+ iqua\, OH 45356
+DESCRIPTION:Closed Thu 11PM-4AM\; Fri 10PM-Sat 6AM.\nNo time printed.\nSo
+ urce: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, page 1. https
+ ://files.ecatholic.com/2912/bulletins/20261220.pdf\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-6-fel972adf-20261228@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Knights of Columbus Council 15424 at St. Teresa of the Infant Jes
- us
+UID:NW-6-evef041f0-20261228@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Knights of Columbus Council 15424 Meeting at St. Teresa of the In
+ fant Jesus
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270213
+RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270215
 LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
  5318
-DESCRIPTION:Time not printed.\nNo time printed.\nSource: Our Lady of Fati
- ma family bulletin\, Dec 13\, 2026\, page 8. https://files.ecatholic.com
- /2912/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Monthly meeting.\nNo time printed.\nSource: Our Lady of Fatim
+ a family bulletin\, Dec 20\, 2026\, page 8. https://files.ecatholic.com/
+ 2912/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-eve5ba550-20270114@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Knights of Columbus Council 3873 Meeting at St. Patrick
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270215
+LOCATION:St. Patrick Parish Center Room 6\, St. Patrick\, 409 E Main St\,
+  Troy\, OH 45373
+DESCRIPTION:Upstairs\, 444 E. Water Street.\nNo time printed.\nSource: Ou
+ r Lady of Fatima family bulletin\, Dec 20\, 2026\, page 8. https://files
+ .ecatholic.com/2912/bulletins/20261220.pdf\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 END:VCALENDAR

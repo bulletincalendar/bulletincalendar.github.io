@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-7-litf4a5e2-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Lessons and Carols at St. Mary
-DTSTART;TZID=America/New_York:20261220T160000
-DTEND;TZID=America/New_York:20261220T170000
-LOCATION:St. Mary\, 310 Allen St\, Dayton\, OH 45410
-DESCRIPTION:St. Mary choir directed by Jeff Hecht.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family bu
- lletin\, Dec 13\, 2026\, page 6. https://stmarydayton.org/bulletins/2026
- /2026-12-13-EN.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-7-lit9fd452-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T200000
@@ -49,7 +37,7 @@ DESCRIPTION:Carols at 6:30 p.m.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-lit1bb315-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass in Spanish at St. Mary
 DTSTART;TZID=America/New_York:20261225T123000
 DTEND;TZID=America/New_York:20261225T133000
@@ -60,12 +48,12 @@ DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
  . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-7-cone11aea-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:NE-7-cone11aea-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20261220T091500
-DTEND;TZID=America/New_York:20261220T094500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261227T091500
+DTEND;TZID=America/New_York:20261227T094500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:St. Mary\, 310 Allen St\, Dayton\, OH 45410
 DESCRIPTION:Before the 9:45 a.m. Mass.\nStart time worked out from the Ma
  ss time printed.\nEnd time not printed\, so it is set to 30 minutes.\nSo

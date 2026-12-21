@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-76-eve157173-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Pastoral Council Meeting at St. Thomas
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Confirmation Classroom\, St. Thomas\, St. Thomas\, Gassaway\, OH
-DESCRIPTION:After 11:00am Mass.\nNo time printed.\nSource: St. Thomas fam
- ily bulletin\, Dec 13\, 2026\, page 2. https://stthomasgassaway.org/down
- load/12-13-2026/?wpdmdl=779&refresh=6b2304bc0bbce1797457084\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-76-lit14f8d0-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Vigil Mass at St. Thomas
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T200000
@@ -49,7 +37,7 @@ DESCRIPTION:Vigil begins at 7:00pm.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-76-litd4d4dd-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at St. Thomas
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000

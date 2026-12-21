@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-54-dea05f182-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Advent Giving Tree Gifts Due at St. Michael
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-LOCATION:Gathering Area\, St. Michael\, St. Michael\, Vienna\, OH
-DESCRIPTION:Purchased items due weekend of Dec 19-20.\nNo time printed.\n
- Source: St. Michael family bulletin\, Nov 29\, 2026\, page 3. https://st
- michaelvienna.com/wp-content/uploads/2026/11/bulletin-11-29-26-for-email
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-54-lit82f0dd-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Additional Advent Mass at St. Michael
-DTSTART;TZID=America/New_York:20261219T081500
-DTEND;TZID=America/New_York:20261219T091500
-LOCATION:St. Michael\, St. Michael\, Vienna\, OH
-DESCRIPTION:Added Saturday Advent Mass.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Michael family bulletin\, Nov 29\, 2026\, pa
- ge 7. https://stmichaelvienna.com/wp-content/uploads/2026/11/bulletin-11
- -29-26-for-email.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-54-lit79e4aa-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Additional Advent Mass at St. Michael
 DTSTART;TZID=America/New_York:20261221T081500
 DTEND;TZID=America/New_York:20261221T091500
@@ -60,12 +36,12 @@ DESCRIPTION:Added Monday Advent Mass.\nEnd time not printed\, so it is se
  9-26-for-email.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-54-cone0f781-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:WHC-54-cone0f781-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation (Confession) at St. Michael
-DTSTART;TZID=America/New_York:20261219T160000
-DTEND;TZID=America/New_York:20261219T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Michael\, St. Michael\, Vienna\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Michael family bull
  etin\, Nov 29\, 2026\, page 1. https://stmichaelvienna.com/wp-content/up

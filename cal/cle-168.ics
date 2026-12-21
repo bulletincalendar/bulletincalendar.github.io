@@ -24,19 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-168-youda95c3-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:CYO Basketball at St. Thomas More
-DTSTART;TZID=America/New_York:20261219T090000
-DTEND;TZID=America/New_York:20261219T150000
-LOCATION:Gym\, St. Thomas More\, St. Thomas More\, Brooklyn\, OH
-DESCRIPTION:CYO basketball.\nSource: St. Thomas More family bulletin\, De
- c 13\, 2026\, page 2. https://stmparish.b-cdn.net/files/news/bulletin12.
- 13.2026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-168-fel88d385-20270206@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Mardi Gras at St. Thomas More
 DTSTART;TZID=America/New_York:20270206T173000
 DTEND;TZID=America/New_York:20270206T183000
@@ -48,7 +37,7 @@ DESCRIPTION:Doors 5:30pm\, dinner 6:15pm\; adults 21+.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-168-dea5d13b4-20270129@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Mardi Gras Ticket Deadline at St. Thomas More
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -59,12 +48,12 @@ DESCRIPTION:Dinner tickets: $35 each or $265 per table.\nNo time printed.
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-168-conf281f3-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:CLE-168-conf281f3-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confessions at St. Thomas More
-DTSTART;TZID=America/New_York:20261219T153000
-DTEND;TZID=America/New_York:20261219T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Thomas More\, St. Thomas More\, Brooklyn\, OH
 DESCRIPTION:Regular Saturday confession times.\nSource: St. Thomas More f
  amily bulletin\, Dec 13\, 2026\, page 1. https://stmparish.b-cdn.net/fil

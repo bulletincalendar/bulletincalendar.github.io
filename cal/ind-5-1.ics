@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-5-evec580e2-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Preschool Classes at St. Maurice
-DTSTART;TZID=America/New_York:20261220T100000
-DTEND;TZID=America/New_York:20261220T110000
-LOCATION:St. Maurice Church\, St. Maurice\, St. Maurice\, Greensburg\, OH
-DESCRIPTION:Held during the 10 a.m. Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Catherine of Siena family bulletin\, Dec 1
- 3\, 2026\, page 3. https://stcatherinegreensburg.com/wp-content/uploads/
- 2026/12/20261213B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-5-you67abcb-20270120@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Youth Rally for Life
 DTSTART;TZID=America/New_York:20270120T090000
 DTEND;TZID=America/New_York:20270120T100000
@@ -50,7 +38,7 @@ DESCRIPTION:Youth rally for 8th-12th grade students.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-lit568110-20270120@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Mass for Life
 DTSTART;TZID=America/New_York:20270120T113000
 DTEND;TZID=America/New_York:20270120T123000
@@ -62,12 +50,12 @@ DESCRIPTION:Followed by youth rally\; with Mary as guide.\nEnd time not p
  fore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-5-cone91228-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:IND-5-cone91228-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confessions at St. Maurice
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270213
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270215
 LOCATION:St. Maurice\, St. Maurice\, St. Maurice\, Greensburg\, OH
 DESCRIPTION:Sat after 5 p.m. Mass\, Sun after 10 a.m. Mass\; by appointme
  nt.\nNo time printed.\nSource: St. Catherine of Siena family bulletin\, 

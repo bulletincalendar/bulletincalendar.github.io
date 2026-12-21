@@ -24,44 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:OWB-44-eve503f6d-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Adult Scripture Study at St. Columba
-DTSTART;TZID=America/New_York:20261220T093000
-DTEND;TZID=America/New_York:20261220T103000
-LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
-DESCRIPTION:Adult Scripture Study.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 20\, 2026
- \, page 4. https://files.ecatholic.com/15043/bulletins/20261220.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-44-evee6ab41-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Church Decorating at St. Columba
-DTSTART;TZID=America/New_York:20261220T093000
-DTEND;TZID=America/New_York:20261220T103000
-LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
-DESCRIPTION:Church decorating.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: Immaculate Conception family bulletin\, Dec 20\, 2026\, p
- age 4. https://files.ecatholic.com/15043/bulletins/20261220.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-44-eve17cc2f-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Church Decorating at Immaculate Conception
-DTSTART;TZID=America/New_York:20261220T113000
-DTEND;TZID=America/New_York:20261220T123000
-LOCATION:Immaculate Conception\, Immaculate Conception\, Hawesville\, OH
-DESCRIPTION:Church decorating.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: Immaculate Conception family bulletin\, Dec 20\, 2026\, p
- age 4. https://files.ecatholic.com/15043/bulletins/20261220.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:OWB-44-ado27f214-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adoration at Immaculate Conception
 DTSTART;TZID=America/New_York:20261222T070000
 DTEND;TZID=America/New_York:20261222T173000
@@ -72,7 +36,7 @@ DESCRIPTION:Adoration\, 7 am to 5:30 pm.\nSource: Immaculate Conception f
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-44-lit48011f-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Family Mass at St. Columba
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -84,7 +48,7 @@ DESCRIPTION:Family Mass\; choir sings from 4:30 pm.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-44-lit44fae1-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -96,7 +60,7 @@ DESCRIPTION:Choir begins 9:30 pm.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-44-lit868a95-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -108,7 +72,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-44-evecf32dc-20261227@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adult Class at St. Columba
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
@@ -120,7 +84,7 @@ DESCRIPTION:Adult class.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-44-lita67316-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Columba
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -132,7 +96,7 @@ DESCRIPTION:Mass for Solemnity of Mary\, Mother of God.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-44-litfd9089-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000

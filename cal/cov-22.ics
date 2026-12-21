@@ -24,35 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-22-eve7f4d7c-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Parish Festival Choir Concert at Holy Spirit
-DTSTART;TZID=America/New_York:20261220T133000
-DTEND;TZID=America/New_York:20261220T143000
-LOCATION:Church\, Holy Spirit\, Holy Spirit\, Newport\, OH
-DESCRIPTION:Celebration of Christ's birth through music.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: Holy Spirit family bulletin\, D
- ec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
- ulletin=oZ5WkjFPLdPICAyT%2B14GCovLcSTYc9iL1JcZnYfmheGjiu0A6j0TPfiYlzyRq3
- RKrgyiiXlN9jWxMgv%2F0p0FfFJV9H9uIV1grA5cCuoAoNE%3D\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-22-fel92fa13-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Treats in Convent at Holy Spirit
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Convent\, Holy Spirit\, Holy Spirit\, Newport\, OH
-DESCRIPTION:Following 11:00 AM Mass\, before concert.\nNo time printed.\n
- Source: Holy Spirit family bulletin\, Dec 20\, 2026\, page 3. https://bu
- lletins.discovermass.com/download.php?bulletin=oZ5WkjFPLdPICAyT%2B14GCov
- LcSTYc9iL1JcZnYfmheGjiu0A6j0TPfiYlzyRq3RKrgyiiXlN9jWxMgv%2F0p0FfFJV9H9uI
- V1grA5cCuoAoNE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-22-litf534ba-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Holy Day Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20261225T063000
 DTEND;TZID=America/New_York:20261225T073000
@@ -65,7 +38,7 @@ DESCRIPTION:Holy day schedule.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-lit390b9a-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Holy Day Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -78,7 +51,7 @@ DESCRIPTION:Holy day schedule.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-lit42422d-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Holy Day Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20261225T190000
 DTEND;TZID=America/New_York:20261225T200000
@@ -91,7 +64,7 @@ DESCRIPTION:Holy day schedule.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-litd7936e-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Holy Day Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20270101T063000
 DTEND;TZID=America/New_York:20270101T073000
@@ -104,7 +77,7 @@ DESCRIPTION:Holy day schedule.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-lit5214e7-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Holy Day Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -117,7 +90,7 @@ DESCRIPTION:Holy day schedule.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-lit1f3bbb-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Holy Day Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -130,7 +103,7 @@ DESCRIPTION:Holy day schedule.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-dea732989-20270107@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Outreach Raffle First Drawing at Holy Spirit
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -144,11 +117,11 @@ DESCRIPTION:Buy tickets before drawing\; proceeds to Outreach.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-ado6a5bfc-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at Holy Spirit
 DTSTART;TZID=America/New_York:20261222T170000
 DTEND;TZID=America/New_York:20261222T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Newport\, OH
 DESCRIPTION:Exposition\, ending with Benediction.\nSource: Holy Spirit fa
  mily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.c
@@ -157,12 +130,12 @@ DESCRIPTION:Exposition\, ending with Benediction.\nSource: Holy Spirit fa
  fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-22-con15829b-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:COV-22-con15829b-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Sacrament of Reconciliation at Holy Spirit
-DTSTART;TZID=America/New_York:20261219T150000
-DTEND;TZID=America/New_York:20261219T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Newport\, OH
 DESCRIPTION:Or by appointment.\nSource: Holy Spirit family bulletin\, Dec
   20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bul

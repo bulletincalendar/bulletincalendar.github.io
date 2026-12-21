@@ -24,59 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-55-felfaf34a-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Catholic Men's Fellowship at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261219T083000
-DTEND;TZID=America/New_York:20261219T093000
-LOCATION:Ministry Center\, St. John the Evangelist\, St. John the Evangel
- ist\, Delphos\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn the Evangelist family bulletin\, Dec 13\, 2026\, page 7. https://fil
- es.ecatholic.com/37131/bulletins/20261213.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-55-evebd7f9e-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Rosary for the Respect of All Life at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261219T083000
-DTEND;TZID=America/New_York:20261219T093000
-LOCATION:St. John the Evangelist\, St. John the Evangelist\, Delphos\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn the Evangelist family bulletin\, Dec 13\, 2026\, page 7. https://fil
- es.ecatholic.com/37131/bulletins/20261213.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-55-eveed6289-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Morning of Mercy
-DTSTART;TZID=America/New_York:20261219T090000
-DTEND;TZID=America/New_York:20261219T110000
-LOCATION:Landeck Church
-DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 13\, 20
- 26\, page 4. https://files.ecatholic.com/37131/bulletins/20261213.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-55-eve5caa8a-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Morning of Mercy
-DTSTART;TZID=America/New_York:20261220T090000
-DTEND;TZID=America/New_York:20261220T110000
-LOCATION:Spencerville Church
-DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 13\, 20
- 26\, page 4. https://files.ecatholic.com/37131/bulletins/20261213.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-55-conb12f53-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:TOL-55-conb12f53-20261223@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261219T070000
-DTEND;TZID=America/New_York:20261219T074500
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR,SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261223T070000
+DTEND;TZID=America/New_York:20261223T074500
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR,SA;UNTIL=20270216T045959Z
 LOCATION:St. John the Evangelist\, St. John the Evangelist\, Delphos\, OH
 DESCRIPTION:Regular weekday reconciliation.\nSource: St. John the Evangel
  ist family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.co
@@ -84,12 +37,12 @@ DESCRIPTION:Regular weekday reconciliation.\nSource: St. John the Evangel
  u go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-55-con00e750-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:TOL-55-con00e750-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261219T153000
-DTEND;TZID=America/New_York:20261219T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. John the Evangelist\, St. John the Evangelist\, Delphos\, OH
 DESCRIPTION:Saturday reconciliation.\nSource: St. John the Evangelist fam
  ily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/37131
@@ -97,11 +50,11 @@ DESCRIPTION:Saturday reconciliation.\nSource: St. John the Evangelist fam
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-55-ado616836-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Holy Hour at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
 LOCATION:St. John the Evangelist\, St. John the Evangelist\, Delphos\, OH
 DESCRIPTION:Eucharistic adoration.\nSource: St. John the Evangelist famil
  y bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/37131/b

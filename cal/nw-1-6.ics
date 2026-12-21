@@ -24,101 +24,77 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-1-eved82ee7-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Decorating at St. Paul
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:St. Paul\, 517 Meiring Rd\, Fort Recovery\, OH 45846
-DESCRIPTION:Begins after Mass\; families welcome to stay and help.\nNo ti
- me printed.\nSource: Holy Cross family bulletin\, Dec 13\, 2026\, page 1
- 0. https://files.cdn-files-a.com/uploads/6703874/normal_6b1b2fab6a329.pd
- f\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-1-adod28c20-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Candlelit Adoration with Christmas Lights at St. Paul
+DTSTAMP:20261221T031833Z
+SUMMARY:Candlelit Adoration W/ Christmas Lights at St. Paul
 DTSTART;TZID=America/New_York:20261223T183000
 DTEND;TZID=America/New_York:20261223T193000
 LOCATION:St. Paul\, 517 Meiring Rd\, Fort Recovery\, OH 45846
-DESCRIPTION:Same hour at each church\; Holy Trinity 7:45 to 11:45 a.m.\nS
- ource: Holy Cross family bulletin\, Dec 13\, 2026\, page 6. https://file
- s.cdn-files-a.com/uploads/6703874/normal_6b1b2fab6a329.pdf\nUnofficial. 
- Check the bulletin before you go.
+DESCRIPTION:Gift to Jesus night\; lights illuminate churches.\nSource: Ho
+ ly Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-fil
+ es-a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-litcf9f8b-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at St. Paul
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
 LOCATION:St. Paul\, 517 Meiring Rd\, Fort Recovery\, OH 45846
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 13\, 2026\, page 6. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b1b2fab6a329.pdf\nUnofficial. Check the bu
+ Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
+ a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
  lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-you3f1d62-20270116@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Second Grade Retreat
-DTSTART;TZID=America/New_York:20270116T090000
-DTEND;TZID=America/New_York:20270116T120000
-LOCATION:Coldwater High School
-DESCRIPTION:All students and at least one parent should attend.\nSource: 
- Holy Cross family bulletin\, Dec 13\, 2026\, page 11. https://files.cdn-
- files-a.com/uploads/6703874/normal_6b1b2fab6a329.pdf\nUnofficial. Check 
- the bulletin before you go.
+UID:NW-1-lite8ab2c-20270101@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Solemnity of Mary Mass at St. Paul
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Paul\, 517 Meiring Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
+ a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
+ lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-youb010cb-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:High School Lunches (9Th to 12Th)
+DTSTAMP:20261221T031833Z
+SUMMARY:High School Lunches (9Th-12th)
 DTSTART;TZID=America/New_York:20261221T111800
 DTEND;TZID=America/New_York:20261221T114500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270214T045959Z
-LOCATION:Fr. Yauss Building
-DESCRIPTION:No lunches Dec 21\, Dec 28 or Jan 4.\nSource: Holy Cross fami
- ly bulletin\, Dec 13\, 2026\, page 12. https://files.cdn-files-a.com/upl
- oads/6703874/normal_6b1b2fab6a329.pdf\nUnofficial. Check the bulletin be
- fore you go.
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+LOCATION:The Fr. Yauss
+DESCRIPTION:No lunches Dec 21\, Dec 28\, Jan 4.\nSource: Holy Cross famil
+ y bulletin\, Dec 20\, 2026\, page 12. https://files.cdn-files-a.com/uplo
+ ads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-youa6f96f-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christ and Coffee (7Th to 12Th)
+DTSTAMP:20261221T031833Z
+SUMMARY:Christ & Coffee (7Th-12th)
 DTSTART;TZID=America/New_York:20261222T071500
 DTEND;TZID=America/New_York:20261222T080000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:Rooster Joe
-DESCRIPTION:No Christ and Coffee Dec 22 or Dec 29.\nSource: Holy Cross fa
- mily bulletin\, Dec 13\, 2026\, page 12. https://files.cdn-files-a.com/u
- ploads/6703874/normal_6b1b2fab6a329.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-1-con739b6c-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Confession at St. Paul
-DTSTART;TZID=America/New_York:20261220T102500
-DTEND;TZID=America/New_York:20261220T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
-LOCATION:St. Paul\, 517 Meiring Rd\, Fort Recovery\, OH 45846
-DESCRIPTION:Source: Holy Cross family bulletin\, Dec 13\, 2026\, page 2. 
- https://files.cdn-files-a.com/uploads/6703874/normal_6b1b2fab6a329.pdf\n
- Unofficial. Check the bulletin before you go.
+DESCRIPTION:No Christ & Coffee Dec 22 or Dec 29.\nSource: Holy Cross fami
+ ly bulletin\, Dec 20\, 2026\, page 12. https://files.cdn-files-a.com/upl
+ oads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bulletin be
+ fore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-ado4ff579-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adoration at St. Paul
 DTSTART;TZID=America/New_York:20261224T074500
 DTEND;TZID=America/New_York:20261224T170000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
 LOCATION:St. Paul\, 517 Meiring Rd\, Fort Recovery\, OH 45846
-DESCRIPTION:Source: Holy Cross family bulletin\, Dec 13\, 2026\, page 2. 
- https://files.cdn-files-a.com/uploads/6703874/normal_6b1b2fab6a329.pdf\n
- Unofficial. Check the bulletin before you go.
+DESCRIPTION:Regular weekly adoration.\nSource: Holy Cross family bulletin
+ \, Dec 20\, 2026\, page 2. https://files.cdn-files-a.com/uploads/6703874
+ /normal_6b2459576f876.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

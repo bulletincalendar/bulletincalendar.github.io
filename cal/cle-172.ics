@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-172-con779bad-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Sacrament of Confession and Reconciliation at St. Vitus in Clevel
- and
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-LOCATION:St. Vitus in Cleveland\, St. Vitus in Cleveland\, Cleveland\, OH
-DESCRIPTION:Priests available before Saturday 4:00 p.m. Vigil Mass.\nNo t
- ime printed.\nSource: St. Vitus in Cleveland family bulletin\, Dec 13\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 3JE6jBkAPhk5na5pDJyYv%2B2CXDGhIXNvo0fgAV1JM5ydVIfeeuD30bDQ8eVCGlippqH0E%
- 2F9HoMWUYphUeL2MjVsFdYVz59ZyjtG4fumoAw2%2Fh%2BHLUHpXDrJ6g6XEXsWg\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-172-evedfff27-20261227@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Annual Christmas Concert at St. Vitus in Cleveland
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -55,7 +40,7 @@ DESCRIPTION:Free admission\; free-will offerings welcome\; social follows
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-172-evea7c840-20270123@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Slovenska Pristava's Pristavska Noč 2027
 DTSTART;TZID=America/New_York:20270123T173000
 DTEND;TZID=America/New_York:20270123T183000
@@ -68,12 +53,12 @@ DESCRIPTION:Dinner\, Golden Raffle\; reservations required\, $65.\nEnd ti
  2BHLUHpXDrJ6g6XEXsWg\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-172-con5b8270-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:CLE-172-con5b8270-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Vitus in Cleveland
-DTSTART;TZID=America/New_York:20261219T153000
-DTEND;TZID=America/New_York:20261219T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T155000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Vitus in Cleveland\, St. Vitus in Cleveland\, Cleveland\, OH
 DESCRIPTION:Regular weekly confessions.\nSource: St. Vitus in Cleveland f
  amily bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discovermass.
@@ -82,12 +67,12 @@ DESCRIPTION:Regular weekly confessions.\nSource: St. Vitus in Cleveland f
  HLUHpXDrJ6g6XEXsWg\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-172-con3f5add-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:CLE-172-con3f5add-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Vitus in Cleveland
-DTSTART;TZID=America/New_York:20261220T100000
-DTEND;TZID=America/New_York:20261220T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:St. Vitus in Cleveland\, St. Vitus in Cleveland\, Cleveland\, OH
 DESCRIPTION:Regular weekly confessions.\nSource: St. Vitus in Cleveland f
  amily bulletin\, Dec 13\, 2026\, page 1. https://bulletins.discovermass.

@@ -23,4 +23,70 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-129-lit91ee00-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Vigil Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Mary\, St. Mary\, Bedford\, OH
+DESCRIPTION:Christmas carols begin 30 minutes before.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Mary\, Bedford family bulletin
+ \, Dec 20\, 2026\, page 3. https://files.ecatholic.com/21117/documents/2
+ 026/12/St Mary Bulletin 12-20-2026.pdf?t=1797345493000\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-129-litd6f282-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:Saint Rita\, Solon
+DESCRIPTION:Celebrant Fr. Joe Seebauer.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Mary\, Bedford family bulletin\, Dec 20\, 20
+ 26\, page 3. https://files.ecatholic.com/21117/documents/2026/12/St Mary
+  Bulletin 12-20-2026.pdf?t=1797345493000\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-129-lit2efc8b-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T091500
+DTEND;TZID=America/New_York:20261225T101500
+LOCATION:St. Mary\, St. Mary\, Bedford\, OH
+DESCRIPTION:Christmas carols begin 30 minutes before.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Mary\, Bedford family bulletin
+ \, Dec 20\, 2026\, page 3. https://files.ecatholic.com/21117/documents/2
+ 026/12/St Mary Bulletin 12-20-2026.pdf?t=1797345493000\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-129-deac41f63-20270103@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Gift Angel Gifts Due at St. Mary
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Mary\, St. Mary\, Bedford\, OH
+DESCRIPTION:Gifts must be returned by Sunday\, January 3rd.\nNo time prin
+ ted.\nSource: St. Mary\, Bedford family bulletin\, Dec 20\, 2026\, page 
+ 3. https://files.ecatholic.com/21117/documents/2026/12/St Mary Bulletin 
+ 12-20-2026.pdf?t=1797345493000\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-129-conc8872c-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:St. Mary\, St. Mary\, Bedford\, OH
+DESCRIPTION:Before the 4:00 p.m. Mass.\nStart time worked out from the Ma
+ ss time printed.\nSource: St. Mary\, Bedford family bulletin\, Dec 20\, 
+ 2026\, page 1. https://files.ecatholic.com/21117/documents/2026/12/St Ma
+ ry Bulletin 12-20-2026.pdf?t=1797345493000\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
 END:VCALENDAR

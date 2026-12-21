@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-140-you9c4178-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Parish School of Religion at St. Matthew
-DTSTART;TZID=America/New_York:20261220T093000
-DTEND;TZID=America/New_York:20261220T103000
-LOCATION:Classrooms\, St. Matthew\, St. Matthew\, Akron\, OH
-DESCRIPTION:Religious education classes.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, p
- age 4. https://bulletins.discovermass.com/download.php?bulletin=bVSTvKQX
- Jxs0M6OJnHw8A49YN0WTXVkvp31BOdsmpKM28CyTPLW0t35JiRj3oW%2Bv%2FopWIYdyWKdU
- IIiPn8gnaHsYzchyeHp%2FamEmuwXu8ac%3D\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-140-litf7e25c-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Matthew
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -53,7 +39,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-litd45550-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T174500
 DTEND;TZID=America/New_York:20261224T184500
@@ -67,7 +53,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-lit015b9d-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -81,7 +67,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-lit36b1f3-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at St. Matthew
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -95,7 +81,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-fela07eab-20261227@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Coffee and Donuts at St. Matthew
 DTSTART;TZID=America/New_York:20261227T113000
 DTEND;TZID=America/New_York:20261227T123000
@@ -109,7 +95,7 @@ DESCRIPTION:Coffee and donuts.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-lit14ae43-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:New Year's Eve Mass at St. Matthew
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -123,7 +109,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Solemnity of Mary\, Mother of God
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -136,12 +122,12 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
  in before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-140-con2781ef-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:CLE-140-con2781ef-20270102@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Matthew
-DTSTART;TZID=America/New_York:20261219T090000
-DTEND;TZID=America/New_York:20261219T093000
-RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T093000
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270216T045959Z
 LOCATION:St. Matthew\, St. Matthew\, Akron\, OH
 DESCRIPTION:Saturday confession.\nSource: St. Matthew family bulletin\, D
  ec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
@@ -151,11 +137,11 @@ DESCRIPTION:Saturday confession.\nSource: St. Matthew family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-con5d2d07-20261226@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270214T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270216T045959Z
 LOCATION:Our Lady of Victory\, Tallmadge
 DESCRIPTION:Saturday confession.\nSource: St. Matthew family bulletin\, D
  ec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b

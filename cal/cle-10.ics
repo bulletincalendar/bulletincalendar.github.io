@@ -24,47 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-10-eve7047e0-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Food Pantry at Holy Family
-DTSTART;TZID=America/New_York:20261219T100000
-DTEND;TZID=America/New_York:20261219T120000
-LOCATION:Cafeteria\, Holy Family\, Holy Family\, Parma\, OH
-DESCRIPTION:Food pantry.\nSource: Holy Family\, Parma family bulletin\, D
- ec 13\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
- ulletin=s%2F9NHDlf9Jo3vbyEIqFbRVQbUdZy%2BnOA1i4Zy0eYEW%2BGZWN52KDuedbjW8
- equWLlvsMfZkbSdfps%2BK5nuCdQ2XkvYLZG1GEhPOyYViVMIKE%3D\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-10-con6f5418-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Confessions at Holy Family
-DTSTART;TZID=America/New_York:20261219T153000
-DTEND;TZID=America/New_York:20261219T161500
-LOCATION:Church\, Holy Family\, Holy Family\, Parma\, OH
-DESCRIPTION:Saturday confessions.\nSource: Holy Family\, Parma family bul
- letin\, Dec 13\, 2026\, page 3. https://bulletins.discovermass.com/downl
- oad.php?bulletin=s%2F9NHDlf9Jo3vbyEIqFbRVQbUdZy%2BnOA1i4Zy0eYEW%2BGZWN52
- KDuedbjW8equWLlvsMfZkbSdfps%2BK5nuCdQ2XkvYLZG1GEhPOyYViVMIKE%3D\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-10-evec9c209-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Pro-Life Prayer Vigil
-DTSTART;TZID=America/New_York:20261219T110000
-DTEND;TZID=America/New_York:20261219T120000
-LOCATION:2186 Brookpark Road\, Cleveland\, 44134
-DESCRIPTION:Praying in front of Planned Parenthood.\nSource: Holy Family\
- , Parma family bulletin\, Dec 13\, 2026\, page 5. https://bulletins.disc
- overmass.com/download.php?bulletin=s%2F9NHDlf9Jo3vbyEIqFbRVQbUdZy%2BnOA1
- i4Zy0eYEW%2BGZWN52KDuedbjW8equWLlvsMfZkbSdfps%2BK5nuCdQ2XkvYLZG1GEhPOyYV
- iVMIKE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-10-litc883d3-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at Holy Family
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -78,7 +39,7 @@ DESCRIPTION:Livestreamed.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-litfbf537-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at Holy Family
 DTSTART;TZID=America/New_York:20261224T210000
 DTEND;TZID=America/New_York:20261224T220000
@@ -92,7 +53,7 @@ DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-lit56401b-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at Holy Family
 DTSTART;TZID=America/New_York:20261225T073000
 DTEND;TZID=America/New_York:20261225T083000
@@ -106,7 +67,7 @@ DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-lit4f6298-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at Holy Family
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -120,7 +81,7 @@ DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-litd5abdd-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at Holy Family
 DTSTART;TZID=America/New_York:20261225T113000
 DTEND;TZID=America/New_York:20261225T123000
@@ -134,7 +95,7 @@ DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-adoc3111a-20261230@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adoration at Holy Family
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T110000
@@ -148,7 +109,7 @@ DESCRIPTION:Adoration until midnight\; Runs past midnight\, until 00:00 t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-ado694fca-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:New Year's Eve Adoration at Holy Family
 DTSTART;TZID=America/New_York:20261231T220000
 DTEND;TZID=America/New_York:20261231T230000
@@ -162,7 +123,7 @@ DESCRIPTION:Two hours before New Year's\; Runs past midnight\, until 00:0
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-lit52550c-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Solemnity of Mary Mass at Holy Family
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -176,7 +137,7 @@ DESCRIPTION:Mother of God.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-lit440f2a-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Solemnity of Mary Mass at Holy Family
 DTSTART;TZID=America/New_York:20270101T113000
 DTEND;TZID=America/New_York:20270101T123000
@@ -190,7 +151,7 @@ DESCRIPTION:Mother of God.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-eve0a9005-20270108@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Knights of Columbus Friday Night Movie at Holy Family
 DTSTART;TZID=America/New_York:20270108T180000
 DTEND;TZID=America/New_York:20270108T190000
@@ -204,7 +165,7 @@ DESCRIPTION:Broken Mary documentary.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-eve4d4cdf-20270109@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Holy Family Event
 DTSTART;TZID=America/New_York:20270109T093000
 DTEND;TZID=America/New_York:20270109T113000
@@ -217,7 +178,7 @@ DESCRIPTION:Off-site event.\nSource: Holy Family\, Parma family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-eve0f931d-20270123@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Chili Cook-Off at Holy Family
 DTSTART;TZID=America/New_York:20270123T173000
 DTEND;TZID=America/New_York:20270123T183000
@@ -231,11 +192,11 @@ DESCRIPTION:Parish provides sides.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-ado119e5c-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Morning Adoration at Holy Family
 DTSTART;TZID=America/New_York:20261222T072000
 DTEND;TZID=America/New_York:20261222T082000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270216T045959Z
 LOCATION:Church\, Holy Family\, Holy Family\, Parma\, OH
 DESCRIPTION:Tuesday through Friday.\nSource: Holy Family\, Parma family b
  ulletin\, Dec 13\, 2026\, page 3. https://bulletins.discovermass.com/dow
@@ -244,12 +205,12 @@ DESCRIPTION:Tuesday through Friday.\nSource: Holy Family\, Parma family b
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-10-ado2fe613-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:CLE-10-ado2fe613-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Exposition at Holy Family
-DTSTART;TZID=America/New_York:20261220T190000
-DTEND;TZID=America/New_York:20261220T210000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T210000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:Church\, Holy Family\, Holy Family\, Parma\, OH
 DESCRIPTION:Sunday evening exposition.\nSource: Holy Family\, Parma famil
  y bulletin\, Dec 13\, 2026\, page 4. https://bulletins.discovermass.com/
@@ -258,12 +219,12 @@ DESCRIPTION:Sunday evening exposition.\nSource: Holy Family\, Parma famil
  official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-10-felab5ddc-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:CLE-10-felab5ddc-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:AA Meeting at Holy Family
-DTSTART;TZID=America/New_York:20261220T180000
-DTEND;TZID=America/New_York:20261220T193000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261227T180000
+DTEND;TZID=America/New_York:20261227T193000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:Cafeteria\, Holy Family\, Holy Family\, Parma\, OH
 DESCRIPTION:AA meeting.\nSource: Holy Family\, Parma family bulletin\, De
  c 13\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bu
@@ -272,12 +233,12 @@ DESCRIPTION:AA meeting.\nSource: Holy Family\, Parma family bulletin\, De
   the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-10-eve6d849e-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:CLE-10-eve6d849e-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:CLOW at Holy Family
-DTSTART;TZID=America/New_York:20261220T093000
-DTEND;TZID=America/New_York:20261220T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261227T093000
+DTEND;TZID=America/New_York:20261227T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:Memorare Room\, Holy Family\, Holy Family\, Parma\, OH
 DESCRIPTION:Sunday morning meeting.\nSource: Holy Family\, Parma family b
  ulletin\, Dec 13\, 2026\, page 3. https://bulletins.discovermass.com/dow
@@ -287,11 +248,11 @@ DESCRIPTION:Sunday morning meeting.\nSource: Holy Family\, Parma family b
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-lit2a09ef-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Rosary at Holy Family
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270213
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270215
 LOCATION:Church Cry Room\, Holy Family\, Holy Family\, Parma\, OH
 DESCRIPTION:After 8:30 am Mass.\nNo time printed.\nSource: Holy Family\, 
  Parma family bulletin\, Dec 13\, 2026\, page 4. https://bulletins.discov
@@ -301,11 +262,11 @@ DESCRIPTION:After 8:30 am Mass.\nNo time printed.\nSource: Holy Family\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-10-lit0752c2-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Our Lady of Perpetual Help Novena at Holy Family
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270213
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270215
 LOCATION:Church\, Holy Family\, Holy Family\, Parma\, OH
 DESCRIPTION:After 8:30 am Mass.\nNo time printed.\nSource: Holy Family\, 
  Parma family bulletin\, Dec 13\, 2026\, page 4. https://bulletins.discov

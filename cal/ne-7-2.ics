@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-7-dea4d3a20-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Giving Tree Gifts Due at St. Anthony
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:St. Anthony\, 830 Bowen St\, Dayton\, OH 45410
-DESCRIPTION:Unwrapped gifts\, also at Holy Angels.\nNo time printed.\nSou
- rce: Bread of Life / Pan de Vida family bulletin\, Dec 13\, 2026\, page 
- 6. https://stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-7-lit17b948-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Anthony
 DTSTART;TZID=America/New_York:20261224T223000
 DTEND;TZID=America/New_York:20261224T233000
@@ -48,12 +36,12 @@ DESCRIPTION:Prelude at 10 p.m.\nEnd time not printed\, so it is set to 1
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-7-ado97d8a3-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:NE-7-ado97d8a3-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Adoration at St. Anthony
-DTSTART;TZID=America/New_York:20261219T093000
-DTEND;TZID=America/New_York:20261219T103000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T093000
+DTEND;TZID=America/New_York:20261226T103000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Anthony\, 830 Bowen St\, Dayton\, OH 45410
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bread
   of Life / Pan de Vida family bulletin\, Dec 13\, 2026\, page 2. https:/

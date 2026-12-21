@@ -24,48 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-20-eve9facaa-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Indoor Nativity Set Up at St. Agnes
-DTSTART;TZID=America/New_York:20261219T100000
-DTEND;TZID=America/New_York:20261219T110000
-LOCATION:St. Agnes\, St. Agnes\, Mingo Junction\, OH
-DESCRIPTION:Able-bodied men needed to help.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: St. Agnes Mingo Junction family bulletin\, D
- ec 13\, 2026\, page 2. https://files.ecatholic.com/40506/bulletins/20261
- 213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-20-evec9c209-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:John W. Fabian Memorial Children's Christmas Party
-DTSTART;TZID=America/New_York:20261219T110000
-DTEND;TZID=America/New_York:20261219T120000
-LOCATION:Mingo K of C Hall
-DESCRIPTION:Ages 0-12 see Santa\; RSVP by call or text.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Agnes Mingo Junction family 
- bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/40506/bul
- letins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-20-evef784df-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Indoor Christmas Decorating at St. Agnes
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:St. Agnes\, St. Agnes\, Mingo Junction\, OH
-DESCRIPTION:All welcome to decorate church interior.\nNo time printed.\nS
- ource: St. Agnes Mingo Junction family bulletin\, Dec 13\, 2026\, page 2
- . https://files.ecatholic.com/40506/bulletins/20261213.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-20-con4021dd-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:STB-20-con4021dd-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confessions at St. Agnes
-DTSTART;TZID=America/New_York:20261219T150000
-DTEND;TZID=America/New_York:20261219T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Agnes\, St. Agnes\, Mingo Junction\, OH
 DESCRIPTION:Regular weekly confession time.\nEnd time not printed\, so it
   is set to 30 minutes.\nSource: St. Agnes Mingo Junction family bulletin
@@ -73,12 +37,12 @@ DESCRIPTION:Regular weekly confession time.\nEnd time not printed\, so it
  0261213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:STB-20-condf1edb-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:STB-20-condf1edb-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confessions at St. Agnes
-DTSTART;TZID=America/New_York:20261220T090000
-DTEND;TZID=America/New_York:20261220T093000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T093000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:St. Agnes\, St. Agnes\, Mingo Junction\, OH
 DESCRIPTION:Regular weekly confession time.\nEnd time not printed\, so it
   is set to 30 minutes.\nSource: St. Agnes Mingo Junction family bulletin

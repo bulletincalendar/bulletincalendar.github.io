@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-44-con087311-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Reconciliation at St. Andrew
-DTSTART;TZID=America/New_York:20261219T151500
-DTEND;TZID=America/New_York:20261219T161500
-LOCATION:St. Andrew\, St. Andrew\, Upper Arlington\, OH
-DESCRIPTION:Source: St. Andrew family bulletin\, Dec 13\, 2026\, page 1. 
- https://www.standrewparish.cc/wp-content/uploads/2026/12/Andrew-Columbus
- -12-13-1.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-44-eve4f92ea-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Decorating Setup at St. Andrew
-DTSTART;TZID=America/New_York:20261220T130000
-DTEND;TZID=America/New_York:20261220T140000
-LOCATION:Church\, St. Andrew\, St. Andrew\, Upper Arlington\, OH
-DESCRIPTION:Wreaths\, trees\, poinsettias\, manger\; volunteers needed.\n
- End time not printed\, so it is set to 1 hour.\nSource: St. Andrew famil
- y bulletin\, Dec 13\, 2026\, page 3. https://www.standrewparish.cc/wp-co
- ntent/uploads/2026/12/Andrew-Columbus-12-13-1.pdf\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-44-conbe230c-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation at St. Andrew
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T193000
@@ -61,7 +37,7 @@ DESCRIPTION:Until all are heard.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-con6399a1-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation at St. Andrew
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T193000
@@ -73,7 +49,7 @@ DESCRIPTION:Until all are heard.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-eve803a29-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Decorating with Figurines at St. Andrew
 DTSTART;TZID=America/New_York:20261224T100000
 DTEND;TZID=America/New_York:20261224T110000
@@ -85,7 +61,7 @@ DESCRIPTION:Volunteers needed.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-litdc9e2d-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -97,7 +73,7 @@ DESCRIPTION:Organ\, cantor\, violin.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-lit839485-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -110,7 +86,7 @@ DESCRIPTION:Piano and cantor.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-lit699087-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -122,7 +98,7 @@ DESCRIPTION:Organ\, cantor\, violin.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-lita10147-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -135,7 +111,7 @@ DESCRIPTION:Livestreamed\; prelude 9:20 PM\; choir\, handbells\, trumpets
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-litafc729-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -147,7 +123,7 @@ DESCRIPTION:Organ\, cantor\, trumpets.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-litbe327d-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -159,7 +135,7 @@ DESCRIPTION:Organ\, cantor\, trumpets.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-eve78b16e-20261227@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Make Sandwiches with SVDP at St. Andrew
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -172,7 +148,7 @@ DESCRIPTION:Holy Family Soup Kitchen\; after 9:15 AM Mass.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-lit69e14a-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Andrew
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -184,7 +160,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-lit236162-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Andrew
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -196,7 +172,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-lit37cc88-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Andrew
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -208,7 +184,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-deab33b50-20270106@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confirmation Sponsor Letter Due at St. Andrew
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -221,7 +197,7 @@ DESCRIPTION:Must be signed by sponsor's pastor.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-fel1938cd-20270115@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Euchrepalooza at St. Andrew
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T200000
@@ -235,7 +211,7 @@ DESCRIPTION:Doors 6:00 PM\; $25/person\; ages 21+\; K of C charities.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-dea5a1250-20270120@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confirmation Service Reflection and Letter to Pastor Due at St. A
  ndrew
 DTSTART;VALUE=DATE:20270120
@@ -249,11 +225,11 @@ DESCRIPTION:No time printed.\nSource: St. Andrew family bulletin\, Dec 13
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-deaa089f3-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:ePOST Bulletin Submission Deadline at St. Andrew
 DTSTART;TZID=America/New_York:20261221T100000
 DTEND;TZID=America/New_York:20261221T101500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
 LOCATION:St. Andrew\, St. Andrew\, Upper Arlington\, OH
 DESCRIPTION:Requests to bulletin@standrewparish.cc.\nSource: St. Andrew f
  amily bulletin\, Dec 13\, 2026\, page 7. https://www.standrewparish.cc/w
@@ -262,11 +238,11 @@ DESCRIPTION:Requests to bulletin@standrewparish.cc.\nSource: St. Andrew f
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-adof143cc-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at St. Andrew
 DTSTART;TZID=America/New_York:20261222T180000
 DTEND;TZID=America/New_York:20261222T210000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:St. Andrew\, St. Andrew\, Upper Arlington\, OH
 DESCRIPTION:Concludes 8:45 PM with Compline and Benediction.\nSource: St.
   Andrew family bulletin\, Dec 13\, 2026\, page 4. https://www.standrewpa
@@ -274,12 +250,12 @@ DESCRIPTION:Concludes 8:45 PM with Compline and Benediction.\nSource: St.
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-44-con50e14a-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:COL-44-con50e14a-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation at St. Andrew
-DTSTART;TZID=America/New_York:20261219T151500
-DTEND;TZID=America/New_York:20261219T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Andrew\, St. Andrew\, Upper Arlington\, OH
 DESCRIPTION:Or by appointment.\nSource: St. Andrew family bulletin\, Dec 
  13\, 2026\, page 1. https://www.standrewparish.cc/wp-content/uploads/202
@@ -287,12 +263,12 @@ DESCRIPTION:Or by appointment.\nSource: St. Andrew family bulletin\, Dec
  you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-44-evee795ed-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:COL-44-evee795ed-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Rosary for Life at St. Andrew
-DTSTART;TZID=America/New_York:20261219T083000
-DTEND;TZID=America/New_York:20261219T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Andrew\, St. Andrew\, Upper Arlington\, OH
 DESCRIPTION:Followed by 9:00 AM Mass and Divine Mercy Chaplet.\nEnd time 
  not printed\, so it is set to 1 hour.\nSource: St. Andrew family bulleti

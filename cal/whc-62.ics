@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-62-ado69b8da-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adoration at St. Patrick
 DTSTART;TZID=America/New_York:20261221T170000
 DTEND;TZID=America/New_York:20261221T180000
@@ -38,7 +38,7 @@ DESCRIPTION:Replaces morning Mass that day.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-62-cond3ab7f-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Advent Reconciliation at St. Patrick
 DTSTART;TZID=America/New_York:20261221T170000
 DTEND;TZID=America/New_York:20261221T190000
@@ -50,7 +50,7 @@ DESCRIPTION:Fr. Magshoudi assists Fr. Ondeck hearing confessions.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-62-litd19684-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Mass at St. Patrick
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T190000
@@ -62,7 +62,7 @@ DESCRIPTION:No morning Mass that day.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-62-adod91811-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adoration at St. Patrick
 DTSTART;TZID=America/New_York:20261222T170000
 DTEND;TZID=America/New_York:20261222T180000
@@ -75,7 +75,7 @@ DESCRIPTION:No Mass or confessions that day.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-62-liteaa63c-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Communion Service at St. Patrick
 DTSTART;TZID=America/New_York:20261222T180000
 DTEND;TZID=America/New_York:20261222T190000
@@ -88,7 +88,7 @@ DESCRIPTION:No Mass or confessions that day.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-62-lita9a27e-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass (Vigil) at St. Patrick
 DTSTART;TZID=America/New_York:20261224T163000
 DTEND;TZID=America/New_York:20261224T173000
@@ -100,7 +100,7 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-62-lit806c05-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Midnight Mass at St. Patrick
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -112,7 +112,7 @@ DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-62-litfcaa04-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at St. Patrick
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -124,7 +124,7 @@ DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-62-litb65054-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Solemnity of Mary\, Mother of God (Holy Day of Obligation) at St.
   Patrick
 DTSTART;VALUE=DATE:20270101
@@ -137,11 +137,11 @@ DESCRIPTION:New Year's Day\; Mass times not printed.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-62-deae70b7d-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Bulletin Deadline at St. Patrick
 DTSTART;TZID=America/New_York:20261221T120000
 DTEND;TZID=America/New_York:20261221T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
 LOCATION:Parish Office\, St. Patrick\, St. Patrick\, Weston\, OH
 DESCRIPTION:Submissions due Monday at noon.\nSource: St. Patrick family b
  ulletin\, Dec 13\, 2026\, page 4. https://spchurchweston.org/download/12
@@ -150,11 +150,11 @@ DESCRIPTION:Submissions due Monday at noon.\nSource: St. Patrick family b
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-62-conac8871-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Patrick
 DTSTART;TZID=America/New_York:20261222T170000
 DTEND;TZID=America/New_York:20261222T174500
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270216T045959Z
 LOCATION:St. Patrick\, St. Patrick\, Weston\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Patrick family bullet
  in\, Dec 13\, 2026\, page 2. https://spchurchweston.org/download/12-13-2
@@ -162,12 +162,12 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Patrick family bullet
  ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-62-conebd36e-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:WHC-62-conebd36e-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Patrick
-DTSTART;TZID=America/New_York:20261219T170000
-DTEND;TZID=America/New_York:20261219T172000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T170000
+DTEND;TZID=America/New_York:20261226T172000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Patrick\, St. Patrick\, Weston\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Patrick family bullet
  in\, Dec 13\, 2026\, page 2. https://spchurchweston.org/download/12-13-2
@@ -175,12 +175,12 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Patrick family bullet
  ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-62-con0ea1d1-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:WHC-62-con0ea1d1-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Patrick
-DTSTART;TZID=America/New_York:20261220T100000
-DTEND;TZID=America/New_York:20261220T102000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T102000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:St. Patrick\, St. Patrick\, Weston\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Patrick family bullet
  in\, Dec 13\, 2026\, page 2. https://spchurchweston.org/download/12-13-2
@@ -189,11 +189,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Patrick family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-62-adobaeb41-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Adoration at St. Patrick
 DTSTART;TZID=America/New_York:20261222T170000
 DTEND;TZID=America/New_York:20261222T174500
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270216T045959Z
 LOCATION:St. Patrick\, St. Patrick\, Weston\, OH
 DESCRIPTION:Regular weekly adoration.\nSource: St. Patrick family bulleti
  n\, Dec 13\, 2026\, page 2. https://spchurchweston.org/download/12-13-20

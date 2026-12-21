@@ -24,65 +24,100 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-75-eve2d0c5a-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:FFF Sessions at St. Mary
-DTSTART;TZID=America/New_York:20261220T093000
-DTEND;TZID=America/New_York:20261220T104500
+UID:TOL-75-eve5d4d8f-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Pageant at St. Mary
+DTSTART;TZID=America/New_York:20261224T153000
+DTEND;TZID=America/New_York:20261224T163000
 LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:Family Faith sessions before 11:00 am Mass.\nSource: St. Mary
-  family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/2
- 7022/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you g
- o.
+DESCRIPTION:Christmas pageant.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 1. https:
+ //files.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-75-con8bf15f-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Sacrament of Reconciliation at St. Mary
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:TOL-75-lit5b2436-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Family Youth Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
 LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:After 11:00 am Mass\; prayer team in Cry Room.\nNo time print
- ed.\nSource: St. Mary family bulletin\, Dec 13\, 2026\, page 2. https://
- files.ecatholic.com/27022/bulletins/20261213.pdf\nUnofficial. Check the 
- bulletin before you go.
+DESCRIPTION:Family youth Mass.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 1. https:
+ //files.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-75-conf159a8-20270117@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Sacrament of Reconciliation at St. Mary
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+UID:TOL-75-litd6f282-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:OLOL
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 1. https
+ ://files.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-lit464c28-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T230000
+DTEND;TZID=America/New_York:20261225T000000
 LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:After 11:00 am Mass\, third Sunday monthly.\nNo time printed.
- \nSource: St. Mary family bulletin\, Dec 13\, 2026\, page 2. https://fil
- es.ecatholic.com/27022/bulletins/20261213.pdf\nUnofficial. Check the bul
- letin before you go.
+DESCRIPTION:For parishioners of St. Mary & OLOL.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 202
+ 6\, page 1. https://files.ecatholic.com/27022/bulletins/20261220.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-lit015b9d-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:OLOL
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 1. https
+ ://files.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-lit71c9ee-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 1. https
+ ://files.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-con85fdd8-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Confessions at St. Mary
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
+DESCRIPTION:Before Saturday 4:00 pm Mass.\nStart time worked out from the
+  Mass time printed.\nEnd time not printed\, so it is set to 30 minutes.\
+ nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 1. https://file
+ s.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-litac0dd6-20270121@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Stations of the Cross for Priests at St. Mary
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:After 9:00 am Mass\, Cenacle prayer for priests.\nNo time pri
- nted.\nSource: St. Mary family bulletin\, Dec 13\, 2026\, page 2. https:
- //files.ecatholic.com/27022/bulletins/20261213.pdf\nUnofficial. Check th
+DESCRIPTION:Cenacle\; contact Catherine Holmes 440-213-0086.\nNo time pri
+ nted.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 2. https:
+ //files.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check th
  e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-75-con5f30d1-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Confessions at St. Mary
-DTSTART;TZID=America/New_York:20261219T153000
-DTEND;TZID=America/New_York:20261219T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
-LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:Before Saturday 4:00 pm Mass.\nStart time worked out from the
-  Mass time printed.\nEnd time not printed\, so it is set to 30 minutes.\
- nSource: St. Mary family bulletin\, Dec 13\, 2026\, page 1. https://file
- s.ecatholic.com/27022/bulletins/20261213.pdf\nUnofficial. Check the bull
- etin before you go.
 END:VEVENT
 END:VCALENDAR

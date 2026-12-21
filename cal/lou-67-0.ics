@@ -24,91 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-67-felfeb0c4-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Men's Faithful Coffee at St. Aloysius
-DTSTART;TZID=America/New_York:20261219T090000
-DTEND;TZID=America/New_York:20261219T100000
-LOCATION:St. Aloysius\, St. Aloysius\, Shepherdsville\, OH
-DESCRIPTION:Men's coffee before Saturday Bible study.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Aloysius family bulletin\, Dec
-  20\, 2026\, page 4. https://files.ecatholic.com/39287/bulletins/2026122
- 0.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-67-conf01577-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Confession at St. Aloysius
-DTSTART;TZID=America/New_York:20261219T151500
-DTEND;TZID=America/New_York:20261219T154500
-LOCATION:St. Aloysius\, St. Aloysius\, Shepherdsville\, OH
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- t. Aloysius family bulletin\, Dec 20\, 2026\, page 4. https://files.ecat
- holic.com/39287/bulletins/20261220.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-67-evef3adf8-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Way to the Manger at St. Aloysius
-DTSTART;TZID=America/New_York:20261219T154500
-DTEND;TZID=America/New_York:20261219T164500
-LOCATION:St. Aloysius\, St. Aloysius\, Shepherdsville\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- loysius family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholi
- c.com/39287/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-67-litbeb016-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Vespers: O Radix Jesse at St. Aloysius
-DTSTART;TZID=America/New_York:20261219T180000
-DTEND;TZID=America/New_York:20261219T183000
-LOCATION:St. Aloysius\, St. Aloysius\, Shepherdsville\, OH
-DESCRIPTION:Advent O Antiphon Vespers.\nSource: St. Aloysius family bulle
- tin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/39287/bulletin
- s/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-67-evefeb47c-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Catechism Review at St. Aloysius
-DTSTART;TZID=America/New_York:20261220T093000
-DTEND;TZID=America/New_York:20261220T103000
-LOCATION:St. Aloysius\, St. Aloysius\, Shepherdsville\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- loysius family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholi
- c.com/39287/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-67-confe5e63-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Confession at St. Aloysius
-DTSTART;TZID=America/New_York:20261220T104000
-DTEND;TZID=America/New_York:20261220T111000
-LOCATION:St. Aloysius\, St. Aloysius\, Shepherdsville\, OH
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- t. Aloysius family bulletin\, Dec 20\, 2026\, page 4. https://files.ecat
- holic.com/39287/bulletins/20261220.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-67-eved374e5-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Sanctified at St. Aloysius
-DTSTART;TZID=America/New_York:20261220T160000
-DTEND;TZID=America/New_York:20261220T170000
-LOCATION:St. Aloysius\, St. Aloysius\, Shepherdsville\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- loysius family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholi
- c.com/39287/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-67-litf47b01-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Vespers: O Oriens at St. Aloysius
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T183000
@@ -119,7 +36,7 @@ DESCRIPTION:Advent O Antiphon Vespers.\nSource: St. Aloysius family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-lite33ff7-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Mass in the Longest Night at St. Aloysius
 DTSTART;TZID=America/New_York:20261221T183000
 DTEND;TZID=America/New_York:20261221T193000
@@ -131,7 +48,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-eveb24bd1-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:In Praise of Age Line Dancing at St. Aloysius
 DTSTART;TZID=America/New_York:20261222T100000
 DTEND;TZID=America/New_York:20261222T120000
@@ -142,7 +59,7 @@ DESCRIPTION:Source: St. Aloysius family bulletin\, Dec 20\, 2026\, page 4
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-eve94c2ec-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Revealing Light Food Pantry Distribution at St. Aloysius
 DTSTART;TZID=America/New_York:20261222T150000
 DTEND;TZID=America/New_York:20261222T160000
@@ -154,7 +71,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-fel24fe66-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:AA Meeting at St. Aloysius
 DTSTART;TZID=America/New_York:20261222T193000
 DTEND;TZID=America/New_York:20261222T203000
@@ -166,7 +83,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-ado3c2948-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:In the Heart Eucharistic Holy Hour at St. Aloysius
 DTSTART;TZID=America/New_York:20261223T173000
 DTEND;TZID=America/New_York:20261223T193000
@@ -177,7 +94,7 @@ DESCRIPTION:Source: St. Aloysius family bulletin\, Dec 20\, 2026\, page 4
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-lit1a6e0c-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Vespers: O Emmanuel at St. Aloysius
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T183000
@@ -188,7 +105,7 @@ DESCRIPTION:Advent O Antiphon Vespers.\nSource: St. Aloysius family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-evefdf217-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Carols at St. Aloysius
 DTSTART;TZID=America/New_York:20261224T173000
 DTEND;TZID=America/New_York:20261224T183000
@@ -200,7 +117,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-lita01e78-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Aloysius
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -212,7 +129,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-feldd92a1-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:AA Meeting at St. Aloysius
 DTSTART;TZID=America/New_York:20261224T193000
 DTEND;TZID=America/New_York:20261224T203000
@@ -224,7 +141,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-con3ebbb7-20261226@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Aloysius
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
@@ -236,7 +153,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-eve14cf6e-20261227@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Catechism Review at St. Aloysius
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
@@ -248,7 +165,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-con0b4bc2-20261227@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Aloysius
 DTSTART;TZID=America/New_York:20261227T104000
 DTEND;TZID=America/New_York:20261227T111000
@@ -260,7 +177,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-eve0c6c99-20261227@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Cookie Swap at St. Aloysius
 DTSTART;TZID=America/New_York:20261227T120000
 DTEND;TZID=America/New_York:20261227T130000
@@ -272,7 +189,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-eve761e47-20261227@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Sanctified at St. Aloysius
 DTSTART;TZID=America/New_York:20261227T160000
 DTEND;TZID=America/New_York:20261227T170000
@@ -284,7 +201,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-lit51c650-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Candlelight Vigil Mass at St. Aloysius
 DTSTART;TZID=America/New_York:20261231T233000
 DTEND;TZID=America/New_York:20270101T003000
@@ -296,7 +213,7 @@ DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-lit9e1fa5-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Holy Day Mass at St. Aloysius
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -308,11 +225,11 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-adod57aac-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at St. Aloysius
 DTSTART;TZID=America/New_York:20261221T070000
 DTEND;TZID=America/New_York:20261221T080000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270216T045959Z
 LOCATION:St. Aloysius\, St. Aloysius\, Shepherdsville\, OH
 DESCRIPTION:Adoration upon request.\nSource: St. Aloysius family bulletin
  \, Dec 20\, 2026\, page 1. https://files.ecatholic.com/39287/bulletins/2
@@ -320,11 +237,11 @@ DESCRIPTION:Adoration upon request.\nSource: St. Aloysius family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-adob6fde6-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Holy Hour at St. Aloysius
 DTSTART;TZID=America/New_York:20261223T173000
 DTEND;TZID=America/New_York:20261223T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:224 Abbott St\, Shepherdsville\, St. Aloysius\, St. Aloysius\, S
  hepherdsville\, OH
 DESCRIPTION:Adoration\; social at 7:30 PM.\nSource: St. Aloysius family b
@@ -332,12 +249,12 @@ DESCRIPTION:Adoration\; social at 7:30 PM.\nSource: St. Aloysius family b
  etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-67-eve07f0a4-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:LOU-67-eve07f0a4-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Adult Formation & Sacramental Preparation at St. Aloysius
-DTSTART;TZID=America/New_York:20261220T093000
-DTEND;TZID=America/New_York:20261220T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261227T093000
+DTEND;TZID=America/New_York:20261227T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:Lower Level of Church\, St. Aloysius\, St. Aloysius\, Shepherdsv
  ille\, OH
 DESCRIPTION:Come as you are.\nEnd time not printed\, so it is set to 1 ho
@@ -346,12 +263,12 @@ DESCRIPTION:Come as you are.\nEnd time not printed\, so it is set to 1 ho
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-67-eve0fa3ce-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:LOU-67-eve0fa3ce-20270102@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Men's Saturday Bible Study at St. Aloysius
-DTSTART;TZID=America/New_York:20261219T090000
-DTEND;TZID=America/New_York:20261219T100000
-RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270216T045959Z
 LOCATION:Lower Level of Church\, St. Aloysius\, St. Aloysius\, Shepherdsv
  ille\, OH
 DESCRIPTION:Coffee starts 9:00 AM\; open to public.\nEnd time not printed

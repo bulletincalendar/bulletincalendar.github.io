@@ -25,41 +25,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-2-evea116ac-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Church Decorating at St. Charles Borromeo
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+UID:NE-2-lit95f865-20261231@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Vigil Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
 LOCATION:St. Charles Borromeo\, 31 N Chillicothe St\, South Charleston\, 
  OH 45368
-DESCRIPTION:After the 4:30 p.m. Mass\; helpers from any parish welcome.\n
- No time printed.\nSource: St. Rose family bulletin\, Dec 13\, 2026\, pag
- e 5. https://files.ecatholic.com/37798/bulletins/20261213.pdf\nUnofficia
+DESCRIPTION:Solemnity of Mary vigil Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Rose family bulletin\, Dec 20\, 2026\, pag
+ e 5. https://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficia
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-2-dea5cef4c-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:SVdP Giving Tree Donations Due
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:St. Rose Family of Parishes
-DESCRIPTION:Diapers\, wipes and full-size sanitary products\; return item
- s under the tree.\nNo time printed.\nSource: St. Rose family bulletin\, 
- Dec 13\, 2026\, page 5. https://files.ecatholic.com/37798/bulletins/2026
- 1213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-con81ff3a-20270109@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Second Saturday Confessions at St. Charles Borromeo
+UID:NE-2-con16d43b-20270109@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Saturday Evening Confessions at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270109T160000
 DTEND;TZID=America/New_York:20270109T163000
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270216T045959Z
 LOCATION:St. Charles Borromeo\, 31 N Chillicothe St\, South Charleston\, 
  OH 45368
-DESCRIPTION:New monthly time on the schedule starting Jan 1.\nEnd time no
- t printed\, so it is set to 30 minutes.\nSource: St. Rose family bulleti
- n\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/37798/bulletins/
- 20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Second Saturday of the month.\nEnd time not printed\, so it i
+ s set to 30 minutes.\nSource: St. Rose family bulletin\, Dec 20\, 2026\,
+  page 4. https://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

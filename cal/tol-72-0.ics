@@ -24,44 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-72-conce051f-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Reconciliation at St. Mary
-DTSTART;TZID=America/New_York:20261219T113000
-DTEND;TZID=America/New_York:20261219T140000
-LOCATION:St. Mary\, St. Mary\, Millersville (Helena)\, OH
-DESCRIPTION:Advent penance times.\nSource: St. Mary and St. Michael famil
- y bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/20209/b
- ulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-72-eve0f01a0-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Faith Formation Classes at St. Mary
-DTSTART;TZID=America/New_York:20261220T100000
-DTEND;TZID=America/New_York:20261220T110000
-LOCATION:St. Mary\, St. Mary\, Millersville (Helena)\, OH
-DESCRIPTION:Faith formation classes.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Mary and St. Michael family bulletin\, Dec 13\,
-  2026\, page 2. https://files.ecatholic.com/20209/bulletins/20261213.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-72-eve86489d-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Baptism Class at St. Mary
-DTSTART;TZID=America/New_York:20261220T123000
-DTEND;TZID=America/New_York:20261220T133000
-LOCATION:Parish Office Building\, St. Mary\, St. Mary\, Millersville (Hel
- ena)\, OH
-DESCRIPTION:Required for parents and godparents.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Mary and St. Michael family bulleti
- n\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/20209/bulletins/
- 20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-72-lit37a2ad-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -73,7 +37,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-litbc8ada-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Midnight Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -85,7 +49,7 @@ DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-lit4925d5-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -97,11 +61,11 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-youb23980-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Young Adults Group at St. Mary
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
 LOCATION:St. Mary's School Building\, St. Mary\, St. Mary\, Millersville 
  (Helena)\, OH
 DESCRIPTION:Weekly meeting\; next meeting Dec 17.\nEnd time not printed\,
@@ -110,12 +74,12 @@ DESCRIPTION:Weekly meeting\; next meeting Dec 17.\nEnd time not printed\,
  /20261213.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-72-con0e6a3f-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:TOL-72-con0e6a3f-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation at St. Mary
-DTSTART;TZID=America/New_York:20261220T080000
-DTEND;TZID=America/New_York:20261220T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261227T080000
+DTEND;TZID=America/New_York:20261227T083000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:St. Mary\, St. Mary\, Millersville (Helena)\, OH
 DESCRIPTION:Regular Sunday confession.\nSource: St. Mary and St. Michael 
  family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/20
@@ -124,11 +88,11 @@ DESCRIPTION:Regular Sunday confession.\nSource: St. Mary and St. Michael
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-conbcf25b-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation at St. Mary
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270213
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270215
 LOCATION:St. Mary\, St. Mary\, Millersville (Helena)\, OH
 DESCRIPTION:Available after 8:30am Mass.\nNo time printed.\nSource: St. M
  ary and St. Michael family bulletin\, Dec 13\, 2026\, page 1. https://fi
@@ -136,12 +100,12 @@ DESCRIPTION:Available after 8:30am Mass.\nNo time printed.\nSource: St. M
  lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-72-eved0c8c0-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:TOL-72-eved0c8c0-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Seven Intentions of Mourning at St. Mary
-DTSTART;TZID=America/New_York:20261220T170000
-DTEND;TZID=America/New_York:20261220T180000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261227T170000
+DTEND;TZID=America/New_York:20261227T180000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:St. Mary\, St. Mary\, Millersville (Helena)\, OH
 DESCRIPTION:Free grief video series with meal\; through Mar 7.\nEnd time 
  not printed\, so it is set to 1 hour.\nSource: St. Mary and St. Michael 

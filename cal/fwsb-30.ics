@@ -24,159 +24,283 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-30-you19b1ce-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Decorate Church for Christmas at St. Dominic
-DTSTART;TZID=America/New_York:20261223T090000
-DTEND;TZID=America/New_York:20261223T110000
-LOCATION:Church\, St. Dominic\, St. Dominic\, Bremen\, OH
-DESCRIPTION:Five youth needed\; call office in advance.\nSource: St. Domi
- nic family bulletin\, Dec 6\, 2026\, page 3. https://files.ecatholic.com
- /38260/bulletins/20261206.pdf\nUnofficial. Check the bulletin before you
-  go.
+UID:FWSB-30-you53270f-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Children's Nativity Play at St. Dominic
+DTSTART;TZID=America/New_York:20261224T153000
+DTEND;TZID=America/New_York:20261224T163000
+LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
+DESCRIPTION:Children and youth of parish.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Dominic family bulletin\, Dec 20\, 2026\, 
+ page 2. https://files.ecatholic.com/38260/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-30-youde3d35-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Christmas Eve Play at St. Dominic
-DTSTART;TZID=America/New_York:20261224T154500
-DTEND;TZID=America/New_York:20261224T164500
+UID:FWSB-30-lit1ed750-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Vigil Mass at St. Dominic
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
-DESCRIPTION:Kindergarten through fifth grade catechism students.\nEnd tim
- e not printed\, so it is set to 1 hour.\nSource: St. Dominic family bull
- etin\, Dec 6\, 2026\, page 3. https://files.ecatholic.com/38260/bulletin
- s/20261206.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Family Mass.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Dominic family bulletin\, Dec 20\, 2026\, page 2. https://f
+ iles.ecatholic.com/38260/bulletins/20261220.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-30-litdfc341-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Family Mass at St. Dominic
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+UID:FWSB-30-eve9d4ba4-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Hymns and Music Meditations at St. Dominic
+DTSTART;TZID=America/New_York:20261224T223000
+DTEND;TZID=America/New_York:20261224T233000
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
-DESCRIPTION:Follows Christmas Eve play.\nNo time printed.\nSource: St. Do
- minic family bulletin\, Dec 6\, 2026\, page 3. https://files.ecatholic.c
- om/38260/bulletins/20261206.pdf\nUnofficial. Check the bulletin before y
- ou go.
+DESCRIPTION:Before midnight Mass.\nStart time worked out from the Mass ti
+ me printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St.
+  Dominic family bulletin\, Dec 20\, 2026\, page 2. https://files.ecathol
+ ic.com/38260/bulletins/20261220.pdf\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-lita5625d-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Christmas Eve Mass at St. Dominic
+DTSTAMP:20261221T031833Z
+SUMMARY:Mass at Night at St. Dominic
 DTSTART;TZID=America/New_York:20261224T230000
 DTEND;TZID=America/New_York:20261225T000000
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
-DESCRIPTION:Christmas choir sings before Mass.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Dominic family bulletin\, Dec 6\, 202
- 6\, page 3. https://files.ecatholic.com/38260/bulletins/20261206.pdf\nUn
- official. Check the bulletin before you go.
+DESCRIPTION:St. Dominic parishioners.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Dominic family bulletin\, Dec 20\, 2026\, page
+  2. https://files.ecatholic.com/38260/bulletins/20261220.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-30-con8b147d-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Confession at St. Dominic
-DTSTART;TZID=America/New_York:20261222T070000
-DTEND;TZID=America/New_York:20261222T072500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+UID:FWSB-30-lit5baebe-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Day Mass (English) at St. Dominic
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
-DESCRIPTION:Regular weekly confession.\nSource: St. Dominic family bullet
- in\, Dec 6\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/
- 20261206.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Repose of soul of Tom Heintzberger.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Dominic family bulletin\, Dec 20\, 2
+ 026\, page 2. https://files.ecatholic.com/38260/bulletins/20261220.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-30-con76df68-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Confession at St. Dominic
-DTSTART;TZID=America/New_York:20261222T184500
-DTEND;TZID=America/New_York:20261222T191500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+UID:FWSB-30-lit1c19b7-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Day Mass (Spanish) at St. Dominic
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
-DESCRIPTION:Regular weekly confession.\nSource: St. Dominic family bullet
- in\, Dec 6\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/
- 20261206.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Misa en español.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Dominic family bulletin\, Dec 20\, 2026\, page 3. https
+ ://files.ecatholic.com/38260/bulletins/20261220.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-30-con375e68-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Confession at St. Dominic
-DTSTART;TZID=America/New_York:20261223T170000
-DTEND;TZID=America/New_York:20261223T172500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270214T045959Z
-LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
-DESCRIPTION:Regular weekly confession.\nSource: St. Dominic family bullet
- in\, Dec 6\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/
- 20261206.pdf\nUnofficial. Check the bulletin before you go.
+UID:FWSB-30-litd65742-20261228@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Holy Hour
+DTSTART;TZID=America/New_York:20261228T150000
+DTEND;TZID=America/New_York:20261228T160000
+LOCATION:St. Francis Convent\, Mishawaka
+DESCRIPTION:Before Cupertino Classic.\nStart time worked out from the Mas
+ s time printed.\nEnd time not printed\, so it is set to 1 hour.\nSource:
+  St. Dominic family bulletin\, Dec 20\, 2026\, page 3. https://files.eca
+ tholic.com/38260/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-30-cond5ccfc-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Confession at St. Dominic
-DTSTART;TZID=America/New_York:20261224T070000
-DTEND;TZID=America/New_York:20261224T072500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
-LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
-DESCRIPTION:Regular weekly confession.\nSource: St. Dominic family bullet
- in\, Dec 6\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/
- 20261206.pdf\nUnofficial. Check the bulletin before you go.
+UID:FWSB-30-lit801ab4-20261228@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Mass
+DTSTART;TZID=America/New_York:20261228T160000
+DTEND;TZID=America/New_York:20261228T170000
+LOCATION:St. Francis Convent\, Mishawaka
+DESCRIPTION:Before Cupertino Classic.\nStart time worked out from the Mas
+ s time printed.\nEnd time not printed\, so it is set to 1 hour.\nSource:
+  St. Dominic family bulletin\, Dec 20\, 2026\, page 3. https://files.eca
+ tholic.com/38260/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-30-con4f2185-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Confession at St. Dominic
-DTSTART;TZID=America/New_York:20261225T070000
-DTEND;TZID=America/New_York:20261225T072500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270214T045959Z
-LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
-DESCRIPTION:Regular weekly confession.\nSource: St. Dominic family bullet
- in\, Dec 6\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/
- 20261206.pdf\nUnofficial. Check the bulletin before you go.
+UID:FWSB-30-eve88ee76-20261228@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Cupertino Classic 2026
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+LOCATION:Saint Joseph High School\, South Bend
+DESCRIPTION:Fort Wayne vs South Bend\; concessions available.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Dominic family bulleti
+ n\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/38260/bulletins/
+ 20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-30-cond8dd56-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Confession at St. Dominic
-DTSTART;TZID=America/New_York:20261219T153000
-DTEND;TZID=America/New_York:20261219T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+UID:FWSB-30-lit5f2460-20261231@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Solemnity of Mary Vigil Mass at St. Dominic
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
-DESCRIPTION:Regular weekly confession.\nSource: St. Dominic family bullet
- in\, Dec 6\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/
- 20261206.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Dominic family bulletin\, Dec 20\, 2026\, page 3. https:/
+ /files.ecatholic.com/38260/bulletins/20261220.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-30-litcef5b3-20270101@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Dominic
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
+DESCRIPTION:Obligatory holy day Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Dominic family bulletin\, Dec 20\, 2026\, page
+  3. https://files.ecatholic.com/38260/bulletins/20261220.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-30-lita1bf4f-20270101@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Solemnity of Mary\, Mother of God (Spanish) at St. Dominic
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
+DESCRIPTION:Obligatory holy day Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Dominic family bulletin\, Dec 20\, 2026\, page
+  3. https://files.ecatholic.com/38260/bulletins/20261220.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-30-fela48ffb-20270103@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Parish Breakfast at St. Dominic
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
+DESCRIPTION:After morning Masses\; replaces catechism classes.\nNo time p
+ rinted.\nSource: St. Dominic family bulletin\, Dec 20\, 2026\, page 3. h
+ ttps://files.ecatholic.com/38260/bulletins/20261220.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-30-eve9254c9-20270104@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Altar Rosary Society Information Gathering at St. Dominic
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Parish Chapel\, St. Dominic\, St. Dominic\, Bremen\, OH
+DESCRIPTION:Learn about Altar Rosary Society.\nNo time printed.\nSource: 
+ St. Dominic family bulletin\, Dec 20\, 2026\, page 3. https://files.ecat
+ holic.com/38260/bulletins/20261220.pdf\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-adoe57669-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Eucharistic Adoration at St. Dominic
+DTSTAMP:20261221T031833Z
+SUMMARY:Eucharistic Adoration (Español) at St. Dominic
 DTSTART;TZID=America/New_York:20261222T184500
 DTEND;TZID=America/New_York:20261222T191500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
 DESCRIPTION:Spanish adoration.\nSource: St. Dominic family bulletin\, Dec
-  6\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/20261206
- .pdf\nUnofficial. Check the bulletin before you go.
+  20\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-adoe5c075-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at St. Dominic
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
-DESCRIPTION:Regular weekly adoration.\nSource: St. Dominic family bulleti
- n\, Dec 6\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/2
- 0261206.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:After 5:30 PM Mass.\nStart time worked out from the Mass time
+  printed.\nSource: St. Dominic family bulletin\, Dec 20\, 2026\, page 1.
+  https://files.ecatholic.com/38260/bulletins/20261220.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-adoa1da70-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at St. Dominic
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T173000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270214T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
 DESCRIPTION:First Friday adoration.\nSource: St. Dominic family bulletin\
- , Dec 6\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/202
- 61206.pdf\nUnofficial. Check the bulletin before you go.
+ , Dec 20\, 2026\, page 2. https://files.ecatholic.com/38260/bulletins/20
+ 261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-30-con8b147d-20261222@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Confession at St. Dominic
+DTSTART;TZID=America/New_York:20261222T070000
+DTEND;TZID=America/New_York:20261222T072500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Dominic family bulletin\, Dec
+  20\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-30-con76df68-20261222@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Confession at St. Dominic
+DTSTART;TZID=America/New_York:20261222T184500
+DTEND;TZID=America/New_York:20261222T191500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Dominic family bulletin\, Dec
+  20\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-30-con375e68-20261223@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Confession at St. Dominic
+DTSTART;TZID=America/New_York:20261223T170000
+DTEND;TZID=America/New_York:20261223T172500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Dominic family bulletin\, Dec
+  20\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-30-cond5ccfc-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Confession at St. Dominic
+DTSTART;TZID=America/New_York:20261224T070000
+DTEND;TZID=America/New_York:20261224T072500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Dominic family bulletin\, Dec
+  20\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-30-con4f2185-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Confession at St. Dominic
+DTSTART;TZID=America/New_York:20261225T070000
+DTEND;TZID=America/New_York:20261225T072500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Dominic family bulletin\, Dec
+  20\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-30-cond8dd56-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Confession at St. Dominic
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Bremen\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Dominic family bulletin\, Dec
+  20\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

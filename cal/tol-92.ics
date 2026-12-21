@@ -24,137 +24,188 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-92-con4d4650-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Area Penance Service at Sts. Peter and Paul
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-LOCATION:Ottawa\, Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
-DESCRIPTION:Printed time "4&7"\; confirm times.\nNo time printed.\nSource
- : Sts. Peter and Paul family bulletin\, Dec 13\, 2026\, page 4. https://
- files.ecatholic.com/30328/bulletins/20261213.pdf\nUnofficial. Check the 
+UID:TOL-92-con9ef186-20261221@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Advent Penance Service at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261221T160000
+DTEND;TZID=America/New_York:20261221T163000
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
+DESCRIPTION:Eight priests hear confessions\; last before Christmas.\nEnd 
+ time not printed\, so it is set to 30 minutes.\nSource: Sts. Peter and P
+ aul family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.co
+ m/30328/bulletins/20261220.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-92-cond2184d-20261221@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Advent Penance Service at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261221T190000
+DTEND;TZID=America/New_York:20261221T193000
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
+DESCRIPTION:Eight priests hear confessions\; last before Christmas.\nEnd 
+ time not printed\, so it is set to 30 minutes.\nSource: Sts. Peter and P
+ aul family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.co
+ m/30328/bulletins/20261220.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-92-eve77d3ca-20261222@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Prayer Group at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261222T193000
+DTEND;TZID=America/New_York:20261222T203000
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
+DESCRIPTION:Weekly prayer group.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 20\, 2026\, p
+ age 5. https://files.ecatholic.com/30328/bulletins/20261220.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-92-adoef2632-20261222@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:No Adoration at Sts. Peter and Paul
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+LOCATION:Church\, Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
+DESCRIPTION:Cancelled\; heating work in church.\nNo time printed.\nSource
+ : Sts. Peter and Paul family bulletin\, Dec 20\, 2026\, page 5. https://
+ files.ecatholic.com/30328/bulletins/20261220.pdf\nUnofficial. Check the 
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-92-con5e1fac-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Confessions at Sts. Peter and Paul
-DTSTART;TZID=America/New_York:20261219T110000
-DTEND;TZID=America/New_York:20261219T113000
+UID:TOL-92-evee83b96-20261223@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Adult Choir at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T200000
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
-DESCRIPTION:Extra confession time before Saturday Mass.\nEnd time not pri
- nted\, so it is set to 30 minutes.\nSource: Sts. Peter and Paul family b
- ulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.com/30328/bull
- etins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-92-eve4dcc82-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Laying of Wreaths at Sts. Peter and Paul
-DTSTART;TZID=America/New_York:20261219T114000
-DTEND;TZID=America/New_York:20261219T124000
-LOCATION:Sts. Peter & Paul Cemetery\, Sts. Peter and Paul\, Sts. Peter an
- d Paul\, Ottawa\, OH
-DESCRIPTION:Wreaths Across America\; veteran names read.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: Sts. Peter and Paul family bull
- etin\, Dec 13\, 2026\, page 5. https://files.ecatholic.com/30328/bulleti
- ns/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Adult choir rehearsal.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 20\, 2026\,
+  page 5. https://files.ecatholic.com/30328/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-lit807bb7-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 13\, 2026\, pa
- ge 4. https://files.ecatholic.com/30328/bulletins/20261213.pdf\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:Y-Women's Choir sings\; Mass for Joe Schreiber.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: Sts. Peter and Paul family b
+ ulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/30328/bull
+ etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-litdb6ac8-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261224T210000
 DTEND;TZID=America/New_York:20261224T220000
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 13\, 2026\, pa
- ge 4. https://files.ecatholic.com/30328/bulletins/20261213.pdf\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:Adult Choir\; candlelight Silent Night after Communion.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: Sts. Peter and Paul 
+ family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/30
+ 328/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-litdb055f-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 13\, 2026\, pa
- ge 4. https://files.ecatholic.com/30328/bulletins/20261213.pdf\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:Live streamed\; Adult Choir\; Mass for The Parish.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: Sts. Peter and Paul famil
+ y bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/30328/b
+ ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-lit257754-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 13\, 2026\, pa
- ge 4. https://files.ecatholic.com/30328/bulletins/20261213.pdf\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:Mass for Earl & Regina Scheckelhoff.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Sts. Peter and Paul family bulletin\, D
+ ec 20\, 2026\, page 5. https://files.ecatholic.com/30328/bulletins/20261
+ 220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-92-con9f21ec-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:No Confessions at Sts. Peter and Paul
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
+DESCRIPTION:No confessions this Saturday.\nNo time printed.\nSource: Sts.
+  Peter and Paul family bulletin\, Dec 20\, 2026\, page 5. https://files.
+ ecatholic.com/30328/bulletins/20261220.pdf\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-eve406d1b-20261228@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Blood Drive at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T180000
 LOCATION:Parish Life Center\, East Fourth St.\, Sts. Peter and Paul\, Sts
  . Peter and Paul\, Ottawa\, OH
-DESCRIPTION:Red Cross blood drive\; call 1-800-RED CROSS.\nSource: Sts. P
- eter and Paul family bulletin\, Dec 13\, 2026\, page 6. https://files.ec
- atholic.com/30328/bulletins/20261213.pdf\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Schedule via 1-800-RED CROSS or RedCrossBlood.org.\nSource: S
+ ts. Peter and Paul family bulletin\, Dec 20\, 2026\, page 4. https://fil
+ es.ecatholic.com/30328/bulletins/20261220.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-92-deac87333-20261230@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:2026 Giving Statement Deadline at Sts. Peter and Paul
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:Parish Office\, Sts. Peter and Paul\, Sts. Peter and Paul\, Otta
+ wa\, OH
+DESCRIPTION:Contributions must be received by this date.\nNo time printed
+ .\nSource: Sts. Peter and Paul family bulletin\, Dec 20\, 2026\, page 5.
+  https://files.ecatholic.com/30328/bulletins/20261220.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-lit77c0a0-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:New Year's Eve Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
-DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 13\, 2026\, p
- age 4. https://files.ecatholic.com/30328/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Holiday Mass schedule.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 20\, 2026\,
+  page 4. https://files.ecatholic.com/30328/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-lit0c6968-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:New Year's Day Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 13\, 2026\, p
- age 4. https://files.ecatholic.com/30328/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Holiday Mass schedule.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 20\, 2026\,
+  page 4. https://files.ecatholic.com/30328/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-litc31b7f-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:New Year's Day Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 13\, 2026\, p
- age 4. https://files.ecatholic.com/30328/bulletins/20261213.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Holiday Mass schedule.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 20\, 2026\,
+  page 4. https://files.ecatholic.com/30328/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

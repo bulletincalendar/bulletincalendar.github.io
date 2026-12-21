@@ -24,76 +24,124 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-5-eve482337-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Women of the Word at St. Bernard
-DTSTART;TZID=America/New_York:20261219T100000
-DTEND;TZID=America/New_York:20261219T110000
+UID:SW-5-ado4f8c22-20261222@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Exposition at St. Bernard
+DTSTART;TZID=America/New_York:20261222T120000
+DTEND;TZID=America/New_York:20261222T130000
 LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
- , Queen of Heaven family bulletin\, Dec 13\, 2026\, page 7. https://file
- s.ecatholic.com/34184/bulletins/20261213.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-5-litf32c43-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Solemnity of Mary Vigil Mass at St. Bernard
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
-DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 13\, 20
- 26\, page 7. https://files.ecatholic.com/34184/bulletins/20261213.pdf\nU
+DESCRIPTION:Eucharistic exposition.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 20
+ 26\, page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nU
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-5-eve41367e-20270206@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Ladies Night Out Bunco Fundraiser
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+UID:SW-5-fel0a0557-20261222@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Ladies Lunch & Prayer
+DTSTART;TZID=America/New_York:20261222T120000
+DTEND;TZID=America/New_York:20261222T130000
 LOCATION:Mary\, Queen of Heaven Family of Parishes
-DESCRIPTION:Tickets $25 each\, available in January.\nNo time printed.\nS
- ource: Mary\, Queen of Heaven family bulletin\, Dec 13\, 2026\, page 8. 
- https://files.ecatholic.com/34184/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:Hosted by Knights of Columbus.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 
+ 20\, 2026\, page 8. https://files.ecatholic.com/34184/bulletins/20261220
+ .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-5-cone72c43-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Confession at St. Bernard
-DTSTART;TZID=America/New_York:20261219T150000
-DTEND;TZID=America/New_York:20261219T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+UID:SW-5-ado22c31d-20261222@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Benediction at St. Bernard
+DTSTART;TZID=America/New_York:20261222T170000
+DTEND;TZID=America/New_York:20261222T180000
 LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
-DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 13\, 202
- 6\, page 3. https://files.ecatholic.com/34184/bulletins/20261213.pdf\nUn
- official. Check the bulletin before you go.
+DESCRIPTION:Benediction.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\, page 8
+ . https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-5-ado7aabb1-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Exposition at St. Bernard
-DTSTART;TZID=America/New_York:20261222T123000
-DTEND;TZID=America/New_York:20261222T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+UID:SW-5-lit176360-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
 LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
-DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 13\, 202
- 6\, page 5. https://files.ecatholic.com/34184/bulletins/20261213.pdf\nUn
- official. Check the bulletin before you go.
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\,
+  page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-5-you2b0502-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Children's Liturgy of the Word at St. Bernard
-DTSTART;TZID=America/New_York:20261220T103000
-DTEND;TZID=America/New_York:20261220T113000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+UID:SW-5-lit1b1c90-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
 LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
-DESCRIPTION:Children over age 4 welcome.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 13
- \, 2026\, page 6. https://files.ecatholic.com/34184/bulletins/20261213.p
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\,
+  page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-lit9829a0-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\,
+  page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-feld6e90c-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:That Man Is You! Breakfast at St. Bernard
+DTSTART;TZID=America/New_York:20261226T064500
+DTEND;TZID=America/New_York:20261226T074500
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Men's breakfast.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\, pa
+ ge 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-evead0fa2-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:That Man Is You! Program at St. Bernard
+DTSTART;TZID=America/New_York:20261226T071500
+DTEND;TZID=America/New_York:20261226T081500
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Program following breakfast.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20
+ \, 2026\, page 8. https://files.ecatholic.com/34184/bulletins/20261220.p
  df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-litf32c43-20261231@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Vigil Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\
+ , page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-cone72c43-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Reconciliation at St. Bernard
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Regular Saturday confessions.\nSource: Mary\, Queen of Heaven
+  family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/3
+ 4184/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 END:VCALENDAR

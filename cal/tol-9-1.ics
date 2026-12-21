@@ -24,76 +24,136 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-9-eve8ec493-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Men's Bible Study at St. Mary
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-LOCATION:Lower Room\, St. Mary\, St. Mary\, Sandusky\, OH
-DESCRIPTION:Time not printed in bulletin.\nNo time printed.\nSource: Holy
-  Angels\, St. Mary and Sts. Peter and Paul family bulletin\, Dec 13\, 20
- 26\, page 3. https://files.ecatholic.com/25058/bulletins/20261213.pdf\nU
- nofficial. Check the bulletin before you go.
+UID:TOL-9-eve341cbb-20261223@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Choir Rehearsal at St. Mary
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T210000
+LOCATION:Church\, St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Choir rehearsal.\nSource: Holy Angels\, St. Mary and Sts. Pet
+ er and Paul family bulletin\, Dec 20\, 2026\, page 3. https://files.ecat
+ holic.com/25058/bulletins/20261220.pdf\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-litce2c91-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
 LOCATION:Church\, St. Mary\, St. Mary\, Sandusky\, OH
 DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
   hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family bu
- lletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.com/25058/bulle
- tins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+ lletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/25058/bulle
+ tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-litf5a087-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Midnight Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
 LOCATION:Church\, St. Mary\, St. Mary\, Sandusky\, OH
 DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
  .\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family bulleti
- n\, Dec 13\, 2026\, page 5. https://files.ecatholic.com/25058/bulletins/
- 20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-9-litab21a0-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:8 AM Mass Canceled at St. Mary
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:Church\, St. Mary\, St. Mary\, Sandusky\, OH
-DESCRIPTION:Canceled for Christmas Day.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul f
- amily bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.com/250
- 58/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+ n\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/25058/bulletins/
+ 20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-lit0b5069-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Day Mass at St. Mary
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
 LOCATION:Church\, St. Mary\, St. Mary\, Sandusky\, OH
 DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
   hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family bu
- lletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.com/25058/bulle
- tins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+ lletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/25058/bulle
+ tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-9-con5a05a5-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:TOL-9-eve9b0e63-20270107@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Seasons of Hope Grief Support
+DTSTART;TZID=America/New_York:20270107T093000
+DTEND;TZID=America/New_York:20270107T110000
+LOCATION:St. Peter Gathering Space\, Huron
+DESCRIPTION:Winter session\, Huron location.\nSource: Holy Angels\, St. M
+ ary and Sts. Peter and Paul family bulletin\, Dec 20\, 2026\, page 8. ht
+ tps://files.ecatholic.com/25058/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-eve535f03-20270114@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Seasons of Hope Grief Support
+DTSTART;TZID=America/New_York:20270114T093000
+DTEND;TZID=America/New_York:20270114T110000
+LOCATION:St. Peter Gathering Space\, Huron
+DESCRIPTION:Winter session\, Huron location.\nSource: Holy Angels\, St. M
+ ary and Sts. Peter and Paul family bulletin\, Dec 20\, 2026\, page 8. ht
+ tps://files.ecatholic.com/25058/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-eve87b1a2-20270121@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Seasons of Hope Grief Support
+DTSTART;TZID=America/New_York:20270121T093000
+DTEND;TZID=America/New_York:20270121T110000
+LOCATION:St. Peter Gathering Space\, Huron
+DESCRIPTION:Winter session\, Huron location.\nSource: Holy Angels\, St. M
+ ary and Sts. Peter and Paul family bulletin\, Dec 20\, 2026\, page 8. ht
+ tps://files.ecatholic.com/25058/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-evec229cc-20270128@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Seasons of Hope Grief Support
+DTSTART;TZID=America/New_York:20270128T093000
+DTEND;TZID=America/New_York:20270128T110000
+LOCATION:St. Peter Gathering Space\, Huron
+DESCRIPTION:Winter session\, Huron location.\nSource: Holy Angels\, St. M
+ ary and Sts. Peter and Paul family bulletin\, Dec 20\, 2026\, page 8. ht
+ tps://files.ecatholic.com/25058/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-evee9dd47-20270204@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Seasons of Hope Grief Support
+DTSTART;TZID=America/New_York:20270204T093000
+DTEND;TZID=America/New_York:20270204T110000
+LOCATION:St. Peter Gathering Space\, Huron
+DESCRIPTION:Winter session\, Huron location.\nSource: Holy Angels\, St. M
+ ary and Sts. Peter and Paul family bulletin\, Dec 20\, 2026\, page 8. ht
+ tps://files.ecatholic.com/25058/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-eved1b9d0-20270211@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Seasons of Hope Grief Support
+DTSTART;TZID=America/New_York:20270211T093000
+DTEND;TZID=America/New_York:20270211T110000
+LOCATION:St. Peter Gathering Space\, Huron
+DESCRIPTION:Winter session\, Huron location.\nSource: Holy Angels\, St. M
+ ary and Sts. Peter and Paul family bulletin\, Dec 20\, 2026\, page 8. ht
+ tps://files.ecatholic.com/25058/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-con5a05a5-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confessions at St. Mary
-DTSTART;TZID=America/New_York:20261219T083000
-DTEND;TZID=America/New_York:20261219T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T090000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:Church\, St. Mary\, St. Mary\, Sandusky\, OH
 DESCRIPTION:Regular Saturday confessions.\nSource: Holy Angels\, St. Mary
-  and Sts. Peter and Paul family bulletin\, Dec 13\, 2026\, page 3. https
- ://files.ecatholic.com/25058/bulletins/20261213.pdf\nUnofficial. Check t
+  and Sts. Peter and Paul family bulletin\, Dec 20\, 2026\, page 1. https
+ ://files.ecatholic.com/25058/bulletins/20261220.pdf\nUnofficial. Check t
  he bulletin before you go.
 END:VEVENT
 END:VCALENDAR

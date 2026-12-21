@@ -23,41 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:STB-7-lit9b916c-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Vespers & Benediction at St. Francis of Assisi
-DTSTART;TZID=America/New_York:20261220T180000
-DTEND;TZID=America/New_York:20261220T190000
-LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Toronto\, OH
-DESCRIPTION:Vespers followed by Benediction.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Toronto Roman Catholic Parishes family bull
- etin\, Dec 13\, 2026\, page 1. https://www.sfsjtoronto.com/wp-content/up
- loads/2026/12/December-13-2026-Third-Sunday-of-Advent-.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-7-con7a631f-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Confessions at St. Francis of Assisi
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Toronto\, OH
-DESCRIPTION:Directly following Vespers.\nNo time printed.\nSource: Toront
- o Roman Catholic Parishes family bulletin\, Dec 13\, 2026\, page 1. http
- s://www.sfsjtoronto.com/wp-content/uploads/2026/12/December-13-2026-Thir
- d-Sunday-of-Advent-.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-7-eve5d9688-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Choir Practice at St. Francis of Assisi
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Toronto\, OH
-DESCRIPTION:Directly following Vespers.\nNo time printed.\nSource: Toront
- o Roman Catholic Parishes family bulletin\, Dec 13\, 2026\, page 1. http
- s://www.sfsjtoronto.com/wp-content/uploads/2026/12/December-13-2026-Thir
- d-Sunday-of-Advent-.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
 END:VCALENDAR

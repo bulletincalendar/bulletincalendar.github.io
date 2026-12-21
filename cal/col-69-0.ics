@@ -24,151 +24,171 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-69-con8d37d0-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Confessions at Christ the King
-DTSTART;TZID=America/New_York:20261219T170000
-DTEND;TZID=America/New_York:20261219T173000
-LOCATION:Christ the King Church\, Christ the King\, Christ the King\, Col
- umbus\, OH
-DESCRIPTION:Saturday confessions before evening Mass.\nEnd time not print
- ed\, so it is set to 30 minutes.\nSource: Christ the King and St. Thomas
-  the Apostle (JMJ) family bulletin\, Dec 13\, 2026\, page 2. https://fil
- es.ecatholic.com/6770/bulletins/20261213.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-69-felbff957-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Las Posadas Parroquiales: Grupo de Catequesis at Christ the King
-DTSTART;TZID=America/New_York:20261219T190000
-DTEND;TZID=America/New_York:20261219T200000
-LOCATION:El Sótano de la Parroquia\, Christ the King\, Christ the King\, 
- Columbus\, OH
-DESCRIPTION:Posadas parish group meeting\, Spanish.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Christ the King and St. Thomas the A
- postle (JMJ) family bulletin\, Dec 13\, 2026\, page 4. https://files.eca
- tholic.com/6770/bulletins/20261213.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-69-fel195cef-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Las Posadas Parroquiales: Frailes Capuchinos at Christ the King
-DTSTART;TZID=America/New_York:20261220T190000
-DTEND;TZID=America/New_York:20261220T200000
-LOCATION:El Sótano de la Parroquia\, Christ the King\, Christ the King\, 
- Columbus\, OH
-DESCRIPTION:Posadas parish group meeting\, Spanish.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Christ the King and St. Thomas the A
- postle (JMJ) family bulletin\, Dec 13\, 2026\, page 4. https://files.eca
- tholic.com/6770/bulletins/20261213.pdf\nUnofficial. Check the bulletin b
- efore you go.
+UID:COL-69-con7e5703-20261221@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Advent Penance Service at Christ the King
+DTSTART;TZID=America/New_York:20261221T180000
+DTEND;TZID=America/New_York:20261221T200000
+LOCATION:Christ the King\, Christ the King\, Columbus\, OH
+DESCRIPTION:Advent penance service.\nSource: Christ the King and St. Thom
+ as the Apostle (JMJ) family bulletin\, Dec 20\, 2026\, page 2. https://f
+ iles.ecatholic.com/6770/bulletins/20261220.pdf\nUnofficial. Check the bu
+ lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-69-fel6c03c9-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Las Posadas Parroquiales: Grupo Fe & Amigos at Christ the King
+DTSTAMP:20261221T031833Z
+SUMMARY:Las Posadas Parroquiales - Grupo Fe & Amigos at Christ the King
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T200000
 LOCATION:El Sótano de la Parroquia\, Christ the King\, Christ the King\, 
  Columbus\, OH
-DESCRIPTION:Posadas parish group meeting\, Spanish.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Christ the King and St. Thomas the A
- postle (JMJ) family bulletin\, Dec 13\, 2026\, page 4. https://files.eca
- tholic.com/6770/bulletins/20261213.pdf\nUnofficial. Check the bulletin b
- efore you go.
+DESCRIPTION:Posada hosted by Fe & Amigos group.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Christ the King and St. Thomas the Apost
+ le (JMJ) family bulletin\, Dec 20\, 2026\, page 6. https://files.ecathol
+ ic.com/6770/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
+ e you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-69-fel48f48b-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Las Posadas Parroquiales: Grupo de Hospitalidad at Christ the Kin
- g
+DTSTAMP:20261221T031833Z
+SUMMARY:Las Posadas Parroquiales - Grupo de Hospitalidad at Christ the Ki
+ ng
 DTSTART;TZID=America/New_York:20261222T190000
 DTEND;TZID=America/New_York:20261222T200000
 LOCATION:El Sótano de la Parroquia\, Christ the King\, Christ the King\, 
  Columbus\, OH
-DESCRIPTION:Posadas parish group meeting\, Spanish.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Christ the King and St. Thomas the A
- postle (JMJ) family bulletin\, Dec 13\, 2026\, page 4. https://files.eca
- tholic.com/6770/bulletins/20261213.pdf\nUnofficial. Check the bulletin b
- efore you go.
+DESCRIPTION:Posada hosted by Hospitality group.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Christ the King and St. Thomas the Apost
+ le (JMJ) family bulletin\, Dec 20\, 2026\, page 6. https://files.ecathol
+ ic.com/6770/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-69-adob6b0eb-20261223@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Adoration & Confession at Christ the King
+DTSTART;TZID=America/New_York:20261223T180000
+DTEND;TZID=America/New_York:20261223T190000
+LOCATION:Christ the King\, Christ the King\, Columbus\, OH
+DESCRIPTION:Adoration and confession.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Christ the King and St. Thomas the Apostle (JMJ) f
+ amily bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/677
+ 0/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-69-fele60566-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Las Posadas Parroquiales: Comunidad CERS at Christ the King
+DTSTAMP:20261221T031833Z
+SUMMARY:Las Posadas Parroquiales - Comunidad CERS at Christ the King
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T200000
 LOCATION:El Sótano de la Parroquia\, Christ the King\, Christ the King\, 
  Columbus\, OH
-DESCRIPTION:Posadas parish group meeting\, Spanish.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Christ the King and St. Thomas the A
- postle (JMJ) family bulletin\, Dec 13\, 2026\, page 4. https://files.eca
- tholic.com/6770/bulletins/20261213.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-69-lit4e5975-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Misa de Gallo (Christmas Eve Mass) at Christ the King
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:Christ the King\, Christ the King\, Columbus\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Christ the King and St. Thomas the Apostle (JMJ) family 
- bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/6770/bull
- etins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Posada hosted by CERS community.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Christ the King and St. Thomas the Apostle 
+ (JMJ) family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.
+ com/6770/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-69-eve16cdff-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Carol Sing-Along at Christ the King
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
 LOCATION:2777 East Livingston Avenue\, Christ the King\, Christ the King\
  , Columbus\, OH
-DESCRIPTION:Carol singing with soloists and guest musicians.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: Christ the King and St. Tho
- mas the Apostle (JMJ) family bulletin\, Dec 13\, 2026\, page 3. https://
- files.ecatholic.com/6770/bulletins/20261213.pdf\nUnofficial. Check the b
- ulletin before you go.
+DESCRIPTION:Carol singing with soloists and featured musicians.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: Christ the King and St. 
+ Thomas the Apostle (JMJ) family bulletin\, Dec 20\, 2026\, page 3. https
+ ://files.ecatholic.com/6770/bulletins/20261220.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-69-litf2ae62-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Mass at Christ the King
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Christ the King\, Christ the King\, Columbus\, OH
+DESCRIPTION:Intention: Bill and Jean Wirth.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Christ the King and St. Thomas the Apostle (
+ JMJ) family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.c
+ om/6770/bulletins/20261220.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-69-lit4e5975-20261224@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Eve Mass at Christ the King
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:Christ the King\, Christ the King\, Columbus\, OH
+DESCRIPTION:Priest intention.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: Christ the King and St. Thomas the Apostle (JMJ) family bu
+ lletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/6770/bullet
+ ins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-69-lit2441b5-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Midnight Bilingual Mass at Christ the King
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Christ the King\, Christ the King\, Columbus\, OH
+DESCRIPTION:Bilingual midnight Mass.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Christ the King and St. Thomas the Apostle (JMJ) fa
+ mily bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/6770
+ /bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-69-lit8426d4-20261225@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Day Mass at Christ the King
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Christ the King\, Christ the King\, Columbus\, OH
+DESCRIPTION:Intention: Barb Davis Cooper.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Christ the King and St. Thomas the Apostle (JM
+ J) family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com
+ /6770/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-69-lit14204c-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at Christ the King
 DTSTART;TZID=America/New_York:20261225T123000
 DTEND;TZID=America/New_York:20261225T133000
 LOCATION:Christ the King\, Christ the King\, Columbus\, OH
-DESCRIPTION:Bilingual Christmas Day Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: Christ the King and St. Thomas the Apostle (JM
- J) family bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.com
- /6770/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Priest intention.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: Christ the King and St. Thomas the Apostle (JMJ) family bu
+ lletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/6770/bullet
+ ins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-69-lit3a200d-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:New Year's Eve Mass at Christ the King
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
+UID:COL-69-con49aa13-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Confessions at Christ the King
+DTSTART;TZID=America/New_York:20261226T170000
+DTEND;TZID=America/New_York:20261226T173000
 LOCATION:Christ the King\, Christ the King\, Columbus\, OH
-DESCRIPTION:Bilingual Mass.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Christ the King and St. Thomas the Apostle (JMJ) family bull
- etin\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/6770/bulletin
- s/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Confessions.\nEnd time not printed\, so it is set to 30 minut
+ es.\nSource: Christ the King and St. Thomas the Apostle (JMJ) family bul
+ letin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/6770/bulleti
+ ns/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-69-litbf3f18-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:New Year's Day Mass at Christ the King
-DTSTART;TZID=America/New_York:20270101T125000
-DTEND;TZID=America/New_York:20270101T135000
+UID:COL-69-ado70d95c-20270101@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Night Adoration of the Blessed Sacrament at Christ the King
+DTSTART;TZID=America/New_York:20270101T220000
+DTEND;TZID=America/New_York:20270101T230000
 LOCATION:Christ the King\, Christ the King\, Columbus\, OH
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Christ the King and St. Thomas the Apostle (JMJ) family
-  bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.com/6770/bul
- letins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Men only\; overnight adoration\; Runs past midnight\, until 0
+ 6:00 the next day.\nEnd time not printed\, so it is set to 1 hour.\nSour
+ ce: Christ the King and St. Thomas the Apostle (JMJ) family bulletin\, D
+ ec 20\, 2026\, page 2. https://files.ecatholic.com/6770/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

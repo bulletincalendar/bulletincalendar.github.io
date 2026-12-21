@@ -24,73 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-2-lit982359-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Funeral Liturgy for Anne Oxfort at St. Agnes
-DTSTART;TZID=America/New_York:20261219T110000
-DTEND;TZID=America/New_York:20261219T120000
-LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Funeral liturgy for Anne Oxfort.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 13\, 2026\,
-  page 2. https://stagnesshepherdstown.org/download/bulletin-december-13-
- 2026/?wpdmdl=17320&refresh=6b2302ca56b3e1797456586\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-2-confeb7b4-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Individual Advent Reconciliation at St. Agnes
-DTSTART;TZID=America/New_York:20261219T160000
-DTEND;TZID=America/New_York:20261219T170000
-LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Individual confession during Advent.\nSource: St. Agnes famil
- y bulletin\, Dec 13\, 2026\, page 2. https://stagnesshepherdstown.org/do
- wnload/bulletin-december-13-2026/?wpdmdl=17320&refresh=6b2302ca56b3e1797
- 456586\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-2-eve3d670a-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Decorate Fr Andy's Tree at St. Agnes
-DTSTART;TZID=America/New_York:20261220T091500
-DTEND;TZID=America/New_York:20261220T101500
-LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Children decorate Fr Andy's tree.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 13\, 2026\
- , page 2. https://stagnesshepherdstown.org/download/bulletin-december-13
- -2026/?wpdmdl=17320&refresh=6b2302ca56b3e1797456586\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-2-eveb3be18-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Las Posadas at St. Agnes
-DTSTART;TZID=America/New_York:20261220T180000
-DTEND;TZID=America/New_York:20261220T190000
-LOCATION:Church and Neighborhood Procession\, St. Agnes\, St. Agnes\, She
- pherdstown\, OH
-DESCRIPTION:Procession with Bishop Menjívar-Ayala\; social follows.\nEnd 
- time not printed\, so it is set to 1 hour.\nSource: St. Agnes family bul
- letin\, Dec 13\, 2026\, page 3. https://stagnesshepherdstown.org/downloa
- d/bulletin-december-13-2026/?wpdmdl=17320&refresh=6b2302ca56b3e179745658
- 6\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-2-dea3d0aa3-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Christmas Flower Memorial Envelopes Due at St. Agnes
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Narthex Table or Offertory Basket\, St. Agnes\, St. Agnes\, Shep
- herdstown\, OH
-DESCRIPTION:Envelopes due by this Sunday.\nNo time printed.\nSource: St. 
- Agnes family bulletin\, Dec 13\, 2026\, page 4. https://stagnesshepherds
- town.org/download/bulletin-december-13-2026/?wpdmdl=17320&refresh=6b2302
- ca56b3e1797456586\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-2-eve01cdc5-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Children's Program at St. Agnes
 DTSTART;TZID=America/New_York:20261224T171500
 DTEND;TZID=America/New_York:20261224T181500
@@ -103,7 +38,7 @@ DESCRIPTION:Children's program before Christmas Eve Mass.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-lit9093d3-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Vigil Mass at St. Agnes
 DTSTART;TZID=America/New_York:20261224T173000
 DTEND;TZID=America/New_York:20261224T183000
@@ -116,7 +51,7 @@ DESCRIPTION:Christmas Eve vigil Mass.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-lit9f415e-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Mass in the Night at St. Agnes
 DTSTART;TZID=America/New_York:20261224T210000
 DTEND;TZID=America/New_York:20261224T220000
@@ -129,7 +64,7 @@ DESCRIPTION:Christmas Eve Mass in the Night.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-lit2562ac-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Mass for the Nativity of Our Lord at St. Agnes
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -142,7 +77,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-evec7a049-20261226@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Shepherdstown Historic Church Tour at St. Agnes
 DTSTART;TZID=America/New_York:20261226T140000
 DTEND;TZID=America/New_York:20261226T170000
@@ -155,7 +90,7 @@ DESCRIPTION:Church and chapel open\; volunteers needed.\nSource: St. Agne
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-lit721d12-20261230@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Funeral Liturgy for Mary Hart at St. Agnes
 DTSTART;TZID=America/New_York:20261230T160000
 DTEND;TZID=America/New_York:20261230T170000
@@ -168,7 +103,7 @@ DESCRIPTION:Funeral liturgy for Mary Hart.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-deaf9b60f-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Year-End Giving Deadline at St. Agnes
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -181,7 +116,7 @@ DESCRIPTION:Date 2026 checks by this day for tax purposes.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-litd3e94f-20270101@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Mass for Solemnity of Mary\, Mother of God at St. Agnes
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -194,7 +129,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-deade6e9c-20270110@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Make-Up Safety Lessons Due at St. Agnes
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -207,11 +142,11 @@ DESCRIPTION:Make-up Protecting God's Children lessons due.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-eve3f9069-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Scripture Sharing Zoom
 DTSTART;TZID=America/New_York:20261222T120000
 DTEND;TZID=America/New_York:20261222T130000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:Zoom
 DESCRIPTION:Weekly on Tuesdays\, Zoom link on website.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 1
@@ -221,11 +156,11 @@ DESCRIPTION:Weekly on Tuesdays\, Zoom link on website.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-eve9f6d94-20270115@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Book Discussion Group at St. Agnes
 DTSTART;TZID=America/New_York:20270115T110000
 DTEND;TZID=America/New_York:20270115T120000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270214T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270216T045959Z
 LOCATION:Parish Center\, St. Agnes\, St. Agnes\, Shepherdstown\, OH
 DESCRIPTION:Discusses The Midnight Library Dec 18\; third Fridays except 
  August.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Agn
@@ -234,12 +169,12 @@ DESCRIPTION:Discusses The Midnight Library Dec 18\; third Fridays except
  6b3e1797456586\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-2-youccbfa4-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:WHC-2-youccbfa4-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:CFF and Youth Group at St. Agnes
-DTSTART;TZID=America/New_York:20261220T091500
-DTEND;TZID=America/New_York:20261220T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261227T091500
+DTEND;TZID=America/New_York:20261227T101500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:Parish Center\, St. Agnes\, St. Agnes\, Shepherdstown\, OH
 DESCRIPTION:Pre-K through adult faith formation and high school youth.\nE
  nd time not printed\, so it is set to 1 hour.\nSource: St. Agnes family 
@@ -248,12 +183,12 @@ DESCRIPTION:Pre-K through adult faith formation and high school youth.\nE
  6586\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-2-eveaf331b-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:WHC-2-eveaf331b-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:OCIA at St. Agnes
-DTSTART;TZID=America/New_York:20261220T120000
-DTEND;TZID=America/New_York:20261220T130000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T130000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:Parish Center\, St. Agnes\, St. Agnes\, Shepherdstown\, OH
 DESCRIPTION:Order of Christian Initiation for Adults.\nEnd time not print
  ed\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 13
@@ -262,12 +197,12 @@ DESCRIPTION:Order of Christian Initiation for Adults.\nEnd time not print
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-2-con872ed0-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:WHC-2-con872ed0-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Reconciliation at St. Agnes
-DTSTART;TZID=America/New_York:20261219T163000
-DTEND;TZID=America/New_York:20261219T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+DTSTART;TZID=America/New_York:20261226T163000
+DTEND;TZID=America/New_York:20261226T170000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: St. Agnes family bulletin\, Dec 13\, 2026\, p

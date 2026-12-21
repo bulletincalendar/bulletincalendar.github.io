@@ -24,47 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-31-lit057d15-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Rorate Coeli Mass at St. Elizabeth Ann Seton
-DTSTART;TZID=America/New_York:20261219T064500
-DTEND;TZID=America/New_York:20261219T074500
-LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Fort Wayne\,
-  OH
-DESCRIPTION:Candlelight Rorate Mass.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Elizabeth Ann Seton family bulletin\, Dec 13\, 
- 2026\, page 5. https://files.ecatholic.com/22497/bulletins/20261213.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-31-eve0f20d8-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:St. Augustine Men's Group at St. Elizabeth Ann Seton
-DTSTART;TZID=America/New_York:20261219T093000
-DTEND;TZID=America/New_York:20261219T103000
-LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Fort Wayne\,
-  OH
-DESCRIPTION:St. Augustine Men's Group meeting.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Elizabeth Ann Seton family bulletin\,
-  Dec 13\, 2026\, page 5. https://files.ecatholic.com/22497/bulletins/202
- 61213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-31-lit0f0258-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
-SUMMARY:Baptisms at St. Elizabeth Ann Seton
-DTSTART;TZID=America/New_York:20261220T123000
-DTEND;TZID=America/New_York:20261220T133000
-LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Fort Wayne\,
-  OH
-DESCRIPTION:Baptisms.\nEnd time not printed\, so it is set to 1 hour.\nSo
- urce: St. Elizabeth Ann Seton family bulletin\, Dec 13\, 2026\, page 5. 
- https://files.ecatholic.com/22497/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-31-fele12b8b-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Simbang Gabi Final Evening at St. Elizabeth Ann Seton
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
@@ -77,7 +38,7 @@ DESCRIPTION:Holy Mass followed by Agape Fellowship.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-lit9c0521-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -90,7 +51,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-lit74dc6d-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261224T183000
 DTEND;TZID=America/New_York:20261224T193000
@@ -103,7 +64,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-lit124534-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261224T230000
 DTEND;TZID=America/New_York:20261225T000000
@@ -116,7 +77,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-litfa1616-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -129,7 +90,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-lit76c69e-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -142,7 +103,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-ado8481da-20270208@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Monday Adoration Sign-Up Begins at St. Elizabeth Ann Seton
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
@@ -155,11 +116,11 @@ DESCRIPTION:Sign up for Monday adoration.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-ado446ef2-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261222T060000
 DTEND;TZID=America/New_York:20261222T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:Church\, St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, For
  t Wayne\, OH
 DESCRIPTION:Tuesday adoration in the church.\nSource: St. Elizabeth Ann S
@@ -169,11 +130,11 @@ DESCRIPTION:Tuesday adoration in the church.\nSource: St. Elizabeth Ann S
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-adof2bcda-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261223T060000
 DTEND;TZID=America/New_York:20261223T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270216T045959Z
 LOCATION:Chapel\, St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, For
  t Wayne\, OH
 DESCRIPTION:Wednesday and Thursday adoration.\nSource: St. Elizabeth Ann 
@@ -183,11 +144,11 @@ DESCRIPTION:Wednesday and Thursday adoration.\nSource: St. Elizabeth Ann
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-cond1ef27-20261221@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Elizabeth Ann Seton
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270213
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270215
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Fort Wayne\,
   OH
 DESCRIPTION:Most weekdays after Mass.\nNo time printed.\nSource: St. Eliz
@@ -196,12 +157,12 @@ DESCRIPTION:Most weekdays after Mass.\nNo time printed.\nSource: St. Eliz
  in before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-31-con412adf-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+UID:FWSB-31-con412adf-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Confession at St. Elizabeth Ann Seton
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270213
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270215
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Fort Wayne\,
   OH
 DESCRIPTION:After 8:00 am Mass.\nNo time printed.\nSource: St. Elizabeth 
@@ -211,11 +172,11 @@ DESCRIPTION:After 8:00 am Mass.\nNo time printed.\nSource: St. Elizabeth
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-eve71d7c2-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:9-Week Bible Study at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261224T100000
 DTEND;TZID=America/New_York:20261224T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Fort Wayne\,
   OH
 DESCRIPTION:Thursday morning session.\nEnd time not printed\, so it is se
@@ -225,11 +186,11 @@ DESCRIPTION:Thursday morning session.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-evea29df0-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150603Z
+DTSTAMP:20261221T031833Z
 SUMMARY:9-Week Bible Study at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Fort Wayne\,
   OH
 DESCRIPTION:Thursday evening session.\nEnd time not printed\, so it is se

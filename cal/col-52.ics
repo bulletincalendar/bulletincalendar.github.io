@@ -24,234 +24,232 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-52-evef9c4cc-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Bake Sale at Our Lady of Peace
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-LOCATION:Gathering Space\, Our Lady of Peace\, Our Lady of Peace\, Columb
- us\, OH
-DESCRIPTION:Bake sale after Mass.\nNo time printed.\nSource: Our Lady of 
- Peace family bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.
- com/11627/documents/2026/12/Our%20Lady%20of%20Peace%2012-13.pdf\nUnoffic
- ial. Check the bulletin before you go.
+UID:COL-52-deab5f6a6-20261221@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Bulletin Deadline for January 3\, 2027 Issue at Our Lady of Peace
+DTSTART;TZID=America/New_York:20261221T235900
+DTEND;TZID=America/New_York:20261222T001400
+LOCATION:Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
+DESCRIPTION:Submit to olpbulletin@olp-parish.org.\nSource: Our Lady of Pe
+ ace family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.co
+ m/11627/documents/2026/12/Our%20Lady%20of%20Peace%2012-20.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-52-evef15212-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Bake Sale at Our Lady of Peace
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Gathering Space\, Our Lady of Peace\, Our Lady of Peace\, Columb
- us\, OH
-DESCRIPTION:Bake sale after Mass.\nNo time printed.\nSource: Our Lady of 
- Peace family bulletin\, Dec 13\, 2026\, page 4. https://files.ecatholic.
- com/11627/documents/2026/12/Our%20Lady%20of%20Peace%2012-13.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-52-you78243c-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Boy Scouts at Our Lady of Peace
-DTSTART;TZID=America/New_York:20261220T190000
-DTEND;TZID=America/New_York:20261220T200000
-LOCATION:Café\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
-DESCRIPTION:Boy Scouts meeting.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Our Lady of Peace family bulletin\, Dec 13\, 2026\, page
-  4. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%
- 20Peace%2012-13.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-52-eve802135-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:COL-52-litd6116d-20261222@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Stations of the Crib at Our Lady of Peace
 DTSTART;TZID=America/New_York:20261222T180000
 DTEND;TZID=America/New_York:20261222T190000
 LOCATION:Church\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
-DESCRIPTION:Meditative Advent journey\, following the 5:30pm Mass.\nEnd t
- ime not printed\, so it is set to 1 hour.\nSource: Our Lady of Peace fam
- ily bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/11627
- /documents/2026/12/Our%20Lady%20of%20Peace%2012-13.pdf\nUnofficial. Chec
- k the bulletin before you go.
+DESCRIPTION:Follows 5:30pm Mass\; 20-30 minutes.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Our Lady of Peace family bulletin\, Dec
+  20\, 2026\, page 4. https://files.ecatholic.com/11627/documents/2026/12
+ /Our%20Lady%20of%20Peace%2012-20.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-52-evefed5ba-20261222@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Christmas Party Drink Station
+UID:COL-52-fel4d8690-20261222@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas Party for Homeless and Marginally Housed Children: Drin
+ k Station
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-LOCATION:Open Shelter Support Group
-DESCRIPTION:Hot drinks for homeless and marginally housed children.\nNo t
- ime printed.\nSource: Our Lady of Peace family bulletin\, Dec 13\, 2026\
- , page 7. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady
- %20of%20Peace%2012-13.pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:Our Lady of Peace Family of Parishes
+DESCRIPTION:OLP Open Shelter Support Group hosts drink station.\nNo time 
+ printed.\nSource: Our Lady of Peace family bulletin\, Dec 20\, 2026\, pa
+ ge 7. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20o
+ f%20Peace%2012-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-52-youd8b2f0-20261223@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Scout Leadership Meeting at Our Lady of Peace
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T200000
+LOCATION:Café\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
+DESCRIPTION:Scout leaders meeting.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Our Lady of Peace family bulletin\, Dec 20\, 2026\, p
+ age 4. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20
+ of%20Peace%2012-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-52-lit9a2bb0-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at Our Lady of Peace
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
+LOCATION:Church\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
 DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Our Lady of Peace family bulletin\, Dec 13\, 2026\, page
-  2. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%
- 20Peace%2012-13.pdf\nUnofficial. Check the bulletin before you go.
+  hour.\nSource: Our Lady of Peace family bulletin\, Dec 20\, 2026\, page
+  4. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%
+ 20Peace%2012-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-52-lit16b110-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at Our Lady of Peace
 DTSTART;TZID=America/New_York:20261224T183000
 DTEND;TZID=America/New_York:20261224T193000
-LOCATION:Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
+LOCATION:Church\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
 DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Our Lady of Peace family bulletin\, Dec 13\, 2026\, page
-  2. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%
- 20Peace%2012-13.pdf\nUnofficial. Check the bulletin before you go.
+  hour.\nSource: Our Lady of Peace family bulletin\, Dec 20\, 2026\, page
+  4. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%
+ 20Peace%2012-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-52-lit9c83f9-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Eve Mass at Our Lady of Peace
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
+LOCATION:Church\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
 DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Our Lady of Peace family bulletin\, Dec 13\, 2026\, page
-  2. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%
- 20Peace%2012-13.pdf\nUnofficial. Check the bulletin before you go.
+  hour.\nSource: Our Lady of Peace family bulletin\, Dec 20\, 2026\, page
+  4. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%
+ 20Peace%2012-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-52-lit9ff605-20261225@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Christmas Day Mass at Our Lady of Peace
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
+LOCATION:Church\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
 DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Our Lady of Peace family bulletin\, Dec 13\, 2026\, page
-  2. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%
- 20Peace%2012-13.pdf\nUnofficial. Check the bulletin before you go.
+  hour.\nSource: Our Lady of Peace family bulletin\, Dec 20\, 2026\, page
+  4. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%
+ 20Peace%2012-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-52-conf636b0-20261226@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Confessions at Our Lady of Peace
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T154500
+LOCATION:Church\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
+DESCRIPTION:Before Saturday 4:30pm Mass.\nStart time worked out from the 
+ Mass time printed.\nEnd time not printed\, so it is set to 30 minutes.\n
+ Source: Our Lady of Peace family bulletin\, Dec 20\, 2026\, page 4. http
+ s://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%20Peace%
+ 2012-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-52-fel674f1d-20261230@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Christmas "Young at Heart" Luncheon at Our Lady of Peace
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T130000
+LOCATION:Gathering Space\, Our Lady of Peace\, Our Lady of Peace\, Columb
+ us\, OH
+DESCRIPTION:Ages 55+\; bring a dish to share.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Our Lady of Peace family bulletin\, Dec 20
+ \, 2026\, page 9. https://files.ecatholic.com/11627/documents/2026/12/Ou
+ r%20Lady%20of%20Peace%2012-20.pdf\nUnofficial. Check the bulletin before
+  you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-52-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Catholic Man of the Year Nominations Due
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 LOCATION:Our Lady of Peace Family of Parishes
-DESCRIPTION:Online nomination form due by this date.\nNo time printed.\nS
- ource: Our Lady of Peace family bulletin\, Dec 13\, 2026\, page 8. https
- ://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%20Peace%2
- 012-13.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Online nomination form required.\nNo time printed.\nSource: O
+ ur Lady of Peace family bulletin\, Dec 20\, 2026\, page 8. https://files
+ .ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%20Peace%2012-20.p
+ df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-52-eved17d34-20270129@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+UID:COL-52-lit4c8069-20270106@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Holy Mass with Relic Veneration of St. Andre Bessette
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Maria Stein Shrine
+DESCRIPTION:Relics of St. Andre Bessette.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Our Lady of Peace family bulletin\, Dec 20\, 2
+ 026\, page 9. https://files.ecatholic.com/11627/documents/2026/12/Our%20
+ Lady%20of%20Peace%2012-20.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-52-fel83fb98-20270129@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
 SUMMARY:Clergy Who Cook
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-LOCATION:Pontifical College Josephinum
-DESCRIPTION:Donate to vote for Fr. Anthony and F.I.H. Sisters.\nNo time p
- rinted.\nSource: Our Lady of Peace family bulletin\, Dec 13\, 2026\, pag
- e 8. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of
- %20Peace%2012-13.pdf\nUnofficial. Check the bulletin before you go.
+DTSTART;TZID=America/New_York:20270129T173000
+DTEND;TZID=America/New_York:20270129T183000
+LOCATION:Walter Commons\, St. Charles Preparatory School
+DESCRIPTION:Friends of the Josephinum seminarian fundraiser.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Our Lady of Peace family bu
+ lletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/11627/docum
+ ents/2026/12/Our%20Lady%20of%20Peace%2012-20.pdf\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-52-eveb75119-20270205@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Catholic Man of the Year Luncheon at Our Lady of Peace
+UID:COL-52-fel38c0a7-20270205@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Catholic Men's Luncheon Club: Catholic Man of the Year
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-LOCATION:280 N. Grant Avenue\, Our Lady of Peace\, Our Lady of Peace\, Co
- lumbus\, OH
-DESCRIPTION:Award luncheon following the 11:45am Mass.\nNo time printed.\
- nSource: Our Lady of Peace family bulletin\, Dec 13\, 2026\, page 8. htt
- ps://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%20Peace
- %2012-13.pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:Columbus St. Patrick Church\, 280 N. Grant Avenue
+DESCRIPTION:Follows 11:45 a.m. Mass\; award luncheon.\nNo time printed.\n
+ Source: Our Lady of Peace family bulletin\, Dec 20\, 2026\, page 8. http
+ s://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%20Peace%
+ 2012-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-52-youfc8fed-20261227@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Boy Scouts at Our Lady of Peace
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T200000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+LOCATION:Café\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
+DESCRIPTION:Sunday evening scouting.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Our Lady of Peace family bulletin\, Dec 20\, 2026\,
+  page 4. https://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%
+ 20of%20Peace%2012-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-52-adoade3f0-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Eucharistic Adoration at Our Lady of Peace
 DTSTART;TZID=America/New_York:20261224T090000
 DTEND;TZID=America/New_York:20261224T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
-LOCATION:Church\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
-DESCRIPTION:Blessed Sacrament exposed\; sign up for Holy Hour online.\nSo
- urce: Our Lady of Peace family bulletin\, Dec 13\, 2026\, page 4. https:
- //files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%20Peace%20
- 12-13.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-52-conac43dd-20261224@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Confessions at Our Lady of Peace
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270214T045959Z
-LOCATION:Church\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
-DESCRIPTION:Regular weekly confession time.\nSource: Our Lady of Peace fa
- mily bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/1162
- 7/documents/2026/12/Our%20Lady%20of%20Peace%2012-13.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-52-con3750c7-20261219@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Confessions at Our Lady of Peace
-DTSTART;TZID=America/New_York:20261219T151500
-DTEND;TZID=America/New_York:20261219T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
-LOCATION:Church\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
-DESCRIPTION:Regular weekly confession time.\nSource: Our Lady of Peace fa
- mily bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/1162
- 7/documents/2026/12/Our%20Lady%20of%20Peace%2012-13.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-52-eve7ba77e-20261223@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Women's Faith Formation: The Holy Spirit at Our Lady of Peace
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T203000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270214T045959Z
-LOCATION:Gathering Space\, Our Lady of Peace\, Our Lady of Peace\, Columb
- us\, OH
-DESCRIPTION:Begins Jan 20\; runs 5 Wednesdays.\nSource: Our Lady of Peace
-  family bulletin\, Dec 13\, 2026\, page 9. https://files.ecatholic.com/1
- 1627/documents/2026/12/Our%20Lady%20of%20Peace%2012-13.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-52-fel837aa7-20261220@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
-SUMMARY:Sandwich-Making at Our Lady of Peace
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270213
-LOCATION:Ave Maria Room\, Our Lady of Peace\, Our Lady of Peace\, Columbu
- s\, OH
-DESCRIPTION:Sandwiches for Holy Spirit Soup Kitchen after 8:45am Mass.\nN
- o time printed.\nSource: Our Lady of Peace family bulletin\, Dec 13\, 20
- 26\, page 4. https://files.ecatholic.com/11627/documents/2026/12/Our%20L
- ady%20of%20Peace%2012-13.pdf\nUnofficial. Check the bulletin before you 
- go.
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+LOCATION:Altar\, Our Lady of Peace\, Our Lady of Peace\, Columbus\, OH
+DESCRIPTION:Blessed Sacrament exposed\; sign up for Holy Hour.\nSource: O
+ ur Lady of Peace family bulletin\, Dec 20\, 2026\, page 4. https://files
+ .ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%20Peace%2012-20.p
+ df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-52-fel24ae78-20270110@bulletin-to-calendar
-DTSTAMP:20261219T150602Z
+DTSTAMP:20261221T031833Z
 SUMMARY:Donut Sundays at Our Lady of Peace
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270213
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270215
 LOCATION:Ave Maria Room\, Our Lady of Peace\, Our Lady of Peace\, Columbu
  s\, OH
-DESCRIPTION:Knights of Columbus coffee and donuts\, October through April
- .\nNo time printed.\nSource: Our Lady of Peace family bulletin\, Dec 13\
- , 2026\, page 4. https://files.ecatholic.com/11627/documents/2026/12/Our
- %20Lady%20of%20Peace%2012-13.pdf\nUnofficial. Check the bulletin before 
- you go.
+DESCRIPTION:Knights of Columbus\; coffee and donuts.\nNo time printed.\nS
+ ource: Our Lady of Peace family bulletin\, Dec 20\, 2026\, page 4. https
+ ://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%20Peace%2
+ 012-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-52-eve29788f-20270117@bulletin-to-calendar
+DTSTAMP:20261221T031833Z
+SUMMARY:Sandwich-Making at Our Lady of Peace
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270215
+LOCATION:Ave Maria Room\, Our Lady of Peace\, Our Lady of Peace\, Columbu
+ s\, OH
+DESCRIPTION:After 8:45am Mass\; St. Vincent de Paul.\nNo time printed.\nS
+ ource: Our Lady of Peace family bulletin\, Dec 20\, 2026\, page 4. https
+ ://files.ecatholic.com/11627/documents/2026/12/Our%20Lady%20of%20Peace%2
+ 012-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR
