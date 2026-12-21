@@ -24,118 +24,147 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:WHC-16-conba75e1-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confessions at Cathedral of St. Joseph
+DTSTART;TZID=America/New_York:20261224T130000
+DTEND;TZID=America/New_York:20261224T150000
+LOCATION:Cathedral of St. Joseph\, Cathedral of St. Joseph\, Wheeling\, O
+ H
+DESCRIPTION:Before Christmas Eve Mass.\nStart time worked out from the Ma
+ ss time printed.\nSource: Cathedral of St. Joseph family bulletin\, Dec 
+ 20\, 2026\, page 4. https://saintjosephcathedral.com/download/december-2
+ 0-2026/?wpdmdl=15282&refresh=6b29ab3ef02b41797892926\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-16-litc3ecf0-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Vigil Mass of Christmas at Cathedral of St. Joseph
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Eve Mass at Cathedral of St. Joseph
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
 LOCATION:Cathedral of St. Joseph\, Cathedral of St. Joseph\, Wheeling\, O
  H
-DESCRIPTION:Bishop Evelio Menjivar celebrant and homilist\; prelude 5:30 
- pm.\nEnd time not printed\, so it is set to 1 hour.\nSource: Cathedral o
- f St. Joseph family bulletin\, Dec 13\, 2026\, page 9. https://saintjose
- phcathedral.com/download/december-13-2026/?wpdmdl=15280&refresh=6b2302f5
- b53cd1797456629\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Bishop Evelio Menjivar\, celebrant and homilist\; choral prel
+ ude 5:30 p.m.\nEnd time not printed\, so it is set to 1 hour.\nSource: C
+ athedral of St. Joseph family bulletin\, Dec 20\, 2026\, page 10. https:
+ //saintjosephcathedral.com/download/december-20-2026/?wpdmdl=15282&refre
+ sh=6b29ab3ef02b41797892926\nUnofficial. Check the bulletin before you go
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-16-lit6f0523-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Midnight Mass at Cathedral of St. Joseph
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Midnight Mass at Cathedral of St. Joseph
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
 LOCATION:Cathedral of St. Joseph\, Cathedral of St. Joseph\, Wheeling\, O
  H
-DESCRIPTION:Choral prelude begins 11:30 pm on Dec 24.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: Cathedral of St. Joseph family bul
- letin\, Dec 13\, 2026\, page 9. https://saintjosephcathedral.com/downloa
- d/december-13-2026/?wpdmdl=15280&refresh=6b2302f5b53cd1797456629\nUnoffi
- cial. Check the bulletin before you go.
+DESCRIPTION:Choral prelude begins at 11:30 p.m.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Cathedral of St. Joseph family bulletin\
+ , Dec 20\, 2026\, page 10. https://saintjosephcathedral.com/download/dec
+ ember-20-2026/?wpdmdl=15282&refresh=6b29ab3ef02b41797892926\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-16-litf9cd43-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Day Mass at Cathedral of St. Joseph
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
 LOCATION:Cathedral of St. Joseph\, Cathedral of St. Joseph\, Wheeling\, O
  H
-DESCRIPTION:Bishop Evelio Menjivar celebrant and homilist.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: Cathedral of St. Joseph famil
- y bulletin\, Dec 13\, 2026\, page 9. https://saintjosephcathedral.com/do
- wnload/december-13-2026/?wpdmdl=15280&refresh=6b2302f5b53cd1797456629\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Bishop Evelio Menjivar\, celebrant and homilist.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Cathedral of St. Joseph fam
+ ily bulletin\, Dec 20\, 2026\, page 10. https://saintjosephcathedral.com
+ /download/december-20-2026/?wpdmdl=15282&refresh=6b29ab3ef02b41797892926
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-16-con6c54c5-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confessions at Cathedral of St. Joseph
+DTSTART;TZID=America/New_York:20261226T110000
+DTEND;TZID=America/New_York:20261226T113000
+LOCATION:Cathedral of St. Joseph\, Cathedral of St. Joseph\, Wheeling\, O
+ H
+DESCRIPTION:Feast of St. Stephen.\nEnd time not printed\, so it is set to
+  30 minutes.\nSource: Cathedral of St. Joseph family bulletin\, Dec 20\,
+  2026\, page 4. https://saintjosephcathedral.com/download/december-20-20
+ 26/?wpdmdl=15282&refresh=6b29ab3ef02b41797892926\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-16-lit67592b-20261231@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Vigil Mass for Mary\, Mother of God at Cathedral of St. Joseph
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:Cathedral of St. Joseph\, Cathedral of St. Joseph\, Wheeling\, O
  H
-DESCRIPTION:Vigil for Solemnity of Mary\, Mother of God.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: Cathedral of St. Joseph family 
- bulletin\, Dec 13\, 2026\, page 5. https://saintjosephcathedral.com/down
- load/december-13-2026/?wpdmdl=15280&refresh=6b2302f5b53cd1797456629\nUno
- fficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Cathedral of St. Joseph family bulletin\, Dec 2
+ 0\, 2026\, page 5. https://saintjosephcathedral.com/download/december-20
+ -2026/?wpdmdl=15282&refresh=6b29ab3ef02b41797892926\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-16-lit97ed95-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Solemnity of Mary\, Mother of God at Cathedral of St. Joseph
+DTSTAMP:20261221T232702Z
+SUMMARY:Mass for Solemnity of Mary\, Mother of God at Cathedral of St. Jo
+ seph
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:Cathedral of St. Joseph\, Cathedral of St. Joseph\, Wheeling\, O
  H
 DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Cathedral of St. Joseph family bulletin\, Dec 13\, 2
- 026\, page 5. https://saintjosephcathedral.com/download/december-13-2026
- /?wpdmdl=15280&refresh=6b2302f5b53cd1797456629\nUnofficial. Check the bu
+ to 1 hour.\nSource: Cathedral of St. Joseph family bulletin\, Dec 20\, 2
+ 026\, page 5. https://saintjosephcathedral.com/download/december-20-2026
+ /?wpdmdl=15282&refresh=6b29ab3ef02b41797892926\nUnofficial. Check the bu
  lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-16-fel948e2b-20270102@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:WHC-16-eve3265c6-20270102@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Daughters of Mary
 DTSTART;TZID=America/New_York:20270102T103000
 DTEND;TZID=America/New_York:20270102T113000
 LOCATION:Bertha Welty Apartments\, 1315 National Road\, Wheeling
-DESCRIPTION:Reflection on Scourging at the Pillar\; follows 9 a.m. Mass.\
- nEnd time not printed\, so it is set to 1 hour.\nSource: Cathedral of St
- . Joseph family bulletin\, Dec 13\, 2026\, page 7. https://saintjosephca
- thedral.com/download/december-13-2026/?wpdmdl=15280&refresh=6b2302f5b53c
- d1797456629\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Reflection on Scourging at the Pillar\, after 9:00 a.m. Mass.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: Cathedral of S
+ t. Joseph family bulletin\, Dec 20\, 2026\, page 7. https://saintjosephc
+ athedral.com/download/december-20-2026/?wpdmdl=15282&refresh=6b29ab3ef02
+ b41797892926\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-16-feldc2d79-20270103@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Epiphany Party at Cathedral of St. Joseph
+UID:WHC-16-eved3a392-20270103@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Epiphany Party
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T160000
-LOCATION:St. Alphonsus Hall\, Cathedral of St. Joseph\, Cathedral of St. 
- Joseph\, Wheeling\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cathe
- dral of St. Joseph family bulletin\, Dec 13\, 2026\, page 5. https://sai
- ntjosephcathedral.com/download/december-13-2026/?wpdmdl=15280&refresh=6b
- 2302f5b53cd1797456629\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Alphonsus Hall
+DESCRIPTION:Epiphany party.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Cathedral of St. Joseph family bulletin\, Dec 20\, 2026\, pa
+ ge 5. https://saintjosephcathedral.com/download/december-20-2026/?wpdmdl
+ =15282&refresh=6b29ab3ef02b41797892926\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-16-eve52ad5b-20270106@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:St. Monica Prayer Group at Cathedral of St. Joseph
+UID:WHC-16-eve84cd75-20270106@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:St. Monica Prayer Group
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
-LOCATION:St. Alphonsus Hall\, Cathedral of St. Joseph\, Cathedral of St. 
- Joseph\, Wheeling\, OH
-DESCRIPTION:Prayer for loved ones who have wandered from the Faith.\nEnd 
- time not printed\, so it is set to 1 hour.\nSource: Cathedral of St. Jos
- eph family bulletin\, Dec 13\, 2026\, page 7. https://saintjosephcathedr
- al.com/download/december-13-2026/?wpdmdl=15280&refresh=6b2302f5b53cd1797
- 456629\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Alphonsus
+DESCRIPTION:Praying for loved ones who have wandered from the Faith.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: Cathedral of St. Jo
+ seph family bulletin\, Dec 20\, 2026\, page 7. https://saintjosephcathed
+ ral.com/download/december-20-2026/?wpdmdl=15282&refresh=6b29ab3ef02b4179
+ 7892926\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-16-eve86756e-20270110@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Faith Sharing Book Club at Cathedral of St. Joseph
 DTSTART;TZID=America/New_York:20270110T090000
 DTEND;TZID=America/New_York:20270110T100000
@@ -143,13 +172,41 @@ LOCATION:Rectory\, Cathedral of St. Joseph\, Cathedral of St. Joseph\, Wh
  eeling\, OH
 DESCRIPTION:Discussing Magnifica Humanitas\, chapters 1-3.\nEnd time not 
  printed\, so it is set to 1 hour.\nSource: Cathedral of St. Joseph famil
- y bulletin\, Dec 13\, 2026\, page 7. https://saintjosephcathedral.com/do
- wnload/december-13-2026/?wpdmdl=15280&refresh=6b2302f5b53cd1797456629\nU
+ y bulletin\, Dec 20\, 2026\, page 7. https://saintjosephcathedral.com/do
+ wnload/december-20-2026/?wpdmdl=15282&refresh=6b29ab3ef02b41797892926\nU
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:WHC-16-eve03af57-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Catholics in Recovery
+DTSTART;TZID=America/New_York:20261224T193000
+DTEND;TZID=America/New_York:20261224T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+LOCATION:St. Alphonsus Hall
+DESCRIPTION:Support for addictions and unhealthy attachments.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Cathedral of St. Joseph fa
+ mily bulletin\, Dec 20\, 2026\, page 7. https://saintjosephcathedral.com
+ /download/december-20-2026/?wpdmdl=15282&refresh=6b29ab3ef02b41797892926
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-16-eve4b0de6-20261227@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:OCIA
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+LOCATION:Wheeling Central Catholic High School
+DESCRIPTION:Learning about the Catholic Faith\; resumes January 3.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: Cathedral of St. Jose
+ ph family bulletin\, Dec 20\, 2026\, page 9. https://saintjosephcathedra
+ l.com/download/december-20-2026/?wpdmdl=15282&refresh=6b29ab3ef02b417978
+ 92926\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-16-con29ee27-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confession at Cathedral of St. Joseph
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T114500
@@ -157,13 +214,13 @@ RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
 LOCATION:Cathedral of St. Joseph\, Cathedral of St. Joseph\, Wheeling\, O
  H
 DESCRIPTION:Regular Friday confession times.\nSource: Cathedral of St. Jo
- seph family bulletin\, Dec 13\, 2026\, page 3. https://saintjosephcathed
- ral.com/download/december-13-2026/?wpdmdl=15280&refresh=6b2302f5b53cd179
- 7456629\nUnofficial. Check the bulletin before you go.
+ seph family bulletin\, Dec 20\, 2026\, page 3. https://saintjosephcathed
+ ral.com/download/december-20-2026/?wpdmdl=15282&refresh=6b29ab3ef02b4179
+ 7892926\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-16-cona9f1e4-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confession at Cathedral of St. Joseph
 DTSTART;TZID=America/New_York:20261226T110000
 DTEND;TZID=America/New_York:20261226T120000
@@ -171,37 +228,8 @@ RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:Cathedral of St. Joseph\, Cathedral of St. Joseph\, Wheeling\, O
  H
 DESCRIPTION:Regular Saturday confession times.\nSource: Cathedral of St. 
- Joseph family bulletin\, Dec 13\, 2026\, page 3. https://saintjosephcath
- edral.com/download/december-13-2026/?wpdmdl=15280&refresh=6b2302f5b53cd1
- 797456629\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-16-eve15fb45-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Catholics in Recovery at Cathedral of St. Joseph
-DTSTART;TZID=America/New_York:20261224T193000
-DTEND;TZID=America/New_York:20261224T203000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
-LOCATION:St. Alphonsus Hall\, Cathedral of St. Joseph\, Cathedral of St. 
- Joseph\, Wheeling\, OH
-DESCRIPTION:Support for addictions and unhealthy attachments.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: Cathedral of St. Joseph fa
- mily bulletin\, Dec 13\, 2026\, page 7. https://saintjosephcathedral.com
- /download/december-13-2026/?wpdmdl=15280&refresh=6b2302f5b53cd1797456629
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-16-eve4b0de6-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:OCIA
-DTSTART;TZID=America/New_York:20261227T090000
-DTEND;TZID=America/New_York:20261227T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
-LOCATION:Wheeling Central Catholic High School
-DESCRIPTION:Learn about Catholic faith\; 17 participants.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: Cathedral of St. Joseph family
-  bulletin\, Dec 13\, 2026\, page 9. https://saintjosephcathedral.com/dow
- nload/december-13-2026/?wpdmdl=15280&refresh=6b2302f5b53cd1797456629\nUn
- official. Check the bulletin before you go.
+ Joseph family bulletin\, Dec 20\, 2026\, page 3. https://saintjosephcath
+ edral.com/download/december-20-2026/?wpdmdl=15282&refresh=6b29ab3ef02b41
+ 797892926\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

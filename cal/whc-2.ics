@@ -24,190 +24,212 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:WHC-2-youf6b8f7-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Youth Feeding the Hungry Food Delivery at St. Agnes
+DTSTART;TZID=America/New_York:20261223T170000
+DTEND;TZID=America/New_York:20261223T180000
+LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
+DESCRIPTION:Youth food delivery\; Wednesday\, December 23.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, D
+ ec 20\, 2026\, page 2. https://stagnesshepherdstown.org/download/bulleti
+ n-december-20-2026/?wpdmdl=17344&refresh=6b29ab229608f1797892898\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-2-eve01cdc5-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Children's Program at St. Agnes
 DTSTART;TZID=America/New_York:20261224T171500
 DTEND;TZID=America/New_York:20261224T181500
-LOCATION:Church\, St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Children's program before Christmas Eve Mass.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, De
- c 13\, 2026\, page 2. https://stagnesshepherdstown.org/download/bulletin
- -december-13-2026/?wpdmdl=17320&refresh=6b2302ca56b3e1797456586\nUnoffic
- ial. Check the bulletin before you go.
+LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
+DESCRIPTION:Before Christmas Eve Vigil Mass.\nStart time worked out from 
+ the Mass time printed.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Agnes family bulletin\, Dec 20\, 2026\, page 3. https://stag
+ nesshepherdstown.org/download/bulletin-december-20-2026/?wpdmdl=17344&re
+ fresh=6b29ab229608f1797892898\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-lit9093d3-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Vigil Mass at St. Agnes
 DTSTART;TZID=America/New_York:20261224T173000
 DTEND;TZID=America/New_York:20261224T183000
 LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Christmas Eve vigil Mass.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Agnes family bulletin\, Dec 13\, 2026\, page 2
- . https://stagnesshepherdstown.org/download/bulletin-december-13-2026/?w
- pdmdl=17320&refresh=6b2302ca56b3e1797456586\nUnofficial. Check the bulle
- tin before you go.
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Agnes family bulletin\, Dec 20\, 2026\, page 3. https://stag
+ nesshepherdstown.org/download/bulletin-december-20-2026/?wpdmdl=17344&re
+ fresh=6b29ab229608f1797892898\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-lit9f415e-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Mass in the Night at St. Agnes
 DTSTART;TZID=America/New_York:20261224T210000
 DTEND;TZID=America/New_York:20261224T220000
 LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Christmas Eve Mass in the Night.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 13\, 2026\,
-  page 2. https://stagnesshepherdstown.org/download/bulletin-december-13-
- 2026/?wpdmdl=17320&refresh=6b2302ca56b3e1797456586\nUnofficial. Check th
- e bulletin before you go.
+DESCRIPTION:Mass in the Night.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, page 3. https
+ ://stagnesshepherdstown.org/download/bulletin-december-20-2026/?wpdmdl=1
+ 7344&refresh=6b29ab229608f1797892898\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-lit2562ac-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Mass for the Nativity of Our Lord at St. Agnes
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
 LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
 DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Agnes family bulletin\, Dec 13\, 2026\, page 2. http
- s://stagnesshepherdstown.org/download/bulletin-december-13-2026/?wpdmdl=
- 17320&refresh=6b2302ca56b3e1797456586\nUnofficial. Check the bulletin be
+  hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, page 3. http
+ s://stagnesshepherdstown.org/download/bulletin-december-20-2026/?wpdmdl=
+ 17344&refresh=6b29ab229608f1797892898\nUnofficial. Check the bulletin be
  fore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-evec7a049-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Shepherdstown Historic Church Tour at St. Agnes
 DTSTART;TZID=America/New_York:20261226T140000
 DTEND;TZID=America/New_York:20261226T170000
-LOCATION:Church and Historic Chapel\, St. Agnes\, St. Agnes\, Shepherdsto
- wn\, OH
-DESCRIPTION:Church and chapel open\; volunteers needed.\nSource: St. Agne
- s family bulletin\, Dec 13\, 2026\, page 3. https://stagnesshepherdstown
- .org/download/bulletin-december-13-2026/?wpdmdl=17320&refresh=6b2302ca56
- b3e1797456586\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Agnes Church and Historic Chapel\, St. Agnes\, St. Agnes\, S
+ hepherdstown\, OH
+DESCRIPTION:Church and chapel open to visitors.\nSource: St. Agnes family
+  bulletin\, Dec 20\, 2026\, page 3. https://stagnesshepherdstown.org/dow
+ nload/bulletin-december-20-2026/?wpdmdl=17344&refresh=6b29ab229608f17978
+ 92898\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-2-lit721d12-20261230@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Funeral Liturgy for Mary Hart at St. Agnes
+UID:WHC-2-litf56e33-20261230@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Funeral Liturgy for Mary Hart
 DTSTART;TZID=America/New_York:20261230T160000
 DTEND;TZID=America/New_York:20261230T170000
-LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Funeral liturgy for Mary Hart.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 13\, 2026\, p
- age 2. https://stagnesshepherdstown.org/download/bulletin-december-13-20
- 26/?wpdmdl=17320&refresh=6b2302ca56b3e1797456586\nUnofficial. Check the 
- bulletin before you go.
+LOCATION:St. Agnes Family of Parishes
+DESCRIPTION:Funeral liturgy\; Wednesday\, December 30.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 2
+ 0\, 2026\, page 2. https://stagnesshepherdstown.org/download/bulletin-de
+ cember-20-2026/?wpdmdl=17344&refresh=6b29ab229608f1797892898\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-2-deaf9b60f-20261231@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Year-End Giving Deadline at St. Agnes
+UID:WHC-2-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Year-End Giving Deadline for 2026 Tax Purposes
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Date 2026 checks by this day for tax purposes.\nNo time print
- ed.\nSource: St. Agnes family bulletin\, Dec 13\, 2026\, page 3. https:/
- /stagnesshepherdstown.org/download/bulletin-december-13-2026/?wpdmdl=173
- 20&refresh=6b2302ca56b3e1797456586\nUnofficial. Check the bulletin befor
- e you go.
+LOCATION:St. Agnes Family of Parishes
+DESCRIPTION:Checks must be written by this date.\nNo time printed.\nSourc
+ e: St. Agnes family bulletin\, Dec 20\, 2026\, page 2. https://stagnessh
+ epherdstown.org/download/bulletin-december-20-2026/?wpdmdl=17344&refresh
+ =6b29ab229608f1797892898\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-litd3e94f-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Mass for Solemnity of Mary\, Mother of God at St. Agnes
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
 DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Agnes family bulletin\, Dec 13\, 2026\, page 2. htt
- ps://stagnesshepherdstown.org/download/bulletin-december-13-2026/?wpdmdl
- =17320&refresh=6b2302ca56b3e1797456586\nUnofficial. Check the bulletin b
+ 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, page 3. htt
+ ps://stagnesshepherdstown.org/download/bulletin-december-20-2026/?wpdmdl
+ =17344&refresh=6b29ab229608f1797892898\nUnofficial. Check the bulletin b
  efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-2-deade6e9c-20270110@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Make-Up Safety Lessons Due at St. Agnes
+UID:WHC-2-dea514002-20270105@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Pack 'N' Play Donation Deadline at St. Agnes
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+LOCATION:Parish Center\, St. Agnes\, St. Agnes\, Shepherdstown\, OH
+DESCRIPTION:Mary's Refuge collection until January 5.\nNo time printed.\n
+ Source: St. Agnes family bulletin\, Dec 20\, 2026\, page 11. https://sta
+ gnesshepherdstown.org/download/bulletin-december-20-2026/?wpdmdl=17344&r
+ efresh=6b29ab229608f1797892898\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-2-deab50bc5-20270110@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Make-Up Safe Environment Lessons Due
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Make-up Protecting God's Children lessons due.\nNo time print
- ed.\nSource: St. Agnes family bulletin\, Dec 13\, 2026\, page 6. https:/
- /stagnesshepherdstown.org/download/bulletin-december-13-2026/?wpdmdl=173
- 20&refresh=6b2302ca56b3e1797456586\nUnofficial. Check the bulletin befor
- e you go.
+LOCATION:St. Agnes Family of Parishes
+DESCRIPTION:Parents complete make-up lessons or submit opt-out form.\nNo 
+ time printed.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, page 
+ 6. https://stagnesshepherdstown.org/download/bulletin-december-20-2026/?
+ wpdmdl=17344&refresh=6b29ab229608f1797892898\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-2-evebc3e17-20270118@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:The Old Testament (Hybrid Course)
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T200000
+LOCATION:St. Agnes Family of Parishes
+DESCRIPTION:Five-week course\; Monday evenings\; Zoom meetings.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Agnes family bulleti
+ n\, Dec 20\, 2026\, page 4. https://stagnesshepherdstown.org/download/bu
+ lletin-december-20-2026/?wpdmdl=17344&refresh=6b29ab229608f1797892898\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-2-eve307aef-20270120@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Introduction to Prayer (Hybrid Course)
+DTSTART;TZID=America/New_York:20270120T190000
+DTEND;TZID=America/New_York:20270120T200000
+LOCATION:St. Agnes Family of Parishes
+DESCRIPTION:Five-week course\; Wednesday evenings\; Zoom meetings.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Agnes family bull
+ etin\, Dec 20\, 2026\, page 4. https://stagnesshepherdstown.org/download
+ /bulletin-december-20-2026/?wpdmdl=17344&refresh=6b29ab229608f1797892898
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-2-eve4f6103-20270212@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Men's Discernment Weekend
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+LOCATION:St. Agnes Family of Parishes
+DESCRIPTION:Men ages 18-35\; February 12-14\; Mass\, adoration\, confessi
+ on.\nNo time printed.\nSource: St. Agnes family bulletin\, Dec 20\, 2026
+ \, page 11. https://stagnesshepherdstown.org/download/bulletin-december-
+ 20-2026/?wpdmdl=17344&refresh=6b29ab229608f1797892898\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-2-eve098ace-20270218@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Men's Cursillo Weekend
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+LOCATION:St. Agnes Family of Parishes
+DESCRIPTION:February 18-21\, 2027\; contact cursillo@dwc.org.\nNo time pr
+ inted.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, page 11. htt
+ ps://stagnesshepherdstown.org/download/bulletin-december-20-2026/?wpdmdl
+ =17344&refresh=6b29ab229608f1797892898\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-2-eve3f9069-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Scripture Sharing Zoom
 DTSTART;TZID=America/New_York:20261222T120000
 DTEND;TZID=America/New_York:20261222T130000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
-LOCATION:Zoom
-DESCRIPTION:Weekly on Tuesdays\, Zoom link on website.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 1
- 3\, 2026\, page 3. https://stagnesshepherdstown.org/download/bulletin-de
- cember-13-2026/?wpdmdl=17320&refresh=6b2302ca56b3e1797456586\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-2-eve9f6d94-20270115@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Book Discussion Group at St. Agnes
-DTSTART;TZID=America/New_York:20270115T110000
-DTEND;TZID=America/New_York:20270115T120000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270216T045959Z
-LOCATION:Parish Center\, St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Discusses The Midnight Library Dec 18\; third Fridays except 
- August.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Agn
- es family bulletin\, Dec 13\, 2026\, page 3. https://stagnesshepherdstow
- n.org/download/bulletin-december-13-2026/?wpdmdl=17320&refresh=6b2302ca5
- 6b3e1797456586\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-2-youccbfa4-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:CFF and Youth Group at St. Agnes
-DTSTART;TZID=America/New_York:20261227T091500
-DTEND;TZID=America/New_York:20261227T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
-LOCATION:Parish Center\, St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Pre-K through adult faith formation and high school youth.\nE
- nd time not printed\, so it is set to 1 hour.\nSource: St. Agnes family 
- bulletin\, Dec 13\, 2026\, page 5. https://stagnesshepherdstown.org/down
- load/bulletin-december-13-2026/?wpdmdl=17320&refresh=6b2302ca56b3e179745
- 6586\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-2-eveaf331b-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:OCIA at St. Agnes
-DTSTART;TZID=America/New_York:20261227T120000
-DTEND;TZID=America/New_York:20261227T130000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
-LOCATION:Parish Center\, St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Order of Christian Initiation for Adults.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 13
- \, 2026\, page 5. https://stagnesshepherdstown.org/download/bulletin-dec
- ember-13-2026/?wpdmdl=17320&refresh=6b2302ca56b3e1797456586\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-2-con872ed0-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Reconciliation at St. Agnes
-DTSTART;TZID=America/New_York:20261226T163000
-DTEND;TZID=America/New_York:20261226T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
-LOCATION:St. Agnes\, St. Agnes\, Shepherdstown\, OH
-DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: St. Agnes family bulletin\, Dec 13\, 2026\, p
- age 2. https://stagnesshepherdstown.org/download/bulletin-december-13-20
- 26/?wpdmdl=17320&refresh=6b2302ca56b3e1797456586\nUnofficial. Check the 
- bulletin before you go.
+LOCATION:St. Agnes Family of Parishes
+DESCRIPTION:Weekly Scripture sharing on Zoom\; see website for link.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: St. Agnes family bu
+ lletin\, Dec 20\, 2026\, page 2. https://stagnesshepherdstown.org/downlo
+ ad/bulletin-december-20-2026/?wpdmdl=17344&refresh=6b29ab229608f17978928
+ 98\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

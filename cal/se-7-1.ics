@@ -24,89 +24,162 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-7-litef6371-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Longest Night: A Service of Reflection and Healing at St. Andrew
-DTSTART;TZID=America/New_York:20261221T190000
-DTEND;TZID=America/New_York:20261221T200000
+UID:SE-7-lit80e621-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Midnight Mass at St. Andrew
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
 LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
-DESCRIPTION:Church\, 552 Main St.\, Milford.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 13
- \, 2026\, page 6. https://files.ecatholic.com/22409/bulletins/20261213.p
- df\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Midnight Mass\, People of Our Parish.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, D
+ ec 20\, 2026\, page 4. https://files.ecatholic.com/22409/bulletins/20261
+ 220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-lit49a00f-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261224T153000
 DTEND;TZID=America/New_York:20261224T163000
 LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ary Magdalene family bulletin\, Dec 13\, 2026\, page 4. https://files.ec
- atholic.com/22409/bulletins/20261213.pdf\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-litcfb9ba-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261224T173000
 DTEND;TZID=America/New_York:20261224T183000
 LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ary Magdalene family bulletin\, Dec 13\, 2026\, page 4. https://files.ec
- atholic.com/22409/bulletins/20261213.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-7-lit80e621-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Midnight Mass at St. Andrew
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
-DESCRIPTION:With incense.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Mary Magdalene family bulletin\, Dec 13\, 2026\, page 4. h
- ttps://files.ecatholic.com/22409/bulletins/20261213.pdf\nUnofficial. Che
- ck the bulletin before you go.
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-litfa1903-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Day Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
 LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ary Magdalene family bulletin\, Dec 13\, 2026\, page 4. https://files.ec
- atholic.com/22409/bulletins/20261213.pdf\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-litef6371-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Service of Reflection and Healing at St. Andrew
+DTSTART;TZID=America/New_York:20261221T190000
+DTEND;TZID=America/New_York:20261221T200000
+LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:Service of reflection and healing.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 
+ 20\, 2026\, page 5. https://files.ecatholic.com/22409/bulletins/20261220
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-litedbce1-20261231@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:New Year's Eve Mass (Mary\, Mother of God) at St. Andrew
+DTSTART;TZID=America/New_York:20261231T171500
+DTEND;TZID=America/New_York:20261231T181500
+LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, page 4. htt
+ ps://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-lit98b715-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:New Year's Day Mass (Mary\, Mother of God) at St. Andrew
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 
+ 20\, 2026\, page 4. https://files.ecatholic.com/22409/bulletins/20261220
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-evec930ab-20270111@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
+ h
+DTSTART;TZID=America/New_York:20270111T100000
+DTEND;TZID=America/New_York:20270111T123000
+LOCATION:St. Mary Magdalene Family of Parishes
+DESCRIPTION:Three sessions\; speaker Father David Endres.\nSource: St. Ma
+ ry Magdalene family bulletin\, Dec 20\, 2026\, page 5. https://files.eca
+ tholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-eve2b5d34-20270202@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Forgiven: The Transforming Power of Reconciliation at St. Andrew
+DTSTART;TZID=America/New_York:20270202T190000
+DTEND;TZID=America/New_York:20270202T203000
+LOCATION:Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:Episode 1: Where are you? Video and group discussion.\nSource
+ : St. Mary Magdalene family bulletin\, Dec 20\, 2026\, page 5. https://f
+ iles.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-evef381fc-20270209@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Forgiven: The Transforming Power of Reconciliation at St. Andrew
+DTSTART;TZID=America/New_York:20270209T190000
+DTEND;TZID=America/New_York:20270209T203000
+LOCATION:Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:Episode 2: An Encounter with Mercy.\nSource: St. Mary Magdale
+ ne family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com
+ /22409/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-eve8e540a-20270216@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Forgiven: The Transforming Power of Reconciliation at St. Andrew
+DTSTART;TZID=America/New_York:20270216T190000
+DTEND;TZID=America/New_York:20270216T203000
+LOCATION:Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:Episode 3: Embraced in Mercy\, The Rite Explained\, Q&A.\nSou
+ rce: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, page 5. https:
+ //files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-con62f4d3-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confession at St. Andrew
 DTSTART;TZID=America/New_York:20261223T173000
 DTEND;TZID=America/New_York:20261223T180000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
-DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
- 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 13\, 2026\
- , page 3. https://files.ecatholic.com/22409/bulletins/20261213.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is 
+ set to 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 20\
+ , 2026\, page 3. https://files.ecatholic.com/22409/bulletins/20261220.pd
+ f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-7-ado3fbc3f-20270105@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:SE-7-adoac00d9-20270105@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Eucharistic Exposition at St. Andrew
-DTSTART;TZID=America/New_York:20270105T080000
-DTEND;TZID=America/New_York:20270105T120000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270216T045959Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270215
 LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
-DESCRIPTION:After the 7:30 a.m. Mass until noon.\nStart time worked out f
- rom the Mass time printed.\nSource: St. Mary Magdalene family bulletin\,
-  Dec 13\, 2026\, page 3. https://files.ecatholic.com/22409/bulletins/202
- 61213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:After 7:30 a.m. Mass until noon.\nNo time printed.\nSource: S
+ t. Mary Magdalene family bulletin\, Dec 20\, 2026\, page 3. https://file
+ s.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 END:VCALENDAR

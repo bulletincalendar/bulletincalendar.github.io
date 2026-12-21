@@ -24,100 +24,101 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-75-eve5d4d8f-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Pageant at St. Mary
-DTSTART;TZID=America/New_York:20261224T153000
-DTEND;TZID=America/New_York:20261224T163000
-LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:Christmas pageant.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 1. https:
- //files.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check th
- e bulletin before you go.
+UID:TOL-75-lit0e644b-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Solemnity of Mary\, Mother of God
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:OLOL
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page
+  1. https://files.ecatholic.com/27022/bulletins/20261227.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-75-lit5b2436-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:TOL-75-litac131a-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Mary
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page
+  1. https://files.ecatholic.com/27022/bulletins/20261227.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-you259dbc-20270103@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:FFF Family Day at St. Mary
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T104500
+LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
+DESCRIPTION:Family day before 11:00 am Family Youth Mass.\nSource: St. Ma
+ ry family bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com
+ /27022/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-lit2dd119-20270103@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Family Youth Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
 LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:Family youth Mass.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 1. https:
- //files.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check th
- e bulletin before you go.
+DESCRIPTION:Family youth Mass\, Epiphany weekend.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 20
+ 26\, page 1. https://files.ecatholic.com/27022/bulletins/20261227.pdf\nU
+ nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-75-litd6f282-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:OLOL
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 1. https
- ://files.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-75-lit464c28-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T230000
-DTEND;TZID=America/New_York:20261225T000000
-LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:For parishioners of St. Mary & OLOL.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 202
- 6\, page 1. https://files.ecatholic.com/27022/bulletins/20261220.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-75-lit015b9d-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:OLOL
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 1. https
- ://files.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-75-lit71c9ee-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 1. https
- ://files.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-75-con85fdd8-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:TOL-75-conf159a8-20270117@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Confessions at St. Mary
-DTSTART;TZID=America/New_York:20261226T153000
-DTEND;TZID=America/New_York:20261226T160000
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:Before Saturday 4:00 pm Mass.\nStart time worked out from the
-  Mass time printed.\nEnd time not printed\, so it is set to 30 minutes.\
- nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 1. https://file
- s.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Immediately after 11:00 am Mass.\nNo time printed.\nSource: S
+ t. Mary family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholi
+ c.com/27022/bulletins/20261227.pdf\nUnofficial. Check the bulletin befor
+ e you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-litac0dd6-20270121@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Stations of the Cross for Priests at St. Mary
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:Cenacle\; contact Catherine Holmes 440-213-0086.\nNo time pri
- nted.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 2. https:
- //files.ecatholic.com/27022/bulletins/20261220.pdf\nUnofficial. Check th
- e bulletin before you go.
+DESCRIPTION:After 9:00 am Mass\; contact Catherine Holmes 440-213-0086.\n
+ No time printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, pag
+ e 2. https://files.ecatholic.com/27022/bulletins/20261227.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-litbad6a7-20270218@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Stations of the Cross for Priests at St. Mary
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
+DESCRIPTION:After 9:00 am Mass\; contact Catherine Holmes 440-213-0086.\n
+ No time printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, pag
+ e 2. https://files.ecatholic.com/27022/bulletins/20261227.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-con5f30d1-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confessions at St. Mary
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
+DESCRIPTION:Before Saturday 4:00 pm Mass.\nStart time worked out from the
+  Mass time printed.\nEnd time not printed\, so it is set to 30 minutes.\
+ nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 1. https://file
+ s.ecatholic.com/27022/bulletins/20261227.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 END:VCALENDAR

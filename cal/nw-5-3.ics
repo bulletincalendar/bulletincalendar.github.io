@@ -24,116 +24,111 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:NW-5-concc3136-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confessions at St. Mary
+DTSTART;TZID=America/New_York:20261221T190000
+DTEND;TZID=America/New_York:20261221T203000
+LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
+DESCRIPTION:Extra confessions Monday evening.\nSource: NWV family bulleti
+ n\, Dec 20\, 2026\, page 7. https://files.cdn-files-a.com/uploads/107531
+ 25/normal_6b294a3970a94.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-5-ado31da34-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Exposition/Adoration at St. Mary
+DTSTART;TZID=America/New_York:20261223T083000
+DTEND;TZID=America/New_York:20261223T093000
+LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
+DESCRIPTION:Eucharistic exposition.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: NWV family bulletin\, Dec 20\, 2026\, page 7. https:
+ //files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-5-con38b60e-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confessions at St. Mary
+DTSTART;TZID=America/New_York:20261223T175400
+DTEND;TZID=America/New_York:20261223T181600
+LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
+DESCRIPTION:Extra confessions.\nSource: NWV family bulletin\, Dec 20\, 20
+ 26\, page 7. https://files.cdn-files-a.com/uploads/10753125/normal_6b294
+ a3970a94.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NW-5-litc6bc53-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Vigil Mass at St. Mary
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
-DESCRIPTION:Youth choir sings.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: NWV family bulletin\, Dec 13\, 2026\, page 7. https://fil
- es.cdn-files-a.com/uploads/10753125/normal_6b1967db351d2.pdf\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-
+ files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check
+  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lit8f8f6e-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Night Mass at St. Mary
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
-DESCRIPTION:Listed as Midnight Mass\; adult choir sings.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: NWV family bulletin\, Dec 13\, 
- 2026\, page 7. https://files.cdn-files-a.com/uploads/10753125/normal_6b1
- 967db351d2.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Ad orientem.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: NWV family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn
+ -files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-5-felf1f3e6-20270103@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:St. Anne Ladies Sodality Christmas Party
-DTSTART;TZID=America/New_York:20270103T123000
-DTEND;TZID=America/New_York:20270103T133000
-LOCATION:Frenchtown Hall
-DESCRIPTION:Bring a covered dish\; RSVP by Dec. 31 to Dena Wuebker.\nEnd 
- time not printed\, so it is set to 1 hour.\nSource: NWV family bulletin\
- , Dec 13\, 2026\, page 5. https://files.cdn-files-a.com/uploads/10753125
- /normal_6b1967db351d2.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-fel1d03a3-20270130@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:St. Nicholas Parish Appreciation Dinner and Dance
-DTSTART;TZID=America/New_York:20270130T170000
-DTEND;TZID=America/New_York:20270130T180000
-LOCATION:Osgood Community Veterans Center
-DESCRIPTION:Social hour 5 p.m.\, dinner 6 p.m.\; raffle prize donations w
- elcome.\nEnd time not printed\, so it is set to 1 hour.\nSource: NWV fam
- ily bulletin\, Dec 13\, 2026\, page 6. https://files.cdn-files-a.com/upl
- oads/10753125/normal_6b1967db351d2.pdf\nUnofficial. Check the bulletin b
- efore you go.
+UID:NW-5-litb399fe-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
+DESCRIPTION:Ad orientem.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: NWV family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn
+ -files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con5bb7f4-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Mary
+DTSTAMP:20261221T232702Z
+SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: N
- WV family bulletin\, Dec 13\, 2026\, page 7. https://files.cdn-files-a.c
- om/uploads/10753125/normal_6b1967db351d2.pdf\nUnofficial. Check the bull
+ WV family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-a.c
+ om/uploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check the bull
  etin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con560ae4-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Mary
+DTSTAMP:20261221T232702Z
+SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T081500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
-DESCRIPTION:Source: NWV family bulletin\, Dec 13\, 2026\, page 7. https:/
- /files.cdn-files-a.com/uploads/10753125/normal_6b1967db351d2.pdf\nUnoffi
+DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https:/
+ /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
  cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con67797b-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Mary
+DTSTAMP:20261221T232702Z
+SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261227T094500
 DTEND;TZID=America/New_York:20261227T101500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
-DESCRIPTION:Source: NWV family bulletin\, Dec 13\, 2026\, page 7. https:/
- /files.cdn-files-a.com/uploads/10753125/normal_6b1967db351d2.pdf\nUnoffi
+DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https:/
+ /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
  cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-con44dc7d-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20261221T083000
-DTEND;TZID=America/New_York:20261221T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO,FR;UNTIL=20270216T045959Z
-LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
-DESCRIPTION:Source: NWV family bulletin\, Dec 13\, 2026\, page 7. https:/
- /files.cdn-files-a.com/uploads/10753125/normal_6b1967db351d2.pdf\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-fel9b9273-20270110@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:The Gathering Potluck Lunch at St. Mary
-DTSTART;TZID=America/New_York:20270110T113000
-DTEND;TZID=America/New_York:20270110T123000
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270216T045959Z
-LOCATION:School Basement\, St. Mary\, 233 W 3rd St\, Greenville\, OH 4533
- 1
-DESCRIPTION:Bring a dish and a drink to share\; December is breakfast and
-  brunch.\nEnd time not printed\, so it is set to 1 hour.\nSource: NWV fa
- mily bulletin\, Dec 13\, 2026\, page 7. https://files.cdn-files-a.com/up
- loads/10753125/normal_6b1967db351d2.pdf\nUnofficial. Check the bulletin 
- before you go.
 END:VEVENT
 END:VCALENDAR

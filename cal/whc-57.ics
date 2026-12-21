@@ -24,83 +24,97 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-57-litfe8340-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Blue Christmas Service
+UID:WHC-57-lit144c45-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Blue Christmas Service at Our Lady of Grace
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T200000
-LOCATION:Romney Presbyterian Church\, 100 W. Rosemary Lane
-DESCRIPTION:Quiet liturgy of scripture\, music\, memory\, comfort.\nEnd t
- ime not printed\, so it is set to 1 hour.\nSource: Our Lady of Grace fam
- ily bulletin\, Dec 13\, 2026\, page 1. https://ourladyofgraceromneywv.or
- g/download/bulletin-13-december-2026/?wpdmdl=504&refresh=6b2303dcc44e717
- 97456860\nUnofficial. Check the bulletin before you go.
+LOCATION:100 W. Rosemary Lane\, Our Lady of Grace\, Our Lady of Grace\, R
+ omney\, OH
+DESCRIPTION:Quiet Blue Christmas liturgy with Pastor Rob Vaughan and Fr. 
+ Giles.\nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady
+  of Grace family bulletin\, Dec 20\, 2026\, page 1. https://ourladyofgra
+ ceromneywv.org/download/bulletin-20-december-2026/?wpdmdl=510&refresh=6b
+ 29abb655b711797893046\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-57-litf9f900-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at Our Lady of Grace
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
 LOCATION:Our Lady of Grace\, Our Lady of Grace\, Romney\, OH
 DESCRIPTION:Fr. Giles celebrating.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: Our Lady of Grace family bulletin\, Dec 13\, 2026\, p
- age 1. https://ourladyofgraceromneywv.org/download/bulletin-13-december-
- 2026/?wpdmdl=504&refresh=6b2303dcc44e71797456860\nUnofficial. Check the 
+ o 1 hour.\nSource: Our Lady of Grace family bulletin\, Dec 20\, 2026\, p
+ age 1. https://ourladyofgraceromneywv.org/download/bulletin-20-december-
+ 2026/?wpdmdl=510&refresh=6b29abb655b711797893046\nUnofficial. Check the 
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-57-litb05e1e-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Day Mass at Our Lady of Grace
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
 LOCATION:Our Lady of Grace\, Our Lady of Grace\, Romney\, OH
 DESCRIPTION:Fr. Thomas celebrating.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Our Lady of Grace family bulletin\, Dec 13\, 2026\, 
- page 1. https://ourladyofgraceromneywv.org/download/bulletin-13-december
- -2026/?wpdmdl=504&refresh=6b2303dcc44e71797456860\nUnofficial. Check the
+ to 1 hour.\nSource: Our Lady of Grace family bulletin\, Dec 20\, 2026\, 
+ page 1. https://ourladyofgraceromneywv.org/download/bulletin-20-december
+ -2026/?wpdmdl=510&refresh=6b29abb655b711797893046\nUnofficial. Check the
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:WHC-57-litad9e97-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Mass at Our Lady of Grace
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Our Lady of Grace\, Our Lady of Grace\, Romney\, OH
+DESCRIPTION:Time not printed\; listed on ministry schedule.\nNo time prin
+ ted.\nSource: Our Lady of Grace family bulletin\, Dec 20\, 2026\, page 2
+ . https://ourladyofgraceromneywv.org/download/bulletin-20-december-2026/
+ ?wpdmdl=510&refresh=6b29abb655b711797893046\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-57-con077606-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Sacrament of Reconciliation at Our Lady of Grace
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 RRULE:FREQ=WEEKLY;BYDAY=SU,TU;UNTIL=20270215
 LOCATION:Our Lady of Grace\, Our Lady of Grace\, Romney\, OH
-DESCRIPTION:Half hour after Sunday and Tuesday Masses.\nNo time printed.\
- nSource: Our Lady of Grace family bulletin\, Dec 13\, 2026\, page 1. htt
- ps://ourladyofgraceromneywv.org/download/bulletin-13-december-2026/?wpdm
- dl=504&refresh=6b2303dcc44e71797456860\nUnofficial. Check the bulletin b
- efore you go.
+DESCRIPTION:Half hour after Sunday and Tuesday Masses\, or by appointment
+ .\nNo time printed.\nSource: Our Lady of Grace family bulletin\, Dec 20\
+ , 2026\, page 1. https://ourladyofgraceromneywv.org/download/bulletin-20
+ -december-2026/?wpdmdl=510&refresh=6b29abb655b711797893046\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-57-fel964f57-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Ladies Prayer Group at Our Lady of Grace
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270215
 LOCATION:Our Lady of Grace\, Our Lady of Grace\, Romney\, OH
-DESCRIPTION:Meets after noon Mass\; bring own lunch.\nNo time printed.\nS
- ource: Our Lady of Grace family bulletin\, Dec 13\, 2026\, page 2. https
- ://ourladyofgraceromneywv.org/download/bulletin-13-december-2026/?wpdmdl
- =504&refresh=6b2303dcc44e71797456860\nUnofficial. Check the bulletin bef
- ore you go.
+DESCRIPTION:Meets after noon Mass\; bring your own lunch.\nNo time printe
+ d.\nSource: Our Lady of Grace family bulletin\, Dec 20\, 2026\, page 2. 
+ https://ourladyofgraceromneywv.org/download/bulletin-20-december-2026/?w
+ pdmdl=510&refresh=6b29abb655b711797893046\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-57-eve38006d-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:WHC-57-felc5ea5e-20261227@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Knights of Columbus Meeting at Our Lady of Grace
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270215
 LOCATION:Our Lady of Grace\, Our Lady of Grace\, Romney\, OH
-DESCRIPTION:Meets after Mass.\nNo time printed.\nSource: Our Lady of Grac
- e family bulletin\, Dec 13\, 2026\, page 2. https://ourladyofgraceromney
- wv.org/download/bulletin-13-december-2026/?wpdmdl=504&refresh=6b2303dcc4
- 4e71797456860\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Meets after Sunday Mass.\nNo time printed.\nSource: Our Lady 
+ of Grace family bulletin\, Dec 20\, 2026\, page 2. https://ourladyofgrac
+ eromneywv.org/download/bulletin-20-december-2026/?wpdmdl=510&refresh=6b2
+ 9abb655b711797893046\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

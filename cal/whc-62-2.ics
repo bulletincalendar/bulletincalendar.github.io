@@ -23,4 +23,28 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-62-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Youth Retreat Registration Deadline
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Patrick Family of Parishes
+DESCRIPTION:Register by Dec 31\; $110 cost.\nNo time printed.\nSource: St
+ . Patrick family bulletin\, Dec 20\, 2026\, page 5. https://spchurchwest
+ on.org/download/12-20-2026/?wpdmdl=310&refresh=6b29abc3985401797893059\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-62-you133be2-20270204@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Youth Retreat Departure from Morgantown
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+LOCATION:St. Patrick Family of Parishes
+DESCRIPTION:Evening departure\; retreat Feb 5-7.\nNo time printed.\nSourc
+ e: St. Patrick family bulletin\, Dec 20\, 2026\, page 5. https://spchurc
+ hweston.org/download/12-20-2026/?wpdmdl=310&refresh=6b29abc3985401797893
+ 059\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

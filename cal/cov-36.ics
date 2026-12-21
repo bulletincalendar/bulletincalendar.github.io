@@ -25,96 +25,149 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COV-36-lite87bfe-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Midnight Mass at Our Lady of Lourdes
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Midnight Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
-DESCRIPTION:Midnight Mass\, Our Lady of Lourdes.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: Our Lady of Lourdes family bulletin\, D
- ec 13\, 2026\, page 2. https://www.ololparish.org/wp-content/uploads/go-
- x/u/cbd77071-bd72-411c-b813-3819a17d2d5a/Our-Lady-of-Lourdes-Bulletin-12
- -13-26.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Christmas Day Midnight Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Our Lady of Lourdes family bulletin\, Dec 20\, 
+ 2026\, page 2. https://www.ololparish.org/wp-content/uploads/go-x/u/f252
+ a064-2e3a-4b44-aba3-7a3d54575864/Our-Lady-of-Lourdes-Bulletin-12-20-26.p
+ df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-lit784235-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Midnight Mass
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Midnight Mass
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Holy Family Oratory\, Union
-DESCRIPTION:Midnight Mass\, second location.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Our Lady of Lourdes family bulletin\, Dec 1
- 3\, 2026\, page 2. https://www.ololparish.org/wp-content/uploads/go-x/u/
- cbd77071-bd72-411c-b813-3819a17d2d5a/Our-Lady-of-Lourdes-Bulletin-12-13-
- 26.pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:Holy Family Oratory
+DESCRIPTION:Christmas Day Midnight Mass\, Holy Family location.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: Our Lady of Lourdes fami
+ ly bulletin\, Dec 20\, 2026\, page 2. https://www.ololparish.org/wp-cont
+ ent/uploads/go-x/u/f252a064-2e3a-4b44-aba3-7a3d54575864/Our-Lady-of-Lour
+ des-Bulletin-12-20-26.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-lit8fb9fe-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Day Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
-DESCRIPTION:Listed with Midnight Mass schedule.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: Our Lady of Lourdes family bulletin\, De
- c 13\, 2026\, page 2. https://www.ololparish.org/wp-content/uploads/go-x
- /u/cbd77071-bd72-411c-b813-3819a17d2d5a/Our-Lady-of-Lourdes-Bulletin-12-
- 13-26.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of Lourdes family bulletin\, Dec 20\, 2026\, pa
+ ge 2. https://www.ololparish.org/wp-content/uploads/go-x/u/f252a064-2e3a
+ -4b44-aba3-7a3d54575864/Our-Lady-of-Lourdes-Bulletin-12-20-26.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-36-lit8c0a95-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Octave Day Mass
+DTSTART;TZID=America/New_York:20270101T070000
+DTEND;TZID=America/New_York:20270101T080000
+LOCATION:Holy Family Oratory
+DESCRIPTION:Octave Day of Christmas Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Our Lady of Lourdes family bulletin\, Dec 20\,
+  2026\, page 2. https://www.ololparish.org/wp-content/uploads/go-x/u/f25
+ 2a064-2e3a-4b44-aba3-7a3d54575864/Our-Lady-of-Lourdes-Bulletin-12-20-26.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-36-lita05edf-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Octave Day Mass at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
+DESCRIPTION:Octave Day of Christmas Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Our Lady of Lourdes family bulletin\, Dec 20\,
+  2026\, page 2. https://www.ololparish.org/wp-content/uploads/go-x/u/f25
+ 2a064-2e3a-4b44-aba3-7a3d54575864/Our-Lady-of-Lourdes-Bulletin-12-20-26.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-36-lit569a3e-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Octave Day Mass at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20270101T113000
+DTEND;TZID=America/New_York:20270101T123000
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
+DESCRIPTION:Octave Day of Christmas Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Our Lady of Lourdes family bulletin\, Dec 20\,
+  2026\, page 2. https://www.ololparish.org/wp-content/uploads/go-x/u/f25
+ 2a064-2e3a-4b44-aba3-7a3d54575864/Our-Lady-of-Lourdes-Bulletin-12-20-26.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-36-fel224711-20270103@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Epiphany Party-Play-Potluck at Our Lady of Lourdes
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
+DESCRIPTION:Bring a hearty dish to share.\nNo time printed.\nSource: Our 
+ Lady of Lourdes family bulletin\, Dec 20\, 2026\, page 2. https://www.ol
+ olparish.org/wp-content/uploads/go-x/u/f252a064-2e3a-4b44-aba3-7a3d54575
+ 864/Our-Lady-of-Lourdes-Bulletin-12-20-26.pdf\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-adoba2a07-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Adoration of Bl. Sacrament at Our Lady of Lourdes
+DTSTAMP:20261221T232702Z
+SUMMARY:Adoration of the Blessed Sacrament at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261221T130000
 DTEND;TZID=America/New_York:20261221T183000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
-DESCRIPTION:Mondays\, Adore and make reparation.\nSource: Our Lady of Lou
- rdes family bulletin\, Dec 13\, 2026\, page 1. https://www.ololparish.or
- g/wp-content/uploads/go-x/u/cbd77071-bd72-411c-b813-3819a17d2d5a/Our-Lad
- y-of-Lourdes-Bulletin-12-13-26.pdf\nUnofficial. Check the bulletin befor
- e you go.
+DESCRIPTION:Regular weekly Eucharistic adoration.\nSource: Our Lady of Lo
+ urdes family bulletin\, Dec 20\, 2026\, page 1. https://www.ololparish.o
+ rg/wp-content/uploads/go-x/u/f252a064-2e3a-4b44-aba3-7a3d54575864/Our-La
+ dy-of-Lourdes-Bulletin-12-20-26.pdf\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-evede8979-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Legion of Mary at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T203000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
 DESCRIPTION:Weekly Legion of Mary meeting.\nSource: Our Lady of Lourdes f
- amily bulletin\, Dec 13\, 2026\, page 1. https://www.ololparish.org/wp-c
- ontent/uploads/go-x/u/cbd77071-bd72-411c-b813-3819a17d2d5a/Our-Lady-of-L
- ourdes-Bulletin-12-13-26.pdf\nUnofficial. Check the bulletin before you 
+ amily bulletin\, Dec 20\, 2026\, page 1. https://www.ololparish.org/wp-c
+ ontent/uploads/go-x/u/f252a064-2e3a-4b44-aba3-7a3d54575864/Our-Lady-of-L
+ ourdes-Bulletin-12-20-26.pdf\nUnofficial. Check the bulletin before you 
  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-youe64056-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Junior Legion at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261225T133000
 DTEND;TZID=America/New_York:20261225T150000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
-DESCRIPTION:Junior Legion of Mary.\nSource: Our Lady of Lourdes family bu
- lletin\, Dec 13\, 2026\, page 1. https://www.ololparish.org/wp-content/u
- ploads/go-x/u/cbd77071-bd72-411c-b813-3819a17d2d5a/Our-Lady-of-Lourdes-B
- ulletin-12-13-26.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Junior Legion of Mary meeting.\nSource: Our Lady of Lourdes f
+ amily bulletin\, Dec 20\, 2026\, page 1. https://www.ololparish.org/wp-c
+ ontent/uploads/go-x/u/f252a064-2e3a-4b44-aba3-7a3d54575864/Our-Lady-of-L
+ ourdes-Bulletin-12-20-26.pdf\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-you712f33-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:League of the Tarcisians at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
-DESCRIPTION:First Fridays.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Our Lady of Lourdes family bulletin\, Dec 13\, 2026\, page 1.
-  https://www.ololparish.org/wp-content/uploads/go-x/u/cbd77071-bd72-411c
- -b813-3819a17d2d5a/Our-Lady-of-Lourdes-Bulletin-12-13-26.pdf\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:First Fridays meeting.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Our Lady of Lourdes family bulletin\, Dec 20\, 2026\,
+  page 1. https://www.ololparish.org/wp-content/uploads/go-x/u/f252a064-2
+ e3a-4b44-aba3-7a3d54575864/Our-Lady-of-Lourdes-Bulletin-12-20-26.pdf\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

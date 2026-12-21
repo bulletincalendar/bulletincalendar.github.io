@@ -23,4 +23,29 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-10-you50bb4f-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:SEEK 2027
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Greater Columbus Convention Center
+DESCRIPTION:Jan 1-5\; register at seek.focus.org.\nNo time printed.\nSour
+ ce: Uptown Catholic family bulletin\, Dec 27\, 2026\, page 3. https://fi
+ les.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%2012-27%20.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-eved91ac9-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:ICC Foundations
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270215
+LOCATION:Zoom
+DESCRIPTION:Live on Zoom\; 10 weeks through March 18.\nNo time printed.\n
+ Source: Uptown Catholic family bulletin\, Dec 27\, 2026\, page 4. https:
+ //files.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%2012-27%
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

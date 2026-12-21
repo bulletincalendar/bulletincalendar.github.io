@@ -24,41 +24,63 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-7-lit1e76c7-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:NE-7-adoccde71-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation & Adoration
+DTSTART;TZID=America/New_York:20261222T180000
+DTEND;TZID=America/New_York:20261222T190000
+LOCATION:Bread of Life / Pan de Vida Family of Parishes
+DESCRIPTION:Advent reconciliation and adoration.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family bull
+ etin\, Dec 20\, 2026\, page 2. https://stmarydayton.org/bulletins/2026/2
+ 026-12-20-EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-eve01ff0c-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Liturgy of the Hours\, Scripture Discussion & Faith Sharing
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T200000
+LOCATION:Bread of Life / Pan de Vida Family of Parishes
+DESCRIPTION:Evening scripture and faith sharing.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family bull
+ etin\, Dec 20\, 2026\, page 2. https://stmarydayton.org/bulletins/2026/2
+ 026-12-20-EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-ado534bd1-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation & Adoration
+DTSTART;TZID=America/New_York:20261223T180000
+DTEND;TZID=America/New_York:20261223T190000
+LOCATION:Bread of Life / Pan de Vida Family of Parishes
+DESCRIPTION:Advent reconciliation and adoration.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family bull
+ etin\, Dec 20\, 2026\, page 2. https://stmarydayton.org/bulletins/2026/2
+ 026-12-20-EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-lit093c7f-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at Holy Angels
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
 LOCATION:Holy Angels\, 1322 Brown St\, Dayton\, OH 45409
-DESCRIPTION:Prelude at 3:30 p.m.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 13\, 
- 2026\, page 3. https://stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf
- \nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Carols at 4:45 pm.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 20\, 20
+ 26\, page 2. https://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-litd78e33-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at Holy Angels
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Mass at Holy Angels
 DTSTART;TZID=America/New_York:20261225T104500
 DTEND;TZID=America/New_York:20261225T114500
 LOCATION:Holy Angels\, 1322 Brown St\, Dayton\, OH 45409
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bread
-  of Life / Pan de Vida family bulletin\, Dec 13\, 2026\, page 3. https:/
- /stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\nUnofficial. Check th
+  of Life / Pan de Vida family bulletin\, Dec 20\, 2026\, page 2. https:/
+ /stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\nUnofficial. Check th
  e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-7-conac8afa-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at Holy Angels
-DTSTART;TZID=America/New_York:20261226T160000
-DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
-LOCATION:Holy Angels\, 1322 Brown St\, Dayton\, OH 45409
-DESCRIPTION:Before the 5 p.m. Mass.\nStart time worked out from the Mass 
- time printed.\nEnd time not printed\, so it is set to 30 minutes.\nSourc
- e: Bread of Life / Pan de Vida family bulletin\, Dec 13\, 2026\, page 2.
-  https://stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\nUnofficial. 
- Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

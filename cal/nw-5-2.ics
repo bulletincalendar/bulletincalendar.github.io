@@ -24,28 +24,27 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-5-felf1f3e6-20270103@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:St. Anne Ladies Sodality Christmas Party
-DTSTART;TZID=America/New_York:20270103T123000
-DTEND;TZID=America/New_York:20270103T133000
-LOCATION:Frenchtown Hall
-DESCRIPTION:Bring a covered dish\; RSVP by Dec. 31 to Dena Wuebker.\nEnd 
- time not printed\, so it is set to 1 hour.\nSource: NWV family bulletin\
- , Dec 13\, 2026\, page 5. https://files.cdn-files-a.com/uploads/10753125
- /normal_6b1967db351d2.pdf\nUnofficial. Check the bulletin before you go.
+UID:NW-5-litb0ad11-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Mass at Holy Family
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:Holy Family\, 11239 OH-185\, Versailles\, OH 45380
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
+ amily bulletin\, Dec 20\, 2026\, page 5. https://files.cdn-files-a.com/u
+ ploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-5-fel1d03a3-20270130@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:St. Nicholas Parish Appreciation Dinner and Dance
-DTSTART;TZID=America/New_York:20270130T170000
-DTEND;TZID=America/New_York:20270130T180000
-LOCATION:Osgood Community Veterans Center
-DESCRIPTION:Social hour 5 p.m.\, dinner 6 p.m.\; raffle prize donations w
- elcome.\nEnd time not printed\, so it is set to 1 hour.\nSource: NWV fam
- ily bulletin\, Dec 13\, 2026\, page 6. https://files.cdn-files-a.com/upl
- oads/10753125/normal_6b1967db351d2.pdf\nUnofficial. Check the bulletin b
- efore you go.
+UID:NW-5-con494206-20261227@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confessions at Holy Family
+DTSTART;TZID=America/New_York:20261227T153000
+DTEND;TZID=America/New_York:20261227T161500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+LOCATION:Holy Family\, 11239 OH-185\, Versailles\, OH 45380
+DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 5. https:/
+ /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

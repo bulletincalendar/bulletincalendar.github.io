@@ -24,15 +24,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-3-lit560981-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at St. Aloysius
-DTSTART;TZID=America/New_York:20261225T073000
-DTEND;TZID=America/New_York:20261225T083000
-LOCATION:St. Aloysius\, 6063 OH-274\, Celina\, OH 45822
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Saint
-  Henry Parish family bulletin\, Dec 20\, 2026\, page 6. https://containe
- r.parishesonline.com/bulletins/14/1487/20261220B.pdf\nUnofficial. Check 
- the bulletin before you go.
+UID:NW-3-you71604a-20270124@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Schola Cantorum Sings at Mass
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Saint Henry Parish Family of Parishes
+DESCRIPTION:Youth choir sings at Mass.\nNo time printed.\nSource: Saint H
+ enry Parish family bulletin\, Dec 27\, 2026\, page 5. https://container.
+ parishesonline.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,219 +24,273 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:COL-50-lite8aec8-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Nativity of the Lord Mass During the Night at Immaculate Concepti
+ on
+DTSTART;TZID=America/New_York:20261224T000000
+DTEND;TZID=America/New_York:20261224T010000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
+ nville)\, OH
+DESCRIPTION:Incense may be used.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 20\, 2026\,
+  page 2. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus-1
+ 2-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-50-lite33ffc-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Mass at Immaculate Conception
+DTSTAMP:20261221T232702Z
+SUMMARY:Nativity of the Lord at the Vigil Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
 LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
  nville)\, OH
-DESCRIPTION:Cantor\, organ\, blessing of the crib.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: Immaculate Conception family bulletin
- \, Dec 13\, 2026\, page 8. https://www.iccols.org/wp-content/uploads/202
- 6/12/IC-Columbus-12-13.pdf\nUnofficial. Check the bulletin before you go
- .
+DESCRIPTION:Livestreamed\; overflow to Marian Hall if full.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: Immaculate Conception family
+  bulletin\, Dec 20\, 2026\, page 2. https://www.iccols.org/wp-content/up
+ loads/2026/12/IC-Columbus-12-20.pdf\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-50-lite4232a-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Mass at Immaculate Conception
+DTSTAMP:20261221T232702Z
+SUMMARY:Nativity of the Lord at the Vigil Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T200000
 LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
  nville)\, OH
-DESCRIPTION:Choir\, organ\, piano.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 13\, 2026
- \, page 8. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus
- -12-13.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-50-lit244657-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Midnight Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
- nville)\, OH
-DESCRIPTION:Choir\, organ\, brass\; holy day of obligation.\nEnd time not
-  printed\, so it is set to 1 hour.\nSource: Immaculate Conception family
-  bulletin\, Dec 13\, 2026\, page 8. https://www.iccols.org/wp-content/up
- loads/2026/12/IC-Columbus-12-13.pdf\nUnofficial. Check the bulletin befo
- re you go.
+DESCRIPTION:Evening Christmas Eve Mass.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 20\,
+  2026\, page 2. https://www.iccols.org/wp-content/uploads/2026/12/IC-Col
+ umbus-12-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-50-lit03e9f7-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at Immaculate Conception
+DTSTAMP:20261221T232702Z
+SUMMARY:Nativity of the Lord Mass During the Day at Immaculate Conception
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
 LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
  nville)\, OH
-DESCRIPTION:Cantor\, organ\, brass\; holy day of obligation.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: Immaculate Conception famil
- y bulletin\, Dec 13\, 2026\, page 8. https://www.iccols.org/wp-content/u
- ploads/2026/12/IC-Columbus-12-13.pdf\nUnofficial. Check the bulletin bef
- ore you go.
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Immaculate Conception family bulletin\, Dec 20\, 2026\, 
+ page 2. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus-12
+ -20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-50-litf3baf9-20261231@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:New Year's Eve Anticipated Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
+UID:COL-50-dea5859e5-20261231@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Emmaus Road Scholarship Fund Gift Deadline at Immaculate Concepti
+ on
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
 LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
  nville)\, OH
-DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: Immaculate Conception family bulletin\, D
- ec 13\, 2026\, page 8. https://www.iccols.org/wp-content/uploads/2026/12
- /IC-Columbus-12-13.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-50-lit5a4350-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:New Year's Day Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
- nville)\, OH
-DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day of obligation.\n
- End time not printed\, so it is set to 1 hour.\nSource: Immaculate Conce
- ption family bulletin\, Dec 13\, 2026\, page 8. https://www.iccols.org/w
- p-content/uploads/2026/12/IC-Columbus-12-13.pdf\nUnofficial. Check the b
- ulletin before you go.
+DESCRIPTION:Ohio tax dollars for 2027-28 school year.\nNo time printed.\n
+ Source: Immaculate Conception family bulletin\, Dec 20\, 2026\, page 4. 
+ https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus-12-20.pdf\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-50-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Emmaus Road Scholarship Gift Deadline
+DTSTAMP:20261221T232702Z
+SUMMARY:Catholic Man of the Year Nominations Due
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-LOCATION:Online
-DESCRIPTION:Gifts before 12/31 fund 2027-28 school year.\nNo time printed
- .\nSource: Immaculate Conception family bulletin\, Dec 13\, 2026\, page 
- 4. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus-12-13.p
- df\nUnofficial. Check the bulletin before you go.
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Online nomination form\; read instructions carefully.\nNo tim
+ e printed.\nSource: Immaculate Conception family bulletin\, Dec 20\, 202
+ 6\, page 9. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbu
+ s-12-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-50-cone2b7ad-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Sacrament of Reconciliation at Immaculate Conception
-DTSTART;TZID=America/New_York:20261227T073000
-DTEND;TZID=America/New_York:20261227T081500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+UID:COL-50-lita77c12-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Solemnity of Mary\, Mother of God Holy Day Mass at Immaculate Con
+ ception
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
 LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
  nville)\, OH
-DESCRIPTION:Source: Immaculate Conception family bulletin\, Dec 13\, 2026
- \, page 1. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus
- -12-13.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day Masses\; or as announced.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Immaculate Conception family bulletin\, D
+ ec 20\, 2026\, page 1. https://www.iccols.org/wp-content/uploads/2026/12
+ /IC-Columbus-12-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-50-cone0e038-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Sacrament of Reconciliation at Immaculate Conception
-DTSTART;TZID=America/New_York:20261222T170000
-DTEND;TZID=America/New_York:20261222T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+UID:COL-50-lit2d5aec-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Solemnity of Mary\, Mother of God Holy Day Mass at Immaculate Con
+ ception
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
 LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
  nville)\, OH
-DESCRIPTION:Source: Immaculate Conception family bulletin\, Dec 13\, 2026
- \, page 1. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus
- -12-13.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day Masses\; or as announced.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Immaculate Conception family bulletin\, D
+ ec 20\, 2026\, page 1. https://www.iccols.org/wp-content/uploads/2026/12
+ /IC-Columbus-12-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-50-con2619f2-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Sacrament of Reconciliation at Immaculate Conception
-DTSTART;TZID=America/New_York:20261224T181500
-DTEND;TZID=America/New_York:20261224T191500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
-LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
- nville)\, OH
-DESCRIPTION:Source: Immaculate Conception family bulletin\, Dec 13\, 2026
- \, page 1. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus
- -12-13.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-50-eve5c675b-20270102@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Rosary for the Sanctity of Human Life at Immaculate Conception
+DTSTART;TZID=America/New_York:20270102T100000
+DTEND;TZID=America/New_York:20270102T110000
+LOCATION:Marian Grotto\, Walk to Aria Medical Center\, 510 E. North Broad
+ way\, Immaculate Conception\, Immaculate Conception\, Columbus (Clintonv
+ ille)\, OH
+DESCRIPTION:Meet at Grotto to pray for sanctity of life.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: Immaculate Conception family bu
+ lletin\, Dec 20\, 2026\, page 4. https://www.iccols.org/wp-content/uploa
+ ds/2026/12/IC-Columbus-12-20.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-50-adof7bac0-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Eucharistic Adoration with Reconciliation at Immaculate Conceptio
- n
-DTSTART;TZID=America/New_York:20261224T181500
-DTEND;TZID=America/New_York:20261224T191500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
-LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
- nville)\, OH
-DESCRIPTION:Sacrament of Reconciliation available.\nSource: Immaculate Co
- nception family bulletin\, Dec 13\, 2026\, page 3. https://www.iccols.or
- g/wp-content/uploads/2026/12/IC-Columbus-12-13.pdf\nUnofficial. Check th
- e bulletin before you go.
+UID:COL-50-eve769f7c-20270108@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Catholic Conference of Ohio Virtual Prayer Event
+DTSTART;TZID=America/New_York:20270108T110000
+DTEND;TZID=America/New_York:20270108T114500
+LOCATION:Zoom
+DESCRIPTION:Divine Office prayer with Bishop Woost\; register online.\nSo
+ urce: Immaculate Conception family bulletin\, Dec 20\, 2026\, page 8. ht
+ tps://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus-12-20.pdf\nU
+ nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-50-con71f92d-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Sacrament of Reconciliation at Immaculate Conception
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
-LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
- nville)\, OH
-DESCRIPTION:Source: Immaculate Conception family bulletin\, Dec 13\, 2026
- \, page 1. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus
- -12-13.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-50-concf635f-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Sacrament of Reconciliation at Immaculate Conception
-DTSTART;TZID=America/New_York:20261226T150000
-DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
-LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
- nville)\, OH
-DESCRIPTION:Source: Immaculate Conception family bulletin\, Dec 13\, 2026
- \, page 1. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus
- -12-13.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-50-lite955dc-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Weekly Rosary at Immaculate Conception
-DTSTART;TZID=America/New_York:20261227T200000
-DTEND;TZID=America/New_York:20261227T210000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
-LOCATION:Marian Grotto\, Immaculate Conception\, Immaculate Conception\, 
- Columbus (Clintonville)\, OH
-DESCRIPTION:All welcome to pray the Rosary.\nSource: Immaculate Conceptio
- n family bulletin\, Dec 13\, 2026\, page 3. https://www.iccols.org/wp-co
- ntent/uploads/2026/12/IC-Columbus-12-13.pdf\nUnofficial. Check the bulle
- tin before you go.
+UID:COL-50-eve5c0d50-20270205@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Catholic Men's Luncheon Club Man of the Year Luncheon
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+LOCATION:Columbus St. Patrick Church\, 280 N. Grant Avenue
+DESCRIPTION:Bishop Earl Fernandes awards 2027 Catholic Man of the Year.\n
+ No time printed.\nSource: Immaculate Conception family bulletin\, Dec 20
+ \, 2026\, page 9. https://www.iccols.org/wp-content/uploads/2026/12/IC-C
+ olumbus-12-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-50-adode1434-20270106@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Eucharistic Adoration with Exposition at Immaculate Conception
+DTSTAMP:20261221T232702Z
+SUMMARY:Eucharistic Adoration at Immaculate Conception
 DTSTART;TZID=America/New_York:20270106T070000
 DTEND;TZID=America/New_York:20270106T180000
 RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270216T045959Z
 LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
  nville)\, OH
 DESCRIPTION:Sign up for an hour at iccols.org.\nSource: Immaculate Concep
- tion family bulletin\, Dec 13\, 2026\, page 3. https://www.iccols.org/wp
- -content/uploads/2026/12/IC-Columbus-12-13.pdf\nUnofficial. Check the bu
+ tion family bulletin\, Dec 20\, 2026\, page 3. https://www.iccols.org/wp
+ -content/uploads/2026/12/IC-Columbus-12-20.pdf\nUnofficial. Check the bu
  lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-50-adoef3772-20270113@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Children's Adoration at Immaculate Conception
 DTSTART;TZID=America/New_York:20270113T180000
 DTEND;TZID=America/New_York:20270113T183000
 RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270216T045959Z
 LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
  nville)\, OH
-DESCRIPTION:Children's adoration monthly.\nSource: Immaculate Conception 
- family bulletin\, Dec 13\, 2026\, page 3. https://www.iccols.org/wp-cont
- ent/uploads/2026/12/IC-Columbus-12-13.pdf\nUnofficial. Check the bulleti
- n before you go.
+DESCRIPTION:Children's adoration\, second Wednesday.\nSource: Immaculate 
+ Conception family bulletin\, Dec 20\, 2026\, page 3. https://www.iccols.
+ org/wp-content/uploads/2026/12/IC-Columbus-12-20.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-50-cone2b7ad-20261227@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation at Immaculate Conception
+DTSTART;TZID=America/New_York:20261227T073000
+DTEND;TZID=America/New_York:20261227T081500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
+ nville)\, OH
+DESCRIPTION:Source: Immaculate Conception family bulletin\, Dec 20\, 2026
+ \, page 1. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus
+ -12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-50-cone0e038-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation at Immaculate Conception
+DTSTART;TZID=America/New_York:20261222T170000
+DTEND;TZID=America/New_York:20261222T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
+ nville)\, OH
+DESCRIPTION:Source: Immaculate Conception family bulletin\, Dec 20\, 2026
+ \, page 1. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus
+ -12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-50-adof7bac0-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Eucharistic Adoration at Immaculate Conception
+DTSTART;TZID=America/New_York:20261224T181500
+DTEND;TZID=America/New_York:20261224T191500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
+ nville)\, OH
+DESCRIPTION:Reconciliation available during adoration.\nSource: Immaculat
+ e Conception family bulletin\, Dec 20\, 2026\, page 3. https://www.iccol
+ s.org/wp-content/uploads/2026/12/IC-Columbus-12-20.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-50-con2619f2-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation at Immaculate Conception
+DTSTART;TZID=America/New_York:20261224T181500
+DTEND;TZID=America/New_York:20261224T191500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
+ nville)\, OH
+DESCRIPTION:With Eucharistic Adoration.\nSource: Immaculate Conception fa
+ mily bulletin\, Dec 20\, 2026\, page 1. https://www.iccols.org/wp-conten
+ t/uploads/2026/12/IC-Columbus-12-20.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-50-con71f92d-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation at Immaculate Conception
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
+LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
+ nville)\, OH
+DESCRIPTION:Source: Immaculate Conception family bulletin\, Dec 20\, 2026
+ \, page 1. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus
+ -12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-50-concf635f-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation at Immaculate Conception
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:Immaculate Conception\, Immaculate Conception\, Columbus (Clinto
+ nville)\, OH
+DESCRIPTION:Source: Immaculate Conception family bulletin\, Dec 20\, 2026
+ \, page 1. https://www.iccols.org/wp-content/uploads/2026/12/IC-Columbus
+ -12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-50-eve786ef2-20261227@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Weekly Rosary at Immaculate Conception
+DTSTART;TZID=America/New_York:20261227T200000
+DTEND;TZID=America/New_York:20261227T210000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+LOCATION:IC Marian Grotto\, Immaculate Conception\, Immaculate Conception
+ \, Columbus (Clintonville)\, OH
+DESCRIPTION:All welcome\; questions: peterjmccann@sbcglobal.net.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: Immaculate Conception f
+ amily bulletin\, Dec 20\, 2026\, page 3. https://www.iccols.org/wp-conte
+ nt/uploads/2026/12/IC-Columbus-12-20.pdf\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,257 +24,166 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:CLE-9-litfe8340-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Blue Christmas Mass
+DTSTART;TZID=America/New_York:20261221T190000
+DTEND;TZID=America/New_York:20261221T200000
+LOCATION:St. Joan of Arc Church\, Chagrin Falls
+DESCRIPTION:Mass of hope and remembrance\; Sacrament of the Sick availabl
+ e.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Angels 
+ family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/15
+ 918/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
 UID:CLE-9-dead41988-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Lock-In Registration Deadline at Holy Angels
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Scan QR code to register.\nNo time printed.\nSource: Holy Ang
- els family bulletin\, Dec 13\, 2026\, page 10. https://files.ecatholic.c
- om/15918/bulletins/20261213.pdf\nUnofficial. Check the bulletin before y
- ou go.
+LOCATION:Scan QR Code\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
+DESCRIPTION:Youth Group Lock-In registration closes December 22nd.\nNo ti
+ me printed.\nSource: Holy Angels family bulletin\, Dec 20\, 2026\, page 
+ 9. https://files.ecatholic.com/15918/bulletins/20261220.pdf\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-lit3f6a0e-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at Holy Angels
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
 LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Children's Choir sings at this Mass.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: Holy Angels family bulletin\, Dec 13\, 
- 2026\, page 5. https://files.ecatholic.com/15918/bulletins/20261213.pdf\
- nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Children's Choir sings\; carol sing-along before manger.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: Holy Angels family 
+ bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/15918/bul
+ letins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-lit3fb375-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at Holy Angels
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T200000
 LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Angels family bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic
- .com/15918/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
-  you go.
+DESCRIPTION:Carol prelude and sing-along begin 20 minutes before.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: Holy Angels family bul
+ letin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/15918/bullet
+ ins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-lit4de585-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Midnight Mass at Holy Angels
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
 LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Angels family bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic
- .com/15918/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
-  you go.
+DESCRIPTION:Carol prelude and sing-along begin 20 minutes before.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: Holy Angels family bul
+ letin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/15918/bullet
+ ins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-lit8a4827-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Day Mass at Holy Angels
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
 LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Angels family bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic
- .com/15918/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
-  you go.
+DESCRIPTION:Prelude with carol sing-along 15 minutes before.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Holy Angels family bulletin
+ \, Dec 20\, 2026\, page 5. https://files.ecatholic.com/15918/bulletins/2
+ 0261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-youa01771-20270102@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Youth Lock-In at Holy Angels
+DTSTAMP:20261221T232702Z
+SUMMARY:Youth Group Lock-In at Holy Angels
 DTSTART;TZID=America/New_York:20270102T170000
 DTEND;TZID=America/New_York:20270102T180000
-LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Ends next morning 8 AM\; service hours\; games\, crafts\; Run
- s past midnight\, until 08:00 the next day.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Holy Angels family bulletin\, Dec 13\, 2026
- \, page 10. https://files.ecatholic.com/15918/bulletins/20261213.pdf\nUn
- official. Check the bulletin before you go.
+LOCATION:Holy Angels Church\, Holy Angels\, Holy Angels\, Chagrin Falls\,
+  OH
+DESCRIPTION:Games\, crafts\, and more\; runs overnight to Jan 3\; Runs pa
+ st midnight\, until 08:00 the next day.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Holy Angels family bulletin\, Dec 20\, 2026\, p
+ age 9. https://files.ecatholic.com/15918/bulletins/20261220.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-9-you5f1ae2-20270106@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Youth Group Pasta Dinner at Holy Angels
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-LOCATION:Dine-In / Drive Thru\, Holy Angels\, Holy Angels\, Chagrin Falls
- \, OH
-DESCRIPTION:$10 adults\, $5 kids 12 and under\; jars $7.\nNo time printed
- .\nSource: Holy Angels family bulletin\, Dec 13\, 2026\, page 9. https:/
- /files.ecatholic.com/15918/bulletins/20261213.pdf\nUnofficial. Check the
-  bulletin before you go.
+UID:CLE-9-felca42d2-20270106@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Spine to Screen Book Club at Holy Angels
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T203000
+LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
+DESCRIPTION:Read the book\, then watch the adaptation and discuss.\nSourc
+ e: Holy Angels family bulletin\, Dec 20\, 2026\, page 8. https://files.e
+ catholic.com/15918/bulletins/20261220.pdf\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-9-you0fbfb9-20270113@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Youth Group Bible Study at Holy Angels
-DTSTART;TZID=America/New_York:20270113T190000
-DTEND;TZID=America/New_York:20270113T203000
-LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Wednesday youth night.\nSource: Holy Angels family bulletin\,
-  Dec 13\, 2026\, page 10. https://files.ecatholic.com/15918/bulletins/20
- 261213.pdf\nUnofficial. Check the bulletin before you go.
+UID:CLE-9-youeecf09-20270106@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Youth Group Pasta Dinner Fundraiser at Holy Angels
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T205000
+LOCATION:Dine-In or Drive-Thru\, Holy Angels\, Holy Angels\, Chagrin Fall
+ s\, OH
+DESCRIPTION:Adults $10\, kids 12 and under $5\, marinara jar $7.\nSource:
+  Holy Angels family bulletin\, Dec 20\, 2026\, page 8. https://files.eca
+ tholic.com/15918/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-9-you3048eb-20270120@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Youth Group Glow in the Dark Hide and Seek at Holy Angels
-DTSTART;TZID=America/New_York:20270120T190000
-DTEND;TZID=America/New_York:20270120T203000
+UID:CLE-9-fel3a850c-20270116@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Heritage Potluck at Holy Angels
+DTSTART;TZID=America/New_York:20270116T173000
+DTEND;TZID=America/New_York:20270116T183000
 LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Hangout night: Blackout.\nSource: Holy Angels family bulletin
- \, Dec 13\, 2026\, page 10. https://files.ecatholic.com/15918/bulletins/
- 20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-9-youb6f316-20270127@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Youth Group Adoration and Veneration Teaching at Holy Angels
-DTSTART;TZID=America/New_York:20270127T190000
-DTEND;TZID=America/New_York:20270127T203000
-LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Prayer night.\nSource: Holy Angels family bulletin\, Dec 13\,
-  2026\, page 10. https://files.ecatholic.com/15918/bulletins/20261213.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Bring your go-to dish to share.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Holy Angels family bulletin\, Dec 20\, 2026\
+ , page 8. https://files.ecatholic.com/15918/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-dea2cce4d-20270129@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Care Package Donation Deadline at Holy Angels
+DTSTAMP:20261221T232702Z
+SUMMARY:Youth Group Care Package Donation Deadline at Holy Angels
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 LOCATION:Allyson's Office\, Holy Angels\, Holy Angels\, Chagrin Falls\, O
  H
-DESCRIPTION:Toiletries\, snacks\, journals for Zelie's Home.\nNo time pri
- nted.\nSource: Holy Angels family bulletin\, Dec 13\, 2026\, page 10. ht
- tps://files.ecatholic.com/15918/bulletins/20261213.pdf\nUnofficial. Chec
- k the bulletin before you go.
+DESCRIPTION:Toiletries\, snacks\, journals\, and pens for Zelie's Home.\n
+ No time printed.\nSource: Holy Angels family bulletin\, Dec 20\, 2026\, 
+ page 9. https://files.ecatholic.com/15918/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-9-you8a602c-20270203@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Youth Group Zelie's House at Holy Angels
-DTSTART;TZID=America/New_York:20270203T190000
-DTEND;TZID=America/New_York:20270203T203000
-LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Service night.\nSource: Holy Angels family bulletin\, Dec 13\
- , 2026\, page 10. https://files.ecatholic.com/15918/bulletins/20261213.p
- df\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-9-youb476d6-20270210@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Youth Group Bible Study at Holy Angels
-DTSTART;TZID=America/New_York:20270210T190000
-DTEND;TZID=America/New_York:20270210T203000
-LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Wednesday youth night.\nSource: Holy Angels family bulletin\,
-  Dec 13\, 2026\, page 10. https://files.ecatholic.com/15918/bulletins/20
- 261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-9-ado7eb29d-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Adoration at Holy Angels
-DTSTART;TZID=America/New_York:20261221T190000
-DTEND;TZID=America/New_York:20261221T203000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
-LOCATION:Worship Space\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Advent Adoration.\nSource: Holy Angels family bulletin\, Dec 
- 13\, 2026\, page 5. https://files.ecatholic.com/15918/bulletins/20261213
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-9-ado7032ff-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Adoration at Holy Angels
-DTSTART;TZID=America/New_York:20261223T093000
-DTEND;TZID=America/New_York:20261223T103000
+UID:CLE-9-you67d5f0-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Youth Group at Holy Angels
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T205000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
-LOCATION:Worship Space\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Advent Adoration.\nSource: Holy Angels family bulletin\, Dec 
- 13\, 2026\, page 5. https://files.ecatholic.com/15918/bulletins/20261213
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-9-ado3068d0-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Adoration at Holy Angels
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T190000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
-LOCATION:Mercy Chapel\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Advent Adoration\, daytime hours.\nSource: Holy Angels family
-  bulletin\, Dec 13\, 2026\, page 5. https://files.ecatholic.com/15918/bu
- lletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:Holy Angels Church\, Holy Angels\, Holy Angels\, Chagrin Falls\,
+  OH
+DESCRIPTION:Jan–May 2027 service\, Bible study\, prayer\, and hangout nig
+ hts.\nSource: Holy Angels family bulletin\, Dec 20\, 2026\, page 9. http
+ s://files.ecatholic.com/15918/bulletins/20261220.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-con8e5330-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Reconciliation at Holy Angels
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T163000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
-LOCATION:Mercy Chapel\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
+LOCATION:Church\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
 DESCRIPTION:Regular Saturday confession times.\nSource: Holy Angels famil
- y bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/15918/b
- ulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-9-eve614ebf-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:SoulCore at Holy Angels
-DTSTART;TZID=America/New_York:20261222T074500
-DTEND;TZID=America/New_York:20261222T084500
-RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270216T045959Z
-LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Body\, mind and soul prayer with core exercises.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: Holy Angels family bulletin
- \, Dec 13\, 2026\, page 7. https://files.ecatholic.com/15918/bulletins/2
- 0261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-9-eve2e9a45-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Prayer Team at Holy Angels
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
-LOCATION:Mercy Chapel\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Prayer team meets to pray for parishioners.\nSource: Holy Ang
- els family bulletin\, Dec 13\, 2026\, page 7. https://files.ecatholic.co
- m/15918/bulletins/20261213.pdf\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-9-eved7b1a1-20270104@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Sew Faithful Ministry at Holy Angels
-DTSTART;TZID=America/New_York:20270104T183000
-DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270216T045959Z
-LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Prayer quilts for parishioners in need.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Holy Angels family bulletin\, Dec 13
- \, 2026\, page 7. https://files.ecatholic.com/15918/bulletins/20261213.p
- df\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-9-evedf6887-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Sew Faithful Ministry at Holy Angels
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
-LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
-DESCRIPTION:Prayer quilts for parishioners in need.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Holy Angels family bulletin\, Dec 13
- \, 2026\, page 7. https://files.ecatholic.com/15918/bulletins/20261213.p
- df\nUnofficial. Check the bulletin before you go.
+ y bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/15918/b
+ ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

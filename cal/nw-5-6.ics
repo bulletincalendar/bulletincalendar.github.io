@@ -23,29 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:NW-5-felf1f3e6-20270103@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:St. Anne Ladies Sodality Christmas Party
-DTSTART;TZID=America/New_York:20270103T123000
-DTEND;TZID=America/New_York:20270103T133000
-LOCATION:Frenchtown Hall
-DESCRIPTION:Bring a covered dish\; RSVP by Dec. 31 to Dena Wuebker.\nEnd 
- time not printed\, so it is set to 1 hour.\nSource: NWV family bulletin\
- , Dec 13\, 2026\, page 5. https://files.cdn-files-a.com/uploads/10753125
- /normal_6b1967db351d2.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-fel1d03a3-20270130@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:St. Nicholas Parish Appreciation Dinner and Dance
-DTSTART;TZID=America/New_York:20270130T170000
-DTEND;TZID=America/New_York:20270130T180000
-LOCATION:Osgood Community Veterans Center
-DESCRIPTION:Social hour 5 p.m.\, dinner 6 p.m.\; raffle prize donations w
- elcome.\nEnd time not printed\, so it is set to 1 hour.\nSource: NWV fam
- ily bulletin\, Dec 13\, 2026\, page 6. https://files.cdn-files-a.com/upl
- oads/10753125/normal_6b1967db351d2.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
 END:VCALENDAR

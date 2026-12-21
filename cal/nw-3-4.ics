@@ -24,51 +24,67 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-3-lit700615-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Mass at St. Bernard
-DTSTART;TZID=America/New_York:20261224T163000
-DTEND;TZID=America/New_York:20261224T173000
-LOCATION:St. Bernard\, 71 Main St\, Burkettsville\, OH 45310
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Saint
-  Henry Parish family bulletin\, Dec 20\, 2026\, page 6. https://containe
- r.parishesonline.com/bulletins/14/1487/20261220B.pdf\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-3-lit71c8a4-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at St. Bernard
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Bernard\, 71 Main St\, Burkettsville\, OH 45310
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Saint
-  Henry Parish family bulletin\, Dec 20\, 2026\, page 6. https://containe
- r.parishesonline.com/bulletins/14/1487/20261220B.pdf\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-3-lit85325f-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:New Year's Day Mass at St. Bernard
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Bernard\, 71 Main St\, Burkettsville\, OH 45310
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Saint
-  Henry Parish family bulletin\, Dec 20\, 2026\, page 7. https://containe
- r.parishesonline.com/bulletins/14/1487/20261220B.pdf\nUnofficial. Check 
- the bulletin before you go.
+UID:NW-3-feldf43e6-20270103@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Waffle & Donut Sunday at St. Bernard
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Church Basement\, St. Bernard\, 71 Main St\, Burkettsville\, OH 
+ 45310
+DESCRIPTION:After 9am Mass.\nNo time printed.\nSource: Saint Henry Parish
+  family bulletin\, Dec 27\, 2026\, page 8. https://container.parishesonl
+ ine.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-3-felbb1785-20270104@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Ladies Guild Christmas Party at St. Bernard
+DTSTAMP:20261221T232702Z
+SUMMARY:St. Bernard Ladies Guild Christmas Party at St. Bernard
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T190000
 LOCATION:St. Bernard\, 71 Main St\, Burkettsville\, OH 45310
-DESCRIPTION:Dinner 6:30 PM\; $10 per person\; all ages.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: Saint Henry Parish family bullet
- in\, Dec 20\, 2026\, page 5. https://container.parishesonline.com/bullet
- ins/14/1487/20261220B.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Dinner 6:30pm\; $10/person\; 50/50\, door prizes\, live music
+ .\nEnd time not printed\, so it is set to 1 hour.\nSource: Saint Henry P
+ arish family bulletin\, Dec 27\, 2026\, page 5. https://container.parish
+ esonline.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-you71604a-20270124@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Schola Cantorum Sings at Mass
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Saint Henry Parish Family of Parishes
+DESCRIPTION:Youth choir sings at Mass.\nNo time printed.\nSource: Saint H
+ enry Parish family bulletin\, Dec 27\, 2026\, page 5. https://container.
+ parishesonline.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-ado437f8c-20270122@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Evening Prayer for Unborn Children at St. Bernard
+DTSTART;TZID=America/New_York:20270122T190000
+DTEND;TZID=America/New_York:20270122T200000
+LOCATION:St. Bernard Catholic Church\, St. Bernard\, 71 Main St\, Burkett
+ sville\, OH 45310
+DESCRIPTION:Exposition 7pm\; rosary hourly\; Benediction 11:45pm.\; Runs 
+ past midnight\, until 00:00 the next day.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Saint Henry Parish family bulletin\, Dec 27\,
+  2026\, page 7. https://container.parishesonline.com/bulletins/14/1487/2
+ 0261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-lit85325f-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:New Year's Day Holy Day Mass at St. Bernard
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Bernard\, 71 Main St\, Burkettsville\, OH 45310
+DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Saint Henry Parish family bulletin\, Dec 27\, 2026\, page
+  6. https://container.parishesonline.com/bulletins/14/1487/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

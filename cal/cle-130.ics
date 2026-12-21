@@ -24,27 +24,51 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-130-fel5fe224-20270123@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Chilin' with the Chargers Alumni Event at St. Mary
-DTSTART;TZID=America/New_York:20270123T170000
-DTEND;TZID=America/New_York:20270123T180000
-LOCATION:St. Mary Catholic School\, St. Mary\, St. Mary\, Berea\, OH
-DESCRIPTION:Skyline Chili after Mass\; first annual alumni event.\nEnd ti
- me not printed\, so it is set to 1 hour.\nSource: St. Mary\, Berea famil
- y bulletin\, Dec 6\, 2026\, page 6. https://files.ecatholic.com/12892/bu
- lletins/20261206.pdf\nUnofficial. Check the bulletin before you go.
+UID:CLE-130-eve173b34-20261230@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Blood Drive
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T180000
+LOCATION:Berea Library\, Large Meeting Room\, 7 Berea Commons
+DESCRIPTION:Berea Kiwanis co-sponsored\; appointments via RedCrossBlood.o
+ rg.\nSource: St. Mary\, Berea family bulletin\, Dec 13\, 2026\, page 9. 
+ https://files.ecatholic.com/12892/bulletins/20261213.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-130-evecf58b1-20270211@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Kalahari Night
+UID:CLE-130-dea3c2ba6-20261231@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Year-End Contributions Deadline at St. Mary
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Parish Office\, St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Gifts must be received by Dec 31 for 2026 statement.\nNo time
+  printed.\nSource: St. Mary\, Berea family bulletin\, Dec 13\, 2026\, pa
+ ge 3. https://files.ecatholic.com/12892/bulletins/20261213.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-deabe156e-20261231@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Campaign Pledge Postmark Deadline at St. Mary
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Post Office\, St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Pledges for 2026 must be postmarked by Dec 31.\nNo time print
+ ed.\nSource: St. Mary\, Berea family bulletin\, Dec 13\, 2026\, page 3. 
+ https://files.ecatholic.com/12892/bulletins/20261213.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-eveb98835-20270211@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Kalahari Night at St. Mary
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-LOCATION:St. Mary\, Berea Family of Parishes
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
 DESCRIPTION:Annual school event\; reservations open now.\nNo time printed
- .\nSource: St. Mary\, Berea family bulletin\, Dec 6\, 2026\, page 6. htt
- ps://files.ecatholic.com/12892/bulletins/20261206.pdf\nUnofficial. Check
-  the bulletin before you go.
+ .\nSource: St. Mary\, Berea family bulletin\, Dec 13\, 2026\, page 6. ht
+ tps://files.ecatholic.com/12892/bulletins/20261213.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

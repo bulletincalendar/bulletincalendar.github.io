@@ -24,41 +24,67 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-3-lit43c71d-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at St. Francis
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:St. Francis\, 1509 Cranberry Rd\, St Henry\, OH 45883
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Saint
-  Henry Parish family bulletin\, Dec 20\, 2026\, page 6. https://containe
- r.parishesonline.com/bulletins/14/1487/20261220B.pdf\nUnofficial. Check 
- the bulletin before you go.
+UID:NW-3-felb834f0-20270110@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Donut Sunday at St. Francis
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Francis Church\, St. Francis\, 1509 Cranberry Rd\, St Henry\
+ , OH 45883
+DESCRIPTION:After 7:30am Mass.\nNo time printed.\nSource: Saint Henry Par
+ ish family bulletin\, Dec 27\, 2026\, page 8. https://container.parishes
+ online.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-3-you46896c-20270110@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:NW-3-you71604a-20270124@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Schola Cantorum Sings at Mass
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Saint Henry Parish Family of Parishes
+DESCRIPTION:Youth choir sings at Mass.\nNo time printed.\nSource: Saint H
+ enry Parish family bulletin\, Dec 27\, 2026\, page 5. https://container.
+ parishesonline.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-youe470b0-20270110@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Fratres in Christo at St. Francis
-DTSTART;TZID=America/New_York:20270110T144500
-DTEND;TZID=America/New_York:20270110T164500
-LOCATION:St. Francis\, 1509 Cranberry Rd\, St Henry\, OH 45883
-DESCRIPTION:Young men\, grades 7 to 12\, with the priests.\nSource: Saint
-  Henry Parish family bulletin\, Dec 20\, 2026\, page 5. https://containe
- r.parishesonline.com/bulletins/14/1487/20261220B.pdf\nUnofficial. Check 
- the bulletin before you go.
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Francis Church\, St. Francis\, 1509 Cranberry Rd\, St Henry\
+ , OH 45883
+DESCRIPTION:Grades 7-12 young men\; food\, recreation\, prayer.\nNo time 
+ printed.\nSource: Saint Henry Parish family bulletin\, Dec 27\, 2026\, p
+ age 5. https://container.parishesonline.com/bulletins/14/1487/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-3-fel73344b-20270110@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:NW-3-eved275a1-20270110@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Family Vespers at St. Francis
 DTSTART;TZID=America/New_York:20270110T170000
 DTEND;TZID=America/New_York:20270110T180000
-LOCATION:Potluck Dinner in Basement\, St. Francis\, 1509 Cranberry Rd\, S
- t Henry\, OH 45883
-DESCRIPTION:Families invited\; school year second Sundays.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: Saint Henry Parish family bul
- letin\, Dec 20\, 2026\, page 5. https://container.parishesonline.com/bul
- letins/14/1487/20261220B.pdf\nUnofficial. Check the bulletin before you 
- go.
+LOCATION:St. Francis Church\, St. Francis\, 1509 Cranberry Rd\, St Henry\
+ , OH 45883
+DESCRIPTION:Vespers\, then potluck dinner in basement.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Saint Henry Parish family bulleti
+ n\, Dec 27\, 2026\, page 5. https://container.parishesonline.com/bulleti
+ ns/14/1487/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-eved4d356-20270214@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Family Vespers at St. Francis
+DTSTART;TZID=America/New_York:20270214T170000
+DTEND;TZID=America/New_York:20270214T180000
+LOCATION:St. Francis Church\, St. Francis\, 1509 Cranberry Rd\, St Henry\
+ , OH 45883
+DESCRIPTION:Vespers\, then potluck dinner in basement.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Saint Henry Parish family bulleti
+ n\, Dec 27\, 2026\, page 5. https://container.parishesonline.com/bulleti
+ ns/14/1487/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

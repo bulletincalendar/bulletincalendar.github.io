@@ -24,28 +24,51 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:NE-7-adoccde71-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation & Adoration
+DTSTART;TZID=America/New_York:20261222T180000
+DTEND;TZID=America/New_York:20261222T190000
+LOCATION:Bread of Life / Pan de Vida Family of Parishes
+DESCRIPTION:Advent reconciliation and adoration.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family bull
+ etin\, Dec 20\, 2026\, page 2. https://stmarydayton.org/bulletins/2026/2
+ 026-12-20-EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-eve01ff0c-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Liturgy of the Hours\, Scripture Discussion & Faith Sharing
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T200000
+LOCATION:Bread of Life / Pan de Vida Family of Parishes
+DESCRIPTION:Evening scripture and faith sharing.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family bull
+ etin\, Dec 20\, 2026\, page 2. https://stmarydayton.org/bulletins/2026/2
+ 026-12-20-EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-ado534bd1-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation & Adoration
+DTSTART;TZID=America/New_York:20261223T180000
+DTEND;TZID=America/New_York:20261223T190000
+LOCATION:Bread of Life / Pan de Vida Family of Parishes
+DESCRIPTION:Advent reconciliation and adoration.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family bull
+ etin\, Dec 20\, 2026\, page 2. https://stmarydayton.org/bulletins/2026/2
+ 026-12-20-EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-7-lit17b948-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at St. Anthony
 DTSTART;TZID=America/New_York:20261224T223000
 DTEND;TZID=America/New_York:20261224T233000
 LOCATION:St. Anthony\, 830 Bowen St\, Dayton\, OH 45410
-DESCRIPTION:Prelude at 10 p.m.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 13\, 20
- 26\, page 3. https://stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-7-ado97d8a3-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Adoration at St. Anthony
-DTSTART;TZID=America/New_York:20261226T093000
-DTEND;TZID=America/New_York:20261226T103000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
-LOCATION:St. Anthony\, 830 Bowen St\, Dayton\, OH 45410
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bread
-  of Life / Pan de Vida family bulletin\, Dec 13\, 2026\, page 2. https:/
- /stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\nUnofficial. Check th
- e bulletin before you go.
+DESCRIPTION:Prelude at 10:00 pm.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 20\, 
+ 2026\, page 2. https://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

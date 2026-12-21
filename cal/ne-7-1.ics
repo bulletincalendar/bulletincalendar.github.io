@@ -24,53 +24,102 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-7-lit6424cb-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:NE-7-adoccde71-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation & Adoration
+DTSTART;TZID=America/New_York:20261222T180000
+DTEND;TZID=America/New_York:20261222T190000
+LOCATION:Bread of Life / Pan de Vida Family of Parishes
+DESCRIPTION:Advent reconciliation and adoration.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family bull
+ etin\, Dec 20\, 2026\, page 2. https://stmarydayton.org/bulletins/2026/2
+ 026-12-20-EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-eve01ff0c-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Liturgy of the Hours\, Scripture Discussion & Faith Sharing
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T200000
+LOCATION:Bread of Life / Pan de Vida Family of Parishes
+DESCRIPTION:Evening scripture and faith sharing.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family bull
+ etin\, Dec 20\, 2026\, page 2. https://stmarydayton.org/bulletins/2026/2
+ 026-12-20-EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-ado534bd1-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation & Adoration
+DTSTART;TZID=America/New_York:20261223T180000
+DTEND;TZID=America/New_York:20261223T190000
+LOCATION:Bread of Life / Pan de Vida Family of Parishes
+DESCRIPTION:Advent reconciliation and adoration.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family bull
+ etin\, Dec 20\, 2026\, page 2. https://stmarydayton.org/bulletins/2026/2
+ 026-12-20-EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-lit36dbb3-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20261224T163000
-DTEND;TZID=America/New_York:20261224T173000
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
 LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
-DESCRIPTION:Carols at 4 p.m.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 13\, 2026
- \, page 3. https://stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-7-litd1967e-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Mass in Spanish at Immaculate Conception
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
-DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
- rce: Bread of Life / Pan de Vida family bulletin\, Dec 13\, 2026\, page 
- 3. https://stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-7-lit2759f8-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
-DESCRIPTION:Carols at 8:30 a.m.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 13\, 2
- 026\, page 3. https://stmarydayton.org/bulletins/2026/2026-12-13-EN.pdf\
+DESCRIPTION:Prelude at 3:30 pm.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 20\, 2
+ 026\, page 2. https://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\
  nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NE-7-lit2759f8-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Mass at Immaculate Conception
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
+DESCRIPTION:Carols at 8:30 am.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 20\, 20
+ 26\, page 2. https://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-eve8ce4b8-20270105@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Casserole Collection for St. Vincent de Paul at Immaculate Concep
+ tion
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T173000
+LOCATION:IC Lower Level Kitchen\, Immaculate Conception\, 2300 S Smithvil
+ le Rd\, Dayton\, OH 45420
+DESCRIPTION:Monthly casseroles for St. Vincent DePaul guests.\nSource: Br
+ ead of Life / Pan de Vida family bulletin\, Dec 20\, 2026\, page 5. http
+ s://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-dea3366d7-20270115@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Address Change Deadline for Tax Letters at Immaculate Conception
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
+DESCRIPTION:Send address changes to Martha before tax letters mailed.\nNo
+  time printed.\nSource: Bread of Life / Pan de Vida family bulletin\, De
+ c 20\, 2026\, page 6. https://stmarydayton.org/bulletins/2026/2026-12-20
+ -EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-7-eve2c7e47-20270110@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Baptism Workshop at Immaculate Conception
 DTSTART;TZID=America/New_York:20270110T093000
 DTEND;TZID=America/New_York:20270110T103000
 RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270216T045959Z
 LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
-DESCRIPTION:Required before baptism\; this or the St. Helen session.\nEnd
-  time not printed\, so it is set to 1 hour.\nSource: Bread of Life / Pan
-  de Vida family bulletin\, Dec 13\, 2026\, page 3. https://stmarydayton.
- org/bulletins/2026/2026-12-13-EN.pdf\nUnofficial. Check the bulletin bef
- ore you go.
+DESCRIPTION:Required for baptism\; register online.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family b
+ ulletin\, Dec 20\, 2026\, page 3. https://stmarydayton.org/bulletins/202
+ 6/2026-12-20-EN.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

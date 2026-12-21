@@ -24,65 +24,126 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-7-con42291d-20261231@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at Sts. Peter and Paul
-DTSTART;TZID=America/New_York:20261231T163000
-DTEND;TZID=America/New_York:20261231T173000
+UID:NW-7-lit421ee9-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Mary\, Mother of God Mass at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
 LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
-DESCRIPTION:Before First Friday.\nStart time worked out from the Mass tim
- e printed.\nSource: St. Joseph\, Pillar of Families family bulletin\, De
- c 20\, 2026\, page 2. https://container.parishesonline.com/bulletins/14/
- 1852/20261220B.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Joseph\, Pillar of Families family bulletin\, Dec 27\, 20
+ 26\, page 6. https://container.parishesonline.com/bulletins/14/1852/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-7-con471dc9-20270204@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at Sts. Peter and Paul
-DTSTART;TZID=America/New_York:20270204T163000
-DTEND;TZID=America/New_York:20270204T173000
-LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
-DESCRIPTION:Before First Friday.\nStart time worked out from the Mass tim
- e printed.\nSource: St. Joseph\, Pillar of Families family bulletin\, De
- c 20\, 2026\, page 2. https://container.parishesonline.com/bulletins/14/
- 1852/20261220B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-7-lit68734d-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Mass at Sts. Peter and Paul
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- oseph\, Pillar of Families family bulletin\, Dec 20\, 2026\, page 6. htt
- ps://container.parishesonline.com/bulletins/14/1852/20261220B.pdf\nUnoff
+UID:NW-7-fel377fed-20261229@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Knights of Columbus Roller Skating Party
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:Grand Lake Skate\, St. Marys
+DESCRIPTION:Free admission and skate rental\; all welcome.\nSource: St. J
+ oseph\, Pillar of Families family bulletin\, Dec 27\, 2026\, page 5. htt
+ ps://container.parishesonline.com/bulletins/14/1852/20261227B.pdf\nUnoff
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-7-lit12db44-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at Sts. Peter and Paul
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- oseph\, Pillar of Families family bulletin\, Dec 20\, 2026\, page 6. htt
- ps://container.parishesonline.com/bulletins/14/1852/20261220B.pdf\nUnoff
- icial. Check the bulletin before you go.
+UID:NW-7-youc19116-20270116@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Winter Youth Ice Skating
+DTSTART;TZID=America/New_York:20270116T180000
+DTEND;TZID=America/New_York:20270116T193000
+LOCATION:Hobart Arena\, Troy
+DESCRIPTION:Details and registration coming soon.\nSource: St. Joseph\, P
+ illar of Families family bulletin\, Dec 27\, 2026\, page 6. https://cont
+ ainer.parishesonline.com/bulletins/14/1852/20261227B.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-7-lit46e58e-20270111@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Patriotic Rosary at Sts. Peter and Paul
-DTSTART;TZID=America/New_York:20270111T080000
-DTEND;TZID=America/New_York:20270111T090000
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270216T045959Z
+UID:NW-7-eve29784e-20270202@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Bible Timeline
+DTSTART;TZID=America/New_York:20270202T190000
+DTEND;TZID=America/New_York:20270202T200000
+LOCATION:St. Joseph\, Pillar of Families Family of Parishes
+DESCRIPTION:First Tuesday session at St. Mike's Place.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Joseph\, Pillar of Families f
+ amily bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonlin
+ e.com/bulletins/14/1852/20261227B.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve41367e-20270206@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Ladies Welcome Retreat
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:Spiritual Center\, Montezuma
+DESCRIPTION:Overnight Feb 6-7\; contact Erin Poeppelman 937-726-1368.\nNo
+  time printed.\nSource: St. Joseph\, Pillar of Families family bulletin\
+ , Dec 27\, 2026\, page 3. https://container.parishesonline.com/bulletins
+ /14/1852/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve2420a2-20270216@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Bible Timeline
+DTSTART;TZID=America/New_York:20270216T190000
+DTEND;TZID=America/New_York:20270216T200000
+LOCATION:St. Joseph\, Pillar of Families Family of Parishes
+DESCRIPTION:Third Tuesday session at St. Mike's Place.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Joseph\, Pillar of Families f
+ amily bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonlin
+ e.com/bulletins/14/1852/20261227B.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-lit7220e2-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Mary\, Mother of God Mass at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
 LOCATION:Sts. Peter and Paul\, 6788 OH-66\, Fort Loramie\, OH 45845
-DESCRIPTION:After the 8 AM Mass.\nStart time worked out from the Mass tim
- e printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. 
- Joseph\, Pillar of Families family bulletin\, Dec 20\, 2026\, page 6. ht
- tps://container.parishesonline.com/bulletins/14/1852/20261220B.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Holiday Mass for Mary\, Mother of God.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Sacred Heart Bulletin\, Dec 27\, page
+  6. https://container.parishesonline.com/bulletins/14/0900/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-you3fc3f1-20270116@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Youth Ice Skating
+DTSTART;TZID=America/New_York:20270116T180000
+DTEND;TZID=America/New_York:20270116T193000
+LOCATION:St. Joseph\, Pillar of Families Family of Parishes
+DESCRIPTION:Hobart Arena\, Troy\; registration details coming soon.\nSour
+ ce: Sacred Heart Bulletin\, Dec 27\, page 6. https://container.parisheso
+ nline.com/bulletins/14/0900/20261227B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eveb10f58-20270206@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Ladies Welcome Retreat
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:Spiritual Center\, Montezuma
+DESCRIPTION:Overnight retreat Feb 6-7\; spots limited.\nNo time printed.\
+ nSource: Sacred Heart Bulletin\, Dec 27\, page 3. https://container.pari
+ shesonline.com/bulletins/14/0900/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-fel9f14ce-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Friday Breakfast Club
+DTSTART;TZID=America/New_York:20261225T070000
+DTEND;TZID=America/New_York:20261225T074500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
+LOCATION:St. Mike's Place
+DESCRIPTION:High school students: donuts\, fellowship\, Scripture.\nSourc
+ e: St. Joseph\, Pillar of Families family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://container.parishesonline.com/bulletins/14/1852/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

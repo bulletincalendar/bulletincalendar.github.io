@@ -24,110 +24,53 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-2-lit7daf08-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at St. Patrick
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:St. Patrick\, 6959 Glynwood Rd\, St Marys\, OH 45885
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. I
- sidore family bulletin\, Dec 20\, 2026\, page 3. https://container.paris
- hesonline.com/bulletins/14/1085/20261220B.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-2-eve351231-20270107@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Disciples Radiate Christ at St. Patrick
-DTSTART;TZID=America/New_York:20270107T090000
-DTEND;TZID=America/New_York:20270107T100000
-LOCATION:St. Patrick\, 6959 Glynwood Rd\, St Marys\, OH 45885
-DESCRIPTION:Adult formation session.\nSource: St. Isidore family bulletin
- \, Dec 20\, 2026\, page 6. https://container.parishesonline.com/bulletin
- s/14/1085/20261220B.pdf\nUnofficial. Check the bulletin before you go.
+UID:NW-2-eveeae028-20270102@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Diaper Drive
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:St. Isidore Family of Parishes
+DESCRIPTION:Diapers for Choosing Life and Agape\; through Jan 24.\nNo tim
+ e printed.\nSource: St. Isidore family bulletin\, Dec 27\, 2026\, page 4
+ . https://container.parishesonline.com/bulletins/14/1085/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-2-eve07a237-20270114@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Small Parish Meeting at St. Patrick
+DTSTAMP:20261221T232702Z
+SUMMARY:Beacons Small Parish Meeting at St. Patrick
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T210000
 LOCATION:St. Patrick\, 6959 Glynwood Rd\, St Marys\, OH 45885
-DESCRIPTION:Beacons meeting.\nSource: St. Isidore family bulletin\, Dec 2
- 0\, 2026\, page 6. https://container.parishesonline.com/bulletins/14/108
- 5/20261220B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-2-eve2a37a6-20270121@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Disciples Radiate Christ at St. Patrick
-DTSTART;TZID=America/New_York:20270121T090000
-DTEND;TZID=America/New_York:20270121T100000
-LOCATION:St. Patrick\, 6959 Glynwood Rd\, St Marys\, OH 45885
-DESCRIPTION:Adult formation session.\nSource: St. Isidore family bulletin
- \, Dec 20\, 2026\, page 6. https://container.parishesonline.com/bulletin
- s/14/1085/20261220B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-2-evedf967c-20270128@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Disciples Radiate Christ at St. Patrick
-DTSTART;TZID=America/New_York:20270128T090000
-DTEND;TZID=America/New_York:20270128T100000
-LOCATION:St. Patrick\, 6959 Glynwood Rd\, St Marys\, OH 45885
-DESCRIPTION:Adult formation session.\nSource: St. Isidore family bulletin
- \, Dec 20\, 2026\, page 6. https://container.parishesonline.com/bulletin
- s/14/1085/20261220B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-2-cona2a8c9-20270114@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Patrick
-DTSTART;TZID=America/New_York:20270114T183000
-DTEND;TZID=America/New_York:20270114T193000
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270216T045959Z
-LOCATION:St. Patrick\, 6959 Glynwood Rd\, St Marys\, OH 45885
-DESCRIPTION:Source: St. Isidore family bulletin\, Dec 20\, 2026\, page 2.
-  https://container.parishesonline.com/bulletins/14/1085/20261220B.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-2-adob1c0b6-20270114@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:All Day Adoration at St. Patrick
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270215
-LOCATION:St. Patrick\, 6959 Glynwood Rd\, St Marys\, OH 45885
-DESCRIPTION:All day\, confessions 6:30 to 7 PM.\nNo time printed.\nSource
- : St. Isidore family bulletin\, Dec 20\, 2026\, page 3. https://containe
- r.parishesonline.com/bulletins/14/1085/20261220B.pdf\nUnofficial. Check 
- the bulletin before you go.
+DESCRIPTION:Small parish meeting.\nSource: St. Isidore family bulletin\, 
+ Dec 27\, 2026\, page 6. https://container.parishesonline.com/bulletins/1
+ 4/1085/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-2-eveae295c-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Rosary Walk
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
 RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
-LOCATION:South Side of Mercer County Courthouse
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. I
- sidore family bulletin\, Dec 20\, 2026\, page 5. https://container.paris
- hesonline.com/bulletins/14/1085/20261220B.pdf\nUnofficial. Check the bul
- letin before you go.
+LOCATION:Mercer County Courthouse\, South Side
+DESCRIPTION:Prayer walk every first Friday.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Isidore family bulletin\, Dec 27\, 2026\
+ , page 5. https://container.parishesonline.com/bulletins/14/1085/2026122
+ 7B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-2-fel8585c1-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Game Day at St. Patrick
 DTSTART;TZID=America/New_York:20261221T140000
 DTEND;TZID=America/New_York:20261221T160000
 RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270216T045959Z
-LOCATION:Dave and Judy Steinke's Home\, St. Patrick\, 6959 Glynwood Rd\, 
- St Marys\, OH 45885
-DESCRIPTION:Source: St. Isidore family bulletin\, Dec 20\, 2026\, page 5.
-  https://container.parishesonline.com/bulletins/14/1085/20261220B.pdf\nU
- nofficial. Check the bulletin before you go.
+LOCATION:Dave & Judy Steinke's Home\, St. Patrick\, 6959 Glynwood Rd\, St
+  Marys\, OH 45885
+DESCRIPTION:Games\, 1st and 3rd Mondays.\nSource: St. Isidore family bull
+ etin\, Dec 27\, 2026\, page 5. https://container.parishesonline.com/bull
+ etins/14/1085/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 END:VCALENDAR

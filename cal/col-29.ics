@@ -24,138 +24,172 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-29-lit169717-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Tuesday Mass (Moved to 9:00 A.m.) at St. Joseph
-DTSTART;TZID=America/New_York:20261222T090000
-DTEND;TZID=America/New_York:20261222T100000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Circleville\, OH
-DESCRIPTION:Tuesday Mass time change for Simbang Gabi.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 
- 13\, 2026\, page 2. https://files.ecatholic.com/15632/bulletins/20261213
- .pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-29-felea9c2f-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:AA Meeting at St. Joseph
+DTSTART;TZID=America/New_York:20261221T120000
+DTEND;TZID=America/New_York:20261221T130000
+LOCATION:H\, St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:Noon AA meeting.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 2. https:
+ //files.ecatholic.com/15632/bulletins/20261220.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-29-fel94d9dd-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:AA Meeting at St. Joseph
+DTSTART;TZID=America/New_York:20261222T120000
+DTEND;TZID=America/New_York:20261222T130000
+LOCATION:H\, St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:Noon AA meeting.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 2. https:
+ //files.ecatholic.com/15632/bulletins/20261220.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-29-you9b8d9c-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Youth Choir Practice at St. Joseph
+DTSTART;TZID=America/New_York:20261222T170000
+DTEND;TZID=America/New_York:20261222T180000
+LOCATION:CH\, St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:Youth Choir practice.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 2. h
+ ttps://files.ecatholic.com/15632/bulletins/20261220.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-29-youba6bf3-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Caroling by St. Joseph Youth Choir at St. Joseph
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:CH\, St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:Youth Choir caroling before Vigil Mass.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\
+ , 2026\, page 2. https://files.ecatholic.com/15632/bulletins/20261220.pd
+ f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-litf27c84-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Children's Mass at St. Joseph
+DTSTAMP:20261221T232702Z
+SUMMARY:Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Circleville\, OH
-DESCRIPTION:Youth Choir sings at 4:30 p.m.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 13\, 2026\, 
- page 2. https://files.ecatholic.com/15632/bulletins/20261213.pdf\nUnoffi
+LOCATION:CH\, St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:For the Children of the World.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, 
+ page 2. https://files.ecatholic.com/15632/bulletins/20261220.pdf\nUnoffi
  cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-29-eveaeb1f4-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Caroling by St. Joseph Adult Choir at St. Joseph
+DTSTART;TZID=America/New_York:20261224T213000
+DTEND;TZID=America/New_York:20261224T223000
+LOCATION:CH\, St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:Adult Choir caroling before Mass in the Night.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Joseph family bulletin\, 
+ Dec 20\, 2026\, page 2. https://files.ecatholic.com/15632/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-litbf3ee4-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Midnight Mass at St. Joseph
+DTSTAMP:20261221T232702Z
+SUMMARY:Mass in the Night at St. Joseph
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Circleville\, OH
-DESCRIPTION:Adult Choir sings at 9:30 p.m.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 13\, 2026\, 
- page 2. https://files.ecatholic.com/15632/bulletins/20261213.pdf\nUnoffi
- cial. Check the bulletin before you go.
+LOCATION:CH\, St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:For Peace in the World\; Nativity Window spotlight\; O Holy N
+ ight.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Josep
+ h family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/
+ 15632/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-29-fel9fe043-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Dinner at St. Joseph
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:H\, St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:Annual Christmas Day dinner for those in need.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Joseph family bulletin\, 
+ Dec 20\, 2026\, page 2. https://files.ecatholic.com/15632/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-litde6361-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Circleville\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- oseph family bulletin\, Dec 13\, 2026\, page 2. https://files.ecatholic.
- com/15632/bulletins/20261213.pdf\nUnofficial. Check the bulletin before 
- you go.
+LOCATION:CH\, St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:For the People of St. Joseph Parish.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2
+ 026\, page 2. https://files.ecatholic.com/15632/bulletins/20261220.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-29-eved43cb1-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Dinner at St. Joseph
-DTSTART;TZID=America/New_York:20261225T073000
-DTEND;TZID=America/New_York:20261225T133000
-LOCATION:St. Joseph\, St. Joseph\, Circleville\, OH
-DESCRIPTION:Volunteers needed\; two shifts\, sign up via Flocknote.\nSour
- ce: St. Joseph family bulletin\, Dec 13\, 2026\, page 5. https://files.e
- catholic.com/15632/bulletins/20261213.pdf\nUnofficial. Check the bulleti
- n before you go.
+UID:COL-29-fele38ef2-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:AA Meeting at St. Joseph
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:H\, St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:Noon AA meeting.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 2. https:
+ //files.ecatholic.com/15632/bulletins/20261220.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-29-cond9a6f3-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+LOCATION:CH\, St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Joseph family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatho
+ lic.com/15632/bulletins/20261220.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-lit79066d-20261231@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:New Year's Eve Vigil Mass at St. Joseph
+DTSTAMP:20261221T232702Z
+SUMMARY:Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Circleville\, OH
-DESCRIPTION:Solemnity of Mary\, Holy Mother of God.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 13\
- , 2026\, page 3. https://files.ecatholic.com/15632/bulletins/20261213.pd
- f\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:New Year's Eve Vigil Mass.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page
+  2. https://files.ecatholic.com/15632/bulletins/20261220.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-litb6779f-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:New Year's Day Mass at St. Joseph
+DTSTAMP:20261221T232702Z
+SUMMARY:Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Circleville\, OH
-DESCRIPTION:Solemnity of Mary\, Holy Mother of God.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 13\
- , 2026\, page 3. https://files.ecatholic.com/15632/bulletins/20261213.pd
- f\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-29-ado9da169-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Eucharistic Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20261222T180000
-DTEND;TZID=America/New_York:20261222T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Circleville\, OH
-DESCRIPTION:Every Tuesday\; end time not printed.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 13\, 
- 2026\, page 1. https://files.ecatholic.com/15632/bulletins/20261213.pdf\
- nUnofficial. Check the bulletin before you go.
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://files.ecatholic.com/15632/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-29-eve8bdafe-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Order of Christian Initiation for Adults (OCIA) at St. Joseph
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
-LOCATION:Church Hall\, St. Joseph\, St. Joseph\, Circleville\, OH
-DESCRIPTION:Wednesdays\; for adults discerning initiation.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: St. Joseph family bulletin\, 
- Dec 13\, 2026\, page 1. https://files.ecatholic.com/15632/bulletins/2026
- 1213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-29-con9bddf4-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261226T153000
-DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Circleville\, OH
-DESCRIPTION:Also available by appointment.\nSource: St. Joseph family bul
- letin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/15632/bullet
- ins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-29-you93315f-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Parish School of Religion (PSR) at St. Joseph
-DTSTART;TZID=America/New_York:20261227T093000
-DTEND;TZID=America/New_York:20261227T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
-LOCATION:Parish Office & Center\, St. Joseph\, St. Joseph\, Circleville\,
-  OH
-DESCRIPTION:Sept-May\; Preschool through Grade 12.\nSource: St. Joseph fa
- mily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/1563
- 2/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-29-eveb3cbd9-20270108@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Red Cross Blood Drive at St. Joseph
+DTSTART;TZID=America/New_York:20270108T120000
+DTEND;TZID=America/New_York:20270108T170000
+LOCATION:Parish Center\, St. Joseph\, St. Joseph\, Circleville\, OH
+DESCRIPTION:Sign up: 1-800-RED-CROSS or RedCrossBlood.org.\nSource: St. J
+ oseph family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.
+ com/15632/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 END:VCALENDAR

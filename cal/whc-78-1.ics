@@ -25,17 +25,121 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:WHC-78-eve804336-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Bell Choir Rehearsal
+DTSTART;TZID=America/New_York:20261221T150000
+DTEND;TZID=America/New_York:20261221T160000
+LOCATION:St. Vincent de Paul Family of Parishes
+DESCRIPTION:Rehearsal in the Chapel.\nSource: St. Vincent de Paul family 
+ bulletin\, Dec 20\, 2026\, page 6. https://saintvincentparish.org/downlo
+ ad/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmdl=14768&refre
+ sh=6b29ac08c16c61797893128\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-78-eve10ddee-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Small Group (LaBrosse)
+DTSTART;TZID=America/New_York:20261222T140000
+DTEND;TZID=America/New_York:20261222T150000
+LOCATION:St. Vincent de Paul Family of Parishes
+DESCRIPTION:Small group meeting.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Vincent de Paul family bulletin\, Dec 20\, 2026\, p
+ age 6. https://saintvincentparish.org/download/svdp-bulletin-2026-12-20-
+ the-4th-sunday-of-advent/?wpdmdl=14768&refresh=6b29ac08c16c61797893128\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-78-lit7b27d2-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at Our Lady of Seven Dolors Mission
 DTSTART;TZID=America/New_York:20261224T213000
 DTEND;TZID=America/New_York:20261224T223000
 LOCATION:Our Lady of Seven Dolors Mission\, Our Lady of Seven Dolors Miss
  ion\, Triadelphia\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
- incent de Paul family bulletin\, Dec 13\, 2026\, page 5. https://saintvi
- ncentparish.org/download/svdp-bulletin-2026-12-13-3rd-sunday-of-advent/?
- wpdmdl=14766&refresh=6b2304bfbc0fc1797457087\nUnofficial. Check the bull
- etin before you go.
+ incent de Paul family bulletin\, Dec 20\, 2026\, page 5. https://saintvi
+ ncentparish.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-adve
+ nt/?wpdmdl=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-78-eve08cede-20261227@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Small Group (Drnach)
+DTSTART;TZID=America/New_York:20261227T101000
+DTEND;TZID=America/New_York:20261227T112000
+LOCATION:St. Vincent de Paul Family of Parishes
+DESCRIPTION:Cradle Catholicism with Fr John Ricardo.\nSource: St. Vincent
+  de Paul family bulletin\, Dec 20\, 2026\, page 6. https://saintvincentp
+ arish.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wp
+ dmdl=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-78-eveb1b7e4-20270106@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Wednesday Night Bingo
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:St. Vincent de Paul Family of Parishes
+DESCRIPTION:Weather permitting.\nNo time printed.\nSource: St. Vincent de
+  Paul family bulletin\, Dec 20\, 2026\, page 6. https://saintvincentpari
+ sh.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmd
+ l=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-78-fel4ff159-20270107@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Altar Society Christmas Party
+DTSTART;TZID=America/New_York:20270107T120000
+DTEND;TZID=America/New_York:20270107T130000
+LOCATION:St. Vincent de Paul Family of Parishes
+DESCRIPTION:Covered dish\; call Mary K Bell to attend.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Vincent de Paul family bullet
+ in\, Dec 20\, 2026\, page 5. https://saintvincentparish.org/download/svd
+ p-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmdl=14768&refresh=6b2
+ 9ac08c16c61797893128\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-78-eve9a98d0-20270113@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Wednesday Night Bingo
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+LOCATION:St. Vincent de Paul Family of Parishes
+DESCRIPTION:Weather permitting.\nNo time printed.\nSource: St. Vincent de
+  Paul family bulletin\, Dec 20\, 2026\, page 6. https://saintvincentpari
+ sh.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmd
+ l=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-78-evefbeb02-20270120@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Wednesday Night Bingo
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+LOCATION:St. Vincent de Paul Family of Parishes
+DESCRIPTION:Weather permitting.\nNo time printed.\nSource: St. Vincent de
+  Paul family bulletin\, Dec 20\, 2026\, page 6. https://saintvincentpari
+ sh.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmd
+ l=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-78-evef8624b-20270127@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Wednesday Night Bingo
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+LOCATION:St. Vincent de Paul Family of Parishes
+DESCRIPTION:Weather permitting.\nNo time printed.\nSource: St. Vincent de
+  Paul family bulletin\, Dec 20\, 2026\, page 6. https://saintvincentpari
+ sh.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmd
+ l=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,87 +24,58 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-121-lit433ddc-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T150000
-DTEND;TZID=America/New_York:20261224T160000
-LOCATION:Most Sorrowful Mother of God\, Vevay
-DESCRIPTION:Incense.\nEnd time not printed\, so it is set to 1 hour.\nSou
- rce: Prince of Peace family bulletin\, Dec 20\, 2026\, page 3. https://b
- ulletins.discovermass.com/download.php?bulletin=FSc8zz9tuLtPwOcONfFC4Kcz
- zKhp2K8oEfWl%2BQwkiLHsUEiTaD%2BmFq4M5G%2B5WQX4cZYPxGsojB45%2FpJSWD%2FDMc
- 872DRx5wpi4EVWFdQo20s%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-121-cona6059b-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Reconciliation
-DTSTART;TZID=America/New_York:20261226T151500
-DTEND;TZID=America/New_York:20261226T154500
-LOCATION:Most Sorrowful Mother of God\, Vevay
-DESCRIPTION:Saturday confession.\nEnd time not printed\, so it is set to 
- 30 minutes.\nSource: Prince of Peace family bulletin\, Dec 20\, 2026\, p
- age 1. https://bulletins.discovermass.com/download.php?bulletin=FSc8zz9t
- uLtPwOcONfFC4KczzKhp2K8oEfWl%2BQwkiLHsUEiTaD%2BmFq4M5G%2B5WQX4cZYPxGsojB
- 45%2FpJSWD%2FDMc872DRx5wpi4EVWFdQo20s%3D\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-121-eveb1b7e4-20270106@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Adult Bible Study
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-LOCATION:Prince of Peace Family of Parishes
-DESCRIPTION:Resumes after December 23 and 30 pause.\nNo time printed.\nSo
- urce: Prince of Peace family bulletin\, Dec 20\, 2026\, page 1. https://
- bulletins.discovermass.com/download.php?bulletin=FSc8zz9tuLtPwOcONfFC4Kc
- zzKhp2K8oEfWl%2BQwkiLHsUEiTaD%2BmFq4M5G%2B5WQX4cZYPxGsojB45%2FpJSWD%2FDM
- c872DRx5wpi4EVWFdQo20s%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-121-eve49f202-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Rosary at St. Patrick Chapel
-DTSTART;TZID=America/New_York:20261221T123000
-DTEND;TZID=America/New_York:20261221T133000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270216T045959Z
+UID:IND-121-con2c3d27-20261230@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation at St. Patrick Chapel
+DTSTART;TZID=America/New_York:20261230T123000
+DTEND;TZID=America/New_York:20261230T130000
 LOCATION:St. Patrick Chapel\, St. Patrick Chapel\, Madison\, OH
-DESCRIPTION:Daily rosary.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Prince of Peace family bulletin\, Dec 20\, 2026\, page 1. http
- s://bulletins.discovermass.com/download.php?bulletin=FSc8zz9tuLtPwOcONfF
- C4KczzKhp2K8oEfWl%2BQwkiLHsUEiTaD%2BmFq4M5G%2B5WQX4cZYPxGsojB45%2FpJSWD%
- 2FDMc872DRx5wpi4EVWFdQo20s%3D\nUnofficial. Check the bulletin before you
-  go.
+DESCRIPTION:Wednesday noon confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Prince of Peace family bulletin\, Dec 27\, 20
+ 26\, page 1. https://bulletins.discovermass.com/download.php?bulletin=qY
+ j0Z%2B5o0PgzylAX0WXpQiFt6pPgCJGFVdsIA2%2BNILYuKosqkiJGBW2ma7cbEXVWcLh0p6
+ RfqIlreJtyByJOCEMyqRrVzeS7w5jHem5YD%2BM%3D\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-121-eve330925-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Rosary
-DTSTART;TZID=America/New_York:20261223T101500
-DTEND;TZID=America/New_York:20261223T110000
+UID:IND-121-adof0b718-20261230@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Adoration at St. Patrick Chapel
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T190000
+LOCATION:St. Patrick Chapel\, St. Patrick Chapel\, Madison\, OH
+DESCRIPTION:Wednesday adoration.\nSource: Prince of Peace family bulletin
+ \, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.p
+ hp?bulletin=qYj0Z%2B5o0PgzylAX0WXpQiFt6pPgCJGFVdsIA2%2BNILYuKosqkiJGBW2m
+ a7cbEXVWcLh0p6RfqIlreJtyByJOCEMyqRrVzeS7w5jHem5YD%2BM%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-121-eve56f9f6-20270120@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Indiana March for Life
+DTSTART;TZID=America/New_York:20270120T113000
+DTEND;TZID=America/New_York:20270120T150000
+LOCATION:Indianapolis
+DESCRIPTION:Parish carpool\; Mass\, march\, and rally.\nSource: Prince of
+  Peace family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.disco
+ vermass.com/download.php?bulletin=qYj0Z%2B5o0PgzylAX0WXpQiFt6pPgCJGFVdsI
+ A2%2BNILYuKosqkiJGBW2ma7cbEXVWcLh0p6RfqIlreJtyByJOCEMyqRrVzeS7w5jHem5YD%
+ 2BM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-121-eve5daa07-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Adult Bible Study
+DTSTART;TZID=America/New_York:20261223T093000
+DTEND;TZID=America/New_York:20261223T103000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
-LOCATION:Most Sorrowful Mother of God\, Vevay
-DESCRIPTION:Weekly rosary.\nSource: Prince of Peace family bulletin\, Dec
-  20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bul
- letin=FSc8zz9tuLtPwOcONfFC4KczzKhp2K8oEfWl%2BQwkiLHsUEiTaD%2BmFq4M5G%2B5
- WQX4cZYPxGsojB45%2FpJSWD%2FDMc872DRx5wpi4EVWFdQo20s%3D\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-121-eve07f059-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Rosary
-DTSTART;TZID=America/New_York:20261226T153000
-DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
-LOCATION:Most Sorrowful Mother of God\, Vevay
-DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Prince of Peace family bulletin\, Dec 20\, 2026\, page 1. htt
- ps://bulletins.discovermass.com/download.php?bulletin=FSc8zz9tuLtPwOcONf
- FC4KczzKhp2K8oEfWl%2BQwkiLHsUEiTaD%2BmFq4M5G%2B5WQX4cZYPxGsojB45%2FpJSWD
- %2FDMc872DRx5wpi4EVWFdQo20s%3D\nUnofficial. Check the bulletin before yo
- u go.
+LOCATION:Prince of Peace Family of Parishes
+DESCRIPTION:Not meeting Dec 30\; resumes January 6\, 2027.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: Prince of Peace family bullet
+ in\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download
+ .php?bulletin=qYj0Z%2B5o0PgzylAX0WXpQiFt6pPgCJGFVdsIA2%2BNILYuKosqkiJGBW
+ 2ma7cbEXVWcLh0p6RfqIlreJtyByJOCEMyqRrVzeS7w5jHem5YD%2BM%3D\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

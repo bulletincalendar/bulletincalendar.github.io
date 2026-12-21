@@ -24,271 +24,561 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:NW-4-conf79940-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Sacrament of Reconciliation at Immaculate Conception
+DTSTART;TZID=America/New_York:20261221T084000
+DTEND;TZID=America/New_York:20261221T091000
+LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
+DESCRIPTION:Extra morning confession session.\nEnd time not printed\, so 
+ it is set to 30 minutes.\nSource: Holy Face of Jesus Parish family bulle
+ tin\, Dec 20\, 2026\, page 4. https://holyfaceparish.org/wp-content/uplo
+ ads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-evea971a6-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Rosary at Immaculate Conception
+DTSTART;TZID=America/New_York:20261221T100000
+DTEND;TZID=America/New_York:20261221T110000
+LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
+DESCRIPTION:Daily rosary.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Holy Face of Jesus Parish family bulletin\, Dec 20\, 2026\, pa
+ ge 4. https://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of
+ -Jesus-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-fel493f6c-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Connect Group at St. Joseph
+DTSTART;TZID=America/New_York:20261221T130000
+DTEND;TZID=America/New_York:20261221T140000
+LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
+DESCRIPTION:Parish small-group gathering.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, De
+ c 20\, 2026\, page 4. https://holyfaceparish.org/wp-content/uploads/2026
+ /12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-eveba4d4f-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Spiritual Movement at St. Joseph
+DTSTART;TZID=America/New_York:20261221T170000
+DTEND;TZID=America/New_York:20261221T180000
+LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
+DESCRIPTION:Parish spiritual formation group.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\
+ , Dec 20\, 2026\, page 4. https://holyfaceparish.org/wp-content/uploads/
+ 2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-conf0cddc-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Day of Grace: Confessions & Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261222T090000
+DTEND;TZID=America/New_York:20261222T210000
+LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
+DESCRIPTION:Visiting priest 4–8pm\; confessions and adoration.\nSource: H
+ oly Face of Jesus Parish family bulletin\, Dec 20\, 2026\, page 8. https
+ ://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-2
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-evee02f0c-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Rosary at Immaculate Conception
+DTSTART;TZID=America/New_York:20261222T100000
+DTEND;TZID=America/New_York:20261222T110000
+LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
+DESCRIPTION:Daily rosary.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Holy Face of Jesus Parish family bulletin\, Dec 20\, 2026\, pa
+ ge 4. https://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of
+ -Jesus-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-con3f6e01-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Sacrament of Reconciliation at St. John
+DTSTART;TZID=America/New_York:20261223T084000
+DTEND;TZID=America/New_York:20261223T091000
+LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
+DESCRIPTION:Extra morning confession session.\nEnd time not printed\, so 
+ it is set to 30 minutes.\nSource: Holy Face of Jesus Parish family bulle
+ tin\, Dec 20\, 2026\, page 4. https://holyfaceparish.org/wp-content/uplo
+ ads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-con1534dd-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Sacrament of Reconciliation at St. Lawrence
+DTSTART;TZID=America/New_York:20261223T084000
+DTEND;TZID=America/New_York:20261223T091000
+LOCATION:St. Lawrence\, 16053 Botkins Rd\, Botkins\, OH 45306
+DESCRIPTION:Extra morning confession session.\nEnd time not printed\, so 
+ it is set to 30 minutes.\nSource: Holy Face of Jesus Parish family bulle
+ tin\, Dec 20\, 2026\, page 4. https://holyfaceparish.org/wp-content/uplo
+ ads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-eveae18ab-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Rosary at Immaculate Conception
+DTSTART;TZID=America/New_York:20261223T100000
+DTEND;TZID=America/New_York:20261223T110000
+LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
+DESCRIPTION:Daily rosary.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Holy Face of Jesus Parish family bulletin\, Dec 20\, 2026\, pa
+ ge 4. https://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of
+ -Jesus-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-eve44657c-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Men's Rosary at Immaculate Conception
+DTSTART;TZID=America/New_York:20261223T160000
+DTEND;TZID=America/New_York:20261223T170000
+LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
+DESCRIPTION:Men's rosary.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Holy Face of Jesus Parish family bulletin\, Dec 20\, 2026\, pa
+ ge 4. https://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of
+ -Jesus-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-eve65707e-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Spiritual Movement at St. Joseph
+DTSTART;TZID=America/New_York:20261223T170000
+DTEND;TZID=America/New_York:20261223T180000
+LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
+DESCRIPTION:Parish spiritual formation group.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\
+ , Dec 20\, 2026\, page 4. https://holyfaceparish.org/wp-content/uploads/
+ 2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-adoba9ddb-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Holy Hour & Morning Prayer at St. John
+DTSTART;TZID=America/New_York:20261224T073000
+DTEND;TZID=America/New_York:20261224T083000
+LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
+DESCRIPTION:Christmas Eve morning prayer.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, De
+ c 20\, 2026\, page 7. https://holyfaceparish.org/wp-content/uploads/2026
+ /12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NW-4-lit798e38-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20261224T153000
 DTEND;TZID=America/New_York:20261224T163000
 LOCATION:St. Lawrence\, 16053 Botkins Rd\, Botkins\, OH 45306
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Face of Jesus Parish family bulletin\, Dec 13\, 2026\, page 5. https://h
- olyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Lindsey Platfoot.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec
+  20\, 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/
+ 12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit331d67-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T163000
 DTEND;TZID=America/New_York:20261224T173000
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Face of Jesus Parish family bulletin\, Dec 13\, 2026\, page 5. https://h
- olyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Mary Fischer.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 20\
+ , 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12/H
+ oly-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit8a7717-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20261224T173000
 DTEND;TZID=America/New_York:20261224T183000
 LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Face of Jesus Parish family bulletin\, Dec 13\, 2026\, page 5. https://h
- olyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Chet & Marlene Russell Family.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Holy Face of Jesus Parish family b
+ ulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content/
+ uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit12ecbe-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
 LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Face of Jesus Parish family bulletin\, Dec 13\, 2026\, page 5. https://h
- olyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Darren Argabright.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, De
+ c 20\, 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026
+ /12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit40c99c-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T230000
 DTEND;TZID=America/New_York:20261225T000000
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Face of Jesus Parish family bulletin\, Dec 13\, 2026\, page 5. https://h
- olyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Tom & Florence Byrne.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\,
+  Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2
+ 026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit9a85ef-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Day Mass at St. John
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Face of Jesus Parish family bulletin\, Dec 13\, 2026\, page 5. https://h
- olyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Josh Butcher.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 20\
+ , 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12/H
+ oly-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit12b73e-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Day Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
 LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Face of Jesus Parish family bulletin\, Dec 13\, 2026\, page 5. https://h
- olyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: People of Holy Face Parish.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Holy Face of Jesus Parish family bull
+ etin\, Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content/upl
+ oads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-litb16ac3-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Face of Jesus Parish family bulletin\, Dec 13\, 2026\, page 5. https://h
- olyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Dorothy Morgan.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 2
+ 0\, 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12
+ /Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-conf0cddc-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Day of Grace: Confessions and Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20261222T090000
-DTEND;TZID=America/New_York:20261222T210000
-LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
-DESCRIPTION:Confessions and adoration all day.\nSource: Holy Face of Jesu
- s Parish family bulletin\, Dec 13\, 2026\, page 5. https://holyfaceparis
- h.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pdf\nUnofficia
- l. Check the bulletin before you go.
+UID:NW-4-litccc149-20261231@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:New Year's Eve Vigil Mass at Immaculate Conception
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
+DESCRIPTION:Vigil for Solemnity of Mary.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec
+  20\, 2026\, page 5. https://holyfaceparish.org/wp-content/uploads/2026/
+ 12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-eve627d3f-20270107@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Catholic 101: Baptism and Confirmation at St. Joseph
-DTSTART;TZID=America/New_York:20270107T184500
-DTEND;TZID=America/New_York:20270107T203000
+UID:NW-4-lit885a11-20261231@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:New Year's Eve Vigil Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
-DESCRIPTION:All welcome.\nSource: Holy Face of Jesus Parish family bullet
- in\, Dec 13\, 2026\, page 6. https://holyfaceparish.org/wp-content/uploa
- ds/2026/12/Holy-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Vigil for Solemnity of Mary.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec
+  20\, 2026\, page 5. https://holyfaceparish.org/wp-content/uploads/2026/
+ 12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-lite8a3c1-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. John
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 20\,
+  2026\, page 5. https://holyfaceparish.org/wp-content/uploads/2026/12/Ho
+ ly-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-litc00303-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Lawrence
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:St. Lawrence\, 16053 Botkins Rd\, Botkins\, OH 45306
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 20\,
+  2026\, page 5. https://holyfaceparish.org/wp-content/uploads/2026/12/Ho
+ ly-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-lit7fb229-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Joseph
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 20\,
+  2026\, page 5. https://holyfaceparish.org/wp-content/uploads/2026/12/Ho
+ ly-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-lit673003-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Solemnity of Mary\, Mother of God at Immaculate Conception
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 20\,
+  2026\, page 5. https://holyfaceparish.org/wp-content/uploads/2026/12/Ho
+ ly-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-fel4f16ce-20270103@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Florentine Meyer 100Th Birthday Open House at Immaculate Concepti
+ on
+DTSTART;TZID=America/New_York:20270103T130000
+DTEND;TZID=America/New_York:20270103T150000
+LOCATION:Church Basement\, Immaculate Conception\, 116 N Mill St\, Botkin
+ s\, OH 45306
+DESCRIPTION:All welcome\; wish Flo happy 100th.\nSource: Holy Face of Jes
+ us Parish family bulletin\, Dec 20\, 2026\, page 9. https://holyfacepari
+ sh.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evea15be3-20270105@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Chelsea Lukey Memorial Blood Drive
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T183000
-LOCATION:The Palazzo\, Botkins
-DESCRIPTION:Appointments preferred\, walk-ins welcome.\nSource: Holy Face
-  of Jesus Parish family bulletin\, Dec 13\, 2026\, page 6. https://holyf
- aceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pdf\nU
- nofficial. Check the bulletin before you go.
+LOCATION:Palazzo (309 S. Main Street\, Botkins)
+DESCRIPTION:Appointments preferred\; walk-ins as space allows.\nSource: H
+ oly Face of Jesus Parish family bulletin\, Dec 20\, 2026\, page 9. https
+ ://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-2
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-eve627d3f-20270107@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Catholic 101: Baptism & Confirmation at St. Joseph
+DTSTART;TZID=America/New_York:20270107T184500
+DTEND;TZID=America/New_York:20270107T203000
+LOCATION:St. Joseph Hall or Veronica Room\, St. Joseph\, 101 W Pearl St\,
+  Wapakoneta\, OH 45895
+DESCRIPTION:All welcome\; no regular attendance needed.\nSource: Holy Fac
+ e of Jesus Parish family bulletin\, Dec 20\, 2026\, page 5. https://holy
+ faceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-evedf8280-20270114@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Catholic 101: Holy Eucharist at St. Joseph
+DTSTART;TZID=America/New_York:20270114T184500
+DTEND;TZID=America/New_York:20270114T203000
+LOCATION:St. Joseph Hall or Veronica Room\, St. Joseph\, 101 W Pearl St\,
+  Wapakoneta\, OH 45895
+DESCRIPTION:All welcome\; no regular attendance needed.\nSource: Holy Fac
+ e of Jesus Parish family bulletin\, Dec 20\, 2026\, page 5. https://holy
+ faceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve0bd507-20270116@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christ Renews His Parish Men's Retreat at St. Joseph
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 LOCATION:St. Joseph Hall\, St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 
  45895
-DESCRIPTION:Jan 16 to 17\, men 21 and over.\nNo time printed.\nSource: Ho
- ly Face of Jesus Parish family bulletin\, Dec 13\, 2026\, page 9. https:
- //holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13
- .pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Men 21+\; Jan 16–17\; register online or at churches.\nNo tim
+ e printed.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 20\,
+  2026\, page 5. https://holyfaceparish.org/wp-content/uploads/2026/12/Ho
+ ly-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-fel39074c-20270213@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Couple's Night at St. Joseph
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+LOCATION:St. Joseph Hall\, St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 
+ 45895
+DESCRIPTION:Dinner & dessert after Mass\; $65/couple.\nNo time printed.\n
+ Source: Holy Face of Jesus Parish family bulletin\, Dec 20\, 2026\, page
+  9. https://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-J
+ esus-12-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-conf5d9e6-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. John
+DTSTAMP:20261221T232702Z
+SUMMARY:Sacrament of Reconciliation at St. John
 DTSTART;TZID=America/New_York:20261227T071500
 DTEND;TZID=America/New_York:20261227T074500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
-DESCRIPTION:Also after every daily Mass.\nSource: Holy Face of Jesus Pari
- sh family bulletin\, Dec 13\, 2026\, page 3. https://holyfaceparish.org/
- wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pdf\nUnofficial. Che
- ck the bulletin before you go.
+DESCRIPTION:Sunday confession before Mass.\nSource: Holy Face of Jesus Pa
+ rish family bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.or
+ g/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con7d8b93-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Lawrence
+DTSTAMP:20261221T232702Z
+SUMMARY:Sacrament of Reconciliation at St. Lawrence
 DTSTART;TZID=America/New_York:20261227T074500
 DTEND;TZID=America/New_York:20261227T081500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:St. Lawrence\, 16053 Botkins Rd\, Botkins\, OH 45306
-DESCRIPTION:Source: Holy Face of Jesus Parish family bulletin\, Dec 13\, 
- 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12/Hol
- y-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Sunday confession before Mass.\nSource: Holy Face of Jesus Pa
+ rish family bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.or
+ g/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con7e5f0d-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Joseph
+DTSTAMP:20261221T232702Z
+SUMMARY:Sacrament of Reconciliation at St. Joseph
 DTSTART;TZID=America/New_York:20261221T170000
 DTEND;TZID=America/New_York:20261221T180000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
-DESCRIPTION:Source: Holy Face of Jesus Parish family bulletin\, Dec 13\, 
- 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12/Hol
- y-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family 
+ bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content
+ /uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con5f044f-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. John
+DTSTAMP:20261221T232702Z
+SUMMARY:Sacrament of Reconciliation at St. John
 DTSTART;TZID=America/New_York:20261222T170000
 DTEND;TZID=America/New_York:20261222T180000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
-DESCRIPTION:Source: Holy Face of Jesus Parish family bulletin\, Dec 13\, 
- 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12/Hol
- y-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family 
+ bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content
+ /uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-cond56e50-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at Immaculate Conception
+DTSTAMP:20261221T232702Z
+SUMMARY:Sacrament of Reconciliation at Immaculate Conception
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T183000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
-DESCRIPTION:Source: Holy Face of Jesus Parish family bulletin\, Dec 13\, 
- 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12/Hol
- y-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family 
+ bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content
+ /uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-cone95308-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Lawrence
+DTSTAMP:20261221T232702Z
+SUMMARY:Sacrament of Reconciliation at St. Lawrence
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
 LOCATION:St. Lawrence\, 16053 Botkins Rd\, Botkins\, OH 45306
-DESCRIPTION:Source: Holy Face of Jesus Parish family bulletin\, Dec 13\, 
- 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12/Hol
- y-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family 
+ bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content
+ /uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con26d329-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at Immaculate Conception
+DTSTAMP:20261221T232702Z
+SUMMARY:Sacrament of Reconciliation at Immaculate Conception
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
-DESCRIPTION:Source: Holy Face of Jesus Parish family bulletin\, Dec 13\, 
- 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12/Hol
- y-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family 
+ bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content
+ /uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con2fe3c9-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Joseph
+DTSTAMP:20261221T232702Z
+SUMMARY:Sacrament of Reconciliation at St. Joseph
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T161500
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
-DESCRIPTION:Source: Holy Face of Jesus Parish family bulletin\, Dec 13\, 
- 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/12/Hol
- y-Face-of-Jesus-12-13.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family 
+ bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content
+ /uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-ado23f607-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Eucharistic Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261223T180000
+DTEND;TZID=America/New_York:20261223T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+LOCATION:Adoration Chapel\, St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH
+  45895
+DESCRIPTION:Open hour\; call office to sign up.\nSource: Holy Face of Jes
+ us Parish family bulletin\, Dec 20\, 2026\, page 5. https://holyfacepari
+ sh.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-ado28fbf2-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Holy Hour and Morning Prayer at St. John
+DTSTAMP:20261221T232702Z
+SUMMARY:Holy Hour & Morning Prayer at St. John
 DTSTART;TZID=America/New_York:20261221T063000
 DTEND;TZID=America/New_York:20261221T073000
 RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270216T045959Z
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
-DESCRIPTION:Christmas Eve at 7:30AM\, none Christmas Day.\nSource: Holy F
- ace of Jesus Parish family bulletin\, Dec 13\, 2026\, page 7. https://ho
- lyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pdf
- \nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Year-round\; none Christmas Day.\nSource: Holy Face of Jesus 
+ Parish family bulletin\, Dec 20\, 2026\, page 7. https://holyfaceparish.
+ org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-eve6a7d4c-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Rosary at Immaculate Conception
-DTSTART;TZID=America/New_York:20261221T100000
-DTEND;TZID=America/New_York:20261221T110000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270216T045959Z
-LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Face of Jesus Parish family bulletin\, Dec 13\, 2026\, page 4. https://h
- olyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-13.pd
- f\nUnofficial. Check the bulletin before you go.
+UID:NW-4-felf92752-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Alpha at St. Joseph
+DTSTART;TZID=America/New_York:20261221T183000
+DTEND;TZID=America/New_York:20261221T193000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+LOCATION:St. Joseph Hall\, St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 
+ 45895
+DESCRIPTION:Starts Feb 1\; dinner 6:30pm.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, De
+ c 20\, 2026\, page 6. https://holyfaceparish.org/wp-content/uploads/2026
+ /12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 END:VCALENDAR

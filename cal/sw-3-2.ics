@@ -24,186 +24,169 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-3-litb9eed5-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Advent Evening Mass at Our Lady of Victory
-DTSTART;TZID=America/New_York:20261221T190000
+UID:SW-3-lit27d72f-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Our Lady of Victory
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Mary\, Queen of All Saints family bulletin\, Dec 27\, 2026\, 
+ page 3. https://container.parishesonline.com/bulletins/14/1348/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-eve86baf8-20270109@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Hibernians Trip to Ireland Raffle at Our Lady of Victory
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
+DESCRIPTION:Tickets $10\, sold after Mass.\nNo time printed.\nSource: Mar
+ y\, Queen of All Saints family bulletin\, Dec 27\, 2026\, page 7. https:
+ //container.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-evecad8c8-20270110@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Hibernians Trip to Ireland Raffle at Our Lady of Victory
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
+DESCRIPTION:Tickets $10\, sold after Mass.\nNo time printed.\nSource: Mar
+ y\, Queen of All Saints family bulletin\, Dec 27\, 2026\, page 7. https:
+ //container.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-conc6835f-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261221T193000
 DTEND;TZID=America/New_York:20261221T200000
-LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:Weekdays of Advent.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Mary\, Queen of All Saints family bulletin\, Dec 20\, 20
- 26\, page 3. https://container.parishesonline.com/bulletins/14/1348/2026
- 1220B.pdf\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+LOCATION:Mary\, Queen of All Saints Family of Parishes
+DESCRIPTION:Church not specified in bulletin.\nSource: Mary\, Queen of Al
+ l Saints family bulletin\, Dec 27\, 2026\, page 3. https://container.par
+ ishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-lit8c3eca-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Advent Evening Mass at Our Lady of Victory
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T200000
-LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:Weekdays of Advent.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Mary\, Queen of All Saints family bulletin\, Dec 20\, 20
- 26\, page 3. https://container.parishesonline.com/bulletins/14/1348/2026
- 1220B.pdf\nUnofficial. Check the bulletin before you go.
+UID:SW-3-con42746e-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20270101T160000
+DTEND;TZID=America/New_York:20270101T170000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
+LOCATION:Mary\, Queen of All Saints Family of Parishes
+DESCRIPTION:First Friday of the month\; church not specified.\nSource: Ma
+ ry\, Queen of All Saints family bulletin\, Dec 27\, 2026\, page 3. https
+ ://container.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-lit08c752-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Advent Evening Mass at Our Lady of Victory
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T200000
-LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:Weekdays of Advent.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Mary\, Queen of All Saints family bulletin\, Dec 20\, 20
- 26\, page 3. https://container.parishesonline.com/bulletins/14/1348/2026
- 1220B.pdf\nUnofficial. Check the bulletin before you go.
+UID:SW-3-con13e50b-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261226T084500
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:Mary\, Queen of All Saints Family of Parishes
+DESCRIPTION:Or by appointment\; church not specified.\nSource: Mary\, Que
+ en of All Saints family bulletin\, Dec 27\, 2026\, page 3. https://conta
+ iner.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-litaa3cc3-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Mass at Our Lady of Victory
-DTSTART;TZID=America/New_York:20261224T150000
-DTEND;TZID=America/New_York:20261224T160000
-LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
- , Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. https:/
- /container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUnofficia
- l. Check the bulletin before you go.
+UID:SW-3-con756480-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T143000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:Mary\, Queen of All Saints Family of Parishes
+DESCRIPTION:Church not specified in bulletin.\nSource: Mary\, Queen of Al
+ l Saints family bulletin\, Dec 27\, 2026\, page 3. https://container.par
+ ishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-lit2986c1-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Mass at Our Lady of Victory
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
- , Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. https:/
- /container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-lit008a77-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Mass at Our Lady of Victory
-DTSTART;TZID=America/New_York:20261224T230000
-DTEND;TZID=America/New_York:20261225T000000
-LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
- , Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. https:/
- /container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-lita089fc-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at Our Lady of Victory
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
- , Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. https:/
- /container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-youdc594f-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Junior High Youth Meeting at Our Lady of Victory
-DTSTART;TZID=America/New_York:20261227T090000
-DTEND;TZID=America/New_York:20261227T120000
-LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:7th and 8th graders\, theme Faith.\nSource: Mary\, Queen of A
- ll Saints family bulletin\, Dec 20\, 2026\, page 9. https://container.pa
- rishesonline.com/bulletins/14/1348/20261220B.pdf\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-dea22c6fa-20261230@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Boys Volleyball Sign-Up Deadline at Our Lady of Victory
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:Grades 3 to 8\, register at olvdelhi.org.\nNo time printed.\n
- Source: Mary\, Queen of All Saints family bulletin\, Dec 20\, 2026\, pag
- e 7. https://container.parishesonline.com/bulletins/14/1348/20261220B.pd
- f\nUnofficial. Check the bulletin before you go.
+UID:SW-3-con8848f0-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:Mary\, Queen of All Saints Family of Parishes
+DESCRIPTION:Church not specified in bulletin.\nSource: Mary\, Queen of Al
+ l Saints family bulletin\, Dec 27\, 2026\, page 3. https://container.par
+ ishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-ado70d1fa-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Adoration at Our Lady of Victory
 DTSTART;TZID=America/New_York:20261221T090000
 DTEND;TZID=America/New_York:20261221T190000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
 LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:Source: Mary\, Queen of All Saints family bulletin\, Dec 20\,
-  2026\, page 3. https://container.parishesonline.com/bulletins/14/1348/2
- 0261220B.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Weekly Eucharistic adoration.\nSource: Mary\, Queen of All Sa
+ ints family bulletin\, Dec 27\, 2026\, page 3. https://container.parishe
+ sonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the bulle
+ tin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-adoa63518-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Holy Hour of Reparation at Our Lady of Victory
 DTSTART;TZID=America/New_York:20261223T150000
 DTEND;TZID=America/New_York:20261223T160000
 RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270216T045959Z
 LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:Source: Mary\, Queen of All Saints family bulletin\, Dec 20\,
-  2026\, page 3. https://container.parishesonline.com/bulletins/14/1348/2
- 0261220B.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Fourth Wednesday of the month.\nSource: Mary\, Queen of All S
+ aints family bulletin\, Dec 27\, 2026\, page 3. https://container.parish
+ esonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-ado767a88-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Holy Hour for the Dying at Our Lady of Victory
 DTSTART;TZID=America/New_York:20261225T183000
 DTEND;TZID=America/New_York:20261225T193000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
 LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:Source: Mary\, Queen of All Saints family bulletin\, Dec 20\,
-  2026\, page 3. https://container.parishesonline.com/bulletins/14/1348/2
- 0261220B.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Weekly holy hour.\nSource: Mary\, Queen of All Saints family 
+ bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/
+ bulletins/14/1348/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-litc9afd7-20270105@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Mother's Mass at Our Lady of Victory
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
 RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270216T045959Z
 LOCATION:Our Lady of Victory\, 810 Neeb Rd\, Cincinnati\, OH 45233
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
- , Queen of All Saints family bulletin\, Dec 20\, 2026\, page 3. https://
- container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:First Tuesday of the month.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Mary\, Queen of All Saints family bulletin\, Dec
+  27\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/1
+ 348/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-fel75a9f8-20270113@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Men for Christ
-DTSTART;TZID=America/New_York:20270113T190000
-DTEND;TZID=America/New_York:20270113T200000
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270216T045959Z
-LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:Video\, faith sharing and prayer\; contact Ron Lewis.\nSource
- : Mary\, Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. 
- https://container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-fel39c83a-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:SW-3-felfc4a21-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Men for Christ
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T200000
-RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270216T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270216T045959Z
 LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:Video\, faith sharing and prayer\; contact Ron Lewis.\nSource
- : Mary\, Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. 
- https://container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUn
- official. Check the bulletin before you go.
+DESCRIPTION:Video\, discussion and prayer\; all men invited.\nSource: Mar
+ y\, Queen of All Saints family bulletin\, Dec 27\, 2026\, page 13. https
+ ://container.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

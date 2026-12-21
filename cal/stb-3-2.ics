@@ -24,80 +24,151 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-3-ado096298-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Adoration Hours
-DTSTART;TZID=America/New_York:20261224T130000
-DTEND;TZID=America/New_York:20261224T171500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
-LOCATION:Athens Catholic Community Family of Parishes
-DESCRIPTION:Weekly adoration hours.\nSource: Athens Catholic Community fa
- mily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/2848
- /bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+UID:STB-3-lit47ebb0-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Eve Mass at St. Paul
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. Paul\, St. Paul\, Athens\, OH
+DESCRIPTION:Intention: George Krajnak.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Athens Catholic Community family bulletin\, Dec 2
+ 0\, 2026\, page 2. https://files.ecatholic.com/2848/bulletins/20261220.p
+ df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:STB-3-ado260c92-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Adoration Hours
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
+UID:STB-3-litcdecf9-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Day Mass at St. Paul
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Paul\, St. Paul\, Athens\, OH
+DESCRIPTION:Intention: Rob Thomas.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Athens Catholic Community family bulletin\, Dec 20\, 
+ 2026\, page 2. https://files.ecatholic.com/2848/bulletins/20261220.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-fel0e4269-20261227@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Donut Hours at St. Paul
+DTSTART;TZID=America/New_York:20261227T093000
+DTEND;TZID=America/New_York:20261227T103000
+LOCATION:St. Paul\, St. Paul\, Athens\, OH
+DESCRIPTION:Fellowship after Sunday Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Athens Catholic Community family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/2848/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-youdbd7d0-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:New Year's Eve Party
+DTSTART;TZID=America/New_York:20270101T000000
+DTEND;TZID=America/New_York:20270101T010000
 LOCATION:Athens Catholic Community Family of Parishes
-DESCRIPTION:Weekly adoration hours.\nSource: Athens Catholic Community fa
- mily bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/2848
- /bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Frassati Fellowship party in HFC Hall.\nSource: Athens Cathol
+ ic Community family bulletin\, Dec 20\, 2026\, page 2. https://files.eca
+ tholic.com/2848/bulletins/20261220.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-lit525bbf-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Mass at St. Paul
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Paul\, St. Paul\, Athens\, OH
+DESCRIPTION:New Year's Day Mass\; brunch follows.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: Athens Catholic Community family bulle
+ tin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/2848/bulletins
+ /20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-fel63327f-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:World Day of Peace Brunch at St. Paul
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Msgr. Kish Hall\, St. Paul\, St. Paul\, Athens\, OH
+DESCRIPTION:International brunch\; bring a dish for potluck.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Athens Catholic Community f
+ amily bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/284
+ 8/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-cone624cd-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T113000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
-DESCRIPTION:Regular weekly confession\; also by appointment.\nEnd time no
- t printed\, so it is set to 30 minutes.\nSource: Athens Catholic Communi
- ty family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com
- /2848/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Also offered by appointment.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: Athens Catholic Community family bulletin\,
+  Dec 20\, 2026\, page 1. https://files.ecatholic.com/2848/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-con44d9b1-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T110000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
-DESCRIPTION:Regular weekly confession\; also by appointment.\nSource: Ath
- ens Catholic Community family bulletin\, Dec 13\, 2026\, page 1. https:/
- /files.ecatholic.com/2848/bulletins/20261213.pdf\nUnofficial. Check the 
- bulletin before you go.
+DESCRIPTION:Also offered by appointment.\nSource: Athens Catholic Communi
+ ty family bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com
+ /2848/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-conbc8eda-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
-DESCRIPTION:Regular weekly confession\; also by appointment.\nSource: Ath
- ens Catholic Community family bulletin\, Dec 13\, 2026\, page 1. https:/
- /files.ecatholic.com/2848/bulletins/20261213.pdf\nUnofficial. Check the 
- bulletin before you go.
+DESCRIPTION:Also offered by appointment.\nSource: Athens Catholic Communi
+ ty family bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com
+ /2848/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-con93d256-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261227T170000
 DTEND;TZID=America/New_York:20261227T174500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Cancelled until week of Jan 10.\nSource: Athens Catholic Comm
- unity family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.
- com/2848/bulletins/20261213.pdf\nUnofficial. Check the bulletin before y
+ unity family bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.
+ com/2848/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
  ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-ado096298-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20261224T130000
+DTEND;TZID=America/New_York:20261224T171500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Source: Athens Catholic Community family bulletin\, Dec 20\, 
+ 2026\, page 1. https://files.ecatholic.com/2848/bulletins/20261220.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-3-ado260c92-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
+LOCATION:Athens Catholic Community Family of Parishes
+DESCRIPTION:Source: Athens Catholic Community family bulletin\, Dec 20\, 
+ 2026\, page 1. https://files.ecatholic.com/2848/bulletins/20261220.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

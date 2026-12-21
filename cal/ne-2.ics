@@ -24,106 +24,316 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-2-lite8e99b-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Mass at St. Raphael
-DTSTART;TZID=America/New_York:20261224T121000
-DTEND;TZID=America/New_York:20261224T131000
-LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Rose family bulletin\, Dec 20\, 2026\, page 3. https
- ://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-lit20e8b4-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at St. Bernard
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Rose family bulletin\, Dec 20\, 2026\, page 3. https
- ://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-2-litbeac08-20261231@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Mass Canceled at St. Raphael
 DTSTART;TZID=America/New_York:20261231T121000
 DTEND;TZID=America/New_York:20261231T131000
 LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
-DESCRIPTION:New Year's Eve noon Mass canceled.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Rose family bulletin\, Dec 20\, 2026\
- , page 5. https://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Vigil Mass canceled.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, page 3. http
+ s://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-lit2e4586-20261231@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Vigil Mass at St. Bernard
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
-DESCRIPTION:Solemnity of Mary vigil Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Rose family bulletin\, Dec 20\, 2026\, pag
- e 5. https://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:Holy Day vigil Mass for Solemnity of Mary.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Rose family bulletin\, Dec 27
+ \, 2026\, page 3. https://files.ecatholic.com/37798/bulletins/20261227.p
+ df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-lit95f865-20261231@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Vigil Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:St. Charles Borromeo\, 31 N Chillicothe St\, South Charleston\, 
  OH 45368
-DESCRIPTION:Solemnity of Mary vigil Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Rose family bulletin\, Dec 20\, 2026\, pag
- e 5. https://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, page 3. http
+ s://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-lit56eb7a-20261231@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Vigil Mass (Spanish) at St. Teresa of the Child Jesus
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
  d\, OH 45503
-DESCRIPTION:Solemnity of Mary vigil Mass in Spanish.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. Rose family bulletin\, Dec 20\,
-  2026\, page 5. https://files.ecatholic.com/37798/bulletins/20261220.pdf
- \nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day vigil Mass in Spanish.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, p
+ age 3. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-lit4f18d7-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:No Mass at St. Bernard
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
+DESCRIPTION:No Mass on Solemnity of Mary.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-lit445df4-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Solemnity of Mary Mass at St. Raphael
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
-DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Rose family bulletin\, Dec 20\, 2026\, page
-  5. https://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:Holy Day Mass\; holy-day box says 10:30 p.m.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Rose family bulletin\, Dec 
+ 27\, 2026\, page 3. https://files.ecatholic.com/37798/bulletins/20261227
+ .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-litbde967-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Solemnity of Mary Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Joseph\, 801 Kenton St\, Springfield\, OH 45505
-DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Rose family bulletin\, Dec 20\, 2026\, page
-  5. https://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial
+DESCRIPTION:Holy Day Mass\; holy-day box says 11:00 p.m.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Rose family bulletin\, Dec 
+ 27\, 2026\, page 3. https://files.ecatholic.com/37798/bulletins/20261227
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-conf61467-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation at St. Bernard
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,FR;UNTIL=20270215
+LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
+DESCRIPTION:After 9:00 a.m. Mass.\nNo time printed.\nSource: St. Rose fam
+ ily bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/37798
+ /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-con6527b9-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation at St. Teresa of the Child Jesus
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
+ d\, OH 45503
+DESCRIPTION:Weekly confession.\nSource: St. Rose family bulletin\, Dec 27
+ \, 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261227.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-con3c3421-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation at St. Bernard
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
+DESCRIPTION:Weekly confession.\nSource: St. Rose family bulletin\, Dec 27
+ \, 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261227.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-con78b925-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation at St. Raphael
+DTSTART;TZID=America/New_York:20261222T170000
+DTEND;TZID=America/New_York:20261222T174500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
+DESCRIPTION:Weekly confession.\nSource: St. Rose family bulletin\, Dec 27
+ \, 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261227.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-con8021db-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Reconciliation at St. Raphael
+DTSTART;TZID=America/New_York:20261223T113000
+DTEND;TZID=America/New_York:20261223T120000
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270216T045959Z
+LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
+DESCRIPTION:Weekly confession.\nSource: St. Rose family bulletin\, Dec 27
+ \, 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261227.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-ado000711-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Eucharistic Adoration at St. Teresa of the Child Jesus
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
+ d\, OH 45503
+DESCRIPTION:Weekly adoration.\nSource: St. Rose family bulletin\, Dec 27\
+ , 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261227.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-ado3ed9a8-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Eucharistic Adoration at St. Raphael
+DTSTART;TZID=America/New_York:20261222T160000
+DTEND;TZID=America/New_York:20261222T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
+DESCRIPTION:Weekly adoration.\nSource: St. Rose family bulletin\, Dec 27\
+ , 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261227.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-adob6082b-20270103@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Eucharistic Adoration at St. Bernard
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T120000
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270216T045959Z
+LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
+DESCRIPTION:First Sunday adoration.\nSource: St. Rose family bulletin\, D
+ ec 27\, 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-litb9a8b8-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:First Friday Mass and Adoration at St. Teresa of the Child Jesus
+DTSTART;TZID=America/New_York:20270101T183000
+DTEND;TZID=America/New_York:20270101T193000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
+LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
+ d\, OH 45503
+DESCRIPTION:Spanish\; Mass and adoration.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, pag
+ e 2. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-lit511ec7-20270102@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Holy Rosary and Mass at St. Teresa of the Child Jesus
+DTSTART;TZID=America/New_York:20270102T060000
+DTEND;TZID=America/New_York:20270102T070000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270216T045959Z
+LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
+ d\, OH 45503
+DESCRIPTION:Spanish\; first Saturday.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, page 2.
+  https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-eve4f1a25-20270117@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Rosario de Schoenstatt at St. Bernard
+DTSTART;TZID=America/New_York:20270117T150000
+DTEND;TZID=America/New_York:20270117T160000
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270216T045959Z
+LOCATION:Salón Metzdorf\, St. Bernard\, 910 Lagonda Ave\, Springfield\, O
+ H 45503
+DESCRIPTION:Spanish\; third Sunday monthly.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, p
+ age 6. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-eve9052d3-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Estudio Bíblico at St. Bernard
+DTSTART;TZID=America/New_York:20261222T100000
+DTEND;TZID=America/New_York:20261222T110000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+LOCATION:Salón Metzdorf\, St. Bernard\, 910 Lagonda Ave\, Springfield\, O
+ H 45503
+DESCRIPTION:Spanish Bible study\; contact Aileen Dundon 937-215-0765.\nEn
+ d time not printed\, so it is set to 1 hour.\nSource: St. Rose family bu
+ lletin\, Dec 27\, 2026\, page 6. https://files.ecatholic.com/37798/bulle
+ tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-eve892462-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Rosario at St. Bernard
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
+DESCRIPTION:Spanish\; after weekday Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, pag
+ e 6. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-evec20719-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Éxodo 90 at St. Teresa of the Child Jesus
+DTSTART;TZID=America/New_York:20261223T200000
+DTEND;TZID=America/New_York:20261223T210000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+LOCATION:Basement\, St. Teresa of the Child Jesus\, 1827 N Limestone St\,
+  Springfield\, OH 45503
+DESCRIPTION:Spanish\; Éxodo 90 meetings.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, page
+  6. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficial
  . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NE-2-eve80672f-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Éxodo 90 at St. Bernard
+DTSTART;TZID=America/New_York:20261226T080000
+DTEND;TZID=America/New_York:20261226T090000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:Metzdorf Hall\, St. Bernard\, 910 Lagonda Ave\, Springfield\, OH
+  45503
+DESCRIPTION:Spanish\; Éxodo 90 meetings.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, page
+  6. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-evec19907-20270102@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Grupo Católico de Oración y Estudio Para Hombres at St. Bernard
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T103000
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270216T045959Z
+LOCATION:Salón Metzdorf\, St. Bernard\, 910 Lagonda Ave\, Springfield\, O
+ H 45503
+DESCRIPTION:Spanish\; men's prayer and study group.\nSource: St. Rose fam
+ ily bulletin\, Dec 27\, 2026\, page 6. https://files.ecatholic.com/37798
+ /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-con724b12-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Santo Rosario y Confesiones at St. Teresa of the Child Jesus
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
+ d\, OH 45503
+DESCRIPTION:Spanish\; rosary and confessions.\nEnd time not printed\, so 
+ it is set to 30 minutes.\nSource: St. Rose family bulletin\, Dec 27\, 20
+ 26\, page 6. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-2-conb65e19-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confessions at St. Bernard
 DTSTART;TZID=America/New_York:20261221T073000
 DTEND;TZID=America/New_York:20261221T080000
@@ -131,13 +341,13 @@ RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
 DESCRIPTION:Before 8:00 AM Mass.\nStart time worked out from the Mass tim
  e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
- St. Rose family bulletin\, Dec 20\, 2026\, page 4. https://files.ecathol
- ic.com/37798/bulletins/20261220.pdf\nUnofficial. Check the bulletin befo
+ St. Rose family bulletin\, Dec 27\, 2026\, page 4. https://files.ecathol
+ ic.com/37798/bulletins/20261227.pdf\nUnofficial. Check the bulletin befo
  re you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-con707a8e-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confessions at St. Bernard
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T180000
@@ -145,13 +355,13 @@ RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
 DESCRIPTION:Before 6:00 PM Mass.\nStart time worked out from the Mass tim
  e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
- St. Rose family bulletin\, Dec 20\, 2026\, page 4. https://files.ecathol
- ic.com/37798/bulletins/20261220.pdf\nUnofficial. Check the bulletin befo
+ St. Rose family bulletin\, Dec 27\, 2026\, page 4. https://files.ecathol
+ ic.com/37798/bulletins/20261227.pdf\nUnofficial. Check the bulletin befo
  re you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-2-con6527b9-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:NE-2-con58531e-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Confessions at St. Teresa of the Child Jesus
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T200000
@@ -159,12 +369,12 @@ RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
  d\, OH 45503
 DESCRIPTION:Weekly confessions.\nSource: St. Rose family bulletin\, Dec 2
- 0\, 2026\, page 4. https://files.ecatholic.com/37798/bulletins/20261220.
+ 7\, 2026\, page 4. https://files.ecatholic.com/37798/bulletins/20261227.
  pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-ado543037-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Eucharistic Adoration at St. Teresa of the Child Jesus
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
@@ -172,13 +382,13 @@ RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270215
 LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
  d\, OH 45503
 DESCRIPTION:After 10:00 AM Mass until 8:00 PM\; Benediction 8:00 PM.\nNo 
- time printed.\nSource: St. Rose family bulletin\, Dec 20\, 2026\, page 4
- . https://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial. 
+ time printed.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, page 4
+ . https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficial. 
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-con343e3a-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confessions at St. Raphael
 DTSTART;TZID=America/New_York:20261224T113000
 DTEND;TZID=America/New_York:20261224T120000
@@ -186,13 +396,13 @@ RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
 LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
 DESCRIPTION:Before 12:10 PM Mass.\nStart time worked out from the Mass ti
  me printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource:
-  St. Rose family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatho
- lic.com/37798/bulletins/20261220.pdf\nUnofficial. Check the bulletin bef
+  St. Rose family bulletin\, Dec 27\, 2026\, page 4. https://files.ecatho
+ lic.com/37798/bulletins/20261227.pdf\nUnofficial. Check the bulletin bef
  ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-conea70ec-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confessions at St. Raphael
 DTSTART;TZID=America/New_York:20261225T113000
 DTEND;TZID=America/New_York:20261225T120000
@@ -200,13 +410,13 @@ RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
 LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
 DESCRIPTION:Before 12:10 PM Mass.\nStart time worked out from the Mass ti
  me printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource:
-  St. Rose family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatho
- lic.com/37798/bulletins/20261220.pdf\nUnofficial. Check the bulletin bef
+  St. Rose family bulletin\, Dec 27\, 2026\, page 4. https://files.ecatho
+ lic.com/37798/bulletins/20261227.pdf\nUnofficial. Check the bulletin bef
  ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-adof606d8-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Holy Hour at St. Teresa of the Child Jesus
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
@@ -214,13 +424,13 @@ RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270215
 LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
  d\, OH 45503
 DESCRIPTION:After 8:00 AM Mass until 9:30 AM.\nNo time printed.\nSource: 
- St. Rose family bulletin\, Dec 20\, 2026\, page 4. https://files.ecathol
- ic.com/37798/bulletins/20261220.pdf\nUnofficial. Check the bulletin befo
+ St. Rose family bulletin\, Dec 27\, 2026\, page 4. https://files.ecathol
+ ic.com/37798/bulletins/20261227.pdf\nUnofficial. Check the bulletin befo
  re you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-con652ce6-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confessions at St. Teresa of the Child Jesus
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
@@ -228,25 +438,25 @@ RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270215
 LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
  d\, OH 45503
 DESCRIPTION:During Holy Hour adoration.\nNo time printed.\nSource: St. Ro
- se family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com
- /37798/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
+ se family bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com
+ /37798/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you
   go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-adoc8ed22-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Eucharistic Adoration at St. Raphael
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
 LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
 DESCRIPTION:First Friday adoration.\nSource: St. Rose family bulletin\, D
- ec 20\, 2026\, page 4. https://files.ecatholic.com/37798/bulletins/20261
- 220.pdf\nUnofficial. Check the bulletin before you go.
+ ec 27\, 2026\, page 4. https://files.ecatholic.com/37798/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-con16d43b-20270109@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Saturday Evening Confessions at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270109T160000
 DTEND;TZID=America/New_York:20270109T163000
@@ -254,265 +464,8 @@ RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270216T045959Z
 LOCATION:St. Charles Borromeo\, 31 N Chillicothe St\, South Charleston\, 
  OH 45368
 DESCRIPTION:Second Saturday of the month.\nEnd time not printed\, so it i
- s set to 30 minutes.\nSource: St. Rose family bulletin\, Dec 20\, 2026\,
-  page 4. https://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnoff
+ s set to 30 minutes.\nSource: St. Rose family bulletin\, Dec 27\, 2026\,
+  page 4. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnoff
  icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-ado5256db-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Weekly Eucharistic Guardians at St. Teresa of the Child Jesus
-DTSTART;TZID=America/New_York:20261223T110000
-DTEND;TZID=America/New_York:20261223T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:Sign up\; starts January 6th.\nSource: St. Rose family bullet
- in\, Dec 20\, 2026\, page 7. https://files.ecatholic.com/37798/bulletins
- /20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-con724b12-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Santo Rosario y Confesiones at St. Teresa of the Child Jesus
-DTSTART;TZID=America/New_York:20261223T183000
-DTEND;TZID=America/New_York:20261223T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:Spanish rosary and confessions.\nEnd time not printed\, so it
-  is set to 30 minutes.\nSource: St. Rose family bulletin\, Dec 20\, 2026
- \, page 8. https://files.ecatholic.com/37798/bulletins/20261220.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-ado000711-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Adoración at St. Teresa of the Child Jesus
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:Spanish adoration.\nSource: St. Rose family bulletin\, Dec 20
- \, 2026\, page 8. https://files.ecatholic.com/37798/bulletins/20261220.p
- df\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-evec20719-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Éxodo 90 at St. Teresa of the Child Jesus
-DTSTART;TZID=America/New_York:20261223T200000
-DTEND;TZID=America/New_York:20261223T210000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
-LOCATION:Basement\, St. Teresa of the Child Jesus\, 1827 N Limestone St\,
-  Springfield\, OH 45503
-DESCRIPTION:Men's Éxodo 90 meeting.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Rose family bulletin\, Dec 20\, 2026\, page 8. h
- ttps://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-eve892462-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Rosario at St. Bernard
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
-LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
-DESCRIPTION:Rosary before weekend Masses\; Spanish.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Rose family bulletin\, Dec 20\, 
- 2026\, page 8. https://files.ecatholic.com/37798/bulletins/20261220.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-eve9052d3-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Estudio Bíblico at St. Bernard
-DTSTART;TZID=America/New_York:20261222T100000
-DTEND;TZID=America/New_York:20261222T110000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
-LOCATION:Salón Metzdorf\, St. Bernard\, 910 Lagonda Ave\, Springfield\, O
- H 45503
-DESCRIPTION:Bible study\; Aileen Dundon 937-215-0765.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Rose family bulletin\, Dec 20\
- , 2026\, page 8. https://files.ecatholic.com/37798/bulletins/20261220.pd
- f\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-eve80672f-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Éxodo 90 at St. Bernard
-DTSTART;TZID=America/New_York:20261226T080000
-DTEND;TZID=America/New_York:20261226T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
-LOCATION:Metzdorf Hall\, St. Bernard\, 910 Lagonda Ave\, Springfield\, OH
-  45503
-DESCRIPTION:Éxodo 90 meeting.\nEnd time not printed\, so it is set to 1 h
- our.\nSource: St. Rose family bulletin\, Dec 20\, 2026\, page 8. https:/
- /files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-evec19907-20270102@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Grupo de Oración y Estudio Para Hombres at St. Bernard
-DTSTART;TZID=America/New_York:20270102T090000
-DTEND;TZID=America/New_York:20270102T103000
-RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270216T045959Z
-LOCATION:Salón Metzdorf\, St. Bernard\, 910 Lagonda Ave\, Springfield\, O
- H 45503
-DESCRIPTION:Men's prayer and study group.\nSource: St. Rose family bullet
- in\, Dec 20\, 2026\, page 8. https://files.ecatholic.com/37798/bulletins
- /20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-eve4f1a25-20270117@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Rosario de Schoenstatt at St. Bernard
-DTSTART;TZID=America/New_York:20270117T150000
-DTEND;TZID=America/New_York:20270117T160000
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270216T045959Z
-LOCATION:Salón Metzdorf\, St. Bernard\, 910 Lagonda Ave\, Springfield\, O
- H 45503
-DESCRIPTION:Schoenstatt Rosary.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Rose family bulletin\, Dec 20\, 2026\, page 8. https
- ://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-con183816-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Teresa of the Child Jesus
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:Source: St. Rose family bulletin\, Dec 20\, 2026\, page 2. ht
- tps://files.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-con9f1e0c-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Bernard
-DTSTART;TZID=America/New_York:20261221T093000
-DTEND;TZID=America/New_York:20261221T100000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,FR;UNTIL=20270216T045959Z
-LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
-DESCRIPTION:After the 9 a.m. Mass\; through Dec 31\, new times Jan 1.\nSt
- art time worked out from the Mass time printed.\nEnd time not printed\, 
- so it is set to 30 minutes.\nSource: St. Rose family bulletin\, Dec 20\,
-  2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261220.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-con3c3421-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Bernard
-DTSTART;TZID=America/New_York:20261226T153000
-DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
-LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
-DESCRIPTION:Through Dec 31\; new weekday schedule from Jan 1 on page 4.\n
- Source: St. Rose family bulletin\, Dec 20\, 2026\, page 2. https://files
- .ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-con78b925-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Raphael
-DTSTART;TZID=America/New_York:20261222T170000
-DTEND;TZID=America/New_York:20261222T174500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
-LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
-DESCRIPTION:Through Dec 31\; new weekday schedule from Jan 1 on page 4.\n
- Source: St. Rose family bulletin\, Dec 20\, 2026\, page 2. https://files
- .ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-con8021db-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Confession at St. Raphael
-DTSTART;TZID=America/New_York:20261223T113000
-DTEND;TZID=America/New_York:20261223T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270216T045959Z
-LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
-DESCRIPTION:Through Dec 31\; new weekday schedule from Jan 1 on page 4.\n
- Source: St. Rose family bulletin\, Dec 20\, 2026\, page 2. https://files
- .ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-ado8c4bb0-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Eucharistic Adoration at St. Teresa of the Child Jesus
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:Through Dec 31\; from Jan 1 it starts after the 10 a.m. Mass.
- \nSource: St. Rose family bulletin\, Dec 20\, 2026\, page 2. https://fil
- es.ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-ado3ed9a8-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Eucharistic Adoration at St. Raphael
-DTSTART;TZID=America/New_York:20261222T160000
-DTEND;TZID=America/New_York:20261222T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
-LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
-DESCRIPTION:Through Dec 31\; new weekday schedule from Jan 1 on page 4.\n
- Source: St. Rose family bulletin\, Dec 20\, 2026\, page 2. https://files
- .ecatholic.com/37798/bulletins/20261220.pdf\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-adob6082b-20270103@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Eucharistic Adoration at St. Bernard
-DTSTART;TZID=America/New_York:20270103T100000
-DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270216T045959Z
-LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
-DESCRIPTION:First Sunday of the month.\nSource: St. Rose family bulletin\
- , Dec 20\, 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20
- 261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-litb9a8b8-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:First Friday Mass and Adoration (Spanish) at St. Teresa of the Ch
- ild Jesus
-DTSTART;TZID=America/New_York:20270101T183000
-DTEND;TZID=America/New_York:20270101T193000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:New weekday schedule starts Jan 1\, see page 4.\nEnd time not
-  printed\, so it is set to 1 hour.\nSource: St. Rose family bulletin\, D
- ec 20\, 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261
- 220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-lit511ec7-20270102@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:First Saturday Rosary and Mass (Spanish) at St. Teresa of the Chi
- ld Jesus
-DTSTART;TZID=America/New_York:20270102T060000
-DTEND;TZID=America/New_York:20270102T070000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270216T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:New weekday schedule starts Jan 1\, see page 4.\nEnd time not
-  printed\, so it is set to 1 hour.\nSource: St. Rose family bulletin\, D
- ec 20\, 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261
- 220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

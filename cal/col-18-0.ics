@@ -24,16 +24,52 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-18-cond64df0-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Weekly Confession at Holy Trinity
+UID:COL-18-con92afbf-20261222@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Confession at Holy Trinity
+DTSTART;TZID=America/New_York:20261222T183000
+DTEND;TZID=America/New_York:20261222T190000
+LOCATION:Holy Trinity\, Holy Trinity\, Somerset\, OH
+DESCRIPTION:Christmas Confession until done.\nEnd time not printed\, so i
+ t is set to 30 minutes.\nSource: Holy Trinity - St. Joseph family bullet
+ in\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/12293/bulletins
+ /20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-18-litf38ce9-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Vigil of the Solemnity of the Nativity of the Lord at Holy Trinit
+ y
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:Holy Trinity\, Holy Trinity\, Somerset\, OH
+DESCRIPTION:With incense\; manger blessing.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Holy Trinity - St. Joseph family bulletin\, 
+ Dec 20\, 2026\, page 2. https://files.ecatholic.com/12293/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-18-litffb497-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Solemnity of the Nativity of the Lord at Holy Trinity
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Holy Trinity\, Holy Trinity\, Somerset\, OH
+DESCRIPTION:No incense\; only Christmas Day Mass.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: Holy Trinity - St. Joseph family bulle
+ tin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/12293/bulletin
+ s/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-18-con2a2aa1-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:Holy Trinity\, Holy Trinity\, Somerset\, OH
-DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
-  set to 30 minutes.\nSource: Holy Trinity - St. Joseph family bulletin\,
-  Dec 6\, 2026\, page 1. https://files.ecatholic.com/12293/bulletins/2026
- 1206.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Saturday confession.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: Holy Trinity - St. Joseph family bulletin\, Dec 20\
+ , 2026\, page 2. https://files.ecatholic.com/12293/bulletins/20261220.pd
+ f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

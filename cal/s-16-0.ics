@@ -25,64 +25,81 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-16-eve1c66eb-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Decorating at Sacred Heart
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T183000
-LOCATION:Sacred Heart\, 2733 Massachusetts Ave\, Cincinnati\, OH 45225
+LOCATION:Sacred Heart\, Sacred Heart\, 2733 Massachusetts Ave\, Cincinnat
+ i\, OH 45225
 DESCRIPTION:Anyone welcome to come and help.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Philip Neri family bulletin\, Dec 13\, 
- 2026\, page 2. https://www.oldstmarys.org/wp-content/uploads/OSMSH121320
+ t is set to 1 hour.\nSource: St. Philip Neri family bulletin\, Dec 20\, 
+ 2026\, page 2. https://www.oldstmarys.org/wp-content/uploads/OSMSH122020
  26.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-16-lit0a227c-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Mary\, Mother of God Mass at Sacred Heart
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Sacred Heart\, 2733 Massachusetts Ave\, Cincinnati\, OH 45225
+UID:S-16-lit45e385-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Day Mass (English) at Sacred Heart
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Sacred Heart\, Sacred Heart\, 2733 Massachusetts Ave\, Cincinnat
+ i\, OH 45225
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- hilip Neri family bulletin\, Dec 13\, 2026\, page 2. https://www.oldstma
- rys.org/wp-content/uploads/OSMSH12132026.pdf\nUnofficial. Check the bull
+ hilip Neri family bulletin\, Dec 20\, 2026\, page 2. https://www.oldstma
+ rys.org/wp-content/uploads/OSMSH12202026.pdf\nUnofficial. Check the bull
  etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-16-eveca1553-20270111@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Adult Conversion Class Resumes
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-LOCATION:St. Philip Neri Family of Parishes
-DESCRIPTION:No time printed.\nSource: St. Philip Neri family bulletin\, D
- ec 13\, 2026\, page 2. https://www.oldstmarys.org/wp-content/uploads/OSM
- SH12132026.pdf\nUnofficial. Check the bulletin before you go.
+UID:S-16-lit349992-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Day Mass (Sung Latin) at Sacred Heart
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Sacred Heart\, Sacred Heart\, 2733 Massachusetts Ave\, Cincinnat
+ i\, OH 45225
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ hilip Neri family bulletin\, Dec 20\, 2026\, page 2. https://www.oldstma
+ rys.org/wp-content/uploads/OSMSH12202026.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-16-dea6bbf72-20270106@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Maria for Life Diaper and Wipes Drive
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-LOCATION:St. Philip Neri Family of Parishes
-DESCRIPTION:Bring gifts with your ornament on Epiphany or the Sunday afte
- r.\nNo time printed.\nSource: St. Philip Neri family bulletin\, Dec 13\,
-  2026\, page 2. https://www.oldstmarys.org/wp-content/uploads/OSMSH12132
- 026.pdf\nUnofficial. Check the bulletin before you go.
+UID:S-16-lit0a227c-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:New Year's Day Mass (Sung Latin) at Sacred Heart
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Sacred Heart\, Sacred Heart\, 2733 Massachusetts Ave\, Cincinnat
+ i\, OH 45225
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ hilip Neri family bulletin\, Dec 20\, 2026\, page 2. https://www.oldstma
+ rys.org/wp-content/uploads/OSMSH12202026.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-16-eve9aa1ab-20270111@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Catholics United for the Faith at Sacred Heart
-DTSTART;TZID=America/New_York:20270111T190000
-DTEND;TZID=America/New_York:20270111T200000
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270216T045959Z
-LOCATION:School Building\, First Floor\, Sacred Heart\, 2733 Massachusett
- s Ave\, Cincinnati\, OH 45225
-DESCRIPTION:Dec 14: Lottie Hilgefort on Advent with the Blessed Mother.\n
- End time not printed\, so it is set to 1 hour.\nSource: St. Philip Neri 
- family bulletin\, Dec 13\, 2026\, page 2. https://www.oldstmarys.org/wp-
- content/uploads/OSMSH12132026.pdf\nUnofficial. Check the bulletin before
-  you go.
+UID:S-16-fel4d19a5-20270103@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Monthly Potluck Social at Sacred Heart
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Sacred Heart\, Sacred Heart\, 2733 Massachusetts Ave\, Cincinnat
+ i\, OH 45225
+DESCRIPTION:After 11:00 a.m. Mass\; bring favorite food or beverage.\nNo 
+ time printed.\nSource: St. Philip Neri family bulletin\, Dec 20\, 2026\,
+  page 2. https://www.oldstmarys.org/wp-content/uploads/OSMSH12202026.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-16-fele05421-20270206@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Women's Oratory at Sacred Heart
+DTSTART;TZID=America/New_York:20270206T100000
+DTEND;TZID=America/New_York:20270206T110000
+LOCATION:Sacred Heart\, Sacred Heart\, 2733 Massachusetts Ave\, Cincinnat
+ i\, OH 45225
+DESCRIPTION:Following First Saturday Mass.\nStart time worked out from th
+ e Mass time printed.\nEnd time not printed\, so it is set to 1 hour.\nSo
+ urce: St. Philip Neri family bulletin\, Dec 20\, 2026\, page 2. https://
+ www.oldstmarys.org/wp-content/uploads/OSMSH12202026.pdf\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

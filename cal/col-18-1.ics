@@ -23,4 +23,28 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-18-conf467cb-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261221T183000
+DTEND;TZID=America/New_York:20261221T190000
+LOCATION:St. Joseph\, St. Joseph\, Somerset\, OH
+DESCRIPTION:Christmas Confession until done.\nEnd time not printed\, so i
+ t is set to 30 minutes.\nSource: Holy Trinity - St. Joseph family bullet
+ in\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/12293/bulletins
+ /20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-18-litcbd71c-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Vigil of the Solemnity of the Nativity of the Lord at St. Joseph
+DTSTART;TZID=America/New_York:20261224T173000
+DTEND;TZID=America/New_York:20261224T183000
+LOCATION:St. Joseph\, St. Joseph\, Somerset\, OH
+DESCRIPTION:No incense\; manger blessing.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Holy Trinity - St. Joseph family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/12293/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

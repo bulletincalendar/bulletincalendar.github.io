@@ -24,53 +24,130 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:SE-7-lit67b43a-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Eve Mass at St. Elizabeth Ann Seton
+DTSTART;TZID=America/New_York:20261224T153000
+DTEND;TZID=America/New_York:20261224T163000
+LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-lit1d2b31-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Eve Mass at St. Elizabeth Ann Seton
+DTSTART;TZID=America/New_York:20261224T173000
+DTEND;TZID=America/New_York:20261224T183000
+LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-lit48683a-20261224@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Christmas Eve Mass at St. Elizabeth Ann Seton
+DTSTART;TZID=America/New_York:20261224T230000
+DTEND;TZID=America/New_York:20261225T000000
+LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-7-lit6037ff-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Christmas Day Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
 LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ary Magdalene family bulletin\, Dec 13\, 2026\, page 4. https://files.ec
- atholic.com/22409/bulletins/20261213.pdf\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-lit32f55f-20261231@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:New Year's Eve Mass (Mary\, Mother of God) at St. Elizabeth Ann S
+ eton
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, page 4. htt
+ ps://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-lit407449-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:New Year's Day Mass (Mary\, Mother of God) at St. Elizabeth Ann S
+ eton
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 
+ 20\, 2026\, page 4. https://files.ecatholic.com/22409/bulletins/20261220
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-evec930ab-20270111@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
+ h
+DTSTART;TZID=America/New_York:20270111T100000
+DTEND;TZID=America/New_York:20270111T123000
+LOCATION:St. Mary Magdalene Family of Parishes
+DESCRIPTION:Three sessions\; speaker Father David Endres.\nSource: St. Ma
+ ry Magdalene family bulletin\, Dec 20\, 2026\, page 5. https://files.eca
+ tholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-con733225-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Confession at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
-DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
- 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 13\, 2026\
- , page 3. https://files.ecatholic.com/22409/bulletins/20261213.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is 
+ set to 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 20\
+ , 2026\, page 3. https://files.ecatholic.com/22409/bulletins/20261220.pd
+ f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-7-adoc6961c-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:SE-7-ado07b6ba-20261225@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Eucharistic Exposition at St. Elizabeth Ann Seton
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T130000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270215
 LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
-DESCRIPTION:After the 8 a.m. Mass until 1 p.m.\nStart time worked out fro
- m the Mass time printed.\nSource: St. Mary Magdalene family bulletin\, D
- ec 13\, 2026\, page 3. https://files.ecatholic.com/22409/bulletins/20261
- 213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:After 8:00 a.m. Mass until 1:00 p.m.\nNo time printed.\nSourc
+ e: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, page 3. https://
+ files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-ado42f0e4-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Eucharistic Exposition at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T235900
+DTEND;TZID=America/New_York:20270101T190000
 RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
 LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
-DESCRIPTION:6 p.m. to midnight.\nSource: St. Mary Magdalene family bullet
- in\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/22409/bulletins
- /20261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:First Friday\, 6:00 p.m. to midnight\; Runs past midnight\, u
+ ntil 00:00 the next day.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, page 3. h
+ ttps://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

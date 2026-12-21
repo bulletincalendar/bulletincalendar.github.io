@@ -24,124 +24,40 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:C-6-eveb40e55-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Women's Bible Study at Queen of Peace
-DTSTART;TZID=America/New_York:20261221T120000
-DTEND;TZID=America/New_York:20261221T130000
-LOCATION:Queen of Peace\, 2550 Millville Ave\, Hamilton\, OH 45013
-DESCRIPTION:Women's Bible study.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Stephen family bulletin\, Dec 20\, 2026\, page 5. h
- ttps://files.ecatholic.com/38715/bulletins/20261220.pdf\nUnofficial. Che
- ck the bulletin before you go.
+UID:C-6-youb5c347-20270103@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:American Heritage Girls Meet and Greet at Queen of Peace
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Cafeteria\, Queen of Peace\, 2550 Millville Ave\, Hamilton\, OH 
+ 45013
+DESCRIPTION:Girls ages 5-18\; info meet and greet after Masses.\nNo time 
+ printed.\nSource: St. Stephen family bulletin\, Dec 27\, 2026\, page 12.
+  https://files.ecatholic.com/38715/bulletins/20261227.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-you4c354f-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Little Flowers / Blue Knights
-DTSTART;TZID=America/New_York:20261221T183000
-DTEND;TZID=America/New_York:20261221T193000
+UID:C-6-eve354cbd-20270110@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Spiritual Adoption Baby Shower
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 LOCATION:St. Stephen Family of Parishes
-DESCRIPTION:Fenmont youth groups.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Stephen family bulletin\, Dec 20\, 2026\, page 5. 
- https://files.ecatholic.com/38715/bulletins/20261220.pdf\nUnofficial. Ch
+DESCRIPTION:Baby items collected Jan 2-10 for Pathway to Hope.\nNo time p
+ rinted.\nSource: St. Stephen family bulletin\, Dec 27\, 2026\, page 11. 
+ https://files.ecatholic.com/38715/bulletins/20261227.pdf\nUnofficial. Ch
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-dea421371-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Article Deadline for 1/3 Articles
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+UID:C-6-eve0c54ec-20270116@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Pre-Baptismal Classes (Spanish)
+DTSTART;TZID=America/New_York:20270116T130000
+DTEND;TZID=America/New_York:20270116T160000
 LOCATION:St. Stephen Family of Parishes
-DESCRIPTION:Newsletter article submissions due.\nNo time printed.\nSource
- : St. Stephen family bulletin\, Dec 20\, 2026\, page 2. https://files.ec
- atholic.com/38715/bulletins/20261220.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-eve196c89-20261222@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Bible Study at Queen of Peace
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T200000
-LOCATION:Queen of Peace\, 2550 Millville Ave\, Hamilton\, OH 45013
-DESCRIPTION:Bible study.\nEnd time not printed\, so it is set to 1 hour.\
- nSource: St. Stephen family bulletin\, Dec 20\, 2026\, page 5. https://f
- iles.ecatholic.com/38715/bulletins/20261220.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-eve52729f-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Bible Study at Queen of Peace
-DTSTART;TZID=America/New_York:20261224T090000
-DTEND;TZID=America/New_York:20261224T100000
-LOCATION:Queen of Peace\, 2550 Millville Ave\, Hamilton\, OH 45013
-DESCRIPTION:Bible study.\nEnd time not printed\, so it is set to 1 hour.\
- nSource: St. Stephen family bulletin\, Dec 20\, 2026\, page 5. https://f
- iles.ecatholic.com/38715/bulletins/20261220.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-fel24a267-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Coffee Hour
-DTSTART;TZID=America/New_York:20261227T100000
-DTEND;TZID=America/New_York:20261227T110000
-LOCATION:St. Stephen Family of Parishes
-DESCRIPTION:Fenmont coffee hour.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Stephen family bulletin\, Dec 20\, 2026\, page 5. h
- ttps://files.ecatholic.com/38715/bulletins/20261220.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-litc54641-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:CLOW at Queen of Peace
-DTSTART;TZID=America/New_York:20261227T110000
-DTEND;TZID=America/New_York:20261227T120000
-LOCATION:Queen of Peace\, 2550 Millville Ave\, Hamilton\, OH 45013
-DESCRIPTION:CLOW\; printed time unclear in OCR.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Stephen family bulletin\, Dec 20\, 2
- 026\, page 5. https://files.ecatholic.com/38715/bulletins/20261220.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-dea6a0e19-20270113@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:RSVP Deadline: Annual Couples Mystery Dinner
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-LOCATION:St. Stephen Family of Parishes
-DESCRIPTION:RSVP for Jan 16 dinner.\nNo time printed.\nSource: St. Stephe
- n family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/
- 38715/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-fel5110e3-20270116@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Annual Couples Mystery Dinner
-DTSTART;TZID=America/New_York:20270116T160000
-DTEND;TZID=America/New_York:20270116T190000
-LOCATION:St. Mary Catholic Church\, Oxford
-DESCRIPTION:4 PM Mass\, 5-7 PM dinner.\nSource: St. Stephen family bullet
- in\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/38715/bulletins
- /20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-fel68d665-20261226@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Men's Prayer Group at Queen of Peace
-DTSTART;TZID=America/New_York:20261226T073000
-DTEND;TZID=America/New_York:20261226T090000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270216T045959Z
-LOCATION:St. Isidore's Hall\, Queen of Peace\, 2550 Millville Ave\, Hamil
- ton\, OH 45013
-DESCRIPTION:Prayer\, scripture\, discussion\, breakfast refreshments.\nSo
- urce: St. Stephen family bulletin\, Dec 20\, 2026\, page 5. https://file
- s.ecatholic.com/38715/bulletins/20261220.pdf\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Spanish pre-baptismal talks\; no class in December.\nSource: 
+ St. Stephen family bulletin\, Dec 27\, 2026\, page 13. https://files.eca
+ tholic.com/38715/bulletins/20261227.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 END:VCALENDAR

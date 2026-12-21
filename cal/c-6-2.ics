@@ -24,99 +24,39 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:C-6-evea8323f-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Outreach Meeting at St. Julie Billiart
-DTSTART;TZID=America/New_York:20261221T170000
-DTEND;TZID=America/New_York:20261221T180000
+UID:C-6-dea55e850-20261231@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Chiller Campaign Fundraising Goal Deadline at St. Julie Billiart
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
 LOCATION:St. Julie Billiart\, 224 Dayton St\, Hamilton\, OH 45011
-DESCRIPTION:Outreach committee meeting.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Stephen family bulletin\, Dec 20\, 2026\, pa
- ge 5. https://files.ecatholic.com/38715/bulletins/20261220.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-you4c354f-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Little Flowers / Blue Knights
-DTSTART;TZID=America/New_York:20261221T183000
-DTEND;TZID=America/New_York:20261221T193000
-LOCATION:St. Stephen Family of Parishes
-DESCRIPTION:Fenmont youth groups.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Stephen family bulletin\, Dec 20\, 2026\, page 5. 
- https://files.ecatholic.com/38715/bulletins/20261220.pdf\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-dea421371-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Article Deadline for 1/3 Articles
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-LOCATION:St. Stephen Family of Parishes
-DESCRIPTION:Newsletter article submissions due.\nNo time printed.\nSource
- : St. Stephen family bulletin\, Dec 20\, 2026\, page 2. https://files.ec
- atholic.com/38715/bulletins/20261220.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-lit7d353a-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:CLOW at St. Julie Billiart
-DTSTART;TZID=America/New_York:20261227T090000
-DTEND;TZID=America/New_York:20261227T100000
-LOCATION:St. Julie Billiart\, 224 Dayton St\, Hamilton\, OH 45011
-DESCRIPTION:CLOW as printed.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: St. Stephen family bulletin\, Dec 20\, 2026\, page 5. https
- ://files.ecatholic.com/38715/bulletins/20261220.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-fel24a267-20261227@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Coffee Hour
-DTSTART;TZID=America/New_York:20261227T100000
-DTEND;TZID=America/New_York:20261227T110000
-LOCATION:St. Stephen Family of Parishes
-DESCRIPTION:Fenmont coffee hour.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Stephen family bulletin\, Dec 20\, 2026\, page 5. h
- ttps://files.ecatholic.com/38715/bulletins/20261220.pdf\nUnofficial. Che
+DESCRIPTION:Goal $250\,000 for new chiller\; give by year end.\nNo time p
+ rinted.\nSource: St. Stephen family bulletin\, Dec 27\, 2026\, page 5. h
+ ttps://files.ecatholic.com/38715/bulletins/20261227.pdf\nUnofficial. Che
  ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-dea6a0e19-20270113@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:RSVP Deadline: Annual Couples Mystery Dinner
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+UID:C-6-eve354cbd-20270110@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Spiritual Adoption Baby Shower
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 LOCATION:St. Stephen Family of Parishes
-DESCRIPTION:RSVP for Jan 16 dinner.\nNo time printed.\nSource: St. Stephe
- n family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/
- 38715/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Baby items collected Jan 2-10 for Pathway to Hope.\nNo time p
+ rinted.\nSource: St. Stephen family bulletin\, Dec 27\, 2026\, page 11. 
+ https://files.ecatholic.com/38715/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-6-fel5110e3-20270116@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Annual Couples Mystery Dinner
-DTSTART;TZID=America/New_York:20270116T160000
-DTEND;TZID=America/New_York:20270116T190000
-LOCATION:St. Mary Catholic Church\, Oxford
-DESCRIPTION:4 PM Mass\, 5-7 PM dinner.\nSource: St. Stephen family bullet
- in\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/38715/bulletins
- /20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-6-eve72ee72-20270116@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Platicas Pre-Bautismales at St. Julie Billiart
+UID:C-6-eve0c54ec-20270116@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Pre-Baptismal Classes (Spanish)
 DTSTART;TZID=America/New_York:20270116T130000
 DTEND;TZID=America/New_York:20270116T160000
-LOCATION:Fenmont\, St. Julie Billiart\, 224 Dayton St\, Hamilton\, OH 450
- 11
-DESCRIPTION:Spanish baptism preparation for parents and godparents\; no c
- lass in December.\nSource: St. Stephen family bulletin\, Dec 20\, 2026\,
-  page 10. https://files.ecatholic.com/38715/bulletins/20261220.pdf\nUnof
- ficial. Check the bulletin before you go.
+LOCATION:St. Stephen Family of Parishes
+DESCRIPTION:Spanish pre-baptismal talks\; no class in December.\nSource: 
+ St. Stephen family bulletin\, Dec 27\, 2026\, page 13. https://files.eca
+ tholic.com/38715/bulletins/20261227.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 END:VCALENDAR

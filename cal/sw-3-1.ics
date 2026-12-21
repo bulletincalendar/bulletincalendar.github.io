@@ -24,108 +24,147 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-3-litb86069-20261224@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Eve Mass at St. Simon the Apostle
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
+UID:SW-3-lite98a7f-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Octave Day of the Nativity Mass at St. Simon the Apostle
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Simon the Apostle\, 825 Pontius Rd\, Cincinnati\, OH 45233
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
- , Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. https:/
- /container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Mary\, Queen of All Saints family bulletin\, Dec 27\, 2026\, 
+ page 3. https://container.parishesonline.com/bulletins/14/1348/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-lit4236f6-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at St. Simon the Apostle
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Simon the Apostle\, 825 Pontius Rd\, Cincinnati\, OH 45233
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
- , Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. https:/
- /container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-fel10a806-20270106@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Sandwich Makers for Our Daily Bread at St. Simon the Apostle
+UID:SW-3-evecedfd3-20270106@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Sandwich Makers Meeting at St. Simon the Apostle
 DTSTART;TZID=America/New_York:20270106T190000
-DTEND;TZID=America/New_York:20270106T200000
+DTEND;TZID=America/New_York:20270106T210000
 LOCATION:Plagge Hall\, St. Simon the Apostle\, 825 Pontius Rd\, Cincinnat
  i\, OH 45233
-DESCRIPTION:Women of St. Al's and St. Simon\; contact Pann Webb.\nEnd tim
- e not printed\, so it is set to 1 hour.\nSource: Mary\, Queen of All Sai
- nts family bulletin\, Dec 20\, 2026\, page 9. https://container.parishes
- online.com/bulletins/14/1348/20261220B.pdf\nUnofficial. Check the bullet
- in before you go.
+DESCRIPTION:Making sandwiches for Our Daily Bread.\nSource: Mary\, Queen 
+ of All Saints family bulletin\, Dec 27\, 2026\, page 9. https://containe
+ r.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-youe41d6f-20270131@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Youth Group: Friendship at St. Simon the Apostle
+DTSTART;TZID=America/New_York:20270131T180000
+DTEND;TZID=America/New_York:20270131T210000
+LOCATION:Plagge Hall\, St. Simon the Apostle\, 825 Pontius Rd\, Cincinnat
+ i\, OH 45233
+DESCRIPTION:Social hour and dinner 6-7pm\; meeting 7-9pm.\nSource: Mary\,
+  Queen of All Saints family bulletin\, Dec 27\, 2026\, page 9. https://c
+ ontainer.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-conc6835f-20261221@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261221T193000
+DTEND;TZID=America/New_York:20261221T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+LOCATION:Mary\, Queen of All Saints Family of Parishes
+DESCRIPTION:Church not specified in bulletin.\nSource: Mary\, Queen of Al
+ l Saints family bulletin\, Dec 27\, 2026\, page 3. https://container.par
+ ishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-conc56590-20270101@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:First Friday Confession at St. Simon the Apostle
+DTSTAMP:20261221T232702Z
+SUMMARY:Confession at St. Simon the Apostle
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
 LOCATION:St. Simon the Apostle\, 825 Pontius Rd\, Cincinnati\, OH 45233
-DESCRIPTION:Or by appointment.\nSource: Mary\, Queen of All Saints family
-  bulletin\, Dec 20\, 2026\, page 3. https://container.parishesonline.com
- /bulletins/14/1348/20261220B.pdf\nUnofficial. Check the bulletin before 
- you go.
+DESCRIPTION:First Friday of the month.\nSource: Mary\, Queen of All Saint
+ s family bulletin\, Dec 27\, 2026\, page 3. https://container.parisheson
+ line.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-litddb05b-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Regional Rosary at St. Simon the Apostle
-DTSTART;TZID=America/New_York:20261221T160000
-DTEND;TZID=America/New_York:20261221T170000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
-LOCATION:St. Simon the Apostle\, 825 Pontius Rd\, Cincinnati\, OH 45233
-DESCRIPTION:Our Lady of Fatima devotions.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: Mary\, Queen of All Saints family bulletin\, D
- ec 20\, 2026\, page 8. https://container.parishesonline.com/bulletins/14
- /1348/20261220B.pdf\nUnofficial. Check the bulletin before you go.
+UID:SW-3-con42746e-20270101@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20270101T160000
+DTEND;TZID=America/New_York:20270101T170000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
+LOCATION:Mary\, Queen of All Saints Family of Parishes
+DESCRIPTION:First Friday of the month\; church not specified.\nSource: Ma
+ ry\, Queen of All Saints family bulletin\, Dec 27\, 2026\, page 3. https
+ ://container.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-con13e50b-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261226T084500
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:Mary\, Queen of All Saints Family of Parishes
+DESCRIPTION:Or by appointment\; church not specified.\nSource: Mary\, Que
+ en of All Saints family bulletin\, Dec 27\, 2026\, page 3. https://conta
+ iner.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-con756480-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T143000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:Mary\, Queen of All Saints Family of Parishes
+DESCRIPTION:Church not specified in bulletin.\nSource: Mary\, Queen of Al
+ l Saints family bulletin\, Dec 27\, 2026\, page 3. https://container.par
+ ishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-con8848f0-20261226@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+LOCATION:Mary\, Queen of All Saints Family of Parishes
+DESCRIPTION:Church not specified in bulletin.\nSource: Mary\, Queen of Al
+ l Saints family bulletin\, Dec 27\, 2026\, page 3. https://container.par
+ ishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-fel095154-20270111@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Women's Ministry at St. Simon the Apostle
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T200000
 RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270216T045959Z
 LOCATION:Plagge Hall\, St. Simon the Apostle\, 825 Pontius Rd\, Cincinnat
  i\, OH 45233
-DESCRIPTION:Prayer\, fellowship and service\; next meeting Jan 11.\nEnd t
- ime not printed\, so it is set to 1 hour.\nSource: Mary\, Queen of All S
- aints family bulletin\, Dec 20\, 2026\, page 9. https://container.parish
- esonline.com/bulletins/14/1348/20261220B.pdf\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Prayer\, fellowship and service\; no commitment.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Mary\, Queen of All Saints 
+ family bulletin\, Dec 27\, 2026\, page 9. https://container.parishesonli
+ ne.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-fel75a9f8-20270113@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Men for Christ
-DTSTART;TZID=America/New_York:20270113T190000
-DTEND;TZID=America/New_York:20270113T200000
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270216T045959Z
-LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:Video\, faith sharing and prayer\; contact Ron Lewis.\nSource
- : Mary\, Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. 
- https://container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-fel39c83a-20261223@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:SW-3-felfc4a21-20261223@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Men for Christ
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T200000
-RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270216T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270216T045959Z
 LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:Video\, faith sharing and prayer\; contact Ron Lewis.\nSource
- : Mary\, Queen of All Saints family bulletin\, Dec 20\, 2026\, page 13. 
- https://container.parishesonline.com/bulletins/14/1348/20261220B.pdf\nUn
- official. Check the bulletin before you go.
+DESCRIPTION:Video\, discussion and prayer\; all men invited.\nSource: Mar
+ y\, Queen of All Saints family bulletin\, Dec 27\, 2026\, page 13. https
+ ://container.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,47 +24,33 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-3-ado0c0267-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Adoration Closed at St. Wendelin
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-LOCATION:St. Wendelin\, 2997 Fort Recovery-Minster Rd\, St Henry\, OH 458
- 83
-DESCRIPTION:Closed Dec 21 to Jan 1.\nNo time printed.\nSource: Saint Henr
- y Parish family bulletin\, Dec 20\, 2026\, page 5. https://container.par
- ishesonline.com/bulletins/14/1487/20261220B.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-3-ado33c00f-20270104@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+UID:NW-3-adof29a83-20270104@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
 SUMMARY:Adoration Resumes at St. Wendelin
-DTSTART;TZID=America/New_York:20270104T080000
-DTEND;TZID=America/New_York:20270104T090000
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
 LOCATION:St. Wendelin\, 2997 Fort Recovery-Minster Rd\, St Henry\, OH 458
  83
-DESCRIPTION:Reopens Jan 4 at 8 AM.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: Saint Henry Parish family bulletin\, Dec 20\, 2026\, 
- page 5. https://container.parishesonline.com/bulletins/14/1487/20261220B
- .pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Closed Dec 21–Jan 1\; normally open Mon–Fri.\nNo time printed
+ .\nSource: Saint Henry Parish family bulletin\, Dec 27\, 2026\, page 5. 
+ https://container.parishesonline.com/bulletins/14/1487/20261227B.pdf\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-3-lit7ee165-20261225@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
-SUMMARY:Christmas Day Mass at St. Wendelin
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:St. Wendelin\, 2997 Fort Recovery-Minster Rd\, St Henry\, OH 458
- 83
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Saint
-  Henry Parish family bulletin\, Dec 20\, 2026\, page 6. https://containe
- r.parishesonline.com/bulletins/14/1487/20261220B.pdf\nUnofficial. Check 
- the bulletin before you go.
+UID:NW-3-you71604a-20270124@bulletin-to-calendar
+DTSTAMP:20261221T232702Z
+SUMMARY:Schola Cantorum Sings at Mass
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Saint Henry Parish Family of Parishes
+DESCRIPTION:Youth choir sings at Mass.\nNo time printed.\nSource: Saint H
+ enry Parish family bulletin\, Dec 27\, 2026\, page 5. https://container.
+ parishesonline.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-3-ado5333b1-20261221@bulletin-to-calendar
-DTSTAMP:20261221T222307Z
+DTSTAMP:20261221T232702Z
 SUMMARY:Adoration at St. Wendelin
 DTSTART;TZID=America/New_York:20261221T080000
 DTEND;TZID=America/New_York:20261221T090000
@@ -73,7 +59,7 @@ LOCATION:St. Wendelin\, 2997 Fort Recovery-Minster Rd\, St Henry\, OH 458
  83
 DESCRIPTION:Open Monday 8 AM through Friday 5 PM.\nEnd time not printed\,
   so it is set to 1 hour.\nSource: Saint Henry Parish family bulletin\, D
- ec 20\, 2026\, page 2. https://container.parishesonline.com/bulletins/14
- /1487/20261220B.pdf\nUnofficial. Check the bulletin before you go.
+ ec 27\, 2026\, page 2. https://container.parishesonline.com/bulletins/14
+ /1487/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR
