@@ -24,197 +24,142 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-12-eve51d8a4-20261221@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:OCIA Session at Sacred Heart
-DTSTART;TZID=America/New_York:20261221T180000
-DTEND;TZID=America/New_York:20261221T193000
-LOCATION:Parish Office\, Sacred Heart\, Sacred Heart\, Coshocton\, OH
-DESCRIPTION:OCIA session.\nSource: Sacred Heart family bulletin\, Dec 20\
- , 2026\, page 7. https://bulletins.discovermass.com/download.php?bulleti
- n=7LxJGe59MWYze6JdBYQ1%2FcdjdDby28GItbN8RXGUUD969QJzb0%2Fvy%2BUG9iuOx0ch
- z6JhR59VX4AHsoBCO%2FyGAcVHiCTqxUra4QFrHAP0o88%3D\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-12-lite77258-20261224@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Christmas Vigil Mass at Sacred Heart
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
-DESCRIPTION:Christmas Vigil Mass.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 2.
-  https://bulletins.discovermass.com/download.php?bulletin=7LxJGe59MWYze6
- JdBYQ1%2FcdjdDby28GItbN8RXGUUD969QJzb0%2Fvy%2BUG9iuOx0chz6JhR59VX4AHsoBC
- O%2FyGAcVHiCTqxUra4QFrHAP0o88%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-12-lit94bf62-20261225@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Midnight Mass at Sacred Heart
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
-DESCRIPTION:Music begins 11:30pm Dec 24.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, 
- page 2. https://bulletins.discovermass.com/download.php?bulletin=7LxJGe5
- 9MWYze6JdBYQ1%2FcdjdDby28GItbN8RXGUUD969QJzb0%2Fvy%2BUG9iuOx0chz6JhR59VX
- 4AHsoBCO%2FyGAcVHiCTqxUra4QFrHAP0o88%3D\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-12-lit784235-20261225@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Midnight Mass
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Saint Peter
-DESCRIPTION:Midnight Mass at Saint Peter.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\,
-  page 2. https://bulletins.discovermass.com/download.php?bulletin=7LxJGe
- 59MWYze6JdBYQ1%2FcdjdDby28GItbN8RXGUUD969QJzb0%2Fvy%2BUG9iuOx0chz6JhR59V
- X4AHsoBCO%2FyGAcVHiCTqxUra4QFrHAP0o88%3D\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-12-lite7821d-20261225@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Christmas Day Mass at Sacred Heart
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
-DESCRIPTION:Nativity of the Lord Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, pa
- ge 2. https://bulletins.discovermass.com/download.php?bulletin=7LxJGe59M
- WYze6JdBYQ1%2FcdjdDby28GItbN8RXGUUD969QJzb0%2Fvy%2BUG9iuOx0chz6JhR59VX4A
- HsoBCO%2FyGAcVHiCTqxUra4QFrHAP0o88%3D\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-12-lit208aae-20261225@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Saint Peter
-DESCRIPTION:Christmas Day Mass at Saint Peter.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2
- 026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=7
- LxJGe59MWYze6JdBYQ1%2FcdjdDby28GItbN8RXGUUD969QJzb0%2Fvy%2BUG9iuOx0chz6J
- hR59VX4AHsoBCO%2FyGAcVHiCTqxUra4QFrHAP0o88%3D\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-12-deae06c6d-20261228@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:2026 Tax Statement Deadline at Sacred Heart
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
-DESCRIPTION:Turn in envelopes and donations by this date.\nNo time printe
- d.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 7. https
- ://bulletins.discovermass.com/download.php?bulletin=7LxJGe59MWYze6JdBYQ1
- %2FcdjdDby28GItbN8RXGUUD969QJzb0%2Fvy%2BUG9iuOx0chz6JhR59VX4AHsoBCO%2FyG
- AcVHiCTqxUra4QFrHAP0o88%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-12-lit8cf8f7-20261231@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Vigil Solemnity Mass for Mary\, Mother of God at Sacred Heart
+DTSTAMP:20261221T221651Z
+SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
-DESCRIPTION:Vigil holy day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 7. 
- https://bulletins.discovermass.com/download.php?bulletin=7LxJGe59MWYze6J
- dBYQ1%2FcdjdDby28GItbN8RXGUUD969QJzb0%2Fvy%2BUG9iuOx0chz6JhR59VX4AHsoBCO
- %2FyGAcVHiCTqxUra4QFrHAP0o88%3D\nUnofficial. Check the bulletin before y
- ou go.
+DESCRIPTION:Vigil Mass\; parish office closed Dec 31.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec
+  27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bul
+ letin=9FswON6EiTYErFmyxdOh6cdwMsAJQp5Q%2Bb3r31izcYV6RRYK5UFNynlNu80NNG%2
+ FvbXt5vSAm9NsvnRxKoQESqGLGQikPl4H%2F38xV%2B01VEY8%3D\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-lit0afb82-20270101@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Solemnity Mass for Mary\, Mother of God at Sacred Heart
+DTSTAMP:20261221T221651Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 7. https:
- //bulletins.discovermass.com/download.php?bulletin=7LxJGe59MWYze6JdBYQ1%
- 2FcdjdDby28GItbN8RXGUUD969QJzb0%2Fvy%2BUG9iuOx0chz6JhR59VX4AHsoBCO%2FyGA
- cVHiCTqxUra4QFrHAP0o88%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:No adoration\; parish office closed.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\,
+  2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin
+ =9FswON6EiTYErFmyxdOh6cdwMsAJQp5Q%2Bb3r31izcYV6RRYK5UFNynlNu80NNG%2FvbXt
+ 5vSAm9NsvnRxKoQESqGLGQikPl4H%2F38xV%2B01VEY8%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-12-litfe99e2-20261231@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Saint Peter
+DESCRIPTION:Vigil Mass at Saint Peter.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, pa
+ ge 2. https://bulletins.discovermass.com/download.php?bulletin=9FswON6Ei
+ TYErFmyxdOh6cdwMsAJQp5Q%2Bb3r31izcYV6RRYK5UFNynlNu80NNG%2FvbXt5vSAm9Nsvn
+ RxKoQESqGLGQikPl4H%2F38xV%2B01VEY8%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-12-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Saint Peter
+DESCRIPTION:Mass at Saint Peter.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 2. 
+ https://bulletins.discovermass.com/download.php?bulletin=9FswON6EiTYErFm
+ yxdOh6cdwMsAJQp5Q%2Bb3r31izcYV6RRYK5UFNynlNu80NNG%2FvbXt5vSAm9NsvnRxKoQE
+ SqGLGQikPl4H%2F38xV%2B01VEY8%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-12-deae06c6d-20261228@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Offertory Envelopes and Donations Due for 2026 Tax Statement at S
+ acred Heart
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+LOCATION:Parish Office\, Sacred Heart\, Sacred Heart\, Coshocton\, OH
+DESCRIPTION:Turn in by Monday to be recorded for 2026.\nNo time printed.\
+ nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=9FswON6EiTYErFmyxdOh6cd
+ wMsAJQp5Q%2Bb3r31izcYV6RRYK5UFNynlNu80NNG%2FvbXt5vSAm9NsvnRxKoQESqGLGQik
+ Pl4H%2F38xV%2B01VEY8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-12-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Emmaus Road Scholarship Donation Deadline
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Diocese of Columbus
+DESCRIPTION:Donate by Dec 31 for Ohio tax credit.\nNo time printed.\nSour
+ ce: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https://bulle
+ tins.discovermass.com/download.php?bulletin=9FswON6EiTYErFmyxdOh6cdwMsAJ
+ Qp5Q%2Bb3r31izcYV6RRYK5UFNynlNu80NNG%2FvbXt5vSAm9NsvnRxKoQESqGLGQikPl4H%
+ 2F38xV%2B01VEY8%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-con643684-20261223@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Sacrament of Reconciliation at Sacred Heart
+DTSTAMP:20261221T221651Z
+SUMMARY:Sacrament of Reconciliation (Confession) at Sacred Heart
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T173000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
-DESCRIPTION:Regular Wednesday confession.\nSource: Sacred Heart family bu
- lletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/down
- load.php?bulletin=7LxJGe59MWYze6JdBYQ1%2FcdjdDby28GItbN8RXGUUD969QJzb0%2
- Fvy%2BUG9iuOx0chz6JhR59VX4AHsoBCO%2FyGAcVHiCTqxUra4QFrHAP0o88%3D\nUnoffi
- cial. Check the bulletin before you go.
+DESCRIPTION:Regular weekly confession.\nSource: Sacred Heart family bulle
+ tin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=9FswON6EiTYErFmyxdOh6cdwMsAJQp5Q%2Bb3r31izcYV6RRYK5UFNynl
+ Nu80NNG%2FvbXt5vSAm9NsvnRxKoQESqGLGQikPl4H%2F38xV%2B01VEY8%3D\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-confc2efd-20261226@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Sacrament of Reconciliation at Sacred Heart
+DTSTAMP:20261221T221651Z
+SUMMARY:Sacrament of Reconciliation (Confession) at Sacred Heart
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
 DESCRIPTION:Also anytime by appointment.\nSource: Sacred Heart family bul
- letin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downl
- oad.php?bulletin=7LxJGe59MWYze6JdBYQ1%2FcdjdDby28GItbN8RXGUUD969QJzb0%2F
- vy%2BUG9iuOx0chz6JhR59VX4AHsoBCO%2FyGAcVHiCTqxUra4QFrHAP0o88%3D\nUnoffic
+ letin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=9FswON6EiTYErFmyxdOh6cdwMsAJQp5Q%2Bb3r31izcYV6RRYK5UFNy
+ nlNu80NNG%2FvbXt5vSAm9NsvnRxKoQESqGLGQikPl4H%2F38xV%2B01VEY8%3D\nUnoffic
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-ado9c5c25-20270101@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
+DTSTAMP:20261221T221651Z
 SUMMARY:Eucharistic Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T094500
 DTEND;TZID=America/New_York:20270101T210000
 RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
-DESCRIPTION:First Friday adoration.\nSource: Sacred Heart family bulletin
- \, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.p
- hp?bulletin=7LxJGe59MWYze6JdBYQ1%2FcdjdDby28GItbN8RXGUUD969QJzb0%2Fvy%2B
- UG9iuOx0chz6JhR59VX4AHsoBCO%2FyGAcVHiCTqxUra4QFrHAP0o88%3D\nUnofficial. 
- Check the bulletin before you go.
+DESCRIPTION:First Friday\; no adoration Jan 1\, 2027.\nSource: Sacred Hea
+ rt family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discoverm
+ ass.com/download.php?bulletin=9FswON6EiTYErFmyxdOh6cdwMsAJQp5Q%2Bb3r31iz
+ cYV6RRYK5UFNynlNu80NNG%2FvbXt5vSAm9NsvnRxKoQESqGLGQikPl4H%2F38xV%2B01VEY
+ 8%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-ado72ff50-20261225@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
+DTSTAMP:20261221T221651Z
 SUMMARY:Eucharistic Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20261225T094500
 DTEND;TZID=America/New_York:20261225T120000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
-DESCRIPTION:Other Fridays\; first Friday differs.\nSource: Sacred Heart f
- amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.
- com/download.php?bulletin=7LxJGe59MWYze6JdBYQ1%2FcdjdDby28GItbN8RXGUUD96
- 9QJzb0%2Fvy%2BUG9iuOx0chz6JhR59VX4AHsoBCO%2FyGAcVHiCTqxUra4QFrHAP0o88%3D
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-12-dea2b35e7-20261221@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Bulletin Deadline at Sacred Heart
-DTSTART;TZID=America/New_York:20261221T120000
-DTEND;TZID=America/New_York:20261221T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
-LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
-DESCRIPTION:Bulletin deadline noon Monday.\nSource: Sacred Heart family b
- ulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/dow
- nload.php?bulletin=7LxJGe59MWYze6JdBYQ1%2FcdjdDby28GItbN8RXGUUD969QJzb0%
- 2Fvy%2BUG9iuOx0chz6JhR59VX4AHsoBCO%2FyGAcVHiCTqxUra4QFrHAP0o88%3D\nUnoff
- icial. Check the bulletin before you go.
+DESCRIPTION:All Fridays except first Friday.\nSource: Sacred Heart family
+  bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=9FswON6EiTYErFmyxdOh6cdwMsAJQp5Q%2Bb3r31izcYV6RRYK5
+ UFNynlNu80NNG%2FvbXt5vSAm9NsvnRxKoQESqGLGQikPl4H%2F38xV%2B01VEY8%3D\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,165 +24,218 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-16-litc30950-20261224@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Midnight Mass at St. Peter
-DTSTART;TZID=America/New_York:20261224T000000
-DTEND;TZID=America/New_York:20261224T010000
-LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
-DESCRIPTION:Printed as Midnight Mass 12am on Dec 24.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. Peter family bulletin\, Dec 20\
- , 2026\, page 2. https://bulletins.discovermass.com/download.php?bulleti
- n=8vKwYjMLD4JfL5eHBrPDhlfmIvNx1Y%2F4HOrTLpRWNl2oZdSs478p57lGoUtHmOLJWGov
- IMIQw7ZEXOCh2XWTARnWnn68H9QcI6OmylnF7lc%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-16-litc63030-20261225@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Christmas Day Mass at St. Peter
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- eter family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discove
- rmass.com/download.php?bulletin=8vKwYjMLD4JfL5eHBrPDhlfmIvNx1Y%2F4HOrTLp
- RWNl2oZdSs478p57lGoUtHmOLJWGovIMIQw7ZEXOCh2XWTARnWnn68H9QcI6OmylnF7lc%3D
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-16-lit20057d-20261224@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Christmas Vigil Mass
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:Sacred Heart\, Coshocton
-DESCRIPTION:Sacred Heart parish\, not St. Peter.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Peter family bulletin\, Dec 20\, 20
- 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=8v
- KwYjMLD4JfL5eHBrPDhlfmIvNx1Y%2F4HOrTLpRWNl2oZdSs478p57lGoUtHmOLJWGovIMIQ
- w7ZEXOCh2XWTARnWnn68H9QcI6OmylnF7lc%3D\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-16-lit9eaf85-20261224@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Midnight Mass
-DTSTART;TZID=America/New_York:20261224T233000
-DTEND;TZID=America/New_York:20261225T003000
-LOCATION:Sacred Heart\, Coshocton
-DESCRIPTION:Music begins 11:30pm\; Sacred Heart parish.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Peter family bulletin\, Dec 
- 20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
- etin=8vKwYjMLD4JfL5eHBrPDhlfmIvNx1Y%2F4HOrTLpRWNl2oZdSs478p57lGoUtHmOLJW
- GovIMIQw7ZEXOCh2XWTARnWnn68H9QcI6OmylnF7lc%3D\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-16-eved0af53-20261222@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:OCIA Session at St. Peter
-DTSTART;TZID=America/New_York:20261222T181500
-DTEND;TZID=America/New_York:20261222T194500
-LOCATION:Hall\, St. Peter\, St. Peter\, Millersburg\, OH
-DESCRIPTION:OCIA program session.\nSource: St. Peter family bulletin\, De
- c 20\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bu
- lletin=8vKwYjMLD4JfL5eHBrPDhlfmIvNx1Y%2F4HOrTLpRWNl2oZdSs478p57lGoUtHmOL
- JWGovIMIQw7ZEXOCh2XWTARnWnn68H9QcI6OmylnF7lc%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-16-lit64e8db-20261227@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Rite of Acceptance and Welcoming at St. Peter
+DTSTAMP:20261221T221651Z
+SUMMARY:Rite of Acceptance & Welcoming at St. Peter
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
 LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
-DESCRIPTION:OCIA candidates\, during 9:30am Mass.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: St. Peter family bulletin\, Dec 20\, 2
- 026\, page 5. https://bulletins.discovermass.com/download.php?bulletin=8
- vKwYjMLD4JfL5eHBrPDhlfmIvNx1Y%2F4HOrTLpRWNl2oZdSs478p57lGoUtHmOLJWGovIMI
- Qw7ZEXOCh2XWTARnWnn68H9QcI6OmylnF7lc%3D\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:OCIA candidates welcomed during 9:30am Mass.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Peter family bulletin\, Dec
+  27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bul
+ letin=QPgYQ6CAnljVWBZmsQix8LxtpH3HEzs1m6SGJ5OYBjJ4jX7Js6zaHbeqAyQRSGvhXf
+ iwFBiatc5qZPflvp0Vd1NbSdS0DGPijqZWUmrtQG0%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-16-con108093-20261227@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Confessions Before Mass at St. Peter
+DTSTART;TZID=America/New_York:20261227T084500
+DTEND;TZID=America/New_York:20261227T093000
+LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
+DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
+  printed.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, page 3. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=QPgYQ6CAnljVWBZm
+ sQix8LxtpH3HEzs1m6SGJ5OYBjJ4jX7Js6zaHbeqAyQRSGvhXfiwFBiatc5qZPflvp0Vd1Nb
+ SdS0DGPijqZWUmrtQG0%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-dea118f75-20261229@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Offertory Envelopes and Donations Due at St. Peter
+DTSTAMP:20261221T221651Z
+SUMMARY:Offertory Envelopes and Donations Deadline at St. Peter
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
-DESCRIPTION:Turn in by Tuesday for 2026 tax statements.\nNo time printed.
- \nSource: St. Peter family bulletin\, Dec 20\, 2026\, page 5. https://bu
- lletins.discovermass.com/download.php?bulletin=8vKwYjMLD4JfL5eHBrPDhlfmI
- vNx1Y%2F4HOrTLpRWNl2oZdSs478p57lGoUtHmOLJWGovIMIQw7ZEXOCh2XWTARnWnn68H9Q
- cI6OmylnF7lc%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Turn in for 2026 tax year statement.\nNo time printed.\nSourc
+ e: St. Peter family bulletin\, Dec 27\, 2026\, page 3. https://bulletins
+ .discovermass.com/download.php?bulletin=QPgYQ6CAnljVWBZmsQix8LxtpH3HEzs1
+ m6SGJ5OYBjJ4jX7Js6zaHbeqAyQRSGvhXfiwFBiatc5qZPflvp0Vd1NbSdS0DGPijqZWUmrt
+ QG0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-16-con41c828-20261229@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Confessions at St. Peter
+DTSTART;TZID=America/New_York:20261229T163000
+DTEND;TZID=America/New_York:20261229T171500
+LOCATION:Church\, St. Peter\, St. Peter\, Millersburg\, OH
+DESCRIPTION:Tuesday confessions before Mass.\nSource: St. Peter family bu
+ lletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/down
+ load.php?bulletin=QPgYQ6CAnljVWBZmsQix8LxtpH3HEzs1m6SGJ5OYBjJ4jX7Js6zaHb
+ eqAyQRSGvhXfiwFBiatc5qZPflvp0Vd1NbSdS0DGPijqZWUmrtQG0%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-16-adoaf43c5-20261230@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Adoration at St. Peter
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
+DESCRIPTION:Follows 9am Mass until 12:30pm.\nNo time printed.\nSource: St
+ . Peter family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disc
+ overmass.com/download.php?bulletin=QPgYQ6CAnljVWBZmsQix8LxtpH3HEzs1m6SGJ
+ 5OYBjJ4jX7Js6zaHbeqAyQRSGvhXfiwFBiatc5qZPflvp0Vd1NbSdS0DGPijqZWUmrtQG0%3
+ D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-lit527d6e-20261231@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Vigil Solemnity Mass for Mary\, Mother of God at St. Peter
+DTSTAMP:20261221T221651Z
+SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Peter
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- eter family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discove
- rmass.com/download.php?bulletin=8vKwYjMLD4JfL5eHBrPDhlfmIvNx1Y%2F4HOrTLp
- RWNl2oZdSs478p57lGoUtHmOLJWGovIMIQw7ZEXOCh2XWTARnWnn68H9QcI6OmylnF7lc%3D
- \nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Special intention for peace in our world.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Peter family bulletin\, Dec 27
+ \, 2026\, page 2. https://bulletins.discovermass.com/download.php?bullet
+ in=QPgYQ6CAnljVWBZmsQix8LxtpH3HEzs1m6SGJ5OYBjJ4jX7Js6zaHbeqAyQRSGvhXfiwF
+ Biatc5qZPflvp0Vd1NbSdS0DGPijqZWUmrtQG0%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-16-litfe99e2-20261231@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Sacred Heart Coshocton
+DESCRIPTION:Vigil Mass at Sacred Heart.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, page
+  2. https://bulletins.discovermass.com/download.php?bulletin=QPgYQ6CAnlj
+ VWBZmsQix8LxtpH3HEzs1m6SGJ5OYBjJ4jX7Js6zaHbeqAyQRSGvhXfiwFBiatc5qZPflvp0
+ Vd1NbSdS0DGPijqZWUmrtQG0%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-16-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Emmaus Road Scholarship Donation Deadline
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Sacred Heart School
+DESCRIPTION:Donate for Ohio tax credit by this date.\nNo time printed.\nS
+ ource: St. Peter family bulletin\, Dec 27\, 2026\, page 3. https://bulle
+ tins.discovermass.com/download.php?bulletin=QPgYQ6CAnljVWBZmsQix8LxtpH3H
+ Ezs1m6SGJ5OYBjJ4jX7Js6zaHbeqAyQRSGvhXfiwFBiatc5qZPflvp0Vd1NbSdS0DGPijqZW
+ UmrtQG0%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-liteb9ed0-20270101@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
-SUMMARY:Solemnity Mass for Mary\, Mother of God at St. Peter
+DTSTAMP:20261221T221651Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- eter family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discove
- rmass.com/download.php?bulletin=8vKwYjMLD4JfL5eHBrPDhlfmIvNx1Y%2F4HOrTLp
- RWNl2oZdSs478p57lGoUtHmOLJWGovIMIQw7ZEXOCh2XWTARnWnn68H9QcI6OmylnF7lc%3D
- \nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Peter family bulletin\, Dec 27\, 2026\, page 2. https://b
+ ulletins.discovermass.com/download.php?bulletin=QPgYQ6CAnljVWBZmsQix8Lxt
+ pH3HEzs1m6SGJ5OYBjJ4jX7Js6zaHbeqAyQRSGvhXfiwFBiatc5qZPflvp0Vd1NbSdS0DGPi
+ jqZWUmrtQG0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-16-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Sacred Heart Coshocton
+DESCRIPTION:Holy day Mass at Sacred Heart.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, p
+ age 2. https://bulletins.discovermass.com/download.php?bulletin=QPgYQ6CA
+ nljVWBZmsQix8LxtpH3HEzs1m6SGJ5OYBjJ4jX7Js6zaHbeqAyQRSGvhXfiwFBiatc5qZPfl
+ vp0Vd1NbSdS0DGPijqZWUmrtQG0%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-16-con398d43-20270103@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Confessions Before Mass at St. Peter
+DTSTART;TZID=America/New_York:20270103T084500
+DTEND;TZID=America/New_York:20270103T093000
+LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
+DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
+  printed.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, page 3. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=QPgYQ6CAnljVWBZm
+ sQix8LxtpH3HEzs1m6SGJ5OYBjJ4jX7Js6zaHbeqAyQRSGvhXfiwFBiatc5qZPflvp0Vd1Nb
+ SdS0DGPijqZWUmrtQG0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-16-conf877d7-20270105@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Confessions at St. Peter
+DTSTART;TZID=America/New_York:20270105T163000
+DTEND;TZID=America/New_York:20270105T171500
+LOCATION:Church\, St. Peter\, St. Peter\, Millersburg\, OH
+DESCRIPTION:Tuesday confessions before Mass.\nSource: St. Peter family bu
+ lletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/down
+ load.php?bulletin=QPgYQ6CAnljVWBZmsQix8LxtpH3HEzs1m6SGJ5OYBjJ4jX7Js6zaHb
+ eqAyQRSGvhXfiwFBiatc5qZPflvp0Vd1NbSdS0DGPijqZWUmrtQG0%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-16-ado9e5edb-20270106@bulletin-to-calendar
+DTSTAMP:20261221T221651Z
+SUMMARY:Adoration at St. Peter
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
+DESCRIPTION:Follows 9am Mass until 12:30pm.\nNo time printed.\nSource: St
+ . Peter family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disc
+ overmass.com/download.php?bulletin=QPgYQ6CAnljVWBZmsQix8LxtpH3HEzs1m6SGJ
+ 5OYBjJ4jX7Js6zaHbeqAyQRSGvhXfiwFBiatc5qZPflvp0Vd1NbSdS0DGPijqZWUmrtQG0%3
+ D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-conbe7ece-20261227@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
+DTSTAMP:20261221T221651Z
 SUMMARY:Confessions at St. Peter
 DTSTART;TZID=America/New_York:20261227T084500
 DTEND;TZID=America/New_York:20261227T093000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
 LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
-DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
-  printed.\nSource: St. Peter family bulletin\, Dec 20\, 2026\, page 1. h
- ttps://bulletins.discovermass.com/download.php?bulletin=8vKwYjMLD4JfL5eH
- BrPDhlfmIvNx1Y%2F4HOrTLpRWNl2oZdSs478p57lGoUtHmOLJWGovIMIQw7ZEXOCh2XWTAR
- nWnn68H9QcI6OmylnF7lc%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Also available by appointment.\nSource: St. Peter family bull
+ etin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=QPgYQ6CAnljVWBZmsQix8LxtpH3HEzs1m6SGJ5OYBjJ4jX7Js6zaHbeq
+ AyQRSGvhXfiwFBiatc5qZPflvp0Vd1NbSdS0DGPijqZWUmrtQG0%3D\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-con7695aa-20261222@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
+DTSTAMP:20261221T221651Z
 SUMMARY:Confessions at St. Peter
 DTSTART;TZID=America/New_York:20261222T163000
 DTEND;TZID=America/New_York:20261222T171500
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
-LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
+LOCATION:Church\, St. Peter\, St. Peter\, Millersburg\, OH
 DESCRIPTION:Also available by appointment.\nSource: St. Peter family bull
- etin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downlo
- ad.php?bulletin=8vKwYjMLD4JfL5eHBrPDhlfmIvNx1Y%2F4HOrTLpRWNl2oZdSs478p57
- lGoUtHmOLJWGovIMIQw7ZEXOCh2XWTARnWnn68H9QcI6OmylnF7lc%3D\nUnofficial. Ch
- eck the bulletin before you go.
+ etin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=QPgYQ6CAnljVWBZmsQix8LxtpH3HEzs1m6SGJ5OYBjJ4jX7Js6zaHbeq
+ AyQRSGvhXfiwFBiatc5qZPflvp0Vd1NbSdS0DGPijqZWUmrtQG0%3D\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-ado1d6d79-20261223@bulletin-to-calendar
-DTSTAMP:20261221T033240Z
+DTSTAMP:20261221T221651Z
 SUMMARY:Eucharistic Adoration at St. Peter
 DTSTART;TZID=America/New_York:20261223T093000
 DTEND;TZID=America/New_York:20261223T123000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
 LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
-DESCRIPTION:Source: St. Peter family bulletin\, Dec 20\, 2026\, page 1. h
- ttps://bulletins.discovermass.com/download.php?bulletin=8vKwYjMLD4JfL5eH
- BrPDhlfmIvNx1Y%2F4HOrTLpRWNl2oZdSs478p57lGoUtHmOLJWGovIMIQw7ZEXOCh2XWTAR
- nWnn68H9QcI6OmylnF7lc%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Wednesday adoration.\nSource: St. Peter family bulletin\, Dec
+  27\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bul
+ letin=QPgYQ6CAnljVWBZmsQix8LxtpH3HEzs1m6SGJ5OYBjJ4jX7Js6zaHbeqAyQRSGvhXf
+ iwFBiatc5qZPflvp0Vd1NbSdS0DGPijqZWUmrtQG0%3D\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 END:VCALENDAR
