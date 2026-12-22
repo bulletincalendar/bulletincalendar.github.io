@@ -24,8 +24,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:IND-121-lite5547b-20261231@bulletin-to-calendar
+DTSTAMP:20261222T152800Z
+SUMMARY:New Year's Eve Mass at Most Sorrowful Mother of God
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Most Sorrowful Mother of God\, Most Sorrowful Mother of God\, Ve
+ vay\, OH
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Prince of Peace family bulletin\, Dec 27\, 2026\, page 
+ 1. https://bulletins.discovermass.com/download.php?bulletin=qYj0Z%2B5o0P
+ gzylAX0WXpQiFt6pPgCJGFVdsIA2%2BNILYuKosqkiJGBW2ma7cbEXVWcLh0p6RfqIlreJty
+ ByJOCEMyqRrVzeS7w5jHem5YD%2BM%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:IND-121-lit4de1af-20261231@bulletin-to-calendar
-DTSTAMP:20261222T152332Z
+DTSTAMP:20261222T152800Z
 SUMMARY:New Year's Eve Mass at Prince of Peace
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -39,7 +54,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-121-lit786240-20270101@bulletin-to-calendar
-DTSTAMP:20261222T152332Z
+DTSTAMP:20261222T152800Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at Prince of Peace
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -52,8 +67,22 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  .
 END:VEVENT
 BEGIN:VEVENT
+UID:IND-121-adoe1f659-20270102@bulletin-to-calendar
+DTSTAMP:20261222T152800Z
+SUMMARY:Adoration at Most Sorrowful Mother of God
+DTSTART;TZID=America/New_York:20270102T143000
+DTEND;TZID=America/New_York:20270102T160000
+LOCATION:Most Sorrowful Mother of God\, Most Sorrowful Mother of God\, Ve
+ vay\, OH
+DESCRIPTION:Saturday adoration.\nSource: Prince of Peace family bulletin\
+ , Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.ph
+ p?bulletin=qYj0Z%2B5o0PgzylAX0WXpQiFt6pPgCJGFVdsIA2%2BNILYuKosqkiJGBW2ma
+ 7cbEXVWcLh0p6RfqIlreJtyByJOCEMyqRrVzeS7w5jHem5YD%2BM%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:IND-121-eve56f9f6-20270120@bulletin-to-calendar
-DTSTAMP:20261222T152332Z
+DTSTAMP:20261222T152800Z
 SUMMARY:Indiana March for Life
 DTSTART;TZID=America/New_York:20270120T113000
 DTEND;TZID=America/New_York:20270120T150000
@@ -66,7 +95,7 @@ DESCRIPTION:Parish carpool\; Mass\, march\, and rally.\nSource: Prince of
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-121-eve5daa07-20261223@bulletin-to-calendar
-DTSTAMP:20261222T152332Z
+DTSTAMP:20261222T152800Z
 SUMMARY:Adult Bible Study
 DTSTART;TZID=America/New_York:20261223T093000
 DTEND;TZID=America/New_York:20261223T103000
@@ -80,8 +109,25 @@ DESCRIPTION:Not meeting Dec 30\; resumes January 6\, 2027.\nEnd time not
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:IND-121-con736e92-20261226@bulletin-to-calendar
+DTSTAMP:20261222T152800Z
+SUMMARY:Reconciliation at Most Sorrowful Mother of God
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:Most Sorrowful Mother of God\, Most Sorrowful Mother of God\, Ve
+ vay\, OH
+DESCRIPTION:Saturday confession before the vigil Mass.\nListed on this we
+ ekday in more than one week\, so shown weekly.\nEnd time not printed\, s
+ o it is set to 30 minutes.\nSource: Prince of Peace family bulletin\, De
+ c 27\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bu
+ lletin=qYj0Z%2B5o0PgzylAX0WXpQiFt6pPgCJGFVdsIA2%2BNILYuKosqkiJGBW2ma7cbE
+ XVWcLh0p6RfqIlreJtyByJOCEMyqRrVzeS7w5jHem5YD%2BM%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:IND-121-conab200f-20261226@bulletin-to-calendar
-DTSTAMP:20261222T152332Z
+DTSTAMP:20261222T152800Z
 SUMMARY:Reconciliation at Prince of Peace
 DTSTART;TZID=America/New_York:20261226T190000
 DTEND;TZID=America/New_York:20261226T193000
@@ -97,7 +143,7 @@ DESCRIPTION:Saturday evening confession.\nListed on this weekday in more
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-121-con4cc789-20261222@bulletin-to-calendar
-DTSTAMP:20261222T152332Z
+DTSTAMP:20261222T152800Z
 SUMMARY:Reconciliation at Prince of Peace
 DTSTART;TZID=America/New_York:20261222T180000
 DTEND;TZID=America/New_York:20261222T183000
@@ -113,7 +159,7 @@ DESCRIPTION:Tuesday evening confession.\nListed on this weekday in more t
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-121-conb2cbe9-20261223@bulletin-to-calendar
-DTSTAMP:20261222T152332Z
+DTSTAMP:20261222T152800Z
 SUMMARY:Reconciliation at St. Patrick Chapel
 DTSTART;TZID=America/New_York:20261223T123000
 DTEND;TZID=America/New_York:20261223T130000
@@ -129,7 +175,7 @@ DESCRIPTION:Wednesday noon confession.\nListed on this weekday in more th
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-121-ado8bb316-20261223@bulletin-to-calendar
-DTSTAMP:20261222T152332Z
+DTSTAMP:20261222T152800Z
 SUMMARY:Adoration at St. Patrick Chapel
 DTSTART;TZID=America/New_York:20261223T130000
 DTEND;TZID=America/New_York:20261223T190000
