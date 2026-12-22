@@ -24,74 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-5-confae7da-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Advent Confession at St. Louis
-DTSTART;TZID=America/New_York:20261221T170000
-DTEND;TZID=America/New_York:20261221T180000
-LOCATION:St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
-DESCRIPTION:Last confession before Christmas.\nSource: Holy Family family
-  bulletin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/d
- ownload.php?bulletin=zqdaLeqjVnf0siMMf8o7geVtmZ6rjYfPrLT85DX%2BQyRizS8HD
- dWJo0YF3muZeNtpKpXKyaBVNTDRPQm8Td6vRz5%2BCGEaE%2FMa3l0AoIJaXHg%3D\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-5-eve457b3d-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:ProLife Ministry Meeting at St. Louis
-DTSTART;TZID=America/New_York:20261221T190000
-DTEND;TZID=America/New_York:20261221T200000
-LOCATION:Basement\, St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Family family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.disco
- vermass.com/download.php?bulletin=zqdaLeqjVnf0siMMf8o7geVtmZ6rjYfPrLT85D
- X%2BQyRizS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRPQm8Td6vRz5%2BCGEaE%2FMa3l0AoIJa
- XHg%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-5-eve9dccb2-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:OCIA at St. Louis
-DTSTART;TZID=America/New_York:20261221T190000
-DTEND;TZID=America/New_York:20261221T200000
-LOCATION:Meeting Room\, St. Louis\, 210 N Broadway St\, Owensville\, OH 4
- 5160
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Family family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.disco
- vermass.com/download.php?bulletin=zqdaLeqjVnf0siMMf8o7geVtmZ6rjYfPrLT85D
- X%2BQyRizS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRPQm8Td6vRz5%2BCGEaE%2FMa3l0AoIJa
- XHg%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-5-youf7e63e-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Troop 741 at St. Louis
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T203000
-LOCATION:Basement\, St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
-DESCRIPTION:Source: Holy Family family bulletin\, Dec 20\, 2026\, page 7.
-  https://bulletins.discovermass.com/download.php?bulletin=zqdaLeqjVnf0si
- MMf8o7geVtmZ6rjYfPrLT85DX%2BQyRizS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRPQm8Td6v
- Rz5%2BCGEaE%2FMa3l0AoIJaXHg%3D\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-5-evee2f783-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:St. Vincent de Paul Food Pantry at Holy Trinity
-DTSTART;TZID=America/New_York:20261223T183000
-DTEND;TZID=America/New_York:20261223T200000
-LOCATION:Connelly Hall\, Holy Trinity\, 140 N 6th St\, Batavia\, OH 45103
-DESCRIPTION:All welcome.\nSource: Holy Family family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- zqdaLeqjVnf0siMMf8o7geVtmZ6rjYfPrLT85DX%2BQyRizS8HDdWJo0YF3muZeNtpKpXKya
- BVNTDRPQm8Td6vRz5%2BCGEaE%2FMa3l0AoIJaXHg%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-5-lit685eed-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Vigil Mass at St. Louis
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -104,7 +38,7 @@ DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-lit8425aa-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Vigil Mass at St. Louis
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -117,7 +51,7 @@ DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-lit734783-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Midnight Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -130,7 +64,7 @@ DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-lita59ed4-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Mass at St. Philomena
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -143,7 +77,7 @@ DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-lit2c83d6-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Mass at St. Louis
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -155,22 +89,8 @@ DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
  EaE%2FMa3l0AoIJaXHg%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-5-eve980536-20261227@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Scripture Study with Mr. Marlar at St. Philomena
-DTSTART;TZID=America/New_York:20261227T090000
-DTEND;TZID=America/New_York:20261227T100000
-LOCATION:St. Philomena\, 1880 Balzhiser Rd\, Batavia\, OH 45103
-DESCRIPTION:Feast of the Holy Family.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page
-  7. https://bulletins.discovermass.com/download.php?bulletin=zqdaLeqjVnf
- 0siMMf8o7geVtmZ6rjYfPrLT85DX%2BQyRizS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRPQm8T
- d6vRz5%2BCGEaE%2FMa3l0AoIJaXHg%3D\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-5-evec84a48-20261227@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Feast Day Celebration at St. Louis
 DTSTART;TZID=America/New_York:20261227T143000
 DTEND;TZID=America/New_York:20261227T163000
@@ -184,7 +104,7 @@ DESCRIPTION:Appetizers and drinks\; grand raffle at 3:30 PM.\nSource: Hol
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eveda0812-20261228@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:OCIA at St. Louis
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
@@ -198,7 +118,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve5297a5-20261228@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Vocations Awareness Meeting at St. Louis
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
@@ -211,7 +131,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-lit6f1b97-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Vigil Mass of Mary\, Mother of God at St. Louis
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -224,7 +144,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-lit3d86d6-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mass of Mary\, Mother of God at St. Louis
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -237,7 +157,7 @@ DESCRIPTION:Holy Day.\nEnd time not printed\, so it is set to 1 hour.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-litffded9-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mass of Mary\, Mother of God at St. Louis
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -249,34 +169,8 @@ DESCRIPTION:Holy Day.\nEnd time not printed\, so it is set to 1 hour.\nSo
  FMa3l0AoIJaXHg%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-5-eve409ec6-20270103@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Scripture Study with Mr. Marlar at St. Philomena
-DTSTART;TZID=America/New_York:20270103T090000
-DTEND;TZID=America/New_York:20270103T100000
-LOCATION:St. Philomena\, 1880 Balzhiser Rd\, Batavia\, OH 45103
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Family family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.disco
- vermass.com/download.php?bulletin=zqdaLeqjVnf0siMMf8o7geVtmZ6rjYfPrLT85D
- X%2BQyRizS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRPQm8Td6vRz5%2BCGEaE%2FMa3l0AoIJa
- XHg%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-5-evebc9251-20270124@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Scripture Study with Mr. Marlar at St. Philomena
-DTSTART;TZID=America/New_York:20270124T090000
-DTEND;TZID=America/New_York:20270124T100000
-LOCATION:St. Philomena\, 1880 Balzhiser Rd\, Batavia\, OH 45103
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Family family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.disco
- vermass.com/download.php?bulletin=zqdaLeqjVnf0siMMf8o7geVtmZ6rjYfPrLT85D
- X%2BQyRizS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRPQm8Td6vRz5%2BCGEaE%2FMa3l0AoIJa
- XHg%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-5-eve39c186-20270206@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:St. Louis School Gala 2027
 DTSTART;TZID=America/New_York:20270206T180000
 DTEND;TZID=America/New_York:20270206T190000
@@ -290,7 +184,7 @@ DESCRIPTION:Dinner\, auction\, entertainment\, dancing.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve765642-20270212@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Holy Family Fish Fry at St. Louis
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -303,11 +197,11 @@ DESCRIPTION:More information coming in January.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-con0447b4-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Ann
 DTSTART;TZID=America/New_York:20261226T144500
 DTEND;TZID=America/New_York:20261226T151500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Ann\, 370 S 5th St\, Williamsburg\, OH 45176
 DESCRIPTION:Weekly reconciliation before Saturday Vigil.\nSource: Holy Fa
  mily family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discove
@@ -317,11 +211,11 @@ DESCRIPTION:Weekly reconciliation before Saturday Vigil.\nSource: Holy Fa
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-con8f9b86-20261227@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T111500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
 LOCATION:Holy Trinity\, 140 N 6th St\, Batavia\, OH 45103
 DESCRIPTION:Weekly reconciliation before Sunday Mass.\nSource: Holy Famil
  y family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discoverma
@@ -330,12 +224,12 @@ DESCRIPTION:Weekly reconciliation before Sunday Mass.\nSource: Holy Famil
  D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-5-con47b4af-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:SE-5-con47b4af-20261228@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Louis
-DTSTART;TZID=America/New_York:20261221T170000
-DTEND;TZID=America/New_York:20261221T180000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+DTSTART;TZID=America/New_York:20261228T170000
+DTEND;TZID=America/New_York:20261228T180000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
 LOCATION:St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
 DESCRIPTION:Weekly reconciliation.\nSource: Holy Family family bulletin\,
   Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php
@@ -345,11 +239,11 @@ DESCRIPTION:Weekly reconciliation.\nSource: Holy Family family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-con237f5b-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Louis
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
 LOCATION:St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
 DESCRIPTION:Weekly reconciliation.\nSource: Holy Family family bulletin\,
   Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php
@@ -359,16 +253,76 @@ DESCRIPTION:Weekly reconciliation.\nSource: Holy Family family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-ado70e582-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Exposition at St. Louis
 DTSTART;TZID=America/New_York:20261224T100000
 DTEND;TZID=America/New_York:20261224T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
 LOCATION:St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
 DESCRIPTION:No exposition Dec 24 or Dec 31.\nSource: Holy Family family b
  ulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/dow
  nload.php?bulletin=zqdaLeqjVnf0siMMf8o7geVtmZ6rjYfPrLT85DX%2BQyRizS8HDdW
  Jo0YF3muZeNtpKpXKyaBVNTDRPQm8Td6vRz5%2BCGEaE%2FMa3l0AoIJaXHg%3D\nUnoffic
  ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-evea86647-20261228@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:ProLife Ministry Meeting at St. Louis
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270103T045959Z
+LOCATION:Basement\, St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Family 
+ family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass
+ .com/download.php?bulletin=zqdaLeqjVnf0siMMf8o7geVtmZ6rjYfPrLT85DX%2BQyR
+ izS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRPQm8Td6vRz5%2BCGEaE%2FMa3l0AoIJaXHg%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-you9a58f1-20261222@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Troop 741 at St. Louis
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
+LOCATION:Basement\, St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page 7. https:
+ //bulletins.discovermass.com/download.php?bulletin=zqdaLeqjVnf0siMMf8o7g
+ eVtmZ6rjYfPrLT85DX%2BQyRizS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRPQm8Td6vRz5%2BC
+ GEaE%2FMa3l0AoIJaXHg%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-eve11db27-20261223@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:St. Vincent de Paul Food Pantry at Holy Trinity
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
+LOCATION:Connelly Hall\, Holy Trinity\, 140 N 6th St\, Batavia\, OH 45103
+DESCRIPTION:All welcome.\nListed on this weekday in more than one week\, 
+ so shown weekly.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, 
+ page 2. https://bulletins.discovermass.com/download.php?bulletin=zqdaLeq
+ jVnf0siMMf8o7geVtmZ6rjYfPrLT85DX%2BQyRizS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRP
+ Qm8Td6vRz5%2BCGEaE%2FMa3l0AoIJaXHg%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-evee9011c-20261227@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Scripture Study with Mr. Marlar at St. Philomena
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270125T045959Z
+LOCATION:St. Philomena\, 1880 Balzhiser Rd\, Batavia\, OH 45103
+DESCRIPTION:Feast of the Holy Family.\nListed on this weekday in more tha
+ n one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page 7. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=zqdaLeqjVnf0siMMf8
+ o7geVtmZ6rjYfPrLT85DX%2BQyRizS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRPQm8Td6vRz5%
+ 2BCGEaE%2FMa3l0AoIJaXHg%3D\nUnofficial. Check the bulletin before you go
+ .
 END:VEVENT
 END:VCALENDAR

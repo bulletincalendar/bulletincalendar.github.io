@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-4-fel493f6c-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Connect Group at St. Joseph
-DTSTART;TZID=America/New_York:20261221T130000
-DTEND;TZID=America/New_York:20261221T140000
-LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
-DESCRIPTION:Parish small-group gathering.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, De
- c 20\, 2026\, page 4. https://holyfaceparish.org/wp-content/uploads/2026
- /12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-4-eveba4d4f-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Spiritual Movement at St. Joseph
-DTSTART;TZID=America/New_York:20261221T170000
-DTEND;TZID=America/New_York:20261221T180000
-LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
-DESCRIPTION:Parish spiritual formation group.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\
- , Dec 20\, 2026\, page 4. https://holyfaceparish.org/wp-content/uploads/
- 2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-4-conf0cddc-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Day of Grace: Confessions & Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261222T090000
 DTEND;TZID=America/New_York:20261222T210000
@@ -63,7 +37,7 @@ DESCRIPTION:Visiting priest 4–8pm\; confessions and adoration.\nSource: H
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve65707e-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Spiritual Movement at St. Joseph
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T180000
@@ -76,7 +50,7 @@ DESCRIPTION:Parish spiritual formation group.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit331d67-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T163000
 DTEND;TZID=America/New_York:20261224T173000
@@ -89,7 +63,7 @@ DESCRIPTION:Intention: Mary Fischer.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit40c99c-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T230000
 DTEND;TZID=America/New_York:20261225T000000
@@ -102,7 +76,7 @@ DESCRIPTION:Intention: Tom & Florence Byrne.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-litb16ac3-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -115,7 +89,7 @@ DESCRIPTION:Intention: Dorothy Morgan.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit885a11-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:New Year's Eve Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -128,7 +102,7 @@ DESCRIPTION:Vigil for Solemnity of Mary.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit7fb229-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Solemnity of Mary\, Mother of God at St. Joseph
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -141,7 +115,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evea15be3-20270105@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Chelsea Lukey Memorial Blood Drive
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T183000
@@ -152,34 +126,8 @@ DESCRIPTION:Appointments preferred\; walk-ins as space allows.\nSource: H
  0.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-eve627d3f-20270107@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Catholic 101: Baptism & Confirmation at St. Joseph
-DTSTART;TZID=America/New_York:20270107T184500
-DTEND;TZID=America/New_York:20270107T203000
-LOCATION:St. Joseph Hall or Veronica Room\, St. Joseph\, 101 W Pearl St\,
-  Wapakoneta\, OH 45895
-DESCRIPTION:All welcome\; no regular attendance needed.\nSource: Holy Fac
- e of Jesus Parish family bulletin\, Dec 20\, 2026\, page 5. https://holy
- faceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-4-evedf8280-20270114@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Catholic 101: Holy Eucharist at St. Joseph
-DTSTART;TZID=America/New_York:20270114T184500
-DTEND;TZID=America/New_York:20270114T203000
-LOCATION:St. Joseph Hall or Veronica Room\, St. Joseph\, 101 W Pearl St\,
-  Wapakoneta\, OH 45895
-DESCRIPTION:All welcome\; no regular attendance needed.\nSource: Holy Fac
- e of Jesus Parish family bulletin\, Dec 20\, 2026\, page 5. https://holy
- faceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-4-eve0bd507-20270116@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christ Renews His Parish Men's Retreat at St. Joseph
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -193,7 +141,7 @@ DESCRIPTION:Men 21+\; Jan 16–17\; register online or at churches.\nNo tim
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-fel39074c-20270213@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Couple's Night at St. Joseph
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -205,12 +153,12 @@ DESCRIPTION:Dinner & dessert after Mass\; $65/couple.\nNo time printed.\n
  esus-12-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-con7e5f0d-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:NW-4-con7e5f0d-20261228@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Sacrament of Reconciliation at St. Joseph
-DTSTART;TZID=America/New_York:20261221T170000
-DTEND;TZID=America/New_York:20261221T180000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+DTSTART;TZID=America/New_York:20261228T170000
+DTEND;TZID=America/New_York:20261228T180000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
 DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family 
  bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content
@@ -219,11 +167,11 @@ DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con2fe3c9-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Sacrament of Reconciliation at St. Joseph
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
 DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family 
  bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content
@@ -232,11 +180,11 @@ DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-ado23f607-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Eucharistic Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
 LOCATION:Adoration Chapel\, St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH
   45895
 DESCRIPTION:Open hour\; call office to sign up.\nSource: Holy Face of Jes
@@ -245,12 +193,12 @@ DESCRIPTION:Open hour\; call office to sign up.\nSource: Holy Face of Jes
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-felf92752-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:NW-4-felf92752-20261228@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Alpha at St. Joseph
-DTSTART;TZID=America/New_York:20261221T183000
-DTEND;TZID=America/New_York:20261221T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
 LOCATION:St. Joseph Hall\, St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 
  45895
 DESCRIPTION:Starts Feb 1\; dinner 6:30pm.\nEnd time not printed\, so it i
@@ -258,5 +206,20 @@ DESCRIPTION:Starts Feb 1\; dinner 6:30pm.\nEnd time not printed\, so it i
  c 20\, 2026\, page 6. https://holyfaceparish.org/wp-content/uploads/2026
  /12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before 
  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-eve074325-20261224@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Catholic 101: Baptism & Confirmation at St. Joseph
+DTSTART;TZID=America/New_York:20261224T184500
+DTEND;TZID=America/New_York:20261224T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270115T045959Z
+LOCATION:St. Joseph Hall or Veronica Room\, St. Joseph\, 101 W Pearl St\,
+  Wapakoneta\, OH 45895
+DESCRIPTION:All welcome\; no regular attendance needed.\nListed on this w
+ eekday in more than one week\, so shown weekly.\nSource: Holy Face of Je
+ sus Parish family bulletin\, Dec 20\, 2026\, page 5. https://holyfacepar
+ ish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

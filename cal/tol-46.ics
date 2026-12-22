@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-46-con880bde-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confessions
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T180000
@@ -39,7 +39,7 @@ DESCRIPTION:Before Tuesday Mass.\nStart time worked out from the Mass tim
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-46-conb4f25b-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confessions
 DTSTART;TZID=America/New_York:20261223T080000
 DTEND;TZID=America/New_York:20261223T083000
@@ -54,7 +54,7 @@ DESCRIPTION:Before Wednesday Mass.\nStart time worked out from the Mass t
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-46-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -68,7 +68,7 @@ DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-46-litf4fc39-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -82,7 +82,7 @@ DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-46-lite1bd85-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass (in Spanish) at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261224T200000
 DTEND;TZID=America/New_York:20261224T210000
@@ -96,7 +96,7 @@ DESCRIPTION:Christmas Eve\, in Spanish.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-46-lit015b9d-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -110,7 +110,7 @@ DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-46-lit398e85-20261229@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Weekday Mass Cancelled
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
@@ -124,7 +124,7 @@ DESCRIPTION:No Tuesday 6pm Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-46-eveba3aa1-20261228@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Blood Drive at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T170000
@@ -136,21 +136,8 @@ DESCRIPTION:Community blood drive.\nSource: St. Francis Xavier family bul
  fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-46-eve221e8c-20261228@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Pro-Life Meeting at St. Francis Xavier
-DTSTART;TZID=America/New_York:20261228T183000
-DTEND;TZID=America/New_York:20261228T193000
-LOCATION:St. Francis Xavier\, St. Francis Xavier\, Willard\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
- rancis Xavier family bulletin\, Dec 20\, 2026\, page 5. https://bulletin
- s.discovermass.com/download.php?bulletin=3Lxu8sHcCvPn0rwxcaZV%2FRMo0FeO0
- yla%2BZ8SMdBRrts0Pip70PeCivWx6X5vAgaja%2B1ZE4bL3GgGoc4mA34U40sh%2FQONCXC
- qA9%2BAqTKR%2B4I%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-46-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Year-End Contribution Postmark Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -164,7 +151,7 @@ DESCRIPTION:Donations must be postmarked by 12/31/26.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-46-deaacd49f-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Restroom Cubby Lottery Sign-Up Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -177,7 +164,7 @@ DESCRIPTION:Drawing first week of January.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-46-evecbb54c-20270105@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:CLofC Meeting at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270105T130000
 DTEND;TZID=America/New_York:20270105T140000
@@ -191,7 +178,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-46-eve2e232a-20270111@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:KofC Meeting/Supper at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T190000
@@ -204,21 +191,8 @@ DESCRIPTION:Supper 6pm\, meeting 7pm.\nEnd time not printed\, so it is se
  lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-46-evee9b51f-20270125@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Pro-Life Meeting at St. Francis Xavier
-DTSTART;TZID=America/New_York:20270125T183000
-DTEND;TZID=America/New_York:20270125T193000
-LOCATION:St. Francis Xavier\, St. Francis Xavier\, Willard\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
- rancis Xavier family bulletin\, Dec 20\, 2026\, page 5. https://bulletin
- s.discovermass.com/download.php?bulletin=3Lxu8sHcCvPn0rwxcaZV%2FRMo0FeO0
- yla%2BZ8SMdBRrts0Pip70PeCivWx6X5vAgaja%2B1ZE4bL3GgGoc4mA34U40sh%2FQONCXC
- qA9%2BAqTKR%2B4I%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-46-eve41367e-20270206@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Murder Mystery Dinner
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -231,7 +205,7 @@ DESCRIPTION:Saturday dinner.\nNo time printed.\nSource: St. Francis Xavie
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-46-eve58823a-20270216@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Lenten Mission at St. Francis Xavier
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
@@ -244,7 +218,7 @@ DESCRIPTION:Continues 2/17.\nNo time printed.\nSource: St. Francis Xavier
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-46-eve276f25-20270217@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Lenten Mission at St. Francis Xavier
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
@@ -254,5 +228,20 @@ DESCRIPTION:Second day of mission.\nNo time printed.\nSource: St. Francis
  overmass.com/download.php?bulletin=3Lxu8sHcCvPn0rwxcaZV%2FRMo0FeO0yla%2B
  Z8SMdBRrts0Pip70PeCivWx6X5vAgaja%2B1ZE4bL3GgGoc4mA34U40sh%2FQONCXCqA9%2B
  AqTKR%2B4I%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-46-eve90ff81-20261228@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Pro-Life Meeting at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270126T045959Z
+LOCATION:St. Francis Xavier\, St. Francis Xavier\, Willard\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Francis 
+ Xavier family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.disco
+ vermass.com/download.php?bulletin=3Lxu8sHcCvPn0rwxcaZV%2FRMo0FeO0yla%2BZ
+ 8SMdBRrts0Pip70PeCivWx6X5vAgaja%2B1ZE4bL3GgGoc4mA34U40sh%2FQONCXCqA9%2BA
+ qTKR%2B4I%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

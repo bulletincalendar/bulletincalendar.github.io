@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-7-lit80e621-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Midnight Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -37,7 +37,7 @@ DESCRIPTION:Midnight Mass\, People of Our Parish.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-lit49a00f-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261224T153000
 DTEND;TZID=America/New_York:20261224T163000
@@ -49,7 +49,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-litcfb9ba-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261224T173000
 DTEND;TZID=America/New_York:20261224T183000
@@ -61,7 +61,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-litfa1903-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -72,20 +72,8 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-7-litef6371-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Service of Reflection and Healing at St. Andrew
-DTSTART;TZID=America/New_York:20261221T190000
-DTEND;TZID=America/New_York:20261221T200000
-LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
-DESCRIPTION:Service of reflection and healing.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 
- 20\, 2026\, page 5. https://files.ecatholic.com/22409/bulletins/20261220
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-7-litedbce1-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:New Year's Eve Mass (Mary\, Mother of God) at St. Andrew
 DTSTART;TZID=America/New_York:20261231T171500
 DTEND;TZID=America/New_York:20261231T181500
@@ -97,7 +85,7 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-lit98b715-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:New Year's Day Mass (Mary\, Mother of God) at St. Andrew
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -109,7 +97,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-evec930ab-20270111@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
  h
 DTSTART;TZID=America/New_York:20270111T100000
@@ -121,48 +109,12 @@ DESCRIPTION:Three sessions\; speaker Father David Endres.\nSource: St. Ma
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-7-eve2b5d34-20270202@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Forgiven: The Transforming Power of Reconciliation at St. Andrew
-DTSTART;TZID=America/New_York:20270202T190000
-DTEND;TZID=America/New_York:20270202T203000
-LOCATION:Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
-DESCRIPTION:Episode 1: Where are you? Video and group discussion.\nSource
- : St. Mary Magdalene family bulletin\, Dec 20\, 2026\, page 5. https://f
- iles.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-7-evef381fc-20270209@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Forgiven: The Transforming Power of Reconciliation at St. Andrew
-DTSTART;TZID=America/New_York:20270209T190000
-DTEND;TZID=America/New_York:20270209T203000
-LOCATION:Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
-DESCRIPTION:Episode 2: An Encounter with Mercy.\nSource: St. Mary Magdale
- ne family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com
- /22409/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-7-eve8e540a-20270216@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Forgiven: The Transforming Power of Reconciliation at St. Andrew
-DTSTART;TZID=America/New_York:20270216T190000
-DTEND;TZID=America/New_York:20270216T203000
-LOCATION:Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
-DESCRIPTION:Episode 3: Embraced in Mercy\, The Rite Explained\, Q&A.\nSou
- rce: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, page 5. https:
- //files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-7-con62f4d3-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Andrew
 DTSTART;TZID=America/New_York:20261223T173000
 DTEND;TZID=America/New_York:20261223T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
 LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
 DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is 
  set to 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 20\
@@ -171,15 +123,29 @@ DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-adoac00d9-20270105@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Eucharistic Exposition at St. Andrew
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270215
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270216
 LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
 DESCRIPTION:After 7:30 a.m. Mass until noon.\nNo time printed.\nSource: S
  t. Mary Magdalene family bulletin\, Dec 20\, 2026\, page 3. https://file
  s.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check the bull
  etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-eve7875e6-20261222@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Forgiven: The Transforming Power of Reconciliation at St. Andrew
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+LOCATION:Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:Episode 1: Where are you? Video and group discussion.\nListed
+  on this weekday in more than one week\, so shown weekly.\nSource: St. M
+ ary Magdalene family bulletin\, Dec 20\, 2026\, page 5. https://files.ec
+ atholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-70-evede22b6-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Decorate Church for Christmas at St. Mary
-DTSTART;TZID=America/New_York:20261221T110000
-DTEND;TZID=America/New_York:20261221T120000
-LOCATION:Church\, St. Mary\, St. Mary\, Edgerton\, OH
-DESCRIPTION:Change Advent to Christmas decorations.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 13\, 
- 2026\, page 3. https://files.ecatholic.com/29703/bulletins/20261213.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-70-eved0aeca-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Choir Practice at St. Mary
-DTSTART;TZID=America/New_York:20261221T190000
-DTEND;TZID=America/New_York:20261221T200000
-LOCATION:Choir Loft\, St. Mary\, St. Mary\, Edgerton\, OH
-DESCRIPTION:Practice before Christmas.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Mary family bulletin\, Dec 13\, 2026\, page 3
- . https://files.ecatholic.com/29703/bulletins/20261213.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-70-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -61,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-litb61450-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -73,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-lit73dc1a-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -85,7 +61,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-lit406a58-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -97,7 +73,7 @@ DESCRIPTION:St. Mary choir singing.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-litbc323e-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -109,7 +85,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-lit868278-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -121,7 +97,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-litc074ba-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Vigil of Solemnity of Mary\, Mother of God at St. Mary
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -133,7 +109,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-lit4bc51e-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Vigil of Solemnity of Mary\, Mother of God
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -145,7 +121,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-deae23e82-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Perpetuate the Gift Donations Deadline at St. Mary
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -157,7 +133,7 @@ DESCRIPTION:Donations through Dec 31 offset retirement assessment.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Solemnity of Mary\, Mother of God
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -169,7 +145,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-eve735c73-20270213@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Lenten Women's Retreat
 DTSTART;TZID=America/New_York:20270213T083000
 DTEND;TZID=America/New_York:20270213T153000
@@ -181,11 +157,11 @@ DESCRIPTION:Encountering His Love\, Reflecting His Light\; lunch included
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-con399a37-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Mary\, St. Mary\, Edgerton\, OH
 DESCRIPTION:Even months per bulletin.\nEnd time not printed\, so it is se
  t to 30 minutes.\nSource: St. Mary family bulletin\, Dec 13\, 2026\, pag
@@ -194,11 +170,11 @@ DESCRIPTION:Even months per bulletin.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-conf953e9-20261227@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261227T074500
 DTEND;TZID=America/New_York:20261227T081500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
 LOCATION:St. Mary\, St. Mary\, Edgerton\, OH
 DESCRIPTION:Even months per bulletin.\nEnd time not printed\, so it is se
  t to 30 minutes.\nSource: St. Mary family bulletin\, Dec 13\, 2026\, pag
@@ -207,11 +183,11 @@ DESCRIPTION:Even months per bulletin.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-con771edc-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
 LOCATION:St. Mary\, St. Mary\, Edgerton\, OH
 DESCRIPTION:Even months per bulletin.\nEnd time not printed\, so it is se
  t to 30 minutes.\nSource: St. Mary family bulletin\, Dec 13\, 2026\, pag
@@ -220,11 +196,11 @@ DESCRIPTION:Even months per bulletin.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-con727992-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261224T080000
 DTEND;TZID=America/New_York:20261224T083000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
 LOCATION:St. Mary\, St. Mary\, Edgerton\, OH
 DESCRIPTION:Even months per bulletin.\nEnd time not printed\, so it is se
  t to 30 minutes.\nSource: St. Mary family bulletin\, Dec 13\, 2026\, pag

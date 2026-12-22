@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-106-ado93d4f5-20270105@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Eucharistic Adoration at St. Michael the Archangel
-DTSTART;TZID=America/New_York:20270105T180000
-DTEND;TZID=America/New_York:20270105T190000
-LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
- d\, OH
-DESCRIPTION:Next meeting as printed.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 
- 2. https://files.ecatholic.com/28852/bulletins/20261227.pdf\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-106-ado45787c-20270119@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Eucharistic Adoration at St. Michael the Archangel
-DTSTART;TZID=America/New_York:20270119T180000
-DTEND;TZID=America/New_York:20270119T190000
-LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
- d\, OH
-DESCRIPTION:Next meeting as printed.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 
- 2. https://files.ecatholic.com/28852/bulletins/20261227.pdf\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-106-lit3bdf88-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Solemnity of Mary Mass at St. Michael the Archangel
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -64,7 +38,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-106-fel62fbf5-20270112@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Senior Gathering at St. Michael the Archangel
 DTSTART;TZID=America/New_York:20270112T090000
 DTEND;TZID=America/New_York:20270112T100000
@@ -77,11 +51,11 @@ DESCRIPTION:Mass at 9 am\, lunch at noon\; bring side dish and $2.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-106-fel158b92-20270103@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Donut Gather & Cookie Decorating at St. Michael the Archangel
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270215
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270216
 LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
  d\, OH
 DESCRIPTION:First Sunday monthly\, after Mass.\nNo time printed.\nSource:
@@ -90,12 +64,12 @@ DESCRIPTION:First Sunday monthly\, after Mass.\nNo time printed.\nSource:
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-106-ado8c93fa-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:LOU-106-ado8c93fa-20270104@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Eucharistic Adoration at St. Michael the Archangel
-DTSTART;TZID=America/New_York:20261221T180000
-DTEND;TZID=America/New_York:20261221T190000
-RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270216T045959Z
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270217T045959Z
 LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
  d\, OH
 DESCRIPTION:1st and 3rd Mondays per staff listing.\nEnd time not printed\
@@ -105,11 +79,11 @@ DESCRIPTION:1st and 3rd Mondays per staff listing.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-106-conee1734-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Michael the Archangel
 DTSTART;TZID=America/New_York:20261226T170000
 DTEND;TZID=America/New_York:20261226T174500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
  d\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Michael family bullet
@@ -118,11 +92,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Michael family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-106-conf6c678-20261227@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Michael the Archangel
 DTSTART;TZID=America/New_York:20261227T091500
 DTEND;TZID=America/New_York:20261227T094500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
 LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
  d\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Michael family bullet
@@ -131,15 +105,30 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Michael family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-106-con3515a2-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Michael the Archangel
 DTSTART;TZID=America/New_York:20261222T080000
 DTEND;TZID=America/New_York:20261222T084500
-RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270217T045959Z
 LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
  d\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Michael family bullet
  in\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/28852/bulletins
  /20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-106-ado717765-20261222@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Eucharistic Adoration at St. Michael the Archangel
+DTSTART;TZID=America/New_York:20261222T180000
+DTEND;TZID=America/New_York:20261222T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270120T045959Z
+LOCATION:St. Michael the Archangel\, St. Michael the Archangel\, Fairfiel
+ d\, OH
+DESCRIPTION:Next meeting as printed.\nListed on this weekday in more than
+  one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 2. http
+ s://files.ecatholic.com/28852/bulletins/20261227.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

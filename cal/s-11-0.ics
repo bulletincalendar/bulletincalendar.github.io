@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-11-lit852197-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Vigil Mass at All Saints
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -39,7 +39,7 @@ DESCRIPTION:For the People.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit759f67-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Vigil Mass at All Saints
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -53,7 +53,7 @@ DESCRIPTION:For the People.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-litdfdc87-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Midnight Mass at All Saints
 DTSTART;TZID=America/New_York:20261224T230000
 DTEND;TZID=America/New_York:20261225T000000
@@ -67,7 +67,7 @@ DESCRIPTION:For the People.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit51a4ed-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Nativity of the Lord Mass at All Saints
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -81,7 +81,7 @@ DESCRIPTION:For the People.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit0e7178-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Feast of St. Stephen Mass at All Saints
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T173000
@@ -95,7 +95,7 @@ DESCRIPTION:People of the Parish.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit17917b-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Vigil of the Solemnity of Mary at All Saints
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -109,7 +109,7 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:End-Of-Year School Donations Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -122,26 +122,12 @@ DESCRIPTION:Donate by December 31 to count for 2026 taxes.\nNo time print
  e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-11-youafc085-20270104@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:HighSchoolers of the Well at All Saints
-DTSTART;TZID=America/New_York:20270104T190000
-DTEND;TZID=America/New_York:20270104T203000
-LOCATION:AS Youth Room\, All Saints\, 8939 Montgomery Rd\, Cincinnati\, O
- H 45236
-DESCRIPTION:Grades 9-12 meeting.\nSource: St. Paul the Apostle family bul
- letin\, Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/down
- load.php?bulletin=5%2BjPn833URr7V9yPNyZ7OGMWpx1wXEqaau06bRCP9bWvE6EPZ1Aa
- talk%2FATpfzhq%2BolKsEFyoJKnwupA4xC0xpgSc05MJ2By73aFkMqir7Y%3D\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-11-adod2568a-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration at All Saints
 DTSTART;TZID=America/New_York:20261222T071500
 DTEND;TZID=America/New_York:20261222T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
 LOCATION:All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
 DESCRIPTION:Eucharistic adoration.\nSource: St. Paul the Apostle family b
  ulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/dow
@@ -151,16 +137,32 @@ DESCRIPTION:Eucharistic adoration.\nSource: St. Paul the Apostle family b
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-cone37495-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at All Saints
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
 DESCRIPTION:Saturday confession.\nSource: St. Paul the Apostle family bul
  letin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downl
  oad.php?bulletin=5%2BjPn833URr7V9yPNyZ7OGMWpx1wXEqaau06bRCP9bWvE6EPZ1Aat
  alk%2FATpfzhq%2BolKsEFyoJKnwupA4xC0xpgSc05MJ2By73aFkMqir7Y%3D\nUnofficia
  l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-you13bfdc-20261228@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:HighSchoolers of the Well at All Saints
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T203000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270105T045959Z
+LOCATION:AS Youth Room\, All Saints\, 8939 Montgomery Rd\, Cincinnati\, O
+ H 45236
+DESCRIPTION:Grades 9-12 meeting.\nListed on this weekday in more than one
+  week\, so shown weekly.\nSource: St. Paul the Apostle family bulletin\,
+  Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/download.ph
+ p?bulletin=5%2BjPn833URr7V9yPNyZ7OGMWpx1wXEqaau06bRCP9bWvE6EPZ1Aatalk%2F
+ ATpfzhq%2BolKsEFyoJKnwupA4xC0xpgSc05MJ2By73aFkMqir7Y%3D\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

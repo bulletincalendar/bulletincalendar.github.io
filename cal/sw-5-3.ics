@@ -24,56 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-5-eve11ea24-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:OCIA at St. James the Greater
-DTSTART;TZID=America/New_York:20261221T180000
-DTEND;TZID=America/New_York:20261221T190000
-LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
-DESCRIPTION:OCIA session.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\, page 
- 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-5-youf9db56-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Confirmation Prep at St. James the Greater
-DTSTART;TZID=America/New_York:20261221T183000
-DTEND;TZID=America/New_York:20261221T193000
-LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
-DESCRIPTION:Confirmation preparation session.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, D
- ec 20\, 2026\, page 8. https://files.ecatholic.com/34184/bulletins/20261
- 220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-5-eve309b40-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Music Ensemble Rehearsal at St. James the Greater
-DTSTART;TZID=America/New_York:20261221T190000
-DTEND;TZID=America/New_York:20261221T200000
-LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
-DESCRIPTION:Music ensemble rehearsal.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 
- 2026\, page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-5-eve5b6a7d-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Bible Study at St. James the Greater
-DTSTART;TZID=America/New_York:20261222T093000
-DTEND;TZID=America/New_York:20261222T103000
-LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
-DESCRIPTION:Bible study.\nEnd time not printed\, so it is set to 1 hour.\
- nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\, page 8
- . https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SW-5-fel0a0557-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Ladies Lunch & Prayer
 DTSTART;TZID=America/New_York:20261222T120000
 DTEND;TZID=America/New_York:20261222T130000
@@ -85,7 +37,7 @@ DESCRIPTION:Hosted by Knights of Columbus.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-evef1c7b3-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adult Choir Rehearsal at St. James the Greater
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T200000
@@ -97,7 +49,7 @@ DESCRIPTION:Adult choir rehearsal.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-litfcdf48-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mass at St. James the Greater
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -109,7 +61,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-litdb5896-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mass at St. James the Greater
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -121,7 +73,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-litb47191-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mass at St. James the Greater
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -133,7 +85,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-lit0f62a3-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Vigil Mass at St. James the Greater
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T160000
@@ -145,7 +97,7 @@ DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-lit2b9b57-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Solemnity of Mary Mass at St. James the Greater
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -157,14 +109,28 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-cona8f299-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Reconciliation at St. James the Greater
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270217T045959Z
 LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
 DESCRIPTION:Regular Friday confessions.\nSource: Mary\, Queen of Heaven f
  amily bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/341
  84/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-eve775589-20261222@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Bible Study at St. James the Greater
+DTSTART;TZID=America/New_York:20261222T093000
+DTEND;TZID=America/New_York:20261222T103000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
+LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
+DESCRIPTION:Bible study.\nListed on this weekday in more than one week\, 
+ so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource
+ : Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\, page 8. https
+ ://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 END:VCALENDAR

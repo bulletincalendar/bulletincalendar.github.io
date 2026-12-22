@@ -25,23 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-14-evea6a167-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Advent Small Group Study at Our Lady of Mount Carmel and St. Anth
- ony of Padua Parish
-DTSTART;TZID=America/New_York:20261221T173000
-DTEND;TZID=America/New_York:20261221T190000
-LOCATION:John Paul II Center (the Duplex)\, Our Lady of Mount Carmel and 
- St. Anthony of Padua Parish\, Our Lady of Mount Carmel and St. Anthony o
- f Padua Parish\, Youngstown\, OH
-DESCRIPTION:Weekly Advent small group meeting.\nSource: Our Lady of Mount
-  Carmel and St. Anthony of Padua Parish family bulletin\, Dec 20\, 2026\
- , page 7. https://olmcsta.com/wp-content/uploads/olmcsta_2026-12-20.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-14-eve63420f-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Choir Practice at Our Lady of Mount Carmel and St. Anthony of Pad
  ua Parish
 DTSTART;TZID=America/New_York:20261223T190000
@@ -56,7 +41,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-lit30ca45-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Vigil Mass at Our Lady of Mount Carmel and St. Anth
  ony of Padua Parish
 DTSTART;TZID=America/New_York:20261224T160000
@@ -71,7 +56,7 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-lit6ff94f-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at Our Lady of Mount Carmel and St. Anthony of
   Padua Parish
 DTSTART;TZID=America/New_York:20261224T173000
@@ -86,7 +71,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-litcee574-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at Our Lady of Mount Carmel and St. Anthony of
   Padua Parish
 DTSTART;TZID=America/New_York:20261224T223000
@@ -101,7 +86,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-lita33170-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at Our Lady of Mount Carmel and St. Anthony of
   Padua Parish
 DTSTART;TZID=America/New_York:20261225T090000
@@ -116,7 +101,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-lit99ca50-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at Our Lady of Mount Carmel and St. Anthony of
   Padua Parish
 DTSTART;TZID=America/New_York:20261225T110000
@@ -131,7 +116,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-litc4b590-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Solemnity of Mary\, Mother of God Vigil Mass at Our Lady of Mount
   Carmel and St. Anthony of Padua Parish
 DTSTART;TZID=America/New_York:20261231T160000
@@ -147,7 +132,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-litf22e1e-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at Our Lady of Mount Carme
  l and St. Anthony of Padua Parish
 DTSTART;TZID=America/New_York:20270101T100000
@@ -163,7 +148,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-evefd2d1f-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:First Friday Devotions at Our Lady of Mount Carmel and St. Anthon
  y of Padua Parish
 DTSTART;VALUE=DATE:20270101
@@ -178,7 +163,7 @@ DESCRIPTION:Follows the 10am Mass.\nNo time printed.\nSource: Our Lady of
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-fel206739-20270110@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Monthly Spaghetti Dinner at Our Lady of Mount Carmel and St. Anth
  ony of Padua Parish
 DTSTART;TZID=America/New_York:20270110T110000
@@ -193,12 +178,12 @@ DESCRIPTION:$12 adult\, $8 child\; live music.\nSource: Our Lady of Mount
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-ado44335e-20261227@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Eucharistic Adoration at Our Lady of Mount Carmel and St. Anthony
   of Padua Parish
 DTSTART;TZID=America/New_York:20261227T160000
 DTEND;TZID=America/New_York:20261227T200000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
 LOCATION:Our Lady of Mount Carmel Basilica\, Our Lady of Mount Carmel and
   St. Anthony of Padua Parish\, Our Lady of Mount Carmel and St. Anthony 
  of Padua Parish\, Youngstown\, OH
@@ -208,13 +193,13 @@ DESCRIPTION:Basilica doors locked during day.\nSource: Our Lady of Mount
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-14-adobaf96b-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:YNG-14-adobaf96b-20261228@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Eucharistic Adoration at Our Lady of Mount Carmel and St. Anthony
   of Padua Parish
-DTSTART;TZID=America/New_York:20261221T140000
-DTEND;TZID=America/New_York:20261221T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+DTSTART;TZID=America/New_York:20261228T140000
+DTEND;TZID=America/New_York:20261228T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
 LOCATION:Our Lady of Mount Carmel Basilica\, Our Lady of Mount Carmel and
   St. Anthony of Padua Parish\, Our Lady of Mount Carmel and St. Anthony 
  of Padua Parish\, Youngstown\, OH
@@ -225,12 +210,12 @@ DESCRIPTION:Basilica doors locked during day.\nSource: Our Lady of Mount
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-ado3c76ca-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Eucharistic Adoration at Our Lady of Mount Carmel and St. Anthony
   of Padua Parish
 DTSTART;TZID=America/New_York:20261222T080000
 DTEND;TZID=America/New_York:20261222T210000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270217T045959Z
 LOCATION:Our Lady of Mount Carmel Basilica\, Our Lady of Mount Carmel and
   St. Anthony of Padua Parish\, Our Lady of Mount Carmel and St. Anthony 
  of Padua Parish\, Youngstown\, OH
@@ -241,12 +226,12 @@ DESCRIPTION:No adoration Dec 24-25.\nSource: Our Lady of Mount Carmel and
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-ado80910a-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Eucharistic Adoration at Our Lady of Mount Carmel and St. Anthony
   of Padua Parish
 DTSTART;TZID=America/New_York:20261223T130000
 DTEND;TZID=America/New_York:20261223T210000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
 LOCATION:Our Lady of Mount Carmel Basilica\, Our Lady of Mount Carmel and
   St. Anthony of Padua Parish\, Our Lady of Mount Carmel and St. Anthony 
  of Padua Parish\, Youngstown\, OH
@@ -257,12 +242,12 @@ DESCRIPTION:Basilica doors locked during day.\nSource: Our Lady of Mount
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-adocf6e8e-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Eucharistic Adoration at Our Lady of Mount Carmel and St. Anthony
   of Padua Parish
 DTSTART;TZID=America/New_York:20261225T150000
 DTEND;TZID=America/New_York:20261225T200000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270217T045959Z
 LOCATION:Our Lady of Mount Carmel Basilica\, Our Lady of Mount Carmel and
   St. Anthony of Padua Parish\, Our Lady of Mount Carmel and St. Anthony 
  of Padua Parish\, Youngstown\, OH
@@ -273,12 +258,12 @@ DESCRIPTION:3pm Holy Hour on Fridays.\nSource: Our Lady of Mount Carmel a
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-con683fd3-20270102@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at Our Lady of Mount Carmel and St. Anthony of Padua P
  arish
 DTSTART;TZID=America/New_York:20270102T080000
 DTEND;TZID=America/New_York:20270102T084500
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270216T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270217T045959Z
 LOCATION:Our Lady of Mount Carmel Basilica\, Our Lady of Mount Carmel and
   St. Anthony of Padua Parish\, Our Lady of Mount Carmel and St. Anthony 
  of Padua Parish\, Youngstown\, OH
@@ -289,12 +274,12 @@ DESCRIPTION:Source: Our Lady of Mount Carmel and St. Anthony of Padua Par
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-con0da5d5-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at Our Lady of Mount Carmel and St. Anthony of Padua P
  arish
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270216T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270217T045959Z
 LOCATION:St. Anthony of Padua Church\, Our Lady of Mount Carmel and St. A
  nthony of Padua Parish\, Our Lady of Mount Carmel and St. Anthony of Pad
  ua Parish\, Youngstown\, OH
@@ -305,12 +290,12 @@ DESCRIPTION:No confessions Dec 26.\nSource: Our Lady of Mount Carmel and
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-con95ff17-20270116@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at Our Lady of Mount Carmel and St. Anthony of Padua P
  arish
 DTSTART;TZID=America/New_York:20270116T110000
 DTEND;TZID=America/New_York:20270116T114500
-RRULE:FREQ=MONTHLY;BYDAY=3SA,5SA;UNTIL=20270216T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3SA,5SA;UNTIL=20270217T045959Z
 LOCATION:Our Lady of Mount Carmel Basilica\, Our Lady of Mount Carmel and
   St. Anthony of Padua Parish\, Our Lady of Mount Carmel and St. Anthony 
  of Padua Parish\, Youngstown\, OH
@@ -321,12 +306,12 @@ DESCRIPTION:Or call office to book.\nSource: Our Lady of Mount Carmel and
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-felc5837d-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:St. Anthony Brier Hill Pizza Pickup at Our Lady of Mount Carmel a
  nd St. Anthony of Padua Parish
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T120000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Anthony of Padua Church\, Our Lady of Mount Carmel and St. A
  nthony of Padua Parish\, Our Lady of Mount Carmel and St. Anthony of Pad
  ua Parish\, Youngstown\, OH

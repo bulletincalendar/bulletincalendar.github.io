@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LAF-28-fel1da77d-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Elwood K of C Meeting at St. Joseph
 DTSTART;TZID=America/New_York:20261222T193000
 DTEND;TZID=America/New_York:20261222T203000
@@ -37,7 +37,7 @@ DESCRIPTION:Knights of Columbus meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-28-litf82c3e-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Nativity of the Lord Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -49,21 +49,8 @@ DESCRIPTION:Christmas Eve vigil\; children's choir singing.\nEnd time not
  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-28-eve12034f-20270107@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Women of the Bible at St. Joseph
-DTSTART;TZID=America/New_York:20270107T183000
-DTEND;TZID=America/New_York:20270107T193000
-LOCATION:Parish Center\, St. Joseph\, St. Joseph\, Elwood\, OH
-DESCRIPTION:Five-Thursday Bible study\; bring your Bible.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: St. John the Baptist\, Tipton 
- family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/20
- 389/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-28-evea4ab6e-20270117@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Family Catechesis Relaunch at St. Joseph
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -74,24 +61,12 @@ DESCRIPTION:Spring semester relaunch\; time not printed.\nNo time printed
  fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-28-eve0ba03b-20270211@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Consecration to Joseph Bible Study at St. Joseph
-DTSTART;TZID=America/New_York:20270211T183000
-DTEND;TZID=America/New_York:20270211T200000
-LOCATION:Parish Center\, St. Joseph\, St. Joseph\, Elwood\, OH
-DESCRIPTION:2027 Lent Bible study with Fr. Calloway.\nSource: St. John th
- e Baptist\, Tipton family bulletin\, Dec 20\, 2026\, page 6. https://fil
- es.ecatholic.com/20389/bulletins/20261220.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-28-coneacebb-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Reconciliation at St. Joseph
 DTSTART;TZID=America/New_York:20261222T071500
 DTEND;TZID=America/New_York:20261222T074500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Elwood\, OH
 DESCRIPTION:Source: St. John the Baptist\, Tipton family bulletin\, Dec 2
  0\, 2026\, page 1. https://files.ecatholic.com/20389/bulletins/20261220.
@@ -99,15 +74,29 @@ DESCRIPTION:Source: St. John the Baptist\, Tipton family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-28-con8848f0-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Reconciliation
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. John the Baptist\, Tipton Family of Parishes
 DESCRIPTION:Where the Mass is offered\, or by appointment.\nSource: St. J
  ohn the Baptist\, Tipton family bulletin\, Dec 20\, 2026\, page 1. https
  ://files.ecatholic.com/20389/bulletins/20261220.pdf\nUnofficial. Check t
  he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-28-eve0e598a-20261224@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Women of the Bible at St. Joseph
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+LOCATION:Parish Center\, St. Joseph\, St. Joseph\, Elwood\, OH
+DESCRIPTION:Five-Thursday Bible study\; bring your Bible.\nListed on this
+  weekday in more than one week\, so shown weekly.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. John the Baptist\, Tipton family 
+ bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/20389/bul
+ letins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

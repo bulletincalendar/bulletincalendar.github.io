@@ -24,64 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-51-conddbc33-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Confessions at St. Patrick
-DTSTART;TZID=America/New_York:20261221T170000
-DTEND;TZID=America/New_York:20261221T173000
-LOCATION:Church\, St. Patrick\, St. Patrick\, Kokomo\, OH
-DESCRIPTION:Confessions before 5:30 pm Mass.\nEnd time not printed\, so i
- t is set to 30 minutes.\nSource: St. Patrick\, Kokomo family bulletin\, 
- Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/download.php?
- bulletin=IJKX3KiWSHnJ84xtoJqtpV7HzaKCaPI1MGzRWViRD%2FoYKppY88tgo6aD%2BrV
- DVtK7vh%2BKxovPZq3Eq74DEXMYJEdUOBr5mCuLbO6B3Pd8968%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-51-ado0927d7-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Gaze Upon the Manger at St. Patrick
-DTSTART;TZID=America/New_York:20261221T183000
-DTEND;TZID=America/New_York:20261221T193000
-LOCATION:Church\, St. Patrick\, St. Patrick\, Kokomo\, OH
-DESCRIPTION:Gaze Upon the Manger devotion.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Patrick\, Kokomo family bulletin\, Dec 20
- \, 2026\, page 7. https://bulletins.discovermass.com/download.php?bullet
- in=IJKX3KiWSHnJ84xtoJqtpV7HzaKCaPI1MGzRWViRD%2FoYKppY88tgo6aD%2BrVDVtK7v
- h%2BKxovPZq3Eq74DEXMYJEdUOBr5mCuLbO6B3Pd8968%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-51-conc6475b-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Confessions & Rosary
-DTSTART;TZID=America/New_York:20261221T074500
-DTEND;TZID=America/New_York:20261221T081500
-LOCATION:St. Joan of Arc Church
-DESCRIPTION:Confessions before 8:15 am Mass.\nEnd time not printed\, so i
- t is set to 30 minutes.\nSource: St. Patrick\, Kokomo family bulletin\, 
- Dec 20\, 2026\, page 8. https://bulletins.discovermass.com/download.php?
- bulletin=IJKX3KiWSHnJ84xtoJqtpV7HzaKCaPI1MGzRWViRD%2FoYKppY88tgo6aD%2BrV
- DVtK7vh%2BKxovPZq3Eq74DEXMYJEdUOBr5mCuLbO6B3Pd8968%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-51-eved9a896-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Bible Study W/Fr. Shocklee
-DTSTART;TZID=America/New_York:20261221T190000
-DTEND;TZID=America/New_York:20261221T200000
-LOCATION:342
-DESCRIPTION:Bible study with Fr. Shocklee.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Patrick\, Kokomo family bulletin\, Dec 20
- \, 2026\, page 8. https://bulletins.discovermass.com/download.php?bullet
- in=IJKX3KiWSHnJ84xtoJqtpV7HzaKCaPI1MGzRWViRD%2FoYKppY88tgo6aD%2BrVDVtK7v
- h%2BKxovPZq3Eq74DEXMYJEdUOBr5mCuLbO6B3Pd8968%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-51-coneacda5-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confessions at St. Patrick
 DTSTART;TZID=America/New_York:20261222T074500
 DTEND;TZID=America/New_York:20261222T081500
@@ -95,7 +39,7 @@ DESCRIPTION:Confessions before 8:15 am Mass.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-eve7b4b1f-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Bible Study
 DTSTART;TZID=America/New_York:20261222T090000
 DTEND;TZID=America/New_York:20261222T100000
@@ -109,7 +53,7 @@ DESCRIPTION:Bible study.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-con5b2cc2-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confessions at St. Patrick
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T173000
@@ -123,7 +67,7 @@ DESCRIPTION:Confessions before 5:30 pm Mass.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-con76385a-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confessions & Rosary
 DTSTART;TZID=America/New_York:20261223T074500
 DTEND;TZID=America/New_York:20261223T081500
@@ -137,7 +81,7 @@ DESCRIPTION:Confessions before 8:15 am Mass.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Vigil Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -151,7 +95,7 @@ DESCRIPTION:Vigil Mass with Children's Choir.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-litdca982-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Vigil Mass at St. Patrick
 DTSTART;TZID=America/New_York:20261224T163000
 DTEND;TZID=America/New_York:20261224T173000
@@ -165,7 +109,7 @@ DESCRIPTION:Christmas Eve vigil Mass.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-litd6eca4-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Candlelit Vigil Mass
 DTSTART;TZID=America/New_York:20261224T200000
 DTEND;TZID=America/New_York:20261224T210000
@@ -179,7 +123,7 @@ DESCRIPTION:Candlelit Christmas Eve vigil Mass.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-litde0db5-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Vigil Mass (Spanish) at St. Patrick
 DTSTART;TZID=America/New_York:20261224T210000
 DTEND;TZID=America/New_York:20261224T220000
@@ -193,7 +137,7 @@ DESCRIPTION:Spanish Christmas Eve vigil Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-lit45fe6d-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Nativity of the Lord Mass at St. Patrick
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -207,7 +151,7 @@ DESCRIPTION:Christmas midnight Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-litfe32ef-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Nativity of the Lord Mass at St. Patrick
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -221,7 +165,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-lit5e21dc-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Nativity of the Lord Mass
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -235,7 +179,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-con757bd9-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confessions at St. Patrick
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
@@ -249,7 +193,7 @@ DESCRIPTION:Saturday confessions before Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-evef7bc95-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Bible Study
 DTSTART;TZID=America/New_York:20261226T133000
 DTEND;TZID=America/New_York:20261226T143000
@@ -263,7 +207,7 @@ DESCRIPTION:Bible study.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-51-conbbd253-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confessions
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000

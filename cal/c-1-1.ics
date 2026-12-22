@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:C-1-lit0d6d49-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Midnight Mass at Visitation
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -37,7 +37,7 @@ DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-lit9d90c0-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at Visitation
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -49,7 +49,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-litc753c0-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mary\, Holy Mother of God Mass at Visitation
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -61,11 +61,11 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-con087c14-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at Visitation
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:Visitation\, 407 E Main St\, Eaton\, OH 45320
 DESCRIPTION:Saturday confession.\nSource: St. Francis of Assisi family bu
  lletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/22688/bulle
@@ -73,11 +73,11 @@ DESCRIPTION:Saturday confession.\nSource: St. Francis of Assisi family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-adoa6c6fb-20270107@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Eucharistic Adoration at Visitation
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T200000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270216T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270217T045959Z
 LOCATION:Visitation\, 407 E Main St\, Eaton\, OH 45320
 DESCRIPTION:Family friendly.\nSource: St. Francis of Assisi family bullet
  in\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/22688/bulletins
@@ -85,11 +85,11 @@ DESCRIPTION:Family friendly.\nSource: St. Francis of Assisi family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-ado9b8cfc-20270121@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Eucharistic Adoration at Visitation
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T200000
-RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270216T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270217T045959Z
 LOCATION:Visitation\, 407 E Main St\, Eaton\, OH 45320
 DESCRIPTION:Family friendly.\nSource: St. Francis of Assisi family bullet
  in\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/22688/bulletins
@@ -97,11 +97,11 @@ DESCRIPTION:Family friendly.\nSource: St. Francis of Assisi family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-con811a22-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
 LOCATION:St. Francis of Assisi Family of Parishes
 DESCRIPTION:Available during Thursday adoration.\nSource: St. Francis of 
  Assisi family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic

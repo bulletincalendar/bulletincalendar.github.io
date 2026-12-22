@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-3-felb834f0-20270110@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Donut Sunday at St. Francis
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -38,7 +38,7 @@ DESCRIPTION:After 7:30am Mass.\nNo time printed.\nSource: Saint Henry Par
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-3-you71604a-20270124@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Schola Cantorum Sings at Mass
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -50,7 +50,7 @@ DESCRIPTION:Youth choir sings at Mass.\nNo time printed.\nSource: Saint H
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-3-youe470b0-20270110@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Fratres in Christo at St. Francis
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -62,29 +62,18 @@ DESCRIPTION:Grades 7-12 young men\; food\, recreation\, prayer.\nNo time
  pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-3-eved275a1-20270110@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:NW-3-eve995f38-20261227@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Family Vespers at St. Francis
-DTSTART;TZID=America/New_York:20270110T170000
-DTEND;TZID=America/New_York:20270110T180000
+DTSTART;TZID=America/New_York:20261227T170000
+DTEND;TZID=America/New_York:20261227T180000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270215T045959Z
 LOCATION:St. Francis Church\, St. Francis\, 1509 Cranberry Rd\, St Henry\
  , OH 45883
-DESCRIPTION:Vespers\, then potluck dinner in basement.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: Saint Henry Parish family bulleti
- n\, Dec 27\, 2026\, page 5. https://container.parishesonline.com/bulleti
- ns/14/1487/20261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-3-eved4d356-20270214@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Family Vespers at St. Francis
-DTSTART;TZID=America/New_York:20270214T170000
-DTEND;TZID=America/New_York:20270214T180000
-LOCATION:St. Francis Church\, St. Francis\, 1509 Cranberry Rd\, St Henry\
- , OH 45883
-DESCRIPTION:Vespers\, then potluck dinner in basement.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: Saint Henry Parish family bulleti
- n\, Dec 27\, 2026\, page 5. https://container.parishesonline.com/bulleti
- ns/14/1487/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Vespers\, then potluck dinner in basement.\nListed on this we
+ ekday in more than one week\, so shown weekly.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Saint Henry Parish family bulletin\, Dec
+  27\, 2026\, page 5. https://container.parishesonline.com/bulletins/14/1
+ 487/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

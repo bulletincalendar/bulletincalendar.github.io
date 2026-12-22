@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-5-evee2f783-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:St. Vincent de Paul Food Pantry at Holy Trinity
-DTSTART;TZID=America/New_York:20261223T183000
-DTEND;TZID=America/New_York:20261223T200000
-LOCATION:Connelly Hall\, Holy Trinity\, 140 N 6th St\, Batavia\, OH 45103
-DESCRIPTION:All welcome.\nSource: Holy Family family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- zqdaLeqjVnf0siMMf8o7geVtmZ6rjYfPrLT85DX%2BQyRizS8HDdWJo0YF3muZeNtpKpXKya
- BVNTDRPQm8Td6vRz5%2BCGEaE%2FMa3l0AoIJaXHg%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-5-lit734783-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Midnight Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -51,7 +38,7 @@ DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve39c186-20270206@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:St. Louis School Gala 2027
 DTSTART;TZID=America/New_York:20270206T180000
 DTEND;TZID=America/New_York:20270206T190000
@@ -65,16 +52,31 @@ DESCRIPTION:Dinner\, auction\, entertainment\, dancing.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-con8f9b86-20261227@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T111500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
 LOCATION:Holy Trinity\, 140 N 6th St\, Batavia\, OH 45103
 DESCRIPTION:Weekly reconciliation before Sunday Mass.\nSource: Holy Famil
  y family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discoverma
  ss.com/download.php?bulletin=zqdaLeqjVnf0siMMf8o7geVtmZ6rjYfPrLT85DX%2BQ
  yRizS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRPQm8Td6vRz5%2BCGEaE%2FMa3l0AoIJaXHg%3
  D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-eve11db27-20261223@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:St. Vincent de Paul Food Pantry at Holy Trinity
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
+LOCATION:Connelly Hall\, Holy Trinity\, 140 N 6th St\, Batavia\, OH 45103
+DESCRIPTION:All welcome.\nListed on this weekday in more than one week\, 
+ so shown weekly.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, 
+ page 2. https://bulletins.discovermass.com/download.php?bulletin=zqdaLeq
+ jVnf0siMMf8o7geVtmZ6rjYfPrLT85DX%2BQyRizS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRP
+ Qm8Td6vRz5%2BCGEaE%2FMa3l0AoIJaXHg%3D\nUnofficial. Check the bulletin be
+ fore you go.
 END:VEVENT
 END:VCALENDAR

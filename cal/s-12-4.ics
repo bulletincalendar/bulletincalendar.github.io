@@ -23,16 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:S-12-lit455513-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Memorial Mass for Fr. Louis Gasparini at Holy Family
-DTSTART;TZID=America/New_York:20261221T190000
-DTEND;TZID=America/New_York:20261221T200000
-LOCATION:Holy Family\, 3006 W 8th St\, Cincinnati\, OH 45205
-DESCRIPTION:Family of parishes gathers to give thanks for Fr. Gasparini's
-  life.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Leo 
- Bulletin\, Dec 20\, page 3. https://files.ecatholic.com/31257/bulletins/
- 20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
 END:VCALENDAR

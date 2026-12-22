@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-44-lit48011f-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Family Mass at St. Columba
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -36,20 +36,8 @@ DESCRIPTION:Family Mass\; choir sings from 4:30 pm.\nEnd time not printed
  20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:OWB-44-evecf32dc-20261227@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Adult Class at St. Columba
-DTSTART;TZID=America/New_York:20261227T093000
-DTEND;TZID=America/New_York:20261227T103000
-LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
-DESCRIPTION:Adult class.\nEnd time not printed\, so it is set to 1 hour.\
- nSource: Immaculate Conception family bulletin\, Dec 20\, 2026\, page 4.
-  https://files.ecatholic.com/15043/bulletins/20261220.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:OWB-44-lita67316-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Columba
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -58,5 +46,19 @@ DESCRIPTION:Mass for Solemnity of Mary\, Mother of God.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: Immaculate Conception family bul
  letin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/15043/bullet
  ins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-44-eve63ea84-20261227@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Adult Scripture Study at St. Columba
+DTSTART;TZID=America/New_York:20261227T093000
+DTEND;TZID=America/New_York:20261227T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270103T045959Z
+LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
+DESCRIPTION:Adult Scripture Study.\nListed on this weekday in more than o
+ ne week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Immaculate Conception family bulletin\, Dec 20\, 2026\, page
+  4. https://files.ecatholic.com/15043/bulletins/20261220.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

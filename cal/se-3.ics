@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-3-conf6f7f4-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Advent Confession at St. Angela Merici
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T200000
-LOCATION:St. Patrick Church\, St. Angela Merici\, 130 Stone Alley\, Fayet
- teville\, OH 45118
-DESCRIPTION:Advent confession schedule.\nSource: Sacred Heart family bull
- etin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/downlo
- ad.php?bulletin=MCdupC%2FncGK%2FNG8RWe9sNwzMvpbtpxjtVeZQbIspzDqOjE4v0tGZ
- GwL54rJY%2BqumdLoGGymAlME5QWd%2BL%2Fu8KugRIjQDVnWGDAsEEbV6hA4%3D\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-3-lit30596d-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Michael
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -52,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-litd7426b-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Angela Merici
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -66,7 +52,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-lit9deab0-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Midnight Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -80,7 +66,7 @@ DESCRIPTION:Midnight on the night of Dec 24.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-liteb2410-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at St. Michael
 DTSTART;TZID=America/New_York:20261225T091500
 DTEND;TZID=America/New_York:20261225T101500
@@ -93,7 +79,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-litf781f1-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at St. George
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -106,7 +92,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-litb8cba1-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at St. Angela Merici
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -120,7 +106,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-lite2595e-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Novus Ordo Latin Mass at St. Angela Merici
 DTSTART;TZID=America/New_York:20261226T083000
 DTEND;TZID=America/New_York:20261226T093000
@@ -135,7 +121,7 @@ DESCRIPTION:Feast of St. Stephen.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-lit9fb6c6-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -149,7 +135,7 @@ DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-litb0e9c7-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Angela Merici
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -164,7 +150,7 @@ DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-lit5fa3e7-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mary\, Mother of God Mass at St. Michael
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -178,7 +164,7 @@ DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-lit33acdb-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mary\, Mother of God Mass at St. Michael
 DTSTART;TZID=America/New_York:20270101T091500
 DTEND;TZID=America/New_York:20270101T101500
@@ -192,7 +178,7 @@ DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-litc53573-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mary\, Mother of God Mass at St. Angela Merici
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -207,7 +193,7 @@ DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-lit43c924-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mary\, Mother of God Mass at St. George
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -221,7 +207,7 @@ DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-fela7ec2f-20270130@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:A Knight to Remember School Gala at St. Michael
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -235,12 +221,12 @@ DESCRIPTION:St. Michael School gala\; register at stmichaelschoolgala.squ
   the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-3-con41e2d6-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:SE-3-con41e2d6-20261228@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Michael
-DTSTART;TZID=America/New_York:20261221T180000
-DTEND;TZID=America/New_York:20261221T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T183000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
 LOCATION:St. Michael\, 220 S High St\, Mt Orab\, OH 45154
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  acred Heart family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.
@@ -250,11 +236,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con3915d8-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20261222T184500
 DTEND;TZID=America/New_York:20261222T191500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
 LOCATION:St. Michael\, 16 N 4th St\, Ripley\, OH 45167
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  acred Heart family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.
@@ -264,11 +250,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con96c968-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20261223T113000
 DTEND;TZID=America/New_York:20261223T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
 LOCATION:St. Michael\, 220 S High St\, Mt Orab\, OH 45154
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  acred Heart family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.
@@ -278,11 +264,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con371bff-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. George
 DTSTART;TZID=America/New_York:20261224T124500
 DTEND;TZID=America/New_York:20261224T131500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
 LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  acred Heart family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.
@@ -292,11 +278,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-cona3cf0b-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T184500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
 LOCATION:St. Mary\, 6647 Van Buren St\, Georgetown\, OH 45121
 DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 20\, 2026\, page 7
  . https://bulletins.discovermass.com/download.php?bulletin=MCdupC%2FncGK
@@ -306,11 +292,11 @@ DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 20\, 2026\, page 7
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con878aa3-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Angela Merici
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270217T045959Z
 LOCATION:St. Patrick Church\, St. Angela Merici\, 130 Stone Alley\, Fayet
  teville\, OH 45118
 DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 20\, 2026\, page 7
@@ -321,11 +307,11 @@ DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 20\, 2026\, page 7
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con0716ea-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Angela Merici
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Patrick Church\, St. Angela Merici\, 130 Stone Alley\, Fayet
  teville\, OH 45118
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
@@ -336,11 +322,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con1e0de3-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. George
 DTSTART;TZID=America/New_York:20261226T094500
 DTEND;TZID=America/New_York:20261226T101500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  acred Heart family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.
@@ -350,11 +336,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con0466a4-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T140000
 DTEND;TZID=America/New_York:20261226T143000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Mary\, 6647 Van Buren St\, Georgetown\, OH 45121
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  acred Heart family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.
@@ -364,11 +350,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con4ef544-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Angela Merici
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Patrick Church\, St. Angela Merici\, 130 Stone Alley\, Fayet
  teville\, OH 45118
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
@@ -379,11 +365,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-ado60aebc-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Eucharistic Adoration at St. George
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
 LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
 DESCRIPTION:Ends with Benediction at 8 p.m.\nSource: Sacred Heart family 
  bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/do
@@ -393,11 +379,11 @@ DESCRIPTION:Ends with Benediction at 8 p.m.\nSource: Sacred Heart family
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-eve16e504-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Bingo at St. Angela Merici
 DTSTART;TZID=America/New_York:20261223T183000
 DTEND;TZID=America/New_York:20261223T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
 LOCATION:Daly Hall\, St. Angela Merici\, 130 Stone Alley\, Fayetteville\,
   OH 45118
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
@@ -408,16 +394,32 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-fel5ce273-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Men's S-3 Project at St. George
 DTSTART;TZID=America/New_York:20261226T073000
 DTEND;TZID=America/New_York:20261226T083000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
  d Heart family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.disc
  overmass.com/download.php?bulletin=MCdupC%2FncGK%2FNG8RWe9sNwzMvpbtpxjtV
  eZQbIspzDqOjE4v0tGZGwL54rJY%2BqumdLoGGymAlME5QWd%2BL%2Fu8KugRIjQDVnWGDAs
  EEbV6hA4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-con440ee3-20261223@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Advent Confession at St. Angela Merici
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20261225T045959Z
+LOCATION:St. Patrick Church\, St. Angela Merici\, 130 Stone Alley\, Fayet
+ teville\, OH 45118
+DESCRIPTION:Advent confession schedule.\nListed on this weekday in more t
+ han one week\, so shown weekly.\nSource: Sacred Heart family bulletin\, 
+ Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/download.php?
+ bulletin=MCdupC%2FncGK%2FNG8RWe9sNwzMvpbtpxjtVeZQbIspzDqOjE4v0tGZGwL54rJ
+ Y%2BqumdLoGGymAlME5QWd%2BL%2Fu8KugRIjQDVnWGDAsEEbV6hA4%3D\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

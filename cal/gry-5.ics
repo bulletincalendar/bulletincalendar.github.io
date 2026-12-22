@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-5-evefaa8fd-20261229@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Gospel Reflection at St. Joseph
-DTSTART;TZID=America/New_York:20261229T094500
-DTEND;TZID=America/New_York:20261229T104500
-LOCATION:St. Joseph\, St. Joseph\, Dyer\, OH
-DESCRIPTION:Gospel reflection at St. Joseph.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\
- , page 2. https://bulletins.discovermass.com/download.php?bulletin=jH5P8
- v2xAlE7Y5cludyg11beBSkS5gvZfk4D%2BwT4Duo0anHypoN38TAqrOLuC2iX3kZvpySKVdY
- rWbsceCQVEbXJ6tYlxkzOJ9NaRq5P%2BjY%3D\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-5-eve0e739b-20261230@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Hark the Angels Sing Bible Day
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T120000
@@ -51,21 +37,8 @@ DESCRIPTION:Ages 4-10\, $10 per child\; registration required.\nSource: S
  2BjY%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-5-eveadc6cf-20261230@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:AA Meeting
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T200000
-LOCATION:St. Joseph Family of Parishes
-DESCRIPTION:Alcoholics Anonymous meeting.\nSource: St. Joseph family bull
- etin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downlo
- ad.php?bulletin=jH5P8v2xAlE7Y5cludyg11beBSkS5gvZfk4D%2BwT4Duo0anHypoN38T
- AqrOLuC2iX3kZvpySKVdYrWbsceCQVEbXJ6tYlxkzOJ9NaRq5P%2BjY%3D\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-5-litc4fd03-20261231@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Vigil Mass Mary\, Mother of God at St. Joseph
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -78,7 +51,7 @@ DESCRIPTION:Holy day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Mass Mary\, Mother of God
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -91,7 +64,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-con59ee43-20270102@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Reconciliation
 DTSTART;TZID=America/New_York:20270102T140000
 DTEND;TZID=America/New_York:20270102T150000
@@ -104,7 +77,7 @@ DESCRIPTION:Penance service.\nSource: St. Joseph family bulletin\, Dec 27
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-felb0af93-20270113@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Halo Ladies
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T200000
@@ -117,7 +90,7 @@ DESCRIPTION:Women's Ministry\; doors open 6:00 pm.\nSource: St. Joseph fa
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-fel29cad9-20270119@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Parish Book Club: The House of Special Purpose
 DTSTART;TZID=America/New_York:20270119T130000
 DTEND;TZID=America/New_York:20270119T143000
@@ -129,16 +102,49 @@ DESCRIPTION:Author John Boyne\; contact Stephanie White.\nSource: St. Jos
  3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-5-fel874590-20270217@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:GRY-5-evec66d79-20261222@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Gospel Reflection at St. Joseph
+DTSTART;TZID=America/New_York:20261222T094500
+DTEND;TZID=America/New_York:20261222T104500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Dyer\, OH
+DESCRIPTION:Gospel reflection at St. Joseph.\nListed on this weekday in m
+ ore than one week\, so shown weekly.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 
+ 2. https://bulletins.discovermass.com/download.php?bulletin=jH5P8v2xAlE7
+ Y5cludyg11beBSkS5gvZfk4D%2BwT4Duo0anHypoN38TAqrOLuC2iX3kZvpySKVdYrWbsceC
+ QVEbXJ6tYlxkzOJ9NaRq5P%2BjY%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-5-eve285570-20261223@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:AA Meeting
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:St. Joseph Family of Parishes
+DESCRIPTION:Alcoholics Anonymous meeting.\nListed on this weekday in more
+  than one week\, so shown weekly.\nSource: St. Joseph family bulletin\, 
+ Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?
+ bulletin=jH5P8v2xAlE7Y5cludyg11beBSkS5gvZfk4D%2BwT4Duo0anHypoN38TAqrOLuC
+ 2iX3kZvpySKVdYrWbsceCQVEbXJ6tYlxkzOJ9NaRq5P%2BjY%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-5-fel7d1f53-20261223@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Ash Wednesday Soup & Salad Supper
-DTSTART;TZID=America/New_York:20270217T160000
-DTEND;TZID=America/New_York:20270217T190000
+DTSTART;TZID=America/New_York:20261223T160000
+DTEND;TZID=America/New_York:20261223T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270218T045959Z
 LOCATION:Goretti Hall
-DESCRIPTION:Details to follow.\nSource: St. Joseph family bulletin\, Dec 
- 27\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bull
- etin=jH5P8v2xAlE7Y5cludyg11beBSkS5gvZfk4D%2BwT4Duo0anHypoN38TAqrOLuC2iX3
- kZvpySKVdYrWbsceCQVEbXJ6tYlxkzOJ9NaRq5P%2BjY%3D\nUnofficial. Check the b
- ulletin before you go.
+DESCRIPTION:Details to follow.\nListed on this weekday in more than one w
+ eek\, so shown weekly.\nSource: St. Joseph family bulletin\, Dec 27\, 20
+ 26\, page 6. https://bulletins.discovermass.com/download.php?bulletin=jH
+ 5P8v2xAlE7Y5cludyg11beBSkS5gvZfk4D%2BwT4Duo0anHypoN38TAqrOLuC2iX3kZvpySK
+ VdYrWbsceCQVEbXJ6tYlxkzOJ9NaRq5P%2BjY%3D\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 END:VCALENDAR

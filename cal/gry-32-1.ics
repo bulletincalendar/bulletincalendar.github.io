@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-32-lit07f7e0-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at North Campus
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -39,7 +39,7 @@ DESCRIPTION:Christmas Memorials.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-32-litcd35bf-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at North Campus
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -53,7 +53,7 @@ DESCRIPTION:Christmas Memorials.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-32-eveae9f60-20261227@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Blood Drive at North Campus
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T140000
@@ -65,78 +65,19 @@ DESCRIPTION:Sponsored by Knights of Columbus\; walk-ins welcome.\nSource:
  TYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-32-eve2ae60c-20270118@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:GRY-32-eve0bfd68-20261228@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Genesis Part Two Bible Study at North Campus
-DTSTART;TZID=America/New_York:20270118T183000
-DTEND;TZID=America/New_York:20270118T200000
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
 LOCATION:801 W. 73Rd Ave\, North Campus\, North Campus\, Merrillville\, O
  H
 DESCRIPTION:Little Rock Scripture Study\; Deacon Dale Webdell reflection.
- \nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 2026\, pa
- ge 6. https://bulletins.discovermass.com/download.php?bulletin=1luPVWyqy
- BF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2CfTw2L2Fs
- PoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-32-eve2f1a07-20270125@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Genesis Part Two Bible Study at North Campus
-DTSTART;TZID=America/New_York:20270125T183000
-DTEND;TZID=America/New_York:20270125T200000
-LOCATION:801 W. 73Rd Ave\, North Campus\, North Campus\, Merrillville\, O
- H
-DESCRIPTION:Little Rock Scripture Study\; Deacon Dale Webdell reflection.
- \nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 2026\, pa
- ge 6. https://bulletins.discovermass.com/download.php?bulletin=1luPVWyqy
- BF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2CfTw2L2Fs
- PoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-32-evec7563e-20270201@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Genesis Part Two Bible Study at North Campus
-DTSTART;TZID=America/New_York:20270201T183000
-DTEND;TZID=America/New_York:20270201T200000
-LOCATION:801 W. 73Rd Ave\, North Campus\, North Campus\, Merrillville\, O
- H
-DESCRIPTION:Little Rock Scripture Study\; Deacon Dale Webdell reflection.
- \nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 2026\, pa
- ge 6. https://bulletins.discovermass.com/download.php?bulletin=1luPVWyqy
- BF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2CfTw2L2Fs
- PoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-32-eve7cc1ff-20270208@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Genesis Part Two Bible Study at North Campus
-DTSTART;TZID=America/New_York:20270208T183000
-DTEND;TZID=America/New_York:20270208T200000
-LOCATION:801 W. 73Rd Ave\, North Campus\, North Campus\, Merrillville\, O
- H
-DESCRIPTION:Little Rock Scripture Study\; Deacon Dale Webdell reflection.
- \nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 2026\, pa
- ge 6. https://bulletins.discovermass.com/download.php?bulletin=1luPVWyqy
- BF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2CfTw2L2Fs
- PoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-32-eve337181-20270215@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Genesis Part Two Bible Study at North Campus
-DTSTART;TZID=America/New_York:20270215T183000
-DTEND;TZID=America/New_York:20270215T200000
-LOCATION:801 W. 73Rd Ave\, North Campus\, North Campus\, Merrillville\, O
- H
-DESCRIPTION:Little Rock Scripture Study\; Deacon Dale Webdell reflection.
- \nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 2026\, pa
- ge 6. https://bulletins.discovermass.com/download.php?bulletin=1luPVWyqy
- BF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2CfTw2L2Fs
- PoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin before y
- ou go.
+ \nListed on this weekday in more than one week\, so shown weekly.\nSourc
+ e: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 2026\, page 6. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=1luPVWyqyBF8FWp4
+ NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2CfTw2L2FsPoJKw%2
+ BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

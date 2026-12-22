@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-2-eved9a896-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Knights of Columbus
-DTSTART;TZID=America/New_York:20261221T190000
-DTEND;TZID=America/New_York:20261221T200000
-LOCATION:Hall
-DESCRIPTION:Knights of Columbus event in Hall.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026
- \, page 2. https://bulletins.discovermass.com/download.php?bulletin=HVYp
- jAf8mN0gpe2GjnZJkXQD4XGB1ZeIRWiLEAj2JEIgIiry5t6JOkT0pikrOAtLw%2FgcN%2F6n
- Y01BcMGchiy717x0a9TrkqAxge0DsUPMK1c%3D\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-2-fel40828f-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Senior Lunch at St. Agnes
 DTSTART;TZID=America/New_York:20261222T113000
 DTEND;TZID=America/New_York:20261222T123000
@@ -52,7 +38,7 @@ DESCRIPTION:Senior lunch in Hall.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-litdc61e1-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Agnes
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -65,7 +51,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-lit80e54e-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Agnes
 DTSTART;TZID=America/New_York:20261224T230000
 DTEND;TZID=America/New_York:20261225T000000
@@ -78,7 +64,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-eve51c241-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:International Nativity Display
 DTSTART;TZID=America/New_York:20261224T100000
 DTEND;TZID=America/New_York:20261224T130000
@@ -91,7 +77,7 @@ DESCRIPTION:Free display of nativity sets from 88 countries.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-litc2ea8a-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at St. Agnes
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -104,7 +90,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-lit8eb94d-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at St. Agnes
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -117,7 +103,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-eveae8261-20261227@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Rosary at St. Agnes
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T090000
@@ -129,51 +115,12 @@ DESCRIPTION:Sunday rosary.\nEnd time not printed\, so it is set to 1 hour
  kqAxge0DsUPMK1c%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-2-eveb4b4c0-20261227@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:International Nativity Display
-DTSTART;TZID=America/New_York:20261227T100000
-DTEND;TZID=America/New_York:20261227T160000
-LOCATION:Bishop Brossart High School\, Alexandria\, KY
-DESCRIPTION:Free display of nativity sets from 88 countries.\nSource: St.
-  Agnes family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.disco
- vermass.com/download.php?bulletin=HVYpjAf8mN0gpe2GjnZJkXQD4XGB1ZeIRWiLEA
- j2JEIgIiry5t6JOkT0pikrOAtLw%2FgcN%2F6nY01BcMGchiy717x0a9TrkqAxge0DsUPMK1
- c%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-2-eve0f7530-20270123@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Men's Restoration Retreat
-DTSTART;TZID=America/New_York:20270123T080000
-DTEND;TZID=America/New_York:20270123T163000
-LOCATION:St. Patrick Church\, Taylor Mill
-DESCRIPTION:Cursillo alumni retreat\, ends with Vigil Mass.\nSource: St. 
- Agnes family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discov
- ermass.com/download.php?bulletin=HVYpjAf8mN0gpe2GjnZJkXQD4XGB1ZeIRWiLEAj
- 2JEIgIiry5t6JOkT0pikrOAtLw%2FgcN%2F6nY01BcMGchiy717x0a9TrkqAxge0DsUPMK1c
- %3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-2-eve90a934-20270206@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Women's Restoration Retreat
-DTSTART;TZID=America/New_York:20270206T080000
-DTEND;TZID=America/New_York:20270206T163000
-LOCATION:St. Patrick Church\, Taylor Mill
-DESCRIPTION:Cursillo alumni retreat\, ends with Vigil Mass.\nSource: St. 
- Agnes family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discov
- ermass.com/download.php?bulletin=HVYpjAf8mN0gpe2GjnZJkXQD4XGB1ZeIRWiLEAj
- 2JEIgIiry5t6JOkT0pikrOAtLw%2FgcN%2F6nY01BcMGchiy717x0a9TrkqAxge0DsUPMK1c
- %3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-2-dea555813-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Bulletin Deadline at St. Agnes
 DTSTART;TZID=America/New_York:20261222T100000
 DTEND;TZID=America/New_York:20261222T101500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
 LOCATION:St. Agnes\, St. Agnes\, Fort Wright\, OH
 DESCRIPTION:Bulletin deadline\, Tuesday morning.\nSource: St. Agnes famil
  y bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/
@@ -183,11 +130,11 @@ DESCRIPTION:Bulletin deadline\, Tuesday morning.\nSource: St. Agnes famil
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-eve4118bf-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Men's Prayer Group at St. Agnes
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T080000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:Murphy E (Music Room)\, St. Agnes\, St. Agnes\, Fort Wright\, OH
 DESCRIPTION:Saturday morning men's prayer group.\nSource: St. Agnes famil
  y bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/
@@ -197,11 +144,11 @@ DESCRIPTION:Saturday morning men's prayer group.\nSource: St. Agnes famil
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-concc8a08-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confessions at St. Agnes
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Agnes\, St. Agnes\, Fort Wright\, OH
 DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\
@@ -211,12 +158,12 @@ DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
  fore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-2-eve93260a-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:COV-2-eve93260a-20261228@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Grade School Religion Classes
-DTSTART;TZID=America/New_York:20261221T183000
-DTEND;TZID=America/New_York:20261221T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
 LOCATION:St. Agnes Family of Parishes
 DESCRIPTION:Held during school year.\nEnd time not printed\, so it is set
   to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, page 2.
@@ -226,12 +173,12 @@ DESCRIPTION:Held during school year.\nEnd time not printed\, so it is set
  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-2-ado1156cc-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:COV-2-ado1156cc-20261228@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration
-DTSTART;TZID=America/New_York:20261221T000000
-DTEND;TZID=America/New_York:20261221T010000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+DTSTART;TZID=America/New_York:20261228T000000
+DTEND;TZID=America/New_York:20261228T010000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
 LOCATION:Divine Mercy Adoration Chapel
 DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
  tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -240,12 +187,12 @@ DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-2-ado011c72-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:COV-2-ado011c72-20261228@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration
-DTSTART;TZID=America/New_York:20261221T010000
-DTEND;TZID=America/New_York:20261221T020000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+DTSTART;TZID=America/New_York:20261228T010000
+DTEND;TZID=America/New_York:20261228T020000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
 LOCATION:Divine Mercy Adoration Chapel
 DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
  tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -255,11 +202,11 @@ DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-adofebf75-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261222T030000
 DTEND;TZID=America/New_York:20261222T040000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
 LOCATION:Divine Mercy Adoration Chapel
 DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
  tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -269,11 +216,11 @@ DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-adof1b212-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261222T040000
 DTEND;TZID=America/New_York:20261222T050000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
 LOCATION:Divine Mercy Adoration Chapel
 DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
  tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -283,11 +230,11 @@ DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-adoad20ce-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261222T150000
 DTEND;TZID=America/New_York:20261222T160000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
 LOCATION:Divine Mercy Adoration Chapel
 DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
  tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -297,11 +244,11 @@ DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-adoe2dcb9-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261224T030000
 DTEND;TZID=America/New_York:20261224T040000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
 LOCATION:Divine Mercy Adoration Chapel
 DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
  tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -311,11 +258,11 @@ DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-ado076b2a-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261224T100000
 DTEND;TZID=America/New_York:20261224T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
 LOCATION:Divine Mercy Adoration Chapel
 DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
  tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -325,11 +272,11 @@ DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-ado096298-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261224T130000
 DTEND;TZID=America/New_York:20261224T140000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
 LOCATION:Divine Mercy Adoration Chapel
 DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
  tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -339,11 +286,11 @@ DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-adoa4e09d-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261225T160000
 DTEND;TZID=America/New_York:20261225T170000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270217T045959Z
 LOCATION:Divine Mercy Adoration Chapel
 DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
  tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -353,11 +300,11 @@ DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-ado9b5576-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261225T170000
 DTEND;TZID=America/New_York:20261225T180000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270217T045959Z
 LOCATION:Divine Mercy Adoration Chapel
 DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
  tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -367,11 +314,11 @@ DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-ado8f33d9-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261225T200000
 DTEND;TZID=America/New_York:20261225T210000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270217T045959Z
 LOCATION:Divine Mercy Adoration Chapel
 DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
  tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -381,11 +328,11 @@ DESCRIPTION:Adorers needed for this hour.\nSource: St. Agnes family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-evea66cab-20261228@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Men's Prayer Group at St. Agnes
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T203000
-RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270216T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270217T045959Z
 LOCATION:Murphy\, St. Agnes\, St. Agnes\, Fort Wright\, OH
 DESCRIPTION:Second and fourth Monday men's prayer group.\nSource: St. Agn
  es family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discoverm
@@ -395,11 +342,11 @@ DESCRIPTION:Second and fourth Monday men's prayer group.\nSource: St. Agn
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-2-con9771ae-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confessions at St. Agnes
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T123000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270216T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270217T045959Z
 LOCATION:St. Agnes\, St. Agnes\, Fort Wright\, OH
 DESCRIPTION:First Friday\, if no funeral.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\
@@ -407,5 +354,35 @@ DESCRIPTION:First Friday\, if no funeral.\nEnd time not printed\, so it i
  Af8mN0gpe2GjnZJkXQD4XGB1ZeIRWiLEAj2JEIgIiry5t6JOkT0pikrOAtLw%2FgcN%2F6nY
  01BcMGchiy717x0a9TrkqAxge0DsUPMK1c%3D\nUnofficial. Check the bulletin be
  fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-2-evea39132-20261227@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:International Nativity Display
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T160000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270103T045959Z
+LOCATION:Bishop Brossart High School\, Alexandria\, KY
+DESCRIPTION:Free display of nativity sets from 88 countries.\nListed on t
+ his weekday in more than one week\, so shown weekly.\nSource: St. Agnes 
+ family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discovermass
+ .com/download.php?bulletin=HVYpjAf8mN0gpe2GjnZJkXQD4XGB1ZeIRWiLEAj2JEIgI
+ iry5t6JOkT0pikrOAtLw%2FgcN%2F6nY01BcMGchiy717x0a9TrkqAxge0DsUPMK1c%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-2-evee6cca9-20261226@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Men's Restoration Retreat
+DTSTART;TZID=America/New_York:20261226T080000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
+LOCATION:St. Patrick Church\, Taylor Mill
+DESCRIPTION:Cursillo alumni retreat\, ends with Vigil Mass.\nListed on th
+ is weekday in more than one week\, so shown weekly.\nSource: St. Agnes f
+ amily bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.
+ com/download.php?bulletin=HVYpjAf8mN0gpe2GjnZJkXQD4XGB1ZeIRWiLEAj2JEIgIi
+ ry5t6JOkT0pikrOAtLw%2FgcN%2F6nY01BcMGchiy717x0a9TrkqAxge0DsUPMK1c%3D\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

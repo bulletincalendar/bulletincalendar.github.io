@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-23-dea1bfee1-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Christmas Flower Envelope Deadline
-DTSTART;TZID=America/New_York:20261221T120000
-DTEND;TZID=America/New_York:20261221T121500
-LOCATION:St. Paul
-DESCRIPTION:Return envelope to office by noon.\nSource: St. Mark family b
- ulletin\, Dec 13\, 2026\, page 6. https://irp.cdn-website.com/a29c7199/f
- iles/uploaded/December+13-+2026+bulletin+pdf+for+website.pdf\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-23-dea0054b4-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Christmas Flower Envelope Deadline at St. Mark
-DTSTART;TZID=America/New_York:20261221T120000
-DTEND;TZID=America/New_York:20261221T121500
-LOCATION:St. Mark\, St. Mark\, St. Mark\, Tell City\, OH
-DESCRIPTION:Return envelope by noon.\nSource: St. Mark family bulletin\, 
- Dec 13\, 2026\, page 3. https://irp.cdn-website.com/a29c7199/files/uploa
- ded/December+13-+2026+bulletin+pdf+for+website.pdf\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-23-eveff07bb-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Decorating Church for Christmas at St. Mark
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
@@ -61,7 +37,7 @@ DESCRIPTION:After 4 PM Mass\; refreshments following.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-dea59bdfd-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Bulletin Content Deadline for Jan. 3 Bulletin
 DTSTART;TZID=America/New_York:20261223T090000
 DTEND;TZID=America/New_York:20261223T091500
@@ -73,7 +49,7 @@ DESCRIPTION:Contact Tammy Bruner\; due 9 AM.\nSource: St. Mark family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -85,7 +61,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-litb61450-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -97,7 +73,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-litd6f282-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -109,7 +85,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-litb44640-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Mark
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -121,7 +97,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-litade0a5-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -133,7 +109,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-lit3b6ad5-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -145,7 +121,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-lit5e21dc-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -157,7 +133,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-dea876fae-20270122@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:2027 Quilt Raffle Tickets Return Deadline
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -169,11 +145,11 @@ DESCRIPTION:Return tickets by Friday\, January 22nd.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-adoa322f8-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261223T160000
 DTEND;TZID=America/New_York:20261223T170000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
 LOCATION:St. Paul
 DESCRIPTION:Everyone is welcome to attend.\nSource: St. Mark family bulle
  tin\, Dec 13\, 2026\, page 6. https://irp.cdn-website.com/a29c7199/files
@@ -182,11 +158,11 @@ DESCRIPTION:Everyone is welcome to attend.\nSource: St. Mark family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-con257c69-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Mark
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Mark\, St. Mark\, St. Mark\, Tell City\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Mark family bulleti
  n\, Dec 13\, 2026\, page 2. https://irp.cdn-website.com/a29c7199/files/u
@@ -195,11 +171,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Mark family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-conbc8eda-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Paul
 DESCRIPTION:Regular Saturday confession.\nSource: St. Mark family bulleti
  n\, Dec 13\, 2026\, page 2. https://irp.cdn-website.com/a29c7199/files/u
@@ -208,11 +184,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Mark family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-conc72ed1-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270215
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216
 LOCATION:St. Paul
 DESCRIPTION:Immediately following 5 pm Mass.\nNo time printed.\nSource: S
  t. Mark family bulletin\, Dec 13\, 2026\, page 2. https://irp.cdn-websit

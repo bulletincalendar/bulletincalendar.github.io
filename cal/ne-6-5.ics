@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-6-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -38,35 +38,8 @@ DESCRIPTION:Free\; register through Flocknote or the St. Paul office.\nEn
  cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-con3586f9-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Advent Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261221T113000
-DTEND;TZID=America/New_York:20261221T120000
-LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
-DESCRIPTION:Two confessors\; also Dec 22 and 23.\nEnd time not printed\, 
- so it is set to 30 minutes.\nSource: Downtown Dayton Bulletin\, Dec 20\,
-  page 9. https://bulletins.discovermass.com/download.php?bulletin=92SW95
- QONkPIVmKDqGFLX%2FKxB0wBOV4QmBBIMTekqPn0ohce15ZPhpYV3fl%2F%2FP1H0hRpM%2B
- EQ7ONmgH4gfMf4zcQ95sOF6qizLvwsEMqsYUI%3D\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-6-con58b4ff-20261222@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
-SUMMARY:Advent Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261222T113000
-DTEND;TZID=America/New_York:20261222T120000
-LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
-DESCRIPTION:Two confessors.\nEnd time not printed\, so it is set to 30 mi
- nutes.\nSource: Downtown Dayton Bulletin\, Dec 20\, page 9. https://bull
- etins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2FKxB
- 0wBOV4QmBBIMTekqPn0ohce15ZPhpYV3fl%2F%2FP1H0hRpM%2BEQ7ONmgH4gfMf4zcQ95sO
- F6qizLvwsEMqsYUI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-6-conf0604a-20261223@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Advent Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261223T113000
 DTEND;TZID=America/New_York:20261223T120000
@@ -79,7 +52,7 @@ DESCRIPTION:Two confessors.\nEnd time not printed\, so it is set to 30 mi
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit15ff06-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -93,7 +66,7 @@ DESCRIPTION:Caroling 30 minutes before Mass.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit8cfaba-20261224@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T173000
 DTEND;TZID=America/New_York:20261224T183000
@@ -107,7 +80,7 @@ DESCRIPTION:Caroling 30 minutes before Mass.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit67990a-20261225@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Christmas Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -120,7 +93,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit7f74b7-20270101@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Solemnity of Mary Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -132,12 +105,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-lit608411-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:NE-6-lit608411-20261222@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Daily Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261221T120000
-DTEND;TZID=America/New_York:20261221T130000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270216T045959Z
+DTSTART;TZID=America/New_York:20261222T120000
+DTEND;TZID=America/New_York:20261222T130000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270217T045959Z
 LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
  own Dayton Bulletin\, Dec 20\, page 1. https://bulletins.discovermass.co
@@ -147,11 +120,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit444e36-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Saturday Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T173000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
  own Dayton Bulletin\, Dec 20\, page 1. https://bulletins.discovermass.co
@@ -161,11 +134,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit34b63b-20261227@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Sunday Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T113000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
 LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
  own Dayton Bulletin\, Dec 20\, page 1. https://bulletins.discovermass.co
@@ -174,12 +147,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-con62a1d6-20261221@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+UID:NE-6-con62a1d6-20261222@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261221T113000
-DTEND;TZID=America/New_York:20261221T115000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270216T045959Z
+DTSTART;TZID=America/New_York:20261222T113000
+DTEND;TZID=America/New_York:20261222T115000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270217T045959Z
 LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
 DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
  ulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2F
@@ -188,11 +161,11 @@ DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-conb759a4-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T113000
 DTEND;TZID=America/New_York:20261226T115000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
 DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
  ulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2F
@@ -201,15 +174,30 @@ DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-conb2d9dc-20261226@bulletin-to-calendar
-DTSTAMP:20261221T232702Z
+DTSTAMP:20261222T152004Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T162000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270216T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
 DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
  ulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2F
  KxB0wBOV4QmBBIMTekqPn0ohce15ZPhpYV3fl%2F%2FP1H0hRpM%2BEQ7ONmgH4gfMf4zcQ9
  5sOF6qizLvwsEMqsYUI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-con23790a-20261222@bulletin-to-calendar
+DTSTAMP:20261222T152004Z
+SUMMARY:Advent Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261222T113000
+DTEND;TZID=America/New_York:20261222T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20261225T045959Z
+LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
+DESCRIPTION:Two confessors.\nListed on this weekday in more than one week
+ \, so shown weekly.\nEnd time not printed\, so it is set to 30 minutes.\
+ nSource: Downtown Dayton Bulletin\, Dec 20\, page 9. https://bulletins.d
+ iscovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2FKxB0wBOV4Q
+ mBBIMTekqPn0ohce15ZPhpYV3fl%2F%2FP1H0hRpM%2BEQ7ONmgH4gfMf4zcQ95sOF6qizLv
+ wsEMqsYUI%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR
