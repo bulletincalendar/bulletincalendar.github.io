@@ -24,86 +24,87 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-3-litf781f1-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. George
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
- d Heart family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.disc
- overmass.com/download.php?bulletin=MCdupC%2FncGK%2FNG8RWe9sNwzMvpbtpxjtV
- eZQbIspzDqOjE4v0tGZGwL54rJY%2BqumdLoGGymAlME5QWd%2BL%2Fu8KugRIjQDVnWGDAs
- EEbV6hA4%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-3-lit43c924-20270101@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Mary\, Mother of God Mass at St. George
+DTSTAMP:20261222T183642Z
+SUMMARY:Mary Mother of God Mass at St. George
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
-DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 6. https
- ://bulletins.discovermass.com/download.php?bulletin=MCdupC%2FncGK%2FNG8R
- We9sNwzMvpbtpxjtVeZQbIspzDqOjE4v0tGZGwL54rJY%2BqumdLoGGymAlME5QWd%2BL%2F
- u8KugRIjQDVnWGDAsEEbV6hA4%3D\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https:
+ //bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7x
+ e3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNYu
+ x5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-3-con371bff-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confession at St. George
-DTSTART;TZID=America/New_York:20261224T124500
-DTEND;TZID=America/New_York:20261224T131500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
-LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- acred Heart family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.
- discovermass.com/download.php?bulletin=MCdupC%2FncGK%2FNG8RWe9sNwzMvpbtp
- xjtVeZQbIspzDqOjE4v0tGZGwL54rJY%2BqumdLoGGymAlME5QWd%2BL%2Fu8KugRIjQDVnW
- GDAsEEbV6hA4%3D\nUnofficial. Check the bulletin before you go.
+UID:SE-3-eve50d6c1-20270130@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:A Knight to Remember
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:The Willow\, Winchester\, Ohio
+DESCRIPTION:St. Michael School gala: dinner\, auction\, dancing.\nNo time
+  printed.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 6
+ . https://bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1
+ dxP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2
+ FJFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-3-con1e0de3-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confession at St. George
-DTSTART;TZID=America/New_York:20261226T094500
-DTEND;TZID=America/New_York:20261226T101500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
-LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- acred Heart family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.
- discovermass.com/download.php?bulletin=MCdupC%2FncGK%2FNG8RWe9sNwzMvpbtp
- xjtVeZQbIspzDqOjE4v0tGZGwL54rJY%2BqumdLoGGymAlME5QWd%2BL%2Fu8KugRIjQDVnW
- GDAsEEbV6hA4%3D\nUnofficial. Check the bulletin before you go.
+UID:SE-3-eve41367e-20270206@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Fasching Dinner
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:Sacred Heart Family of Parishes
+DESCRIPTION:Save the date.\nNo time printed.\nSource: Sacred Heart family
+  bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=MRFQmn%2Fu4E1dxP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB
+ 7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-3-ado60aebc-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Eucharistic Adoration at St. George
+UID:SE-3-felb8e358-20261223@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:AFG Meeting
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T200000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
-LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
-DESCRIPTION:Ends with Benediction at 8 p.m.\nSource: Sacred Heart family 
- bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/do
- wnload.php?bulletin=MCdupC%2FncGK%2FNG8RWe9sNwzMvpbtpxjtVeZQbIspzDqOjE4v
- 0tGZGwL54rJY%2BqumdLoGGymAlME5QWd%2BL%2Fu8KugRIjQDVnWGDAsEEbV6hA4%3D\nUn
- official. Check the bulletin before you go.
+LOCATION:St. Martin Hall
+DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https
+ ://bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7
+ xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNY
+ ux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-3-fel5ce273-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+UID:SE-3-fel2ba025-20261224@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Brown Cty. Seniors
+DTSTART;TZID=America/New_York:20261224T100000
+DTEND;TZID=America/New_York:20261224T110000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
+LOCATION:St. Martin Hall
+DESCRIPTION:Weekly seniors group.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3.
+  https://bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1d
+ xP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2F
+ JFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-eve942725-20261226@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
 SUMMARY:Men's S-3 Project at St. George
 DTSTART;TZID=America/New_York:20261226T073000
 DTEND;TZID=America/New_York:20261226T083000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
- d Heart family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.disc
- overmass.com/download.php?bulletin=MCdupC%2FncGK%2FNG8RWe9sNwzMvpbtpxjtV
- eZQbIspzDqOjE4v0tGZGwL54rJY%2BqumdLoGGymAlME5QWd%2BL%2Fu8KugRIjQDVnWGDAs
- EEbV6hA4%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Weekly men's group.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP
+ 43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJF
+ KoNYux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 END:VCALENDAR

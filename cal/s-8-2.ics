@@ -24,111 +24,114 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-8-lit8591da-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Mass at St. Rose
-DTSTART;TZID=America/New_York:20261224T150000
-DTEND;TZID=America/New_York:20261224T160000
+UID:S-8-litc62009-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Holy Day Mass at St. Rose
+DTSTART;TZID=America/New_York:20270101T121000
+DTEND;TZID=America/New_York:20270101T131000
 LOCATION:St. Rose\, 2501 Riverside Dr\, Cincinnati\, OH 45202
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: River
- view Catholics family bulletin\, Dec 13\, 2026\, page 5. https://bulleti
- ns.discovermass.com/download.php?bulletin=yQJ2EI%2F%2BxcXlrzNkLGNQcnkJyv
- ZcoiOyxZWvujFn0VnAivXX15KLmRWI5%2BlZ%2BJM7NxOOp668H0PVjm4yFeF4huS8eX5nAR
- dPvYf8exEuMz8%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Riverview Catholics family bulletin\, Dec
+  27\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bul
+ letin=doQNUhIBwdEPKoOxnDnSASSAbt3q7%2BLtKP2e12rEqKxoNS3rWF%2FqYiMzCNw9B7
+ W4JuXMGaxpkX%2F%2BznaTrMT7Q7P7lmR6cuaAOJ%2BDvwP%2FYbE%3D\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-8-litb1769b-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Mass at St. Rose
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T183000
+UID:S-8-evea5d242-20261229@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Chaplet of Divine Mercy at St. Rose
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
 LOCATION:St. Rose\, 2501 Riverside Dr\, Cincinnati\, OH 45202
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: River
- view Catholics family bulletin\, Dec 13\, 2026\, page 5. https://bulleti
- ns.discovermass.com/download.php?bulletin=yQJ2EI%2F%2BxcXlrzNkLGNQcnkJyv
- ZcoiOyxZWvujFn0VnAivXX15KLmRWI5%2BlZ%2BJM7NxOOp668H0PVjm4yFeF4huS8eX5nAR
- dPvYf8exEuMz8%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Following 12:10 Mass.\nNo time printed.\nSource: Riverview Ca
+ tholics family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disc
+ overmass.com/download.php?bulletin=doQNUhIBwdEPKoOxnDnSASSAbt3q7%2BLtKP2
+ e12rEqKxoNS3rWF%2FqYiMzCNw9B7W4JuXMGaxpkX%2F%2BznaTrMT7Q7P7lmR6cuaAOJ%2B
+ DvwP%2FYbE%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-8-lit5b91c2-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Midnight Mass at St. Rose
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Rose\, 2501 Riverside Dr\, Cincinnati\, OH 45202
-DESCRIPTION:Midnight on Christmas Eve night.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Riverview Catholics family bulletin\, Dec 1
- 3\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bulle
- tin=yQJ2EI%2F%2BxcXlrzNkLGNQcnkJyvZcoiOyxZWvujFn0VnAivXX15KLmRWI5%2BlZ%2
- BJM7NxOOp668H0PVjm4yFeF4huS8eX5nARdPvYf8exEuMz8%3D\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-8-lit58c5c0-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Rose
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:St. Rose\, 2501 Riverside Dr\, Cincinnati\, OH 45202
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: River
- view Catholics family bulletin\, Dec 13\, 2026\, page 5. https://bulleti
- ns.discovermass.com/download.php?bulletin=yQJ2EI%2F%2BxcXlrzNkLGNQcnkJyv
- ZcoiOyxZWvujFn0VnAivXX15KLmRWI5%2BlZ%2BJM7NxOOp668H0PVjm4yFeF4huS8eX5nAR
- dPvYf8exEuMz8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-8-litddfb32-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Rose
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Rose\, 2501 Riverside Dr\, Cincinnati\, OH 45202
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: River
- view Catholics family bulletin\, Dec 13\, 2026\, page 5. https://bulleti
- ns.discovermass.com/download.php?bulletin=yQJ2EI%2F%2BxcXlrzNkLGNQcnkJyv
- ZcoiOyxZWvujFn0VnAivXX15KLmRWI5%2BlZ%2BJM7NxOOp668H0PVjm4yFeF4huS8eX5nAR
- dPvYf8exEuMz8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-8-you9984dd-20270122@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Young Adult Rave with DJ Oatmeal at St. Rose
+UID:S-8-you06b656-20270122@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Young Adult Rave with DJ Oatmeal
 DTSTART;TZID=America/New_York:20270122T183000
 DTEND;TZID=America/New_York:20270122T193000
-LOCATION:St. Rose\, 2501 Riverside Dr\, Cincinnati\, OH 45202
-DESCRIPTION:Dinner\, then Fr. Tony Sanitato's rave set and dancing.\nEnd 
- time not printed\, so it is set to 1 hour.\nSource: Riverview Catholics 
- family bulletin\, Dec 13\, 2026\, page 6. https://bulletins.discovermass
- .com/download.php?bulletin=yQJ2EI%2F%2BxcXlrzNkLGNQcnkJyvZcoiOyxZWvujFn0
- VnAivXX15KLmRWI5%2BlZ%2BJM7NxOOp668H0PVjm4yFeF4huS8eX5nARdPvYf8exEuMz8%3
- D\nUnofficial. Check the bulletin before you go.
+LOCATION:Riverview Catholics Family of Parishes
+DESCRIPTION:Young adults event.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Riverview Catholics family bulletin\, Dec 27\, 2026\, pa
+ ge 6. https://bulletins.discovermass.com/download.php?bulletin=doQNUhIBw
+ dEPKoOxnDnSASSAbt3q7%2BLtKP2e12rEqKxoNS3rWF%2FqYiMzCNw9B7W4JuXMGaxpkX%2F
+ %2BznaTrMT7Q7P7lmR6cuaAOJ%2BDvwP%2FYbE%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-8-evebf0b52-20270107@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Pizza & Men's/Women's Breakouts
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:Riverview Catholics Family of Parishes
+DESCRIPTION:Listed with Exodus 90.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Riverview Catholics family bulletin\, Dec 27\, 2026\,
+  page 6. https://bulletins.discovermass.com/download.php?bulletin=doQNUh
+ IBwdEPKoOxnDnSASSAbt3q7%2BLtKP2e12rEqKxoNS3rWF%2FqYiMzCNw9B7W4JuXMGaxpkX
+ %2F%2BznaTrMT7Q7P7lmR6cuaAOJ%2BDvwP%2FYbE%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-8-fel57ed60-20270213@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Coffee\, Donuts & Valentine's Day Service
+DTSTART;TZID=America/New_York:20270213T090000
+DTEND;TZID=America/New_York:20270213T100000
+LOCATION:Riverview Catholics Family of Parishes
+DESCRIPTION:Listed with Knights of Columbus.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Riverview Catholics family bulletin\, Dec 2
+ 7\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bulle
+ tin=doQNUhIBwdEPKoOxnDnSASSAbt3q7%2BLtKP2e12rEqKxoNS3rWF%2FqYiMzCNw9B7W4
+ JuXMGaxpkX%2F%2BznaTrMT7Q7P7lmR6cuaAOJ%2BDvwP%2FYbE%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-8-evec30b83-20270220@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:E6 Catholic Men's Conference
+DTSTART;TZID=America/New_York:20270220T080000
+DTEND;TZID=America/New_York:20270220T153000
+LOCATION:Riverview Catholics Family of Parishes
+DESCRIPTION:Armor Up\; Lawrenceburg Event Center.\nSource: Riverview Cath
+ olics family bulletin\, Dec 27\, 2026\, page 8. https://bulletins.discov
+ ermass.com/download.php?bulletin=doQNUhIBwdEPKoOxnDnSASSAbt3q7%2BLtKP2e1
+ 2rEqKxoNS3rWF%2FqYiMzCNw9B7W4JuXMGaxpkX%2F%2BznaTrMT7Q7P7lmR6cuaAOJ%2BDv
+ wP%2FYbE%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-adof668d2-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Adoration at St. Rose
 DTSTART;TZID=America/New_York:20261222T110000
 DTEND;TZID=America/New_York:20261222T120000
 RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270217T045959Z
 LOCATION:St. Rose\, 2501 Riverside Dr\, Cincinnati\, OH 45202
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: River
- view Catholics family bulletin\, Dec 13\, 2026\, page 14. https://bullet
- ins.discovermass.com/download.php?bulletin=yQJ2EI%2F%2BxcXlrzNkLGNQcnkJy
- vZcoiOyxZWvujFn0VnAivXX15KLmRWI5%2BlZ%2BJM7NxOOp668H0PVjm4yFeF4huS8eX5nA
- RdPvYf8exEuMz8%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Tuesday through Thursday adoration.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Riverview Catholics family bulletin\, De
+ c 27\, 2026\, page 10. https://bulletins.discovermass.com/download.php?b
+ ulletin=doQNUhIBwdEPKoOxnDnSASSAbt3q7%2BLtKP2e12rEqKxoNS3rWF%2FqYiMzCNw9
+ B7W4JuXMGaxpkX%2F%2BznaTrMT7Q7P7lmR6cuaAOJ%2BDvwP%2FYbE%3D\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-con1e0890-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Confession at St. Rose
 DTSTART;TZID=America/New_York:20261222T110000
 DTEND;TZID=America/New_York:20261222T120000
 RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270217T045959Z
 LOCATION:St. Rose\, 2501 Riverside Dr\, Cincinnati\, OH 45202
-DESCRIPTION:Source: Riverview Catholics family bulletin\, Dec 13\, 2026\,
-  page 14. https://bulletins.discovermass.com/download.php?bulletin=yQJ2E
- I%2F%2BxcXlrzNkLGNQcnkJyvZcoiOyxZWvujFn0VnAivXX15KLmRWI5%2BlZ%2BJM7NxOOp
- 668H0PVjm4yFeF4huS8eX5nARdPvYf8exEuMz8%3D\nUnofficial. Check the bulleti
- n before you go.
+DESCRIPTION:Tuesday through Thursday confession.\nSource: Riverview Catho
+ lics family bulletin\, Dec 27\, 2026\, page 10. https://bulletins.discov
+ ermass.com/download.php?bulletin=doQNUhIBwdEPKoOxnDnSASSAbt3q7%2BLtKP2e1
+ 2rEqKxoNS3rWF%2FqYiMzCNw9B7W4JuXMGaxpkX%2F%2BznaTrMT7Q7P7lmR6cuaAOJ%2BDv
+ wP%2FYbE%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

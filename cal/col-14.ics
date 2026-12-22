@@ -24,255 +24,160 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-14-eveb89baf-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Community Meal - Team H
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-LOCATION:St. Joseph Family of Parishes
-DESCRIPTION:Team Captains pick up key before 4:00 p.m.\nNo time printed.\
- nSource: St. Joseph family bulletin\, Dec 13\, 2026\, page 4. https://fi
- les.ecatholic.com/5150/bulletins/20261213.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-14-litf5187d-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Music begins 30 minutes before Mass.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 13\, 2
- 026\, page 3. https://files.ecatholic.com/5150/bulletins/20261213.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-14-lit4aeb9b-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Mass (Spanish) at St. Joseph
-DTSTART;TZID=America/New_York:20261224T193000
-DTEND;TZID=America/New_York:20261224T203000
-LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Music begins 30 minutes before Mass.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 13\, 2
- 026\, page 11. https://files.ecatholic.com/5150/bulletins/20261213.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-14-lit00599e-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261224T233000
-DTEND;TZID=America/New_York:20261225T003000
-LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Music begins 30 minutes before Mass.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 13\, 2
- 026\, page 3. https://files.ecatholic.com/5150/bulletins/20261213.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-14-lit9e744f-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Music begins 30 minutes before Mass.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 13\, 2
- 026\, page 3. https://files.ecatholic.com/5150/bulletins/20261213.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-14-eve756e65-20261230@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Community Meal - Team I
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-LOCATION:St. Joseph Family of Parishes
-DESCRIPTION:Team Captains pick up key before 4:00 p.m.\nNo time printed.\
- nSource: St. Joseph family bulletin\, Dec 13\, 2026\, page 4. https://fi
- les.ecatholic.com/5150/bulletins/20261213.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-14-lit32adf0-20261231@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:New Year's Eve Mass (English) at St. Joseph
+DTSTAMP:20261222T183642Z
+SUMMARY:Vigil Mass: Solemnity of Mary\, Mother of God at St. Joseph
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- oseph family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.
- com/5150/bulletins/20261213.pdf\nUnofficial. Check the bulletin before y
- ou go.
+DESCRIPTION:English Mass\, Holy Day vigil.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, 
+ page 2. https://files.ecatholic.com/5150/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-14-lit352f3a-20261231@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:New Year's Eve Mass (Spanish) at St. Joseph
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass in Spanish: Solemnity of Mary at St. Joseph
 DTSTART;TZID=America/New_York:20261231T203000
 DTEND;TZID=America/New_York:20261231T213000
 LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- oseph family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.
- com/5150/bulletins/20261213.pdf\nUnofficial. Check the bulletin before y
- ou go.
+DESCRIPTION:Spanish Mass\, Holy Day vigil.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, 
+ page 2. https://files.ecatholic.com/5150/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-14-lit2f3413-20270101@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:New Year's Day Mass (English) at St. Joseph
+DTSTAMP:20261222T183642Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Joseph
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- oseph family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.
- com/5150/bulletins/20261213.pdf\nUnofficial. Check the bulletin before y
- ou go.
+DESCRIPTION:English Mass\, Holy Day of Obligation.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\,
+  2026\, page 2. https://files.ecatholic.com/5150/bulletins/20261227.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-14-lite659f9-20270102@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Vigil for the Epiphany of the Lord at St. Joseph
+DTSTART;TZID=America/New_York:20270102T160000
+DTEND;TZID=America/New_York:20270102T170000
+LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
+DESCRIPTION:Saturday vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 2. ht
+ tps://files.ecatholic.com/5150/bulletins/20261227.pdf\nUnofficial. Check
+  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-14-litfe0bef-20270103@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Tres Reyes Mass at St. Joseph
+DTSTAMP:20261222T183642Z
+SUMMARY:Tres Reyes Mass (Spanish) at St. Joseph
 DTSTART;TZID=America/New_York:20270103T133000
 DTEND;TZID=America/New_York:20270103T143000
 LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Procession begins 1:00 p.m.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 13\, 2026\, pag
- e 3. https://files.ecatholic.com/5150/bulletins/20261213.pdf\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:Procession at 1:00 p.m.\; Epiphany celebration.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Joseph family bulletin\,
+  Dec 27\, 2026\, page 3. https://files.ecatholic.com/5150/bulletins/2026
+ 1227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-14-fel64b13c-20270103@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+UID:COL-14-eve0e066b-20270103@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
 SUMMARY:Tres Reyes Dinner at St. Joseph
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 LOCATION:Parish Hall\, St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Everyone in the parish is invited to Mass and dinner.\nNo tim
- e printed.\nSource: St. Joseph family bulletin\, Dec 13\, 2026\, page 3.
-  https://files.ecatholic.com/5150/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:Everyone invited after Mass.\nNo time printed.\nSource: St. J
+ oseph family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.
+ com/5150/bulletins/20261227.pdf\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-14-evef1e98d-20270104@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Come and Listen Faith Formation for Adults at St. Joseph
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-LOCATION:Family Life Center\, St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Time to be determined.\nNo time printed.\nSource: St. Joseph 
- family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/51
- 50/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-14-youc3885d-20270110@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Confirmation Student Session at St. Joseph
+DTSTART;TZID=America/New_York:20270110T110000
+DTEND;TZID=America/New_York:20270110T120000
+LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
+DESCRIPTION:Confirmation students session.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, 
+ page 3. https://files.ecatholic.com/5150/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-14-eveb1b7e4-20270106@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Community Meal - Team J
+UID:COL-14-eve16968b-20261230@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:St. Joseph Meal (Team I) at St. Joseph
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
+DESCRIPTION:Community meal\; volunteer team I.\nNo time printed.\nSource:
+  St. Joseph family bulletin\, Dec 27\, 2026\, page 4. https://files.ecat
+ holic.com/5150/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-14-eve16f785-20270106@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:St. Joseph Meal (Team J) at St. Joseph
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-LOCATION:St. Joseph Family of Parishes
-DESCRIPTION:Team Captains pick up key before 4:00 p.m.\nNo time printed.\
- nSource: St. Joseph family bulletin\, Dec 13\, 2026\, page 4. https://fi
- les.ecatholic.com/5150/bulletins/20261213.pdf\nUnofficial. Check the bul
- letin before you go.
+LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
+DESCRIPTION:Community meal\; volunteer team J.\nNo time printed.\nSource:
+  St. Joseph family bulletin\, Dec 27\, 2026\, page 4. https://files.ecat
+ holic.com/5150/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
+ fore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-14-evec9a186-20270108@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Come and Listen Faith Formation for Adults at St. Joseph
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-LOCATION:Family Life Center\, St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Time to be determined.\nNo time printed.\nSource: St. Joseph 
- family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/51
- 50/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-14-eve9a98d0-20270113@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Community Meal - Team L
+UID:COL-14-eveb144d8-20270113@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:St. Joseph Meal (Team L) at St. Joseph
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-LOCATION:St. Joseph Family of Parishes
-DESCRIPTION:Team Captains pick up key before 4:00 p.m.\nNo time printed.\
- nSource: St. Joseph family bulletin\, Dec 13\, 2026\, page 4. https://fi
- les.ecatholic.com/5150/bulletins/20261213.pdf\nUnofficial. Check the bul
- letin before you go.
+LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
+DESCRIPTION:Community meal\; volunteer team L.\nNo time printed.\nSource:
+  St. Joseph family bulletin\, Dec 27\, 2026\, page 4. https://files.ecat
+ holic.com/5150/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
+ fore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-14-eve1a4bfc-20270119@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Baptismal Preparation Program at St. Joseph
-DTSTART;TZID=America/New_York:20270119T190000
-DTEND;TZID=America/New_York:20270119T200000
-RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270217T045959Z
+UID:COL-14-evec186ab-20270120@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:St. Joseph Meal (Team M) at St. Joseph
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
+DESCRIPTION:Community meal\; volunteer team M.\nNo time printed.\nSource:
+  St. Joseph family bulletin\, Dec 27\, 2026\, page 4. https://files.ecat
+ holic.com/5150/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-14-eve73a762-20261224@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Talks for Adults and Youth (Over 12) at St. Joseph
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270217T045959Z
 LOCATION:Family Life Center\, St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Parents must attend\; godparents welcome\; preregister by pho
- ne.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Joseph 
- family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/51
- 50/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-14-conb9f19f-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confessions at St. Joseph
-DTSTART;TZID=America/New_York:20261226T150000
-DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Or anytime by appointment.\nSource: St. Joseph family bulleti
- n\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/5150/bulletins/2
- 0261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-14-concdc68a-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confessions at St. Joseph
-DTSTART;TZID=America/New_York:20261227T073000
-DTEND;TZID=America/New_York:20261227T081500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Or anytime by appointment.\nSource: St. Joseph family bulleti
- n\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/5150/bulletins/2
- 0261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-14-conc6d6c0-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confessions at St. Joseph
-DTSTART;TZID=America/New_York:20261227T100000
-DTEND;TZID=America/New_York:20261227T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Or anytime by appointment.\nSource: St. Joseph family bulleti
- n\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/5150/bulletins/2
- 0261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-14-con708715-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confessions at St. Joseph
-DTSTART;TZID=America/New_York:20261227T123000
-DTEND;TZID=America/New_York:20261227T131500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Or anytime by appointment.\nSource: St. Joseph family bulleti
- n\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/5150/bulletins/2
- 0261213.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Neocatechumenal Way\; begins January 4\, 2027.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Joseph family bulletin\, 
+ Dec 27\, 2026\, page 3. https://files.ecatholic.com/5150/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-14-dea17854b-20261228@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Bulletin Deadline at St. Joseph
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T121500
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Dover\, OH
-DESCRIPTION:Submit by email\, fax\, or drop-off with contact information.
- \nSource: St. Joseph family bulletin\, Dec 13\, 2026\, page 9. https://f
- iles.ecatholic.com/5150/bulletins/20261213.pdf\nUnofficial. Check the bu
- lletin before you go.
+LOCATION:Parish Office\, St. Joseph\, St. Joseph\, Dover\, OH
+DESCRIPTION:Include phone and email with notices.\nSource: St. Joseph fam
+ ily bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/5150/
+ bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

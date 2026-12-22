@@ -24,78 +24,197 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-9-eve341cbb-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Choir Rehearsal at St. Mary
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T210000
-LOCATION:Church\, St. Mary\, St. Mary\, Sandusky\, OH
-DESCRIPTION:Choir rehearsal.\nSource: Holy Angels\, St. Mary and Sts. Pet
- er and Paul family bulletin\, Dec 20\, 2026\, page 3. https://files.ecat
- holic.com/25058/bulletins/20261220.pdf\nUnofficial. Check the bulletin b
- efore you go.
+UID:TOL-9-lit4f23e4-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Mary
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul 
+ family bulletin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/25
+ 058/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go
+ .
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-9-litce2c91-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, St. Mary\, St. Mary\, Sandusky\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family bu
- lletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/25058/bulle
- tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+UID:TOL-9-felcfb0ac-20270103@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Coffee and Donuts at St. Mary
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Commons\, St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Following the 9 AM Mass.\nNo time printed.\nSource: Holy Ange
+ ls\, St. Mary and Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, 
+ page 3. https://files.ecatholic.com/25058/bulletins/20261227.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-9-litf5a087-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Midnight Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Church\, St. Mary\, St. Mary\, Sandusky\, OH
-DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family bulleti
- n\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/25058/bulletins/
- 20261220.pdf\nUnofficial. Check the bulletin before you go.
+UID:TOL-9-eveca1553-20270111@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Exodus 90 Begins
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+LOCATION:Holy Angels\, St. Mary and Sts. Peter and Paul Family of Parishe
+ s
+DESCRIPTION:Men's spiritual exercise\; contact Mark Farrar Jr.\nNo time p
+ rinted.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family b
+ ulletin\, Dec 27\, 2026\, page 6. https://files.ecatholic.com/25058/bull
+ etins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-9-lit0b5069-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Church\, St. Mary\, St. Mary\, Sandusky\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family bu
- lletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/25058/bulle
- tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+UID:TOL-9-eve95f3e3-20270123@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:January Game Night at St. Mary
+DTSTART;TZID=America/New_York:20270123T170000
+DTEND;TZID=America/New_York:20270123T180000
+LOCATION:St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Young adult game night.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul famil
+ y bulletin\, Dec 27\, 2026\, page 5. https://files.ecatholic.com/25058/b
+ ulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-lite5ee48-20270130@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass with Blessing for Married Couples at St. Mary
+DTSTART;TZID=America/New_York:20270130T160000
+DTEND;TZID=America/New_York:20270130T170000
+LOCATION:St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:"I Still Do" evening for married couples.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Holy Angels\, St. Mary and Sts. Pe
+ ter and Paul family bulletin\, Dec 27\, 2026\, page 7. https://files.eca
+ tholic.com/25058/bulletins/20261227.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-eve5b4752-20270130@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:"I Still Do" Evening for Married Couples at St. Mary
+DTSTART;TZID=America/New_York:20270130T170000
+DTEND;TZID=America/New_York:20270130T180000
+LOCATION:Commons\, St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Registration opens Jan 4\; $50 per couple.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Holy Angels\, St. Mary and Sts. P
+ eter and Paul family bulletin\, Dec 27\, 2026\, page 7. https://files.ec
+ atholic.com/25058/bulletins/20261227.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-adoc512f0-20270205@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Day of Adoration at St. Mary
+DTSTART;TZID=America/New_York:20270205T090000
+DTEND;TZID=America/New_York:20270205T100000
+LOCATION:St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Ends Saturday\, Feb 6 at 7:45 AM with Benediction\; Runs past
+  midnight\, until 07:45 the next day.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul fa
+ mily bulletin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/2505
+ 8/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-eve7d40cc-20270207@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Tri-Parish Lenten Mission at St. Mary
+DTSTART;TZID=America/New_York:20270207T183000
+DTEND;TZID=America/New_York:20270207T193000
+LOCATION:St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Forgiveness talk\; Fr. Monte Hoyles speaks.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Holy Angels\, St. Mary and Sts. 
+ Peter and Paul family bulletin\, Dec 27\, 2026\, page 7. https://files.e
+ catholic.com/25058/bulletins/20261227.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-lit6d2062-20270210@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Ash Wednesday Mass at St. Mary
+DTSTART;TZID=America/New_York:20270210T060000
+DTEND;TZID=America/New_York:20270210T070000
+LOCATION:St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Beginning of Lent.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family bul
+ letin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/25058/bullet
+ ins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-lit06863e-20270210@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Ash Wednesday Mass at St. Mary
+DTSTART;TZID=America/New_York:20270210T173000
+DTEND;TZID=America/New_York:20270210T183000
+LOCATION:St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Beginning of Lent.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family bul
+ letin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/25058/bullet
+ ins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-con5a05a5-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261226T083000
 DTEND;TZID=America/New_York:20261226T090000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:Church\, St. Mary\, St. Mary\, Sandusky\, OH
 DESCRIPTION:Regular Saturday confessions.\nSource: Holy Angels\, St. Mary
-  and Sts. Peter and Paul family bulletin\, Dec 20\, 2026\, page 1. https
- ://files.ecatholic.com/25058/bulletins/20261220.pdf\nUnofficial. Check t
+  and Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, page 1. https
+ ://files.ecatholic.com/25058/bulletins/20261227.pdf\nUnofficial. Check t
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-9-evec37b5f-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Seasons of Hope Grief Support
-DTSTART;TZID=America/New_York:20261224T093000
-DTEND;TZID=America/New_York:20261224T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
-LOCATION:St. Peter Gathering Space\, Huron
-DESCRIPTION:Winter session\, Huron location.\nListed on this weekday in m
- ore than one week\, so shown weekly.\nSource: Holy Angels\, St. Mary and
-  Sts. Peter and Paul family bulletin\, Dec 20\, 2026\, page 8. https://f
- iles.ecatholic.com/25058/bulletins/20261220.pdf\nUnofficial. Check the b
- ulletin before you go.
+UID:TOL-9-evee252c5-20261226@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Men's Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20261226T070000
+DTEND;TZID=America/New_York:20261226T080000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
+LOCATION:Lower Room\, St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Canceled Jan 2\; otherwise weekly.\nSource: Holy Angels\, St.
+  Mary and Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, page 8. 
+ https://files.ecatholic.com/25058/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-ado80cea0-20270119@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Adoration After Dark at St. Mary
+DTSTART;TZID=America/New_York:20270119T180000
+DTEND;TZID=America/New_York:20270119T190000
+RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270217T045959Z
+LOCATION:St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Eucharistic Holy Hour.\nSource: Holy Angels\, St. Mary and St
+ s. Peter and Paul family bulletin\, Dec 27\, 2026\, page 5. https://file
+ s.ecatholic.com/25058/bulletins/20261227.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-eve240c86-20261227@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:The Chosen Season 6 Viewing at St. Mary
+DTSTART;TZID=America/New_York:20261227T183000
+DTEND;TZID=America/New_York:20261227T193000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270201T045959Z
+LOCATION:Commons\, St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Episodes 1 and 2\; bring a lawn chair.\nListed on this weekda
+ y in more than one week\, so shown weekly.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Pa
+ ul family bulletin\, Dec 27\, 2026\, page 6. https://files.ecatholic.com
+ /25058/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-9-eve7b170d-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:The Chosen Season 6 Viewing at St. Mary
+DTSTART;TZID=America/New_York:20261222T140000
+DTEND;TZID=America/New_York:20261222T150000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:Commons\, St. Mary\, St. Mary\, Sandusky\, OH
+DESCRIPTION:Episodes 1 and 2.\nListed on this weekday in more than one we
+ ek\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nS
+ ource: Holy Angels\, St. Mary and Sts. Peter and Paul family bulletin\, 
+ Dec 27\, 2026\, page 6. https://files.ecatholic.com/25058/bulletins/2026
+ 1227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

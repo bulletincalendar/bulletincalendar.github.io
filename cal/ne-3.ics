@@ -24,333 +24,340 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-3-litb421d9-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Mass at Mary\, Help of Christians
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
+UID:NE-3-eve3dfcfe-20261227@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Consecration to the Holy Family at Mary\, Help of Christians
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
  4
-DESCRIPTION:Vigil Mass\; vigils crowded\, consider Christmas Day.\nEnd ti
- me not printed\, so it is set to 1 hour.\nSource: St. Michael the Archan
- gel family bulletin\, Dec 20\, 2026\, page 20. https://bulletins.discove
- rmass.com/download.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNa
- nAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BC
- I%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-lit2f1aef-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Mass at St. Brigid
-DTSTART;TZID=America/New_York:20261224T163000
-DTEND;TZID=America/New_York:20261224T173000
-LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
- 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
- 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
- VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-lit05a55a-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Mass at St. Luke
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T183000
-LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
-DESCRIPTION:Christmas Eve Mass\, no incense.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Michael the Archangel family bulletin\,
-  Dec 20\, 2026\, page 20. https://bulletins.discovermass.com/download.ph
- p?bulletin=5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfn
- y5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-lit87c990-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Mass at St. Paul
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:St. Paul\, 308 Phillips St\, Yellow Springs\, OH 45387
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
- 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
- 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
- VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-lit89ec9f-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Mass at St. Luke
-DTSTART;TZID=America/New_York:20261224T230000
-DTEND;TZID=America/New_York:20261225T000000
-LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
- 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
- 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
- VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-lit3a1544-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Augustine
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Augustine\, 44 E Washington St\, Jamestown\, OH 45335
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
- 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
- 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
- VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-lit2a6019-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at Mary\, Help of Christians
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
- 4
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
- 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
- 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
- VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-litaccf3e-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Luke
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
- 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
- 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
- VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-lit2f1621-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Brigid
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
- 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
- 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
- VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-litd96fe2-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at Sacred Heart
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
- 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
- 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
- VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-lit91ca22-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Luke
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
- 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
- 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
- VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-litcdc503-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Paul
-DTSTART;TZID=America/New_York:20261225T113000
-DTEND;TZID=America/New_York:20261225T123000
-LOCATION:St. Paul\, 308 Phillips St\, Yellow Springs\, OH 45387
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
- 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
- 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
- VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-lit37844f-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass (Spanish) at Sacred Heart
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T130000
-LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
-DESCRIPTION:Misa en Español.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 2026\,
-  page 20. https://bulletins.discovermass.com/download.php?bulletin=5T4Oz
- rJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2
- DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Knights of Columbus Council 3724 family consecration.\nNo tim
+ e printed.\nSource: St. Michael the Archangel family bulletin\, Dec 27\,
+  2026\, page 4. https://bulletins.discovermass.com/download.php?bulletin
+ =i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fd
+ m%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-eve0cd5c8-20261228@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Mobile Blood Drive at Sacred Heart
+DTSTAMP:20261222T183642Z
+SUMMARY:Blood Drive at Sacred Heart
 DTSTART;TZID=America/New_York:20261228T130000
 DTEND;TZID=America/New_York:20261228T170000
+LOCATION:Fr. Paul Vieson Hall\, Sacred Heart\, 209 W Lake Ave\, New Carli
+ sle\, OH 45344
+DESCRIPTION:Mobile drive\; register at donate.versitidayton.org.\nSource:
+  St. Michael the Archangel family bulletin\, Dec 27\, 2026\, page 5. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=i9PmyUid4Q%2BuRICI
+ qviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9
+ Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-eve32af74-20261228@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Adult Volleyball at St. Luke
+DTSTART;TZID=America/New_York:20261228T210000
+DTEND;TZID=America/New_York:20261228T220000
+LOCATION:Gym\, St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Adult volleyball.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Michael the Archangel family bulletin\, Dec 27\, 2026\
+ , page 16. https://bulletins.discovermass.com/download.php?bulletin=i9Pm
+ yUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FP
+ DBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-lit29a5f6-20261231@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Vigil Mass at St. Luke
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:New Year's Eve Mass\; Solemnity vigil.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Michael the Archangel family bull
+ etin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03
+ R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-lit1e15bf-20261231@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass at St. Brigid
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 27\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=i9
+ PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2
+ FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-litedb969-20261231@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Vigil Mass at Mary\, Help of Christians
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
+ 4
+DESCRIPTION:New Year's Eve Mass\; Solemnity vigil.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Michael the Archangel family bull
+ etin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03
+ R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-litfd76e4-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass at St. Augustine
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. Augustine\, 44 E Washington St\, Jamestown\, OH 45335
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Michael the Archangel fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7
+ Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-lit5e95aa-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass at Mary\, Help of Christians
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
+ 4
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Michael the Archangel fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7
+ Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-litcc4e13-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass at St. Luke
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Michael the Archangel fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7
+ Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-lit2e618b-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass at St. Brigid
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Michael the Archangel fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7
+ Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-lit9d99c4-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
 LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
-DESCRIPTION:Register at donate.versitidayton.org\; hoodie and $25 e-gift 
- card.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 2026
- \, page 5. https://bulletins.discovermass.com/download.php?bulletin=5T4O
- zrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH
- 2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Michael the Archangel fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7
+ Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-evee69a46-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Faith/Bible Study at Mary\, Help of Christians
-DTSTART;TZID=America/New_York:20261222T140000
-DTEND;TZID=America/New_York:20261222T150000
-LOCATION:St. Francis Hall\, Mary\, Help of Christians\, 954 N Maple Ave\,
-  Fairborn\, OH 45324
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ichael the Archangel family bulletin\, Dec 20\, 2026\, page 16. https://
- bulletins.discovermass.com/download.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91
- PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnb
- G1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bulletin before you go.
+UID:NE-3-lit8f66ab-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass at St. Luke
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Michael the Archangel fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7
+ Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-evee1bd28-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Scripture Study at St. Brigid
-DTSTART;TZID=America/New_York:20261222T183000
-DTEND;TZID=America/New_York:20261222T193000
-LOCATION:Library\, St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ichael the Archangel family bulletin\, Dec 20\, 2026\, page 16. https://
- bulletins.discovermass.com/download.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91
- PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnb
- G1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bulletin before you go.
+UID:NE-3-lite1e8cf-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass at St. Paul
+DTSTART;TZID=America/New_York:20270101T113000
+DTEND;TZID=America/New_York:20270101T123000
+LOCATION:St. Paul\, 308 Phillips St\, Yellow Springs\, OH 45387
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Michael the Archangel fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7
+ Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-eve5c5adc-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Women of Faith Bible Study at St. Brigid
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T200000
-LOCATION:Lunchroom\, St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ichael the Archangel family bulletin\, Dec 20\, 2026\, page 16. https://
- bulletins.discovermass.com/download.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91
- PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnb
- G1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-fel685489-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Coffee and Donuts/Cookies Weekend at Mary\, Help of Christians
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-LOCATION:Bride's Room\, Mary\, Help of Christians\, 954 N Maple Ave\, Fai
- rborn\, OH 45324
-DESCRIPTION:After Mass\; welcome new families.\nNo time printed.\nSource:
-  St. Michael the Archangel family bulletin\, Dec 20\, 2026\, page 12. ht
- tps://bulletins.discovermass.com/download.php?bulletin=5T4OzrJHnVrdlmcdM
- %2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNC
- uJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bulletin before you g
- o.
+UID:NE-3-lit93c5c5-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass (Spanish) at Sacred Heart
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
+DESCRIPTION:Spanish Mass\; holy day of obligation.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Michael the Archangel family bull
+ etin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03
+ R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-you1184e3-20270103@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Epiphany Play by 3Rd-6th Grade PSR at Mary\, Help of Christians
+DTSTAMP:20261222T183642Z
+SUMMARY:Epiphany Play at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20270103T104000
 DTEND;TZID=America/New_York:20270103T114000
 LOCATION:Parish Center\, Mary\, Help of Christians\, 954 N Maple Ave\, Fa
  irborn\, OH 45324
-DESCRIPTION:Prayerful play during PSR\; all welcome.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. Michael the Archangel family bu
- lletin\, Dec 20\, 2026\, page 8. https://bulletins.discovermass.com/down
- load.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUq
- hMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:PSR youth play\; all welcome.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Michael the Archangel family bulletin\, De
+ c 27\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bu
+ lletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXt
+ X1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-you4f77aa-20270103@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Youth Ministry at St. Luke
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T190000
+LOCATION:Bishop Ford Hall\, St. Luke\, 1440 N Fairfield Rd\, Beavercreek\
+ , OH 45432
+DESCRIPTION:Sunday youth ministry.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 27\, 
+ 2026\, page 16. https://bulletins.discovermass.com/download.php?bulletin
+ =i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fd
+ m%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-eve43a7a4-20270104@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Meal Prep\, Family Promise Shelter at St. Luke
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Sign up: tinyurl.com/2wwtmzr4.\nNo time printed.\nSource: St.
+  Michael the Archangel family bulletin\, Dec 27\, 2026\, page 8. https:/
+ /bulletins.discovermass.com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz
+ 4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5
+ O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-eve1706f8-20270106@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Meal Prep\, Family Promise Shelter at St. Luke
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Sign up: tinyurl.com/2wwtmzr4.\nNo time printed.\nSource: St.
+  Michael the Archangel family bulletin\, Dec 27\, 2026\, page 8. https:/
+ /bulletins.discovermass.com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz
+ 4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5
+ O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulletin before you go
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-evea160bd-20270105@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Genesis - from Creation to Covenant Bible Study at St. Luke
+DTSTAMP:20261222T183642Z
+SUMMARY:Genesis - from Creation to Covenant at St. Luke
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T113000
 LOCATION:Kramer Hall\, St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 
  45432
-DESCRIPTION:Study guides $30\; sign up via Flocknote.\nSource: St. Michae
- l the Archangel family bulletin\, Dec 20\, 2026\, page 11. https://bulle
- tins.discovermass.com/download.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91PIizt
- 5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnbG1tH7
- 4P7hYi6k%2BCI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-fel74d397-20270110@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Coffee and Donuts/Cookies Weekend at St. Brigid
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-LOCATION:Lunchroom\, St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:After Mass\; grow in community.\nNo time printed.\nSource: St
- . Michael the Archangel family bulletin\, Dec 20\, 2026\, page 12. https
- ://bulletins.discovermass.com/download.php?bulletin=5T4OzrJHnVrdlmcdM%2F
- p91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6
- mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Women of Faith Bible Study\; guides $30.\nSource: St. Michael
+  the Archangel family bulletin\, Dec 27\, 2026\, page 8. https://bulleti
+ ns.discovermass.com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWD
+ owULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8
+ caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-evee33a3e-20270110@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Baptismal Preparation Class at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20270110T094500
 DTEND;TZID=America/New_York:20270110T104500
 LOCATION:Church\, Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\
  , OH 45324
-DESCRIPTION:For parents seeking baptism\; RSVP to parish office.\nEnd tim
- e not printed\, so it is set to 1 hour.\nSource: St. Michael the Archang
- el family bulletin\, Dec 20\, 2026\, page 9. https://bulletins.discoverm
- ass.com/download.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanA
- m4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%
- 3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:For parents of young children\; RSVP 937-878-8353.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Michael the Archangel
+  family bulletin\, Dec 27\, 2026\, page 8. https://bulletins.discovermas
+ s.com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HB
+ WZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2Bf
+ Y%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-evecfd5c8-20270116@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Spring in the Desert Small Group at Sacred Heart
-DTSTART;TZID=America/New_York:20270116T093000
-DTEND;TZID=America/New_York:20270116T110000
-LOCATION:Rectory\, 476 N Scott St\, Sacred Heart\, 209 W Lake Ave\, New C
- arlisle\, OH 45344
-DESCRIPTION:For women carrying infertility or pregnancy loss\; RSVP appre
- ciated.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 20
- 26\, page 9. https://bulletins.discovermass.com/download.php?bulletin=5T
- 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
- VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
- in before you go.
+UID:NE-3-fel74d397-20270110@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Coffee & Donuts at St. Brigid
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Lunchroom\, St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
+DESCRIPTION:Coffee\, donuts\, and cookies after Mass.\nNo time printed.\n
+ Source: St. Michael the Archangel family bulletin\, Dec 27\, 2026\, page
+  11. https://bulletins.discovermass.com/download.php?bulletin=i9PmyUid4Q
+ %2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMO
+ H9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-deaa82177-20270129@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Trees and Decorations Donation Deadline at St. Luke
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:Jansen Center\, St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, O
+ H 45432
+DESCRIPTION:Call Patti Blakely at 937-545-8954.\nNo time printed.\nSource
+ : St. Michael the Archangel family bulletin\, Dec 27\, 2026\, page 10. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=i9PmyUid4Q%2BuRI
+ CIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrV
+ v9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-felf97597-20261223@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Coffee Klatsch at Sacred Heart
+DTSTART;TZID=America/New_York:20261223T093000
+DTEND;TZID=America/New_York:20261223T103000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
+LOCATION:Fr. Paul Vieson Hall\, Sacred Heart\, 209 W Lake Ave\, New Carli
+ sle\, OH 45344
+DESCRIPTION:Calendar lists 9:30\; page 11 says after 9 a.m. Mass.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Michael the Archan
+ gel family bulletin\, Dec 27\, 2026\, page 11. https://bulletins.discove
+ rmass.com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uM
+ o7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O
+ %2BfY%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-ado059214-20261228@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Eucharistic Exposition at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
@@ -358,297 +365,299 @@ RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
 LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
  4
 DESCRIPTION:Benediction at 8 p.m.\nSource: St. Michael the Archangel fami
- ly bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com
- /download.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSC
- EZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUno
- fficial. Check the bulletin before you go.
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7
+ Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-ado1b41d8-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Eucharistic Exposition at Sacred Heart
 DTSTART;TZID=America/New_York:20261222T190000
 DTEND;TZID=America/New_York:20261222T200000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
 LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
 DESCRIPTION:Benediction at 8 p.m.\nSource: St. Michael the Archangel fami
- ly bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com
- /download.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSC
- EZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUno
- fficial. Check the bulletin before you go.
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7
+ Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-adoe821a1-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Eucharistic Exposition at St. Paul
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T180000
 RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270217T045959Z
 LOCATION:St. Paul\, 308 Phillips St\, Yellow Springs\, OH 45387
-DESCRIPTION:Regular exposition.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
- 6\, page 2. https://bulletins.discovermass.com/download.php?bulletin=5T4
- OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfV
- H2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bulleti
- n before you go.
+DESCRIPTION:Second and fourth Wednesdays.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Michael the Archangel family bulletin\, De
+ c 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bu
+ lletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXt
+ X1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-ado7b3217-20270107@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Eucharistic Exposition at St. Augustine
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
 RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270217T045959Z
 LOCATION:St. Augustine\, 44 E Washington St\, Jamestown\, OH 45335
 DESCRIPTION:Benediction at 7:30 p.m.\nSource: St. Michael the Archangel f
- amily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.
- com/download.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4Ee
- bSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\n
- Unofficial. Check the bulletin before you go.
+ amily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.
+ com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ
+ 2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%
+ 3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-adoc7d16e-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Eucharistic Exposition at St. Brigid
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270217T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
 DESCRIPTION:Benediction at 9:30 a.m.\nSource: St. Michael the Archangel f
- amily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.
- com/download.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4Ee
- bSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\n
- Unofficial. Check the bulletin before you go.
+ amily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.
+ com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ
+ 2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%
+ 3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con8e6b88-20261228@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Confession at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20261228T081500
 DTEND;TZID=America/New_York:20261228T084500
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
 LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
  4
-DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEi
- lfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Michael the Archangel family bulletin\, D
+ ec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
+ ulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZX
+ tX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con945cd6-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Confession at St. Brigid
 DTSTART;TZID=America/New_York:20261222T073000
 DTEND;TZID=America/New_York:20261222T080000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEi
- lfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Michael the Archangel family bulletin\, D
+ ec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
+ ulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZX
+ tX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-concd418f-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261222T190000
 DTEND;TZID=America/New_York:20261222T193000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
 LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
-DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEi
- lfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Michael the Archangel family bulletin\, D
+ ec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
+ ulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZX
+ tX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con02b212-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Confession at St. Paul
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T173000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
 LOCATION:St. Paul\, 308 Phillips St\, Yellow Springs\, OH 45387
-DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEi
- lfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Michael the Archangel family bulletin\, D
+ ec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
+ ulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZX
+ tX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con0dbe14-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Confession at St. Luke
 DTSTART;TZID=America/New_York:20261224T140000
 DTEND;TZID=America/New_York:20261224T143000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
 LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
-DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEi
- lfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-con6a2609-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confession at St. Brigid
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T090000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270217T045959Z
-LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEi
- lfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Michael the Archangel family bulletin\, D
+ ec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
+ ulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZX
+ tX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con1609d2-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Confession at St. Luke
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
-DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEi
- lfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Saturday confession as printed.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Michael the Archangel family bulleti
+ n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2
+ BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-conb5a104-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Confession at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T150000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
  4
-DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEi
- lfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Saturday confession as printed.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Michael the Archangel family bulleti
+ n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2
+ BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con6300cc-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Confession at St. Brigid
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEi
- lfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Saturday confession as printed.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Michael the Archangel family bulleti
+ n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2
+ BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con3eec4e-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Confession at St. Luke
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
-DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEi
- lfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Saturday confession as printed.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Michael the Archangel family bulleti
+ n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2
+ BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-con4306f9-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confession at St. Augustine
-DTSTART;TZID=America/New_York:20261227T073000
-DTEND;TZID=America/New_York:20261227T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
-LOCATION:St. Augustine\, 44 E Washington St\, Jamestown\, OH 45335
-DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEi
- lfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bull
- etin before you go.
+UID:NE-3-eve2480f7-20261228@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Rosary at Mary\, Help of Christians
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
+LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
+ 4
+DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Michael the Archangel family bulletin\, Dec 27\, 2026\, p
+ age 11. https://bulletins.discovermass.com/download.php?bulletin=i9PmyUi
+ d4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBb
+ IMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-lit1f64a1-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Mary\, Help of Christians Novena at St. Luke
-DTSTART;TZID=America/New_York:20261222T091000
-DTEND;TZID=America/New_York:20261222T101000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270217T045959Z
-LOCATION:St. Michael Devotional Room\, St. Luke\, 1440 N Fairfield Rd\, B
- eavercreek\, OH 45432
-DESCRIPTION:Daily novena.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Michael the Archangel family bulletin\, Dec 20\, 2026\, pa
- ge 16. https://bulletins.discovermass.com/download.php?bulletin=5T4OzrJH
- nVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH
- 1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-felc653bc-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Coffee Klatsch at Sacred Heart
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270216
-LOCATION:Fr. Paul Vieson Hall\, Sacred Heart\, 209 W Lake Ave\, New Carli
- sle\, OH 45344
-DESCRIPTION:After 9 a.m. Mass\; coffee and a talk.\nNo time printed.\nSou
- rce: St. Michael the Archangel family bulletin\, Dec 20\, 2026\, page 12
- . https://bulletins.discovermass.com/download.php?bulletin=5T4OzrJHnVrdl
- mcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIX
- dWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bulletin before y
- ou go.
+UID:NE-3-evefa5b28-20261226@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Rosary at Mary\, Help of Christians
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
+LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
+ 4
+DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Michael the Archangel family bulletin\, Dec 27\, 2026\, p
+ age 11. https://bulletins.discovermass.com/download.php?bulletin=i9PmyUi
+ d4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBb
+ IMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-fele3af57-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:JOY Club at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20261224T120000
 DTEND;TZID=America/New_York:20261224T140000
 RRULE:FREQ=MONTHLY;BYDAY=2TH,4TH;UNTIL=20270217T045959Z
 LOCATION:St. Francis Hall\, Mary\, Help of Christians\, 954 N Maple Ave\,
   Fairborn\, OH 45324
-DESCRIPTION:Games\, fellowship\, refreshments\; Sept through June.\nSourc
- e: St. Michael the Archangel family bulletin\, Dec 20\, 2026\, page 12. 
- https://bulletins.discovermass.com/download.php?bulletin=5T4OzrJHnVrdlmc
- dM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdW
- NCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bulletin before you
-  go.
+DESCRIPTION:Games\, fellowship\, refreshments\; September through June.\n
+ Source: St. Michael the Archangel family bulletin\, Dec 27\, 2026\, page
+  9. https://bulletins.discovermass.com/download.php?bulletin=i9PmyUid4Q%
+ 2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH
+ 9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulletin be
+ fore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-eve1fd1d2-20270106@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Commissioned in Christ at St. Luke
-DTSTART;TZID=America/New_York:20270106T180000
-DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=MONTHLY;BYDAY=1WE,3WE;UNTIL=20270217T045959Z
-LOCATION:Kramer Hall\, St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 
- 45432
-DESCRIPTION:Fellowship 5:45 p.m.\; sessions start 6 p.m.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: St. Michael the Archangel famil
- y bulletin\, Dec 20\, 2026\, page 12. https://bulletins.discovermass.com
- /download.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSC
- EZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUno
- fficial. Check the bulletin before you go.
+UID:NE-3-evee6f014-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Faith/Bible Study at Mary\, Help of Christians
+DTSTART;TZID=America/New_York:20261222T140000
+DTEND;TZID=America/New_York:20261222T150000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+LOCATION:St. Francis Hall\, Mary\, Help of Christians\, 954 N Maple Ave\,
+  Fairborn\, OH 45324
+DESCRIPTION:Calendar listing\, Tuesday Dec 29.\nListed on this weekday in
+  more than one week\, so shown weekly.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 
+ 27\, 2026\, page 16. https://bulletins.discovermass.com/download.php?bul
+ letin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX
+ 1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-evee9b94c-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Scripture Study at St. Brigid
+DTSTART;TZID=America/New_York:20261222T183000
+DTEND;TZID=America/New_York:20261222T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+LOCATION:Library\, St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
+DESCRIPTION:Calendar listing\, Tuesday Dec 29.\nListed on this weekday in
+  more than one week\, so shown weekly.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 
+ 27\, 2026\, page 16. https://bulletins.discovermass.com/download.php?bul
+ letin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX
+ 1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-eveaf1f5b-20261228@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Seasons for Hope at Sacred Heart
+DTSTART;TZID=America/New_York:20261228T133000
+DTEND;TZID=America/New_York:20261228T153000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270202T045959Z
+LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
+DESCRIPTION:Bereavement group\; register before Jan. 15.\nListed on this 
+ weekday in more than one week\, so shown weekly.\nSource: St. Michael th
+ e Archangel family bulletin\, Dec 27\, 2026\, page 9. https://bulletins.
+ discovermass.com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowU
+ LfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caD
+ rjHDL4O%2BfY%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,16 +24,53 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:WHC-38-eve9fc6cc-20261223@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Decorating at St. Bernard Chapel
+DTSTART;TZID=America/New_York:20261223T110000
+DTEND;TZID=America/New_York:20261223T120000
+LOCATION:St. Bernard Chapel\, St. Bernard Chapel\, Snowshoe\, OH
+DESCRIPTION:Everyone welcome to join in the fun.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. John Neumann family bulletin\, Dec 
+ 20\, 2026\, page 2. https://pocahontascatholic.org/download/bulletin-20-
+ december-2026/?wpdmdl=408&refresh=6b2a979b5e6831797953435\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-38-eve47c122-20261223@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Family Resource Network Drive-Through Food Pantry
+DTSTART;TZID=America/New_York:20261223T090000
+DTEND;TZID=America/New_York:20261223T120000
+LOCATION:503 Third Avenue\, Marlinton
+DESCRIPTION:Remain in vehicle\; trunk empty and clean.\nSource: St. John 
+ Neumann family bulletin\, Dec 20\, 2026\, page 2. https://pocahontascath
+ olic.org/download/bulletin-20-december-2026/?wpdmdl=408&refresh=6b2a979b
+ 5e6831797953435\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-38-eve945169-20261223@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Family Resource Network Drive-Through Food Pantry
+DTSTART;TZID=America/New_York:20261223T130000
+DTEND;TZID=America/New_York:20261223T150000
+LOCATION:503 Third Avenue\, Marlinton
+DESCRIPTION:Remain in vehicle\; trunk empty and clean.\nSource: St. John 
+ Neumann family bulletin\, Dec 20\, 2026\, page 2. https://pocahontascath
+ olic.org/download/bulletin-20-december-2026/?wpdmdl=408&refresh=6b2a979b
+ 5e6831797953435\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-38-con2a8674-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183440Z
-SUMMARY:Confession at St. Bernard Chapel
+DTSTAMP:20261222T183642Z
+SUMMARY:Sacrament of Reconciliation at St. Bernard Chapel
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T170000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:St. Bernard Chapel\, St. Bernard Chapel\, Snowshoe\, OH
-DESCRIPTION:Also before each Eucharist\, or by appointment.\nSource: St. 
- John Neumann family bulletin\, Dec 13\, 2026\, page 2. https://pocahonta
- scatholic.org/download/bulletin-13-december-2026/?wpdmdl=406&refresh=6b2
- 303ae39ae21797456814\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Also before each Eucharist or by appointment.\nSource: St. Jo
+ hn Neumann family bulletin\, Dec 20\, 2026\, page 2. https://pocahontasc
+ atholic.org/download/bulletin-20-december-2026/?wpdmdl=408&refresh=6b2a9
+ 79b5e6831797953435\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

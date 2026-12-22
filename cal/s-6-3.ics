@@ -24,86 +24,123 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-6-lit52dede-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Mass at Nativity of Our Lord
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Nativity of Our Lord\, 5935 Pandora Ave\, Cincinnati\, OH 45213
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
- ent Parishes family bulletin\, Dec 20\, 2026\, page 6. https://bulletins
- .discovermass.com/download.php?bulletin=BOUzy%2BSX6i97h6LHKpgwKEp5q%2FMT
- rMJ%2B4RU3TF7EPXPQa8Fq8mRQ5gcb%2Fqwmo6sM2duwsS5TMorcKBtTq6ZEufvfakAcCAL1
- fl8FBwVNbvU%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-6-lit4d3758-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at Nativity of Our Lord
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Nativity of Our Lord\, 5935 Pandora Ave\, Cincinnati\, OH 45213
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
- ent Parishes family bulletin\, Dec 20\, 2026\, page 6. https://bulletins
- .discovermass.com/download.php?bulletin=BOUzy%2BSX6i97h6LHKpgwKEp5q%2FMT
- rMJ%2B4RU3TF7EPXPQa8Fq8mRQ5gcb%2Fqwmo6sM2duwsS5TMorcKBtTq6ZEufvfakAcCAL1
- fl8FBwVNbvU%3D\nUnofficial. Check the bulletin before you go.
+UID:S-6-eve42e148-20261228@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Nativity SVdP Meeting at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+LOCATION:Lower Level\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinna
+ ti\, OH 45213
+DESCRIPTION:St. Vincent de Paul meeting.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 20
+ 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=ND
+ YcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hO
+ Z6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-lit255a46-20270101@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:New Year's Day Mass at Nativity of Our Lord
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass at Nativity of Our Lord
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Nativity of Our Lord\, 5935 Pandora Ave\, Cincinnati\, OH 45213
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
- ent Parishes family bulletin\, Dec 20\, 2026\, page 6. https://bulletins
- .discovermass.com/download.php?bulletin=BOUzy%2BSX6i97h6LHKpgwKEp5q%2FMT
- rMJ%2B4RU3TF7EPXPQa8Fq8mRQ5gcb%2Fqwmo6sM2duwsS5TMorcKBtTq6ZEufvfakAcCAL1
- fl8FBwVNbvU%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, pag
+ e 5. https://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe
+ 12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgt
+ lC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-eve94b86c-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Wednesday Wonderings at Nativity of Our Lord
-DTSTART;TZID=America/New_York:20261223T093000
-DTEND;TZID=America/New_York:20261223T103000
+UID:S-6-eve1db2fa-20270107@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Atrium at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20270107T093000
+DTEND;TZID=America/New_York:20270107T103000
+LOCATION:Atrium Room\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinna
+ ti\, OH 45213
+DESCRIPTION:Atrium.\nEnd time not printed\, so it is set to 1 hour.\nSour
+ ce: Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLg
+ fCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrq
+ pz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve92cc21-20270107@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:BOW at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20270107T163000
+DTEND;TZID=America/New_York:20270107T173000
 LOCATION:Chapel\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinnati\, 
  OH 45213
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
- ent Parishes family bulletin\, Dec 20\, 2026\, page 3. https://bulletins
- .discovermass.com/download.php?bulletin=BOUzy%2BSX6i97h6LHKpgwKEp5q%2FMT
- rMJ%2B4RU3TF7EPXPQa8Fq8mRQ5gcb%2Fqwmo6sM2duwsS5TMorcKBtTq6ZEufvfakAcCAL1
- fl8FBwVNbvU%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:BOW.\nEnd time not printed\, so it is set to 1 hour.\nSource:
+  Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. https://bul
+ letins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM
+ 5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7
+ QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-evee58bed-20261228@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:OCIA at Nativity of Our Lord
-DTSTART;TZID=America/New_York:20261228T183000
-DTEND;TZID=America/New_York:20261228T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
-LOCATION:Cafeteria\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinnati
- \, OH 45213
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
- ent Parishes family bulletin\, Dec 20\, 2026\, page 3. https://bulletins
- .discovermass.com/download.php?bulletin=BOUzy%2BSX6i97h6LHKpgwKEp5q%2FMT
- rMJ%2B4RU3TF7EPXPQa8Fq8mRQ5gcb%2Fqwmo6sM2duwsS5TMorcKBtTq6ZEufvfakAcCAL1
- fl8FBwVNbvU%3D\nUnofficial. Check the bulletin before you go.
+UID:S-6-eve96c326-20270110@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Transfiguration Baptism Class at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20270110T000000
+DTEND;TZID=America/New_York:20270110T010000
+LOCATION:Chapel\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinnati\, 
+ OH 45213
+DESCRIPTION:Time printed as 12:00 am.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=NDYcK
+ MWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6g
+ GQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before
+  you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve9aac0b-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Wednesday Wonderings at Nativity of Our Lord
 DTSTART;TZID=America/New_York:20261223T093000
 DTEND;TZID=America/New_York:20261223T103000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
 LOCATION:Chapel\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinnati\, 
  OH 45213
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Cresc
- ent Parishes family bulletin\, Dec 20\, 2026\, page 3. https://bulletins
- .discovermass.com/download.php?bulletin=BOUzy%2BSX6i97h6LHKpgwKEp5q%2FMT
- rMJ%2B4RU3TF7EPXPQa8Fq8mRQ5gcb%2Fqwmo6sM2duwsS5TMorcKBtTq6ZEufvfakAcCAL1
- fl8FBwVNbvU%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Wednesday Wonderings.\nListed on this weekday in more than on
+ e week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHU
+ vKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIH
+ uHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve7153c7-20261224@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Atrium 2 at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
+LOCATION:Atrium Room\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinna
+ ti\, OH 45213
+DESCRIPTION:Atrium 2.\nListed on this weekday in more than one week\, so 
+ shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource: C
+ rescent Parishes family bulletin\, Dec 27\, 2026\, page 3. https://bulle
+ tins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM5z
+ SmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA
+ 2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve574f61-20261227@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Sunday Atrium at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20261227T104500
+DTEND;TZID=America/New_York:20261227T114500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270111T045959Z
+LOCATION:Atrium Room\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinna
+ ti\, OH 45213
+DESCRIPTION:Sunday Atrium.\nListed on this weekday in more than one week\
+ , so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSour
+ ce: Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLg
+ fCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrq
+ pz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

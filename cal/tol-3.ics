@@ -25,163 +25,254 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-3-dea434c10-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Bulletin Deadline for January 3 Bulletin at Basilica and National
-  Shrine of Our Lady of Consolation
-DTSTART;TZID=America/New_York:20261222T120000
-DTEND;TZID=America/New_York:20261222T121500
-LOCATION:Bulletin Office\, Basilica and National Shrine of Our Lady of Co
+UID:TOL-3-litfd5a94-20261228@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Feast of the Holy Innocents Mass at Basilica and National Shrine 
+ of Our Lady of Consolation
+DTSTART;TZID=America/New_York:20261228T110000
+DTEND;TZID=America/New_York:20261228T120000
+LOCATION:Lower Basilica\, Basilica and National Shrine of Our Lady of Con
+ solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
+ ey\, OH
+DESCRIPTION:Feast of the Holy Innocents\, Martyrs.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Basilica and National Shrine of Our L
+ ady of Consolation family bulletin\, Dec 27\, 2026\, page 3. https://bul
+ letins.discovermass.com/download.php?bulletin=Y5TY7THj2JXLA0SKZjrHMeWzla
+ 8%2BxvE%2F0Wq81OqUo4OYkO53%2FGqQpEkL0AQpW3xuFZoJp29NrHQOMYT5qDA2BbRSXIel
+ mNzCtWoO%2BrnNpl4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-3-eve288735-20261230@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Bingo at Basilica and National Shrine of Our Lady of Consolation
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T193000
+LOCATION:Activity Center\, Basilica and National Shrine of Our Lady of Co
  nsolation\, Basilica and National Shrine of Our Lady of Consolation\, Ca
  rey\, OH
-DESCRIPTION:Submit to bulletin@olcshrine.com.\nSource: Basilica and Natio
- nal Shrine of Our Lady of Consolation family bulletin\, Dec 20\, 2026\, 
- page 5. https://bulletins.discovermass.com/download.php?bulletin=aYqqa7y
- KVGqWUfPUgiJo%2FUC59hS5K9zlolMMhufOZCdUSuZXKdD3vNun3y8%2BTzKK80tDQFqiGvG
- WJpAFDmBmfS5y8rU4DlAPM03sb2nCwN8%3D\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-3-lit13660b-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Vigil Mass at Basilica and National Shrine of Our Lady 
- of Consolation
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:Upper Basilica\, Basilica and National Shrine of Our Lady of Con
- solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
- ey\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Basilica and National Shrine of Our Lady of Consolation 
- family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass
- .com/download.php?bulletin=aYqqa7yKVGqWUfPUgiJo%2FUC59hS5K9zlolMMhufOZCd
- USuZXKdD3vNun3y8%2BTzKK80tDQFqiGvGWJpAFDmBmfS5y8rU4DlAPM03sb2nCwN8%3D\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-3-lit83795e-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Midnight Mass at Basilica and National Shrine of Our La
- dy of Consolation
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Upper Basilica\, Basilica and National Shrine of Our Lady of Con
- solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
- ey\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Basil
  ica and National Shrine of Our Lady of Consolation family bulletin\, Dec
-  20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bul
- letin=aYqqa7yKVGqWUfPUgiJo%2FUC59hS5K9zlolMMhufOZCdUSuZXKdD3vNun3y8%2BTz
- KK80tDQFqiGvGWJpAFDmBmfS5y8rU4DlAPM03sb2nCwN8%3D\nUnofficial. Check the 
- bulletin before you go.
+  27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bul
+ letin=Y5TY7THj2JXLA0SKZjrHMeWzla8%2BxvE%2F0Wq81OqUo4OYkO53%2FGqQpEkL0AQp
+ W3xuFZoJp29NrHQOMYT5qDA2BbRSXIelmNzCtWoO%2BrnNpl4%3D\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-3-lit8b12bb-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at Basilica and National Shrine of Our Lady of
-  Consolation
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Upper Basilica\, Basilica and National Shrine of Our Lady of Con
- solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
- ey\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Basil
- ica and National Shrine of Our Lady of Consolation family bulletin\, Dec
-  20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bul
- letin=aYqqa7yKVGqWUfPUgiJo%2FUC59hS5K9zlolMMhufOZCdUSuZXKdD3vNun3y8%2BTz
- KK80tDQFqiGvGWJpAFDmBmfS5y8rU4DlAPM03sb2nCwN8%3D\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-3-con18cd2e-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confessions at Basilica and National Shrine of Our Lady of Consol
- ation
-DTSTART;TZID=America/New_York:20261227T100000
-DTEND;TZID=America/New_York:20261227T103000
+UID:TOL-3-eve7219c9-20261230@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Prayer Group at Basilica and National Shrine of Our Lady of Conso
+ lation
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
 LOCATION:Lower Basilica\, Basilica and National Shrine of Our Lady of Con
  solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
  ey\, OH
-DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
- 0 minutes.\nSource: Basilica and National Shrine of Our Lady of Consolat
- ion family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discover
- mass.com/download.php?bulletin=aYqqa7yKVGqWUfPUgiJo%2FUC59hS5K9zlolMMhuf
- OZCdUSuZXKdD3vNun3y8%2BTzKK80tDQFqiGvGWJpAFDmBmfS5y8rU4DlAPM03sb2nCwN8%3
- D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Basil
+ ica and National Shrine of Our Lady of Consolation family bulletin\, Dec
+  27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bul
+ letin=Y5TY7THj2JXLA0SKZjrHMeWzla8%2BxvE%2F0Wq81OqUo4OYkO53%2FGqQpEkL0AQp
+ W3xuFZoJp29NrHQOMYT5qDA2BbRSXIelmNzCtWoO%2BrnNpl4%3D\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-3-litd4a52a-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+UID:TOL-3-lit124aa5-20261231@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Rosary Before the Shrine Altar at Basilica and National Shrine of
+  Our Lady of Consolation
+DTSTART;TZID=America/New_York:20261231T153000
+DTEND;TZID=America/New_York:20261231T163000
+LOCATION:Upper Basilica\, Basilica and National Shrine of Our Lady of Con
+ solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
+ ey\, OH
+DESCRIPTION:New Year's Eve rosary before Shrine Altar.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Basilica and National Shrine of O
+ ur Lady of Consolation family bulletin\, Dec 27\, 2026\, page 3. https:/
+ /bulletins.discovermass.com/download.php?bulletin=Y5TY7THj2JXLA0SKZjrHMe
+ Wzla8%2BxvE%2F0Wq81OqUo4OYkO53%2FGqQpEkL0AQpW3xuFZoJp29NrHQOMYT5qDA2BbRS
+ XIelmNzCtWoO%2BrnNpl4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-3-lit763d69-20261231@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Vigil Mass at Basilica and National Shrine of Our Lady of Consola
+ tion
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Upper Basilica\, Basilica and National Shrine of Our Lady of Con
+ solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
+ ey\, OH
+DESCRIPTION:Vigil for Solemnity of Mary\, Mother of God.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: Basilica and National Shrine of
+  Our Lady of Consolation family bulletin\, Dec 27\, 2026\, page 3. https
+ ://bulletins.discovermass.com/download.php?bulletin=Y5TY7THj2JXLA0SKZjrH
+ MeWzla8%2BxvE%2F0Wq81OqUo4OYkO53%2FGqQpEkL0AQpW3xuFZoJp29NrHQOMYT5qDA2Bb
+ RSXIelmNzCtWoO%2BrnNpl4%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-3-lit85aa3b-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:New Year's Day Mass at Basilica and National Shrine of Our Lady o
+ f Consolation
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Upper Basilica\, Basilica and National Shrine of Our Lady of Con
+ solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
+ ey\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Basilica and National Shrine of Our Lady 
+ of Consolation family bulletin\, Dec 27\, 2026\, page 3. https://bulleti
+ ns.discovermass.com/download.php?bulletin=Y5TY7THj2JXLA0SKZjrHMeWzla8%2B
+ xvE%2F0Wq81OqUo4OYkO53%2FGqQpEkL0AQpW3xuFZoJp29NrHQOMYT5qDA2BbRSXIelmNzC
+ tWoO%2BrnNpl4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-3-litda5ca2-20270103@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
 SUMMARY:Shrine Devotions at Basilica and National Shrine of Our Lady of C
  onsolation
-DTSTART;TZID=America/New_York:20261227T120000
-DTEND;TZID=America/New_York:20261227T130000
+DTSTART;TZID=America/New_York:20270103T120000
+DTEND;TZID=America/New_York:20270103T130000
 LOCATION:Upper Basilica\, Basilica and National Shrine of Our Lady of Con
  solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
  ey\, OH
-DESCRIPTION:Follows 11:00 AM Mass\; Relic blessing.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Basilica and National Shrine of Our 
- Lady of Consolation family bulletin\, Dec 20\, 2026\, page 3. https://bu
- lletins.discovermass.com/download.php?bulletin=aYqqa7yKVGqWUfPUgiJo%2FUC
- 59hS5K9zlolMMhufOZCdUSuZXKdD3vNun3y8%2BTzKK80tDQFqiGvGWJpAFDmBmfS5y8rU4D
- lAPM03sb2nCwN8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-3-litee6061-20270110@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Solemn Vespers Service at Basilica and National Shrine of Our Lad
- y of Consolation
-DTSTART;TZID=America/New_York:20270110T170000
-DTEND;TZID=America/New_York:20270110T180000
-LOCATION:Upper Basilica\, Basilica and National Shrine of Our Lady of Con
- solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
- ey\, OH
-DESCRIPTION:Closes Year of St. Francis\; Deanery invited.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: Basilica and National Shrine o
- f Our Lady of Consolation family bulletin\, Dec 20\, 2026\, page 6. http
- s://bulletins.discovermass.com/download.php?bulletin=aYqqa7yKVGqWUfPUgiJ
- o%2FUC59hS5K9zlolMMhufOZCdUSuZXKdD3vNun3y8%2BTzKK80tDQFqiGvGWJpAFDmBmfS5
- y8rU4DlAPM03sb2nCwN8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-3-ado8e5cff-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Eucharistic Adoration at Basilica and National Shrine of Our Lady
-  of Consolation
-DTSTART;TZID=America/New_York:20261224T073000
-DTEND;TZID=America/New_York:20261224T182000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
-LOCATION:Lower Basilica\, Basilica and National Shrine of Our Lady of Con
- solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
- ey\, OH
-DESCRIPTION:Benediction 6:20 PM\; Rosary 6:30 PM.\nSource: Basilica and N
- ational Shrine of Our Lady of Consolation family bulletin\, Dec 20\, 202
- 6\, page 2. https://bulletins.discovermass.com/download.php?bulletin=aYq
- qa7yKVGqWUfPUgiJo%2FUC59hS5K9zlolMMhufOZCdUSuZXKdD3vNun3y8%2BTzKK80tDQFq
- iGvGWJpAFDmBmfS5y8rU4DlAPM03sb2nCwN8%3D\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Hymn\, litany\, healing prayers\, blessing.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Basilica and National Shrine of 
+ Our Lady of Consolation family bulletin\, Dec 27\, 2026\, page 3. https:
+ //bulletins.discovermass.com/download.php?bulletin=Y5TY7THj2JXLA0SKZjrHM
+ eWzla8%2BxvE%2F0Wq81OqUo4OYkO53%2FGqQpEkL0AQpW3xuFZoJp29NrHQOMYT5qDA2BbR
+ SXIelmNzCtWoO%2BrnNpl4%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-3-conf8b045-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Sacrament of Reconciliation at Basilica and National Shrine of Ou
- r Lady of Consolation
+DTSTAMP:20261222T183642Z
+SUMMARY:Confessions at Basilica and National Shrine of Our Lady of Consol
+ ation
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
 LOCATION:Lower Basilica\, Basilica and National Shrine of Our Lady of Con
  solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
  ey\, OH
-DESCRIPTION:Saturday confessions.\nSource: Basilica and National Shrine o
- f Our Lady of Consolation family bulletin\, Dec 20\, 2026\, page 2. http
- s://bulletins.discovermass.com/download.php?bulletin=aYqqa7yKVGqWUfPUgiJ
- o%2FUC59hS5K9zlolMMhufOZCdUSuZXKdD3vNun3y8%2BTzKK80tDQFqiGvGWJpAFDmBmfS5
- y8rU4DlAPM03sb2nCwN8%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Reconciliation before Saturday weekend Mass.\nSource: Basilic
+ a and National Shrine of Our Lady of Consolation family bulletin\, Dec 2
+ 7\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=Y5TY7THj2JXLA0SKZjrHMeWzla8%2BxvE%2F0Wq81OqUo4OYkO53%2FGqQpEkL0AQpW3
+ xuFZoJp29NrHQOMYT5qDA2BbRSXIelmNzCtWoO%2BrnNpl4%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-3-con201f98-20261227@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Confessions at Basilica and National Shrine of Our Lady of Consol
+ ation
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
+LOCATION:Lower Basilica\, Basilica and National Shrine of Our Lady of Con
+ solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
+ ey\, OH
+DESCRIPTION:Reconciliation before Sunday Masses.\nSource: Basilica and Na
+ tional Shrine of Our Lady of Consolation family bulletin\, Dec 27\, 2026
+ \, page 2. https://bulletins.discovermass.com/download.php?bulletin=Y5TY
+ 7THj2JXLA0SKZjrHMeWzla8%2BxvE%2F0Wq81OqUo4OYkO53%2FGqQpEkL0AQpW3xuFZoJp2
+ 9NrHQOMYT5qDA2BbRSXIelmNzCtWoO%2BrnNpl4%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-3-ado4ee274-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Eucharistic Adoration at Basilica and National Shrine of Our Lady
+  of Consolation
+DTSTART;TZID=America/New_York:20261222T073000
+DTEND;TZID=America/New_York:20261222T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+LOCATION:Lower Basilica\, Basilica and National Shrine of Our Lady of Con
+ solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
+ ey\, OH
+DESCRIPTION:Rosary at 4:00 PM\; none if school cancelled for weather.\nSo
+ urce: Basilica and National Shrine of Our Lady of Consolation family bul
+ letin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=Y5TY7THj2JXLA0SKZjrHMeWzla8%2BxvE%2F0Wq81OqUo4OYkO53%2F
+ GqQpEkL0AQpW3xuFZoJp29NrHQOMYT5qDA2BbRSXIelmNzCtWoO%2BrnNpl4%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-3-lit91c000-20261227@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Shrine Devotions at Basilica and National Shrine of Our Lady of C
+ onsolation
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270216
+LOCATION:Upper Basilica\, Basilica and National Shrine of Our Lady of Con
+ solation\, Basilica and National Shrine of Our Lady of Consolation\, Car
+ ey\, OH
+DESCRIPTION:Immediately following the 11:00 AM Mass.\nNo time printed.\nS
+ ource: Basilica and National Shrine of Our Lady of Consolation family bu
+ lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
+ load.php?bulletin=Y5TY7THj2JXLA0SKZjrHMeWzla8%2BxvE%2F0Wq81OqUo4OYkO53%2
+ FGqQpEkL0AQpW3xuFZoJp29NrHQOMYT5qDA2BbRSXIelmNzCtWoO%2BrnNpl4%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-3-eveea5796-20270121@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Baptism Class at Basilica and National Shrine of Our Lady of Cons
+ olation
+DTSTART;TZID=America/New_York:20270121T183000
+DTEND;TZID=America/New_York:20270121T193000
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270217T045959Z
+LOCATION:Basilica and National Shrine of Our Lady of Consolation\, Basili
+ ca and National Shrine of Our Lady of Consolation\, Carey\, OH
+DESCRIPTION:Every other month\; call Parish Office to register.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: Basilica and National Sh
+ rine of Our Lady of Consolation family bulletin\, Dec 27\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=Y5TY7THj2JXLA
+ 0SKZjrHMeWzla8%2BxvE%2F0Wq81OqUo4OYkO53%2FGqQpEkL0AQpW3xuFZoJp29NrHQOMYT
+ 5qDA2BbRSXIelmNzCtWoO%2BrnNpl4%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-3-eve5b56dc-20261227@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:OCIA in Action at Basilica and National Shrine of Our Lady of Con
+ solation
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
+LOCATION:Shrine Office Building\, Basilica and National Shrine of Our Lad
+ y of Consolation\, Basilica and National Shrine of Our Lady of Consolati
+ on\, Carey\, OH
+DESCRIPTION:All welcome\, Catholic and non-Catholic.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Basilica and National Shrine of Our
+  Lady of Consolation family bulletin\, Dec 27\, 2026\, page 5. https://b
+ ulletins.discovermass.com/download.php?bulletin=Y5TY7THj2JXLA0SKZjrHMeWz
+ la8%2BxvE%2F0Wq81OqUo4OYkO53%2FGqQpEkL0AQpW3xuFZoJp29NrHQOMYT5qDA2BbRSXI
+ elmNzCtWoO%2BrnNpl4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-3-deaa62396-20261225@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Bulletin Submission Deadline at Basilica and National Shrine of O
+ ur Lady of Consolation
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T121500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270217T045959Z
+LOCATION:Bulletin Office\, Basilica and National Shrine of Our Lady of Co
+ nsolation\, Basilica and National Shrine of Our Lady of Consolation\, Ca
+ rey\, OH
+DESCRIPTION:Submit to bulletin@olcshrine.com\; holiday weeks two weeks pr
+ ior.\nSource: Basilica and National Shrine of Our Lady of Consolation fa
+ mily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.c
+ om/download.php?bulletin=Y5TY7THj2JXLA0SKZjrHMeWzla8%2BxvE%2F0Wq81OqUo4O
+ YkO53%2FGqQpEkL0AQpW3xuFZoJp29NrHQOMYT5qDA2BbRSXIelmNzCtWoO%2BrnNpl4%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-3-eve2aee31-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Season Six: Journey with Jesus at Basilica and National Shrine of
+DTSTAMP:20261222T183642Z
+SUMMARY:RCIA Season Six\, Episodes 1-4 at Basilica and National Shrine of
   Our Lady of Consolation
 DTSTART;TZID=America/New_York:20261222T183000
 DTEND;TZID=America/New_York:20261222T200000
@@ -189,12 +280,12 @@ RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270127T045959Z
 LOCATION:Shrine Office Building\, Basilica and National Shrine of Our Lad
  y of Consolation\, Basilica and National Shrine of Our Lady of Consolati
  on\, Carey\, OH
-DESCRIPTION:Register 419-396-7107\; dates may switch.\nListed on this wee
- kday in more than one week\, so shown weekly.\nSource: Basilica and Nati
- onal Shrine of Our Lady of Consolation family bulletin\, Dec 20\, 2026\,
-  page 6. https://bulletins.discovermass.com/download.php?bulletin=aYqqa7
- yKVGqWUfPUgiJo%2FUC59hS5K9zlolMMhufOZCdUSuZXKdD3vNun3y8%2BTzKK80tDQFqiGv
- GWJpAFDmBmfS5y8rU4DlAPM03sb2nCwN8%3D\nUnofficial. Check the bulletin bef
- ore you go.
+DESCRIPTION:Journey with Jesus through His darkest hours.\nListed on this
+  weekday in more than one week\, so shown weekly.\nSource: Basilica and 
+ National Shrine of Our Lady of Consolation family bulletin\, Dec 27\, 20
+ 26\, page 5. https://bulletins.discovermass.com/download.php?bulletin=Y5
+ TY7THj2JXLA0SKZjrHMeWzla8%2BxvE%2F0Wq81OqUo4OYkO53%2FGqQpEkL0AQpW3xuFZoJ
+ p29NrHQOMYT5qDA2BbRSXIelmNzCtWoO%2BrnNpl4%3D\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 END:VCALENDAR

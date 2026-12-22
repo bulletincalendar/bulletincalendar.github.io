@@ -24,28 +24,113 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:OWB-6-dea281a23-20270115@bulletin-to-calendar
-DTSTAMP:20261222T183440Z
-SUMMARY:RSVP Deadline for Paint Party at St. Romuald
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-LOCATION:Parish Office\, St. Romuald\, St. Romuald\, Hardinsburg\, OH
-DESCRIPTION:Call 270-756-2356 to RSVP\; Juli Butler leads.\nNo time print
- ed.\nSource: St. Romuald family bulletin\, Dec 13\, 2026\, page 7. https
- ://container.parishesonline.com/bulletins/01/1199/20261213B.pdf\nUnoffic
- ial. Check the bulletin before you go.
+UID:OWB-6-con231e6a-20261223@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:No Confessions at St. Romuald
+DTSTART;TZID=America/New_York:20261223T160000
+DTEND;TZID=America/New_York:20261223T163000
+LOCATION:St. Romuald\, St. Romuald\, Hardinsburg\, OH
+DESCRIPTION:Confessions cancelled this Wednesday.\nEnd time not printed\,
+  so it is set to 30 minutes.\nSource: St. Romuald family bulletin\, Dec 
+ 20\, 2026\, page 4. https://container.parishesonline.com/bulletins/01/11
+ 99/20261220B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:OWB-6-con2c0e6a-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183440Z
+UID:OWB-6-lit76ce8c-20261223@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:No Mass at St. Romuald
+DTSTART;TZID=America/New_York:20261223T170000
+DTEND;TZID=America/New_York:20261223T180000
+LOCATION:St. Romuald\, St. Romuald\, Hardinsburg\, OH
+DESCRIPTION:Mass cancelled this Wednesday.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Romuald family bulletin\, Dec 20\, 2026\,
+  page 4. https://container.parishesonline.com/bulletins/01/1199/20261220
+ B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-6-lit9ae7f8-20261224@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Eve Mass at St. Romuald
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Romuald\, St. Romuald\, Hardinsburg\, OH
+DESCRIPTION:Arrive early\; do not save seats.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Romuald family bulletin\, Dec 20\, 202
+ 6\, page 4. https://container.parishesonline.com/bulletins/01/1199/20261
+ 220B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-6-lit2b4e98-20261224@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Eve Mass at St. Romuald
+DTSTART;TZID=America/New_York:20261224T200000
+DTEND;TZID=America/New_York:20261224T210000
+LOCATION:St. Romuald\, St. Romuald\, Hardinsburg\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. R
+ omuald family bulletin\, Dec 20\, 2026\, page 4. https://container.paris
+ hesonline.com/bulletins/01/1199/20261220B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-6-lit0c848d-20261225@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Day Mass at St. Romuald
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Romuald\, St. Romuald\, Hardinsburg\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. R
+ omuald family bulletin\, Dec 20\, 2026\, page 4. https://container.paris
+ hesonline.com/bulletins/01/1199/20261220B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-6-con9fad87-20261226@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
 SUMMARY:Confessions at St. Romuald
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
-LOCATION:Church\, St. Romuald\, St. Romuald\, Hardinsburg\, OH
-DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
-  set to 30 minutes.\nSource: St. Romuald family bulletin\, Dec 13\, 2026
- \, page 4. https://container.parishesonline.com/bulletins/01/1199/202612
- 13B.pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Romuald\, St. Romuald\, Hardinsburg\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Romuald family bulletin\, Dec 20\, 2026\, page 4. https://container.p
+ arishesonline.com/bulletins/01/1199/20261220B.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-6-eve77648d-20270104@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Fourth Grade Parent Meeting
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Romuald School
+DESCRIPTION:Monday\, January 4.\nNo time printed.\nSource: St. Romuald fa
+ mily bulletin\, Dec 20\, 2026\, page 4. https://container.parishesonline
+ .com/bulletins/01/1199/20261220B.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-6-dea56b29e-20270130@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Bourbon Raffle Ticket Sales End
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:St. Romuald School
+DESCRIPTION:Tickets at srisbourbon.com.\nNo time printed.\nSource: St. Ro
+ muald family bulletin\, Dec 20\, 2026\, page 4. https://container.parish
+ esonline.com/bulletins/01/1199/20261220B.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-6-eved84a9f-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Decorate for Christmas at St. Romuald
+DTSTART;TZID=America/New_York:20261222T090000
+DTEND;TZID=America/New_York:20261222T100000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20261225T045959Z
+LOCATION:St. Romuald\, St. Romuald\, Hardinsburg\, OH
+DESCRIPTION:Decorating the church for Christmas.\nListed on this weekday 
+ in more than one week\, so shown weekly.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Romuald family bulletin\, Dec 20\, 2026\, 
+ page 4. https://container.parishesonline.com/bulletins/01/1199/20261220B
+ .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

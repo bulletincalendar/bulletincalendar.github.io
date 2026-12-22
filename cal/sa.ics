@@ -24,46 +24,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-3-lit3a1544-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Augustine
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
+UID:NE-3-litfd76e4-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Mass at St. Augustine
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
 LOCATION:St. Augustine\, 44 E Washington St\, Jamestown\, OH 45335
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
- 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
- 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
- VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
- in before you go.
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Michael the Archangel fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7
+ Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-ado7b3217-20270107@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Eucharistic Exposition at St. Augustine
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
 RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270217T045959Z
 LOCATION:St. Augustine\, 44 E Washington St\, Jamestown\, OH 45335
 DESCRIPTION:Benediction at 7:30 p.m.\nSource: St. Michael the Archangel f
- amily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.
- com/download.php?bulletin=5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4Ee
- bSCEZLUqhMYuKfny5%2FEQAkEilfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-con4306f9-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confession at St. Augustine
-DTSTART;TZID=America/New_York:20261227T073000
-DTEND;TZID=America/New_York:20261227T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
-LOCATION:St. Augustine\, 44 E Washington St\, Jamestown\, OH 45335
-DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- 5T4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEi
- lfVH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bull
- etin before you go.
+ amily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.
+ com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ
+ 2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%
+ 3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

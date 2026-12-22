@@ -24,31 +24,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-5-eve39c186-20270206@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:St. Louis School Gala 2027
+UID:SE-5-fel2d2907-20270206@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:St. Louis School Gala
 DTSTART;TZID=America/New_York:20270206T180000
 DTEND;TZID=America/New_York:20270206T190000
 LOCATION:Stonelick Hills Golf Club\, Batavia
-DESCRIPTION:Dinner\, auction\, entertainment\, dancing.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: Holy Family family bulletin\, De
- c 20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bu
- lletin=zqdaLeqjVnf0siMMf8o7geVtmZ6rjYfPrLT85DX%2BQyRizS8HDdWJo0YF3muZeNt
- pKpXKyaBVNTDRPQm8Td6vRz5%2BCGEaE%2FMa3l0AoIJaXHg%3D\nUnofficial. Check t
- he bulletin before you go.
+DESCRIPTION:Dinner\, auction\, live entertainment\, dancing.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Holy Family family bulletin
+ \, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.p
+ hp?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%
+ 2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-5-con0447b4-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confession at St. Ann
-DTSTART;TZID=America/New_York:20261226T144500
-DTEND;TZID=America/New_York:20261226T151500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
-LOCATION:St. Ann\, 370 S 5th St\, Williamsburg\, OH 45176
-DESCRIPTION:Weekly reconciliation before Saturday Vigil.\nSource: Holy Fa
- mily family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discove
- rmass.com/download.php?bulletin=zqdaLeqjVnf0siMMf8o7geVtmZ6rjYfPrLT85DX%
- 2BQyRizS8HDdWJo0YF3muZeNtpKpXKyaBVNTDRPQm8Td6vRz5%2BCGEaE%2FMa3l0AoIJaXH
- g%3D\nUnofficial. Check the bulletin before you go.
+UID:SE-5-evec30b83-20270220@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Columbus Catholic Women's Conference
+DTSTART;TZID=America/New_York:20270220T080000
+DTEND;TZID=America/New_York:20270220T170000
+LOCATION:Ohio Expo Center\, Columbus
+DESCRIPTION:Theme: Abide in Me\; register online.\nSource: Holy Family fa
+ mily bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discovermass.c
+ om/download.php?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJ
+ piZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

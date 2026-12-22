@@ -24,252 +24,505 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:S-7-con3d974e-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Holy Hour and Confessions at St. Vivian
+DTSTART;TZID=America/New_York:20261222T120000
+DTEND;TZID=America/New_York:20261222T123000
+LOCATION:St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45224
+DESCRIPTION:Confessor Fr. Haft.\nEnd time not printed\, so it is set to 3
+ 0 minutes.\nSource: Our Lady of Divine Providence family bulletin\, Dec 
+ 20\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bull
+ etin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2
+ WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-con3e8ec3-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Holy Hour and Confessions at St. Bartholomew
+DTSTART;TZID=America/New_York:20261222T193000
+DTEND;TZID=America/New_York:20261222T200000
+LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
+DESCRIPTION:Confessor Fr. Haft.\nEnd time not printed\, so it is set to 3
+ 0 minutes.\nSource: Our Lady of Divine Providence family bulletin\, Dec 
+ 20\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bull
+ etin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2
+ WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-evea3e2f0-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Scripture Sharing Group at St. Bernard
+DTSTART;TZID=America/New_York:20261222T100000
+DTEND;TZID=America/New_York:20261222T110000
+LOCATION:Campus\, St. Bernard\, 735 Derby Ave\, Cincinnati\, OH 45232
+DESCRIPTION:Scripture sharing group meeting.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Our Lady of Divine Providence family bullet
+ in\, Dec 20\, 2026\, page 9. https://bulletins.discovermass.com/download
+ .php?bulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2B
+ fVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-con9d1f46-20261223@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Holy Hour and Confessions at St. Vivian
+DTSTART;TZID=America/New_York:20261223T120000
+DTEND;TZID=America/New_York:20261223T123000
+LOCATION:St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45224
+DESCRIPTION:Confessor Fr. Haft.\nEnd time not printed\, so it is set to 3
+ 0 minutes.\nSource: Our Lady of Divine Providence family bulletin\, Dec 
+ 20\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bull
+ etin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2
+ WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-eve3f04bc-20261223@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:St. Clare SVdP Outreach at St. Clare
+DTSTART;TZID=America/New_York:20261223T090000
+DTEND;TZID=America/New_York:20261223T100000
+LOCATION:Undercroft\, St. Clare\, 1443 Cedar Ave\, Cincinnati\, OH 45224
+DESCRIPTION:St. Vincent de Paul outreach.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Our Lady of Divine Providence family bulletin\
+ , Dec 20\, 2026\, page 9. https://bulletins.discovermass.com/download.ph
+ p?bulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV
+ 508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-fel2a6ad7-20261223@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Hand\, Knee\, and Foot (Cards) at St. Vivian
+DTSTART;TZID=America/New_York:20261223T100000
+DTEND;TZID=America/New_York:20261223T110000
+LOCATION:Ursuline Hall\, St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45
+ 224
+DESCRIPTION:Card game.\nEnd time not printed\, so it is set to 1 hour.\nS
+ ource: Our Lady of Divine Providence family bulletin\, Dec 20\, 2026\, p
+ age 9. https://bulletins.discovermass.com/download.php?bulletin=3C4jgmC2
+ 4CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2F
+ tgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-dea3db6b8-20261223@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Bulletin Deadline: January 3 Bulletin
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+LOCATION:Our Lady of Divine Providence Family of Parishes
+DESCRIPTION:Send items to dmeineke@olodp.org.\nNo time printed.\nSource: 
+ Our Lady of Divine Providence family bulletin\, Dec 20\, 2026\, page 3. 
+ https://bulletins.discovermass.com/download.php?bulletin=3C4jgmC24CRx6A4
+ qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3nQr
+ g7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
 UID:S-7-litb212db-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Vigil Mass at Assumption
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Vigil Mass at Assumption
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
 LOCATION:Assumption\, 7711 Joseph St\, Cincinnati\, OH 45231
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
- ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
- SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
- PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Celebrant Fr. Haft.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of Divine Providence family bulletin\, Dec 20\,
+  2026\, page 5. https://bulletins.discovermass.com/download.php?bulletin
+ =3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuL
+ OZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-litc0eb78-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Vigil Mass at St. Clare
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Vigil Mass at St. Clare
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
 LOCATION:St. Clare\, 1443 Cedar Ave\, Cincinnati\, OH 45224
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
- ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
- SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
- PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Celebrant Fr. George.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Our Lady of Divine Providence family bulletin\, Dec 20
+ \, 2026\, page 5. https://bulletins.discovermass.com/download.php?bullet
+ in=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WT
+ uLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-litc37c8c-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Vigil Mass at St. Vivian
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Vigil Mass at St. Vivian
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
 LOCATION:St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45224
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
- ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
- SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
- PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Celebrant Fr. Bob Farrell.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, D
+ ec 20\, 2026\, page 5. https://bulletins.discovermass.com/download.php?b
+ ulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508
+ ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-lit4ad2fe-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Vigil Mass at St. Bartholomew
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Vigil Mass at St. Bartholomew
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
 LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
- ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
- SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
- PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Celebrant Fr. Haft.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of Divine Providence family bulletin\, Dec 20\,
+  2026\, page 5. https://bulletins.discovermass.com/download.php?bulletin
+ =3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuL
+ OZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-litfa40d2-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Eve Vigil Mass at St. Bernard
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Vigil Mass at St. Bernard
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
 LOCATION:St. Bernard\, 735 Derby Ave\, Cincinnati\, OH 45232
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
- ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
- SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
- PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Celebrant Fr. Bob T.\, SJ.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, D
+ ec 20\, 2026\, page 5. https://bulletins.discovermass.com/download.php?b
+ ulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508
+ ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-fel5a8efa-20261224@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Men's Renewal Team at St. Bernard
+DTSTART;TZID=America/New_York:20261224T130000
+DTEND;TZID=America/New_York:20261224T140000
+LOCATION:Shappelle Center\, St. Bernard\, 735 Derby Ave\, Cincinnati\, OH
+  45232
+DESCRIPTION:Men's group meeting.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, Dec 20\
+ , 2026\, page 9. https://bulletins.discovermass.com/download.php?bulleti
+ n=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTu
+ LOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-lit9d1327-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Christmas Midnight Mass at St. Clare
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
 LOCATION:St. Clare\, 1443 Cedar Ave\, Cincinnati\, OH 45224
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
- ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
- SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
- PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Celebrant Fr. Haft.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of Divine Providence family bulletin\, Dec 20\,
+  2026\, page 5. https://bulletins.discovermass.com/download.php?bulletin
+ =3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuL
+ OZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-lit1cd85e-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Vivian
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Mass at St. Vivian
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
 LOCATION:St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45224
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
- ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
- SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
- PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Celebrant Fr. Manahan.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, Dec 2
+ 0\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bulle
+ tin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2W
+ TuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-lite31f94-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at Assumption
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Mass at Assumption
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
 LOCATION:Assumption\, 7711 Joseph St\, Cincinnati\, OH 45231
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
- ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
- SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
- PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Celebrant Fr. Rey Taylor.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, De
+ c 20\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bu
+ lletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508i
+ b2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check
+  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-lit9aa598-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Bernard
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Mass at St. Bernard
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
 LOCATION:St. Bernard\, 735 Derby Ave\, Cincinnati\, OH 45232
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
- ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
- SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
- PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Celebrant Fr. Bob T.\, SJ.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, D
+ ec 20\, 2026\, page 5. https://bulletins.discovermass.com/download.php?b
+ ulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508
+ ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-litb06c9f-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Clare
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Mass at St. Clare
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
 LOCATION:St. Clare\, 1443 Cedar Ave\, Cincinnati\, OH 45224
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
- ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
- SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
- PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Celebrant Fr. George.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Our Lady of Divine Providence family bulletin\, Dec 20
+ \, 2026\, page 5. https://bulletins.discovermass.com/download.php?bullet
+ in=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WT
+ uLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-lit1c69d5-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Christmas Day Mass at St. Bartholomew
+DTSTAMP:20261222T183642Z
+SUMMARY:Christmas Mass at St. Bartholomew
 DTSTART;TZID=America/New_York:20261225T111500
 DTEND;TZID=America/New_York:20261225T121500
 LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 5. https
- ://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQt
- SEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPw
- PfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Celebrant Fr. Haft.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of Divine Providence family bulletin\, Dec 20\,
+  2026\, page 5. https://bulletins.discovermass.com/download.php?bulletin
+ =3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuL
+ OZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-evec220c3-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Feast of the Holy Family Celebration at St. Bartholomew
 DTSTART;TZID=America/New_York:20261227T163000
 DTEND;TZID=America/New_York:20261227T173000
-LOCATION:Church\, Then Krumpe Activity Center\, St. Bartholomew\, 9375 Wi
- nton Rd\, Cincinnati\, OH 45231
-DESCRIPTION:Adoration for families\, then free pizza\, ice cream and game
- s.\nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of 
- Divine Providence family bulletin\, Dec 13\, 2026\, page 6. https://bull
- etins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQtSEHtXK0
- I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPwPfpHB3N
- z1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+LOCATION:Church\, Then Krumpe Activity Center (Gym)\, St. Bartholomew\, 9
+ 375 Winton Rd\, Cincinnati\, OH 45231
+DESCRIPTION:Adoration\, then pizza\, ice cream\, games\; families welcome
+ .\nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of D
+ ivine Providence family bulletin\, Dec 20\, 2026\, page 6. https://bulle
+ tins.discovermass.com/download.php?bulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd
+ 76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZk
+ wbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-dea454f23-20261229@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Exodus 90 Interest Deadline at St. Bartholomew
+UID:S-7-dead8313f-20261229@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Exodus 90 Interest Deadline
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
-DESCRIPTION:Contact Ben Hom\, 513-267-0716.\nNo time printed.\nSource: Ou
- r Lady of Divine Providence family bulletin\, Dec 13\, 2026\, page 6. ht
- tps://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0Syf
- dQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkH
- RPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-7-evea74802-20270106@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Winter Bible Study: Mary\, a Biblical Walk at St. Bartholomew
-DTSTART;TZID=America/New_York:20270106T190000
-DTEND;TZID=America/New_York:20270106T203000
-LOCATION:Krumpe Activity Center Meeting Rooms\, St. Bartholomew\, 9375 Wi
- nton Rd\, Cincinnati\, OH 45231
-DESCRIPTION:Wednesdays for eight weeks.\nSource: Our Lady of Divine Provi
- dence family bulletin\, Dec 13\, 2026\, page 7. https://bulletins.discov
- ermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSW
- XJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3
- D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-7-fel3f16b3-20270112@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Exodus 90 Men's Fraternity at St. Bartholomew
-DTSTART;TZID=America/New_York:20270112T203000
-DTEND;TZID=America/New_York:20270112T213000
-LOCATION:Board Room\, Parish Office\, St. Bartholomew\, 9375 Winton Rd\, 
- Cincinnati\, OH 45231
-DESCRIPTION:Weekly on Tuesdays.\nSource: Our Lady of Divine Providence fa
- mily bulletin\, Dec 13\, 2026\, page 6. https://bulletins.discovermass.c
- om/download.php?bulletin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPox
- l8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnoff
- icial. Check the bulletin before you go.
+LOCATION:Our Lady of Divine Providence Family of Parishes
+DESCRIPTION:Contact Ben Hom: 513-267-0716.\nNo time printed.\nSource: Our
+  Lady of Divine Providence family bulletin\, Dec 20\, 2026\, page 6. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=3C4jgmC24CRx6A4qHh
+ q%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7W
+ M8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-eve355b99-20270115@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Blood Drive at Assumption
 DTSTART;TZID=America/New_York:20270115T120000
 DTEND;TZID=America/New_York:20270115T170000
-LOCATION:Parish Center\, Assumption\, 7711 Joseph St\, Cincinnati\, OH 45
- 231
-DESCRIPTION:Call Hoxworth 513-451-0910 for an appointment.\nSource: Our L
- ady of Divine Providence family bulletin\, Dec 13\, 2026\, page 10. http
- s://bulletins.discovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQ
- tSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRP
- wPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bulletin before you go.
+LOCATION:Assumption Parish Center\, Assumption\, 7711 Joseph St\, Cincinn
+ ati\, OH 45231
+DESCRIPTION:Hoxworth fleece for all donors\; appointments encouraged.\nSo
+ urce: Our Lady of Divine Providence family bulletin\, Dec 20\, 2026\, pa
+ ge 10. https://bulletins.discovermass.com/download.php?bulletin=3C4jgmC2
+ 4CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2F
+ tgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-fel47a77c-20270206@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:4Th Annual Trivia Night at St. Vivian
-DTSTART;TZID=America/New_York:20270206T180000
-DTEND;TZID=America/New_York:20270206T190000
-LOCATION:Filippine Center\, St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH
-  45224
-DESCRIPTION:Ages 21+\, register at olodp.org/trivia-night.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: Our Lady of Divine Providence
-  family bulletin\, Dec 13\, 2026\, page 7. https://bulletins.discovermas
- s.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEA
- Poxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUn
- official. Check the bulletin before you go.
+UID:S-7-eve58e35a-20270201@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Spiritual Book Club: A Faith Interrupted
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+LOCATION:Our Lady of Divine Providence Family of Parishes
+DESCRIPTION:Alice L. Camille & Joel Schorn book.\nNo time printed.\nSourc
+ e: Our Lady of Divine Providence family bulletin\, Dec 20\, 2026\, page 
+ 7. https://bulletins.discovermass.com/download.php?bulletin=3C4jgmC24CRx
+ 6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3
+ nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin befor
+ e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-fel23d6be-20261228@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Needlecraft Ministry at St. Vivian
-DTSTART;TZID=America/New_York:20261228T090000
-DTEND;TZID=America/New_York:20261228T100000
-RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270217T045959Z
-LOCATION:Ursuline Hall\, St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45
- 224
-DESCRIPTION:Hats and scarves for neighbors in need.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Our Lady of Divine Providence family
-  bulletin\, Dec 13\, 2026\, page 6. https://bulletins.discovermass.com/d
- ownload.php?bulletin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bM
- yK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficia
- l. Check the bulletin before you go.
+UID:S-7-con0a24a7-20261228@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Confession at Assumption
+DTSTART;TZID=America/New_York:20261228T071500
+DTEND;TZID=America/New_York:20261228T074500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
+LOCATION:Assumption\, 7711 Joseph St\, Cincinnati\, OH 45231
+DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
+ 0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2W
+ TuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-cone32f26-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Confession at St. Vivian
+DTSTART;TZID=America/New_York:20261222T120000
+DTEND;TZID=America/New_York:20261222T124500
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270217T045959Z
+LOCATION:St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45224
+DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
+ 0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2W
+ TuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-con378326-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Confession at St. Bartholomew
+DTSTART;TZID=America/New_York:20261222T193000
+DTEND;TZID=America/New_York:20261222T201500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
+DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
+ 0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2W
+ TuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-conc70d70-20261226@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Confession at St. Clare
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T094500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
+LOCATION:St. Clare\, 1443 Cedar Ave\, Cincinnati\, OH 45224
+DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
+ 0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2W
+ TuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-con3cb3a6-20261226@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Confession at Assumption
+DTSTART;TZID=America/New_York:20261226T141500
+DTEND;TZID=America/New_York:20261226T144500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
+LOCATION:Assumption\, 7711 Joseph St\, Cincinnati\, OH 45231
+DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
+ 0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2W
+ TuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-con414a23-20261226@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Confession at St. Bartholomew
+DTSTART;TZID=America/New_York:20261226T161500
+DTEND;TZID=America/New_York:20261226T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
+LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
+DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
+ 0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2W
+ TuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-ado9b5c60-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Eucharistic Adoration at St. Bartholomew
+DTSTART;TZID=America/New_York:20261222T083000
+DTEND;TZID=America/New_York:20261222T170000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
+DESCRIPTION:Cancels if St. Bartholomew School cancels.\nSource: Our Lady 
+ of Divine Providence family bulletin\, Dec 20\, 2026\, page 2. https://b
+ ulletins.discovermass.com/download.php?bulletin=3C4jgmC24CRx6A4qHhq%2B32
+ DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAeb
+ gVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-adoa5b9a3-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Eucharistic Adoration at St. Bartholomew
+DTSTART;TZID=America/New_York:20261222T193000
+DTEND;TZID=America/New_York:20261222T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
+DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
+ 0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2W
+ TuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-adoef7e40-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Eucharistic Adoration at St. Vivian
+DTSTART;TZID=America/New_York:20261222T120000
+DTEND;TZID=America/New_York:20261222T130000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270217T045959Z
+LOCATION:St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45224
+DESCRIPTION:Cancels if St. Vivian School cancels.\nSource: Our Lady of Di
+ vine Providence family bulletin\, Dec 20\, 2026\, page 2. https://bullet
+ ins.discovermass.com/download.php?bulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd7
+ 6dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkw
+ bpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-ado0f50a3-20261226@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Eucharistic Adoration at St. Clare
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T094500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
+LOCATION:St. Clare\, 1443 Cedar Ave\, Cincinnati\, OH 45224
+DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
+ 0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2W
+ TuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-eve8ab50b-20261223@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Mary: A Biblical Walk with the Blessed Mother at St. Bartholomew
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
+LOCATION:Krumpe Activity Center Meeting Rooms\, St. Bartholomew\, 9375 Wi
+ nton Rd\, Cincinnati\, OH 45231
+DESCRIPTION:Eight-week study begins January 6\, 2027.\nSource: Our Lady o
+ f Divine Providence family bulletin\, Dec 20\, 2026\, page 7. https://bu
+ lletins.discovermass.com/download.php?bulletin=3C4jgmC24CRx6A4qHhq%2B32D
+ wRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebg
+ VZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-evea6a6b5-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Exodus 90 Men's Fraternity at St. Bartholomew
+DTSTART;TZID=America/New_York:20261222T203000
+DTEND;TZID=America/New_York:20261222T213000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+LOCATION:Board Room (Parish Office)\, St. Bartholomew\, 9375 Winton Rd\, 
+ Cincinnati\, OH 45231
+DESCRIPTION:Begins January 12\, 2027\; daily reflection program.\nSource:
+  Our Lady of Divine Providence family bulletin\, Dec 20\, 2026\, page 6.
+  https://bulletins.discovermass.com/download.php?bulletin=3C4jgmC24CRx6A
+ 4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3nQ
+ rg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-youd9b045-20270103@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+DTSTAMP:20261222T183642Z
 SUMMARY:Providence Kids at St. Vivian
 DTSTART;TZID=America/New_York:20270103T174500
 DTEND;TZID=America/New_York:20270103T191500
@@ -277,165 +530,59 @@ RRULE:FREQ=MONTHLY;BYDAY=1SU,3SU;UNTIL=20270217T045959Z
 LOCATION:Ursuline Hall\, St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45
  224
 DESCRIPTION:Faith formation for grades 1-5.\nSource: Our Lady of Divine P
- rovidence family bulletin\, Dec 13\, 2026\, page 7. https://bulletins.di
- scovermass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqz
- QPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95v
- n0%3D\nUnofficial. Check the bulletin before you go.
+ rovidence family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.di
+ scovermass.com/download.php?bulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6n
+ bt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4
+ k%2BJUTc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-con0a24a7-20261228@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confession at Assumption
-DTSTART;TZID=America/New_York:20261228T071500
-DTEND;TZID=America/New_York:20261228T074500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270217T045959Z
-LOCATION:Assumption\, 7711 Joseph St\, Cincinnati\, OH 45231
-DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 1
- 3\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
- tin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0C
- ExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bull
- etin before you go.
+UID:S-7-eve062ecd-20261224@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:The Chosen Season 6\, Episode 3 at St. Bernard
+DTSTART;TZID=America/New_York:20261224T113000
+DTEND;TZID=America/New_York:20261224T123000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270108T045959Z
+LOCATION:Shappelle Center\, St. Bernard\, 735 Derby Ave\, Cincinnati\, OH
+  45232
+DESCRIPTION:Watch and discuss The Chosen\, Season 6.\nListed on this week
+ day in more than one week\, so shown weekly.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Our Lady of Divine Providence family bulle
+ tin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2
+ BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-cone32f26-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confession at St. Vivian
-DTSTART;TZID=America/New_York:20261222T120000
-DTEND;TZID=America/New_York:20261222T124500
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270217T045959Z
-LOCATION:St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45224
-DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 1
- 3\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
- tin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0C
- ExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bull
- etin before you go.
+UID:S-7-eve6eade3-20261224@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:The Chosen Season 6\, Episode 3 at St. Bernard
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270108T045959Z
+LOCATION:Shappelle Center\, St. Bernard\, 735 Derby Ave\, Cincinnati\, OH
+  45232
+DESCRIPTION:Watch and discuss The Chosen\, Season 6.\nListed on this week
+ day in more than one week\, so shown weekly.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Our Lady of Divine Providence family bulle
+ tin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2
+ BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-con378326-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confession at St. Bartholomew
-DTSTART;TZID=America/New_York:20261222T193000
-DTEND;TZID=America/New_York:20261222T201500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
-LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
-DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 1
- 3\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
- tin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0C
- ExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-7-conc70d70-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confession at St. Clare
-DTSTART;TZID=America/New_York:20261226T090000
-DTEND;TZID=America/New_York:20261226T094500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
-LOCATION:St. Clare\, 1443 Cedar Ave\, Cincinnati\, OH 45224
-DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 1
- 3\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
- tin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0C
- ExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-7-con3cb3a6-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confession at Assumption
-DTSTART;TZID=America/New_York:20261226T141500
-DTEND;TZID=America/New_York:20261226T144500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
-LOCATION:Assumption\, 7711 Joseph St\, Cincinnati\, OH 45231
-DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 1
- 3\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
- tin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0C
- ExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-7-con414a23-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Confession at St. Bartholomew
-DTSTART;TZID=America/New_York:20261226T161500
-DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
-LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
-DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 1
- 3\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
- tin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0C
- ExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-7-ado9b5c60-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Adoration at St. Bartholomew
-DTSTART;TZID=America/New_York:20261222T083000
-DTEND;TZID=America/New_York:20261222T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
-LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
-DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 1
- 3\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
- tin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0C
- ExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-7-adoa5b9a3-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Adoration at St. Bartholomew
-DTSTART;TZID=America/New_York:20261222T193000
-DTEND;TZID=America/New_York:20261222T203000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
-LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
-DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 1
- 3\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
- tin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0C
- ExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-7-adoef7e40-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Adoration at St. Vivian
-DTSTART;TZID=America/New_York:20261222T120000
-DTEND;TZID=America/New_York:20261222T130000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270217T045959Z
-LOCATION:St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45224
-DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 1
- 3\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
- tin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0C
- ExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-7-ado0f50a3-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
-SUMMARY:Adoration at St. Clare
-DTSTART;TZID=America/New_York:20261226T090000
-DTEND;TZID=America/New_York:20261226T094500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
-LOCATION:St. Clare\, 1443 Cedar Ave\, Cincinnati\, OH 45224
-DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 1
- 3\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
- tin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJwEAPoxl8bMyK4x7GxZJlFI3bP0C
- ExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-7-feld31b33-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183439Z
+UID:S-7-eve77679a-20261225@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
 SUMMARY:Open Gym for Families at St. Clare
 DTSTART;TZID=America/New_York:20261225T180000
 DTEND;TZID=America/New_York:20261225T210000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270206T045959Z
 LOCATION:Parish Center\, St. Clare\, 1443 Cedar Ave\, Cincinnati\, OH 452
  24
-DESCRIPTION:Games\, bring a snack to share.\nListed on this weekday in mo
- re than one week\, so shown weekly.\nSource: Our Lady of Divine Providen
- ce family bulletin\, Dec 13\, 2026\, page 6. https://bulletins.discoverm
- ass.com/download.php?bulletin=klPzkeGsU2AeG0SyfdQtSEHtXK0I%2FRLqzQPSWXJw
- EAPoxl8bMyK4x7GxZJlFI3bP0CExZ93mXXuns5LgUMn2nkHRPwPfpHB3Nz1Z2Q95vn0%3D\n
- Unofficial. Check the bulletin before you go.
+DESCRIPTION:Family game night\; bring a snack.\nListed on this weekday in
+  more than one week\, so shown weekly.\nSource: Our Lady of Divine Provi
+ dence family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discov
+ ermass.com/download.php?bulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4g
+ mt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2B
+ JUTc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

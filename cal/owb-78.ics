@@ -24,16 +24,87 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:OWB-78-you842a0a-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183440Z
-SUMMARY:Grupo Juvenil (YG) at St. Michael
-DTSTART;TZID=America/New_York:20261222T173000
-DTEND;TZID=America/New_York:20261222T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+UID:OWB-78-eve85486a-20261222@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Decoración y Limpieza Para Preparar la Navidad at St. Michael
+DTSTART;TZID=America/New_York:20261222T100000
+DTEND;TZID=America/New_York:20261222T110000
 LOCATION:St. Michael\, St. Michael\, Sebree\, OH
-DESCRIPTION:Todos son bienvenidos del grado 6to al 12vo.\nSource: St. Mic
- hael family bulletin\, Dec 6\, 2026\, page 4. http://smsebree.org/wp-con
- tent/uploads/2026/12/12-06-2026_S.pdf\nUnofficial. Check the bulletin be
- fore you go.
+DESCRIPTION:Preparación de la iglesia para Navidad.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Michael family bulletin\, Dec 20
+ \, 2026\, page 4. http://smsebree.org/wp-content/uploads/2026/12/12-20-2
+ 026_S.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-78-litfec840-20261224@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Misa de Nochebuena en Inglés at St. Michael
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. Michael\, St. Michael\, Sebree\, OH
+DESCRIPTION:Nochebuena: misa en inglés.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, pa
+ ge 4. http://smsebree.org/wp-content/uploads/2026/12/12-20-2026_S.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-78-lit1bdae4-20261224@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Misa de Nochebuena en Español at St. Michael
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+LOCATION:St. Michael\, St. Michael\, Sebree\, OH
+DESCRIPTION:Nochebuena: misa en español.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, p
+ age 4. http://smsebree.org/wp-content/uploads/2026/12/12-20-2026_S.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-78-lit6d50e2-20261225@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Misa de Navidad Bilingüe at St. Michael
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:St. Michael\, St. Michael\, Sebree\, OH
+DESCRIPTION:Navidad: misa bilingüe.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, page 4
+ . http://smsebree.org/wp-content/uploads/2026/12/12-20-2026_S.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-78-lit0dd30b-20261231@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Misa de Fin de Año en Inglés at St. Michael
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Michael\, St. Michael\, Sebree\, OH
+DESCRIPTION:Fin de Año: misa en inglés.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, pa
+ ge 4. http://smsebree.org/wp-content/uploads/2026/12/12-20-2026_S.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-78-litdcb52d-20261231@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Misa de Fin de Año en Español at St. Michael
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:St. Michael\, St. Michael\, Sebree\, OH
+DESCRIPTION:Fin de Año: misa en español.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, p
+ age 4. http://smsebree.org/wp-content/uploads/2026/12/12-20-2026_S.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-78-lit6490ac-20270101@bulletin-to-calendar
+DTSTAMP:20261222T183642Z
+SUMMARY:Misa de Año Nuevo Bilingüe at St. Michael
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. Michael\, St. Michael\, Sebree\, OH
+DESCRIPTION:Año Nuevo: misa bilingüe.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, page
+  4. http://smsebree.org/wp-content/uploads/2026/12/12-20-2026_S.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR
