@@ -24,12 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-56-con8af23c-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+UID:FWSB-56-con8af23c-20261228@bulletin-to-calendar
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession at St. Mary of the Assumption
-DTSTART;TZID=America/New_York:20261222T170000
-DTEND;TZID=America/New_York:20261222T173000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU;UNTIL=20270217T045959Z
+DTSTART;TZID=America/New_York:20261228T170000
+DTEND;TZID=America/New_York:20261228T173000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU;UNTIL=20270218T045959Z
 LOCATION:St. Mary of the Assumption\, St. Mary of the Assumption\, Decatu
  r\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
@@ -40,11 +40,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-56-cona1da5a-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261224T184500
 DTEND;TZID=America/New_York:20261224T191500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270218T045959Z
 LOCATION:St. Mary of the Assumption\, St. Mary of the Assumption\, Decatu
  r\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
@@ -55,11 +55,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-56-con86ca77-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261225T084500
 DTEND;TZID=America/New_York:20261225T091500
-RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270218T045959Z
 LOCATION:St. Mary of the Assumption\, St. Mary of the Assumption\, Decatu
  r\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s

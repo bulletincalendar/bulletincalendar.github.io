@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-7-con3e8ec3-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
-SUMMARY:Holy Hour and Confessions at St. Bartholomew
-DTSTART;TZID=America/New_York:20261222T193000
-DTEND;TZID=America/New_York:20261222T200000
-LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
-DESCRIPTION:Confessor Fr. Haft.\nEnd time not printed\, so it is set to 3
- 0 minutes.\nSource: Our Lady of Divine Providence family bulletin\, Dec 
- 20\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bull
- etin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2
- WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-7-dea3db6b8-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Bulletin Deadline: January 3 Bulletin
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
@@ -53,7 +39,7 @@ DESCRIPTION:Send items to dmeineke@olodp.org.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-lit4ad2fe-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Christmas Vigil Mass at St. Bartholomew
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -67,7 +53,7 @@ DESCRIPTION:Celebrant Fr. Haft.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-lit1c69d5-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Christmas Mass at St. Bartholomew
 DTSTART;TZID=America/New_York:20261225T111500
 DTEND;TZID=America/New_York:20261225T121500
@@ -81,7 +67,7 @@ DESCRIPTION:Celebrant Fr. Haft.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-evec220c3-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Feast of the Holy Family Celebration at St. Bartholomew
 DTSTART;TZID=America/New_York:20261227T163000
 DTEND;TZID=America/New_York:20261227T173000
@@ -96,7 +82,7 @@ DESCRIPTION:Adoration\, then pizza\, ice cream\, games\; families welcome
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-dead8313f-20261229@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Exodus 90 Interest Deadline
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
@@ -110,7 +96,7 @@ DESCRIPTION:Contact Ben Hom: 513-267-0716.\nNo time printed.\nSource: Our
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-eve58e35a-20270201@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Spiritual Book Club: A Faith Interrupted
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
@@ -123,12 +109,12 @@ DESCRIPTION:Alice L. Camille & Joel Schorn book.\nNo time printed.\nSourc
  e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-con378326-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+UID:S-7-con378326-20261229@bulletin-to-calendar
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession at St. Bartholomew
-DTSTART;TZID=America/New_York:20261222T193000
-DTEND;TZID=America/New_York:20261222T201500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+DTSTART;TZID=America/New_York:20261229T193000
+DTEND;TZID=America/New_York:20261229T201500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270218T045959Z
 LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
 DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
  0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
@@ -138,11 +124,11 @@ DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-con414a23-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession at St. Bartholomew
 DTSTART;TZID=America/New_York:20261226T161500
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270218T045959Z
 LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
 DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
  0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
@@ -151,12 +137,12 @@ DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
  e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-ado9b5c60-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+UID:S-7-ado9b5c60-20261229@bulletin-to-calendar
+DTSTAMP:20261223T175556Z
 SUMMARY:Eucharistic Adoration at St. Bartholomew
-DTSTART;TZID=America/New_York:20261222T083000
-DTEND;TZID=America/New_York:20261222T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+DTSTART;TZID=America/New_York:20261229T083000
+DTEND;TZID=America/New_York:20261229T170000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270218T045959Z
 LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
 DESCRIPTION:Cancels if St. Bartholomew School cancels.\nSource: Our Lady 
  of Divine Providence family bulletin\, Dec 20\, 2026\, page 2. https://b
@@ -165,12 +151,12 @@ DESCRIPTION:Cancels if St. Bartholomew School cancels.\nSource: Our Lady
  gVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-adoa5b9a3-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+UID:S-7-adoa5b9a3-20261229@bulletin-to-calendar
+DTSTAMP:20261223T175556Z
 SUMMARY:Eucharistic Adoration at St. Bartholomew
-DTSTART;TZID=America/New_York:20261222T193000
-DTEND;TZID=America/New_York:20261222T203000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+DTSTART;TZID=America/New_York:20261229T193000
+DTEND;TZID=America/New_York:20261229T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270218T045959Z
 LOCATION:St. Bartholomew\, 9375 Winton Rd\, Cincinnati\, OH 45231
 DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
  0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
@@ -179,12 +165,12 @@ DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
  e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-eve8ab50b-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+UID:S-7-eve8ab50b-20270106@bulletin-to-calendar
+DTSTAMP:20261223T175556Z
 SUMMARY:Mary: A Biblical Walk with the Blessed Mother at St. Bartholomew
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T203000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270218T045959Z
 LOCATION:Krumpe Activity Center Meeting Rooms\, St. Bartholomew\, 9375 Wi
  nton Rd\, Cincinnati\, OH 45231
 DESCRIPTION:Eight-week study begins January 6\, 2027.\nSource: Our Lady o
@@ -194,12 +180,12 @@ DESCRIPTION:Eight-week study begins January 6\, 2027.\nSource: Our Lady o
  VZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-evea6a6b5-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+UID:S-7-evea6a6b5-20270112@bulletin-to-calendar
+DTSTAMP:20261223T175556Z
 SUMMARY:Exodus 90 Men's Fraternity at St. Bartholomew
-DTSTART;TZID=America/New_York:20261222T203000
-DTEND;TZID=America/New_York:20261222T213000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+DTSTART;TZID=America/New_York:20270112T203000
+DTEND;TZID=America/New_York:20270112T213000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270218T045959Z
 LOCATION:Board Room (Parish Office)\, St. Bartholomew\, 9375 Winton Rd\, 
  Cincinnati\, OH 45231
 DESCRIPTION:Begins January 12\, 2027\; daily reflection program.\nSource:

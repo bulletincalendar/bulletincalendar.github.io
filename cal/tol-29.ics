@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-29-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Holiday Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -39,7 +39,7 @@ DESCRIPTION:Holiday Mass\; ministers needed.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-29-lite01a84-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Holiday Mass
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -53,7 +53,7 @@ DESCRIPTION:Holiday Mass\; ministers needed.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-29-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Holiday Mass
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -67,7 +67,7 @@ DESCRIPTION:Holiday Mass\; ministers needed.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-29-fela28d12-20270112@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Father Jim's 70Th Birthday Open House at Regina Coeli
 DTSTART;TZID=America/New_York:20270112T150000
 DTEND;TZID=America/New_York:20270112T173000
@@ -79,12 +79,12 @@ DESCRIPTION:Everyone welcome\; RSVPs not required.\nSource: Regina Coeli
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-29-con62a107-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+UID:TOL-29-con62a107-20261229@bulletin-to-calendar
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261222T110000
-DTEND;TZID=America/New_York:20261222T113000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T113000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270218T045959Z
 LOCATION:St. John the Baptist
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Regina Coeli family bulletin\, Dec 20\, 2026\
@@ -95,11 +95,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-29-conc34650-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession at Regina Coeli
 DTSTART;TZID=America/New_York:20261223T110000
 DTEND;TZID=America/New_York:20261223T113000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270218T045959Z
 LOCATION:Regina Coeli\, Regina Coeli\, Toledo\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Regina Coeli family bulletin\, Dec 20\, 2026\
@@ -110,11 +110,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-29-ado84c8cb-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Eucharistic Adoration
 DTSTART;TZID=America/New_York:20261224T083000
 DTEND;TZID=America/New_York:20261224T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270218T045959Z
 LOCATION:St. John the Baptist
 DESCRIPTION:Adoration\; Thursday schedule.\nSource: Regina Coeli family b
  ulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/dow
@@ -124,11 +124,11 @@ DESCRIPTION:Adoration\; Thursday schedule.\nSource: Regina Coeli family b
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-29-con15c3ae-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270218T045959Z
 LOCATION:St. John the Baptist
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Regina Coeli family bulletin\, Dec 20\, 2026\
@@ -139,11 +139,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-29-con019e51-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession at Regina Coeli
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270218T045959Z
 LOCATION:Regina Coeli\, Regina Coeli\, Toledo\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Regina Coeli family bulletin\, Dec 20\, 2026\
@@ -154,11 +154,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-29-ado1554f1-20270107@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Vianney Cenacle Holy Hour for Priests
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270217T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270218T045959Z
 LOCATION:St. John the Baptist
 DESCRIPTION:Holy Hour to pray for priests\; all welcome.\nEnd time not pr
  inted\, so it is set to 1 hour.\nSource: Regina Coeli family bulletin\, 

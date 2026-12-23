@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-7-lit17b948-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Christmas Eve Mass at St. Anthony
 DTSTART;TZID=America/New_York:20261224T223000
 DTEND;TZID=America/New_York:20261224T233000
@@ -36,11 +36,11 @@ DESCRIPTION:Prelude at 10:00 pm.\nEnd time not printed\, so it is set to
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-7-con9c7878-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+UID:NE-7-con9c7878-20261229@bulletin-to-calendar
+DTSTAMP:20261223T175556Z
 SUMMARY:Reconciliation & Adoration at St. Anthony
-DTSTART;TZID=America/New_York:20261222T180000
-DTEND;TZID=America/New_York:20261222T183000
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T183000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
 LOCATION:St. Anthony\, 830 Bowen St\, Dayton\, OH 45410
 DESCRIPTION:With Fr. Patrick Combs.\nListed on this weekday in more than 
@@ -50,12 +50,12 @@ DESCRIPTION:With Fr. Patrick Combs.\nListed on this weekday in more than
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-7-eve19bc6f-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+UID:NE-7-eve19bc6f-20261229@bulletin-to-calendar
+DTSTAMP:20261223T175556Z
 SUMMARY:Liturgy of the Hours\, Scripture Discussion & Faith Sharing at St
  . Anthony
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T200000
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
 LOCATION:St. Anthony\, 830 Bowen St\, Dayton\, OH 45410
 DESCRIPTION:Evening scripture and faith sharing.\nListed on this weekday 

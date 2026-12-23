@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-23-lit8cbe6b-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Christmas Eve Mass at St. Mary Magdalene Parish
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -38,7 +38,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-23-lit9de47d-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Christmas Eve Mass at St. Mary Magdalene Parish
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -51,7 +51,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-23-lite335ca-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Christmas Eve Mass at St. Mary Magdalene Parish
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -64,7 +64,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-23-litb2140a-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Christmas Day Mass at St. Mary Magdalene Parish
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -77,7 +77,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-23-lit3f06d7-20261231@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Solemnity of Mary\, Mother of God Vigil Mass at St. Mary Magdalen
  e Parish
 DTSTART;TZID=America/New_York:20261231T160000
@@ -91,7 +91,7 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-23-litc7ac22-20270101@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary Magdalene Pari
  sh
 DTSTART;TZID=America/New_York:20270101T100000
@@ -105,11 +105,11 @@ DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-23-conb39ca6-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Confessions at St. Mary Magdalene Parish
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270218T045959Z
 LOCATION:St. Mary Magdalene Parish\, St. Mary Magdalene Parish\, Youngsto
  wn\, OH
 DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
@@ -119,12 +119,12 @@ DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
   go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-23-eve324926-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+UID:YNG-23-eve324926-20261229@bulletin-to-calendar
+DTSTAMP:20261223T175556Z
 SUMMARY:Scrip Card Sales at St. Mary Magdalene Parish
-DTSTART;TZID=America/New_York:20261222T160000
-DTEND;TZID=America/New_York:20261222T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+DTSTART;TZID=America/New_York:20261229T160000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270218T045959Z
 LOCATION:Parish Center\, St. Mary Magdalene Parish\, St. Mary Magdalene P
  arish\, Youngstown\, OH
 DESCRIPTION:St. Christine School scrip sales.\nSource: St. Mary Magdalene
@@ -134,11 +134,11 @@ DESCRIPTION:St. Christine School scrip sales.\nSource: St. Mary Magdalene
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-23-eve6d120d-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Scrip Card Sales at St. Mary Magdalene Parish
 DTSTART;TZID=America/New_York:20261224T090000
 DTEND;TZID=America/New_York:20261224T120000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270218T045959Z
 LOCATION:Parish Center\, St. Mary Magdalene Parish\, St. Mary Magdalene P
  arish\, Youngstown\, OH
 DESCRIPTION:St. Christine School scrip sales.\nSource: St. Mary Magdalene

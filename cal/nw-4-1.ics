@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-4-con3f6e01-20261223@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Sacrament of Reconciliation at St. John
 DTSTART;TZID=America/New_York:20261223T084000
 DTEND;TZID=America/New_York:20261223T091000
@@ -38,7 +38,7 @@ DESCRIPTION:Extra morning confession session.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-adoba9ddb-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Holy Hour & Morning Prayer at St. John
 DTSTART;TZID=America/New_York:20261224T073000
 DTEND;TZID=America/New_York:20261224T083000
@@ -51,7 +51,7 @@ DESCRIPTION:Christmas Eve morning prayer.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit9a85ef-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Christmas Day Mass at St. John
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -64,7 +64,7 @@ DESCRIPTION:Intention: Josh Butcher.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lite8a3c1-20270101@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Solemnity of Mary\, Mother of God at St. John
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -77,7 +77,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evea15be3-20270105@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Chelsea Lukey Memorial Blood Drive
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T183000
@@ -89,11 +89,11 @@ DESCRIPTION:Appointments preferred\; walk-ins as space allows.\nSource: H
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-conf5d9e6-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Sacrament of Reconciliation at St. John
 DTSTART;TZID=America/New_York:20261227T071500
 DTEND;TZID=America/New_York:20261227T074500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270218T045959Z
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
 DESCRIPTION:Sunday confession before Mass.\nSource: Holy Face of Jesus Pa
  rish family bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.or
@@ -101,12 +101,12 @@ DESCRIPTION:Sunday confession before Mass.\nSource: Holy Face of Jesus Pa
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-con5f044f-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+UID:NW-4-con5f044f-20261229@bulletin-to-calendar
+DTSTAMP:20261223T175556Z
 SUMMARY:Sacrament of Reconciliation at St. John
-DTSTART;TZID=America/New_York:20261222T170000
-DTEND;TZID=America/New_York:20261222T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270218T045959Z
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
 DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family 
  bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content
@@ -114,12 +114,13 @@ DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family
  letin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-ado28fbf2-20261222@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+UID:NW-4-ado28fbf2-20261223@bulletin-to-calendar
+DTSTAMP:20261223T175556Z
 SUMMARY:Holy Hour & Morning Prayer at St. John
-DTSTART;TZID=America/New_York:20261222T063000
-DTEND;TZID=America/New_York:20261222T073000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270217T045959Z
+DTSTART;TZID=America/New_York:20261223T063000
+DTEND;TZID=America/New_York:20261223T073000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270218T045959Z
+EXDATE;TZID=America/New_York:20261225T063000
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
 DESCRIPTION:Year-round\; none Christmas Day.\nSource: Holy Face of Jesus 
  Parish family bulletin\, Dec 20\, 2026\, page 7. https://holyfaceparish.

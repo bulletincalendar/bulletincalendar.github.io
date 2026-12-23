@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:STB-3-lit47ebb0-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Christmas Eve Mass at St. Paul
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -37,7 +37,7 @@ DESCRIPTION:Intention: George Krajnak.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-litcdecf9-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Christmas Day Mass at St. Paul
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -49,7 +49,7 @@ DESCRIPTION:Intention: Rob Thomas.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-fel0e4269-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Donut Hours at St. Paul
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
@@ -61,7 +61,7 @@ DESCRIPTION:Fellowship after Sunday Mass.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-youdbd7d0-20270101@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:New Year's Eve Party
 DTSTART;TZID=America/New_York:20270101T000000
 DTEND;TZID=America/New_York:20270101T010000
@@ -73,7 +73,7 @@ DESCRIPTION:Frassati Fellowship party in HFC Hall.\nSource: Athens Cathol
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-lit525bbf-20270101@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Mass at St. Paul
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -85,7 +85,7 @@ DESCRIPTION:New Year's Day Mass\; brunch follows.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-fel63327f-20270101@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:World Day of Peace Brunch at St. Paul
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -97,11 +97,11 @@ DESCRIPTION:International brunch\; bring a dish for potluck.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-cone624cd-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T113000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270218T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Also offered by appointment.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: Athens Catholic Community family bulletin\,
@@ -110,11 +110,11 @@ DESCRIPTION:Also offered by appointment.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-con44d9b1-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T110000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270218T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Also offered by appointment.\nSource: Athens Catholic Communi
  ty family bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com
@@ -123,11 +123,11 @@ DESCRIPTION:Also offered by appointment.\nSource: Athens Catholic Communi
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-conbc8eda-20261226@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270218T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Also offered by appointment.\nSource: Athens Catholic Communi
  ty family bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com
@@ -136,11 +136,11 @@ DESCRIPTION:Also offered by appointment.\nSource: Athens Catholic Communi
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-con93d256-20261227@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261227T170000
 DTEND;TZID=America/New_York:20261227T174500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270218T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Cancelled until week of Jan 10.\nSource: Athens Catholic Comm
  unity family bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.
@@ -149,11 +149,11 @@ DESCRIPTION:Cancelled until week of Jan 10.\nSource: Athens Catholic Comm
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-ado096298-20261224@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261224T130000
 DTEND;TZID=America/New_York:20261224T171500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270218T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Source: Athens Catholic Community family bulletin\, Dec 20\, 
  2026\, page 1. https://files.ecatholic.com/2848/bulletins/20261220.pdf\n
@@ -161,11 +161,11 @@ DESCRIPTION:Source: Athens Catholic Community family bulletin\, Dec 20\,
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-ado260c92-20261225@bulletin-to-calendar
-DTSTAMP:20261222T183642Z
+DTSTAMP:20261223T175556Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270217T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270218T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Source: Athens Catholic Community family bulletin\, Dec 20\, 
  2026\, page 1. https://files.ecatholic.com/2848/bulletins/20261220.pdf\n
