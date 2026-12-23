@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-6-fel503216-20261223@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Cheeseball Pick Up
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
@@ -38,7 +38,7 @@ DESCRIPTION:After Mass today.\nNo time printed.\nSource: Divine Mercy fam
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-6-eve79b01f-20261223@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:AC Choir Christmas Rehearsal at Divine Mercy
 DTSTART;TZID=America/New_York:20261223T191500
 DTEND;TZID=America/New_York:20261223T201500
@@ -52,7 +52,7 @@ DESCRIPTION:Christmas choir rehearsal.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-6-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -66,7 +66,7 @@ DESCRIPTION:Christmas Eve Mass at Payne.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-6-eve1c02ea-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Choir
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -80,7 +80,7 @@ DESCRIPTION:Sing carols at 4:00 pm Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-6-lit29623d-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Eve Mass at Divine Mercy
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -94,7 +94,7 @@ DESCRIPTION:Mass during the Night.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-6-lit094133-20261225@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Day Mass at Divine Mercy
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -108,7 +108,7 @@ DESCRIPTION:Mass during the Day.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-6-felcd5e9b-20261227@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Parish Christmas Open House at Divine Mercy
 DTSTART;TZID=America/New_York:20261227T113000
 DTEND;TZID=America/New_York:20261227T133000
@@ -121,7 +121,7 @@ DESCRIPTION:All are invited to open house.\nSource: Divine Mercy family b
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-6-lit2f232a-20261231@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -134,7 +134,7 @@ DESCRIPTION:Time not legible in bulletin.\nNo time printed.\nSource: Divi
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-6-litf47000-20270101@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at Divine Mercy
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -148,11 +148,11 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-6-con15c3ae-20261226@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Confessions
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322T045959Z
 LOCATION:Payne
 DESCRIPTION:Before Saturday Mass.\nStart time worked out from the Mass ti
  me printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource:
@@ -163,11 +163,11 @@ DESCRIPTION:Before Saturday Mass.\nStart time worked out from the Mass ti
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-6-cond53470-20261227@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Confessions at Divine Mercy
 DTSTART;TZID=America/New_York:20261227T073000
 DTEND;TZID=America/New_York:20261227T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322T045959Z
 LOCATION:Paulding\, Divine Mercy\, Divine Mercy\, Paulding\, OH
 DESCRIPTION:Before Sunday Masses.\nStart time worked out from the Mass ti
  me printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource:
@@ -178,11 +178,11 @@ DESCRIPTION:Before Sunday Masses.\nStart time worked out from the Mass ti
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-6-conce9f1e-20261227@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Confessions at Divine Mercy
 DTSTART;TZID=America/New_York:20261227T095000
 DTEND;TZID=America/New_York:20261227T102000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322T045959Z
 LOCATION:Paulding\, Divine Mercy\, Divine Mercy\, Paulding\, OH
 DESCRIPTION:Before Sunday Masses.\nStart time worked out from the Mass ti
  me printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource:

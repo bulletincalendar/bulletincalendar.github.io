@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-6-lit5e61d9-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Eve Mass at St. Anthony
 DTSTART;TZID=America/New_York:20261224T173000
 DTEND;TZID=America/New_York:20261224T183000
@@ -38,7 +38,7 @@ DESCRIPTION:Carols begin at 5:00 p.m.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-6-lit1827f0-20261225@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Day Mass at St. Anthony
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -51,11 +51,11 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-6-coned8bd3-20261226@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Reconciliation at St. Anthony
 DTSTART;TZID=America/New_York:20261226T161500
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Charleston\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Anthony family bull
  etin\, Dec 13\, 2026\, page 1. https://stanthonywv.com/download/2026-12-
@@ -64,11 +64,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Anthony family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-6-adoa948ab-20270101@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Eucharistic Adoration at St. Anthony
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270218T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270322T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Charleston\, OH
 DESCRIPTION:First Friday of the month.\nSource: St. Anthony family bullet
  in\, Dec 13\, 2026\, page 1. https://stanthonywv.com/download/2026-12-13

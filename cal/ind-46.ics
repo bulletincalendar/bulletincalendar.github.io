@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-46-litd317a4-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Eve Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -39,7 +39,7 @@ DESCRIPTION:Mass intention: Mauro & Burke families.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-46-litdaec4d-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Eve Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T200000
@@ -53,7 +53,7 @@ DESCRIPTION:Mass intention: Drew Crum-Hiejle.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-46-lit5a2a73-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Eve Mass (12 MN) at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261224T000000
 DTEND;TZID=America/New_York:20261224T010000
@@ -67,7 +67,7 @@ DESCRIPTION:Mass intention: Jennifer Billings Barnes.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-46-lit8c4f6a-20261225@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Day Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -81,11 +81,11 @@ DESCRIPTION:Mass intention: Iris Laughlin.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-46-ado5422e2-20261223@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Public Holy Hour at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261223T150000
 DTEND;TZID=America/New_York:20261223T160000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270322T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Bloomington\, OH
 DESCRIPTION:Public adoration Tuesday through Friday.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bulleti
@@ -96,11 +96,11 @@ DESCRIPTION:Public adoration Tuesday through Friday.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-46-condeafc1-20261226@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Bloomington\, OH
 DESCRIPTION:Also 30 minutes before every Mass.\nSource: St. Charles Borro
  meo family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discover
@@ -110,11 +110,11 @@ DESCRIPTION:Also 30 minutes before every Mass.\nSource: St. Charles Borro
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-46-eve8988e4-20261223@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Wednesday Morning Bible Study at St. Charles Borromeo
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270321
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Bloomington\, OH
 DESCRIPTION:Time not printed.\nNo time printed.\nSource: St. Charles Borr
  omeo family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.discove
@@ -124,11 +124,11 @@ DESCRIPTION:Time not printed.\nNo time printed.\nSource: St. Charles Borr
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-46-eve13db4a-20261223@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Wednesday Evening Bible Study at St. Charles Borromeo
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270217
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270321
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Bloomington\, OH
 DESCRIPTION:Time not printed.\nNo time printed.\nSource: St. Charles Borr
  omeo family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.discove

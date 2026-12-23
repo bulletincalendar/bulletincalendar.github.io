@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-38-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -37,7 +37,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-38-lit9c99ee-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Eve Mass at St. Anthony
 DTSTART;TZID=America/New_York:20261224T200000
 DTEND;TZID=America/New_York:20261224T210000
@@ -49,7 +49,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-38-lit208aae-20261225@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -61,7 +61,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-38-con2254a9-20261223@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Advent Penance Service
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
@@ -73,11 +73,11 @@ DESCRIPTION:After 6 PM Mass.\nNo time printed.\nSource: St. Anthony famil
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-38-con8848f0-20261226@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322T045959Z
 LOCATION:St. Augustine
 DESCRIPTION:Also available by appointment.\nEnd time not printed\, so it 
  is set to 30 minutes.\nSource: St. Anthony family bulletin\, Dec 13\, 20
@@ -86,11 +86,11 @@ DESCRIPTION:Also available by appointment.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-38-lit73c2e9-20261223@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Morning Prayer
 DTSTART;TZID=America/New_York:20261223T083000
 DTEND;TZID=America/New_York:20261223T093000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270322T045959Z
 LOCATION:St. Augustine
 DESCRIPTION:Liturgy of the Hours.\nEnd time not printed\, so it is set to
   1 hour.\nSource: St. Anthony family bulletin\, Dec 13\, 2026\, page 1. 
@@ -99,11 +99,11 @@ DESCRIPTION:Liturgy of the Hours.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-38-ado4402a3-20261227@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Evening Prayer\, Divine Mercy/Eucharistic Adoration
 DTSTART;TZID=America/New_York:20261227T160000
 DTEND;TZID=America/New_York:20261227T170000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322T045959Z
 LOCATION:St. Augustine
 DESCRIPTION:Ends with Benediction.\nEnd time not printed\, so it is set t
  o 1 hour.\nSource: St. Anthony family bulletin\, Dec 13\, 2026\, page 1.
@@ -112,11 +112,11 @@ DESCRIPTION:Ends with Benediction.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-38-eve35869b-20261223@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Bible Study at St. Anthony
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270322T045959Z
 LOCATION:St. Anthony Church Hall\, St. Anthony\, St. Anthony\, Peonia\, O
  H
 DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
@@ -126,11 +126,11 @@ DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-38-evec49bf6-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:OCIA at St. Anthony
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322T045959Z
 LOCATION:St. Anthony\, St. Anthony\, St. Anthony\, Peonia\, OH
 DESCRIPTION:Weekly OCIA sessions.\nEnd time not printed\, so it is set to
   1 hour.\nSource: St. Anthony family bulletin\, Dec 13\, 2026\, page 1. 
@@ -139,11 +139,11 @@ DESCRIPTION:Weekly OCIA sessions.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-38-ado780a23-20270101@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Eucharistic Adoration at St. Anthony
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T153000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270218T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270322T045959Z
 LOCATION:St. Anthony Church\, St. Anthony\, St. Anthony\, Peonia\, OH
 DESCRIPTION:Monthly adoration\, all day.\nSource: St. Anthony family bull
  etin\, Dec 13\, 2026\, page 2. https://triparishky.org/wp-content/upload

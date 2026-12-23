@@ -25,11 +25,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LAF-3-cond02e71-20261223@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Reconciliation at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270322T045959Z
 LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
   Sacrament\, West Lafayette\, OH
 DESCRIPTION:Regular weekly confession.\nSource: Church of the Blessed Sac
@@ -39,11 +39,11 @@ DESCRIPTION:Regular weekly confession.\nSource: Church of the Blessed Sac
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-conbd5e74-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Reconciliation at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322T045959Z
 LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
   Sacrament\, West Lafayette\, OH
 DESCRIPTION:Begins 6:00 PM\, continues until all are heard.\nEnd time not
@@ -54,11 +54,11 @@ DESCRIPTION:Begins 6:00 PM\, continues until all are heard.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-concbac72-20261226@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Reconciliation at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322T045959Z
 LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
   Sacrament\, West Lafayette\, OH
 DESCRIPTION:Regular weekly confession.\nSource: Church of the Blessed Sac
@@ -68,11 +68,11 @@ DESCRIPTION:Regular weekly confession.\nSource: Church of the Blessed Sac
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-ado0aa3ae-20261223@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Perpetual Adoration at Church of the Blessed Sacrament
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270217
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270321
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, West Lafayette\, OH
 DESCRIPTION:Available 24/7 at adorationpro.org/bswl.\nNo time printed.\nS
@@ -82,12 +82,12 @@ DESCRIPTION:Available 24/7 at adorationpro.org/bswl.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-ado03b2c3-20270101@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Holy Hour (Eucharistic Adoration) at Church of the Blessed Sacram
  ent
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270218T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270322T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, West Lafayette\, OH
 DESCRIPTION:First Friday of the month.\nEnd time not printed\, so it is s

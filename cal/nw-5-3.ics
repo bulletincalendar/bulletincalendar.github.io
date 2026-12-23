@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-5-ado31da34-20261223@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Exposition/Adoration at St. Mary
 DTSTART;TZID=America/New_York:20261223T083000
 DTEND;TZID=America/New_York:20261223T093000
@@ -37,7 +37,7 @@ DESCRIPTION:Eucharistic exposition.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con38b60e-20261223@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261223T175400
 DTEND;TZID=America/New_York:20261223T181600
@@ -48,7 +48,7 @@ DESCRIPTION:Extra confessions.\nSource: NWV family bulletin\, Dec 20\, 20
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-litc6bc53-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -60,7 +60,7 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lit8f8f6e-20261224@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -72,7 +72,7 @@ DESCRIPTION:Ad orientem.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-litb399fe-20261225@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Christmas Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -84,11 +84,11 @@ DESCRIPTION:Ad orientem.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con5bb7f4-20261226@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: N
  WV family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-a.c
@@ -97,11 +97,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: N
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con560ae4-20261227@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T081500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
@@ -109,11 +109,11 @@ DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con67797b-20261227@bulletin-to-calendar
-DTSTAMP:20261223T180228Z
+DTSTAMP:20261223T191016Z
 SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261227T094500
 DTEND;TZID=America/New_York:20261227T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270218T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
