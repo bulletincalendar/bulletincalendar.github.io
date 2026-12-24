@@ -23,4 +23,78 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-155-lit695b1e-20261224@bulletin-to-calendar
+DTSTAMP:20261224T225306Z
+SUMMARY:Christmas Eve Mass at St. Peter
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Peter\, St. Peter\, Lorain\, OH
+DESCRIPTION:Project Praise.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Peter\, Lorain family bulletin\, Dec 13\, 2026\, page 9.
+  https://files.ecatholic.com/29676/bulletins/20261213.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-155-lit59ea2a-20261224@bulletin-to-calendar
+DTSTAMP:20261224T225306Z
+SUMMARY:Christmas Eve Mass at St. Peter
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. Peter\, St. Peter\, Lorain\, OH
+DESCRIPTION:Cantor and Organ.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Peter\, Lorain family bulletin\, Dec 13\, 2026\, page 
+ 9. https://files.ecatholic.com/29676/bulletins/20261213.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-155-lit577b1d-20261224@bulletin-to-calendar
+DTSTAMP:20261224T225306Z
+SUMMARY:Christmas Eve Mass at St. Peter
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:St. Peter\, St. Peter\, Lorain\, OH
+DESCRIPTION:Choir and Orchestra\; musical prelude begins 9:30 PM.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Peter\, Lorain fam
+ ily bulletin\, Dec 13\, 2026\, page 9. https://files.ecatholic.com/29676
+ /bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-155-lit981105-20261225@bulletin-to-calendar
+DTSTAMP:20261224T225306Z
+SUMMARY:Christmas Day Mass at St. Peter
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Peter\, St. Peter\, Lorain\, OH
+DESCRIPTION:Cantor and Organ.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Peter\, Lorain family bulletin\, Dec 13\, 2026\, page 
+ 9. https://files.ecatholic.com/29676/bulletins/20261213.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-155-fela404e3-20270113@bulletin-to-calendar
+DTSTAMP:20261224T225306Z
+SUMMARY:Ministry and Fellowship at St. Peter
+DTSTART;TZID=America/New_York:20270113T183000
+DTEND;TZID=America/New_York:20270113T193000
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270323T045959Z
+LOCATION:Parish Center\, St. Peter\, St. Peter\, Lorain\, OH
+DESCRIPTION:Ministry and fellowship gathering.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Peter\, Lorain family bulletin\, Dec 
+ 13\, 2026\, page 9. https://files.ecatholic.com/29676/bulletins/20261213
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-155-eve9cbda6-20270118@bulletin-to-calendar
+DTSTAMP:20261224T225306Z
+SUMMARY:Serra Club Meeting at St. Peter
+DTSTART;TZID=America/New_York:20270118T173000
+DTEND;TZID=America/New_York:20270118T183000
+RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270323T045959Z
+LOCATION:St. Peter\, St. Peter\, Lorain\, OH
+DESCRIPTION:Mass\, meeting and dinner\; prays for vocations.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. Peter\, Lorain family b
+ ulletin\, Dec 13\, 2026\, page 11. https://files.ecatholic.com/29676/bul
+ letins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

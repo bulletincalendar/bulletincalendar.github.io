@@ -23,4 +23,44 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-55-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261224T225306Z
+SUMMARY:E6 Men's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:Lawrenceburg Event Center
+DESCRIPTION:Hubbard Fund covers cost\; promo code registration.\nNo time 
+ printed.\nSource: St. Elizabeth Ann Seton family bulletin\, Dec 27\, 202
+ 6\, page 3. https://files.ecatholic.com/11092/bulletins/20261227.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-55-ado144b7f-20261225@bulletin-to-calendar
+DTSTAMP:20261224T225306Z
+SUMMARY:Adoration & Benediction at Holy Family
+DTSTART;TZID=America/New_York:20261225T173000
+DTEND;TZID=America/New_York:20261225T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270323T045959Z
+LOCATION:Holy Family\, Richmond\, Holy Family\, Holy Family\, Richmond\, 
+ OH
+DESCRIPTION:Also in Holy Family chapel.\nSource: St. Elizabeth Ann Seton 
+ family bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/11
+ 092/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-55-con4b33a2-20261225@bulletin-to-calendar
+DTSTAMP:20261224T225306Z
+SUMMARY:Confession at Holy Family
+DTSTART;TZID=America/New_York:20261225T173000
+DTEND;TZID=America/New_York:20261225T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270323T045959Z
+LOCATION:Holy Family\, Richmond\, Holy Family\, Holy Family\, Richmond\, 
+ OH
+DESCRIPTION:Also available by appointment.\nSource: St. Elizabeth Ann Set
+ on family bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com
+ /11092/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
 END:VCALENDAR
