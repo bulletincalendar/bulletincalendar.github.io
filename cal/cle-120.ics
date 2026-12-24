@@ -24,57 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-120-con966e4b-20261223@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
-SUMMARY:Sacrament of Penance
-DTSTART;TZID=America/New_York:20261223T090000
-DTEND;TZID=America/New_York:20261223T100000
-LOCATION:St. Peter
-DESCRIPTION:Extra confession before Christmas.\nSource: St. Julie Billiar
- t family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/
- 40512/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-120-cone404f8-20261223@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
-SUMMARY:Sacrament of Penance
-DTSTART;TZID=America/New_York:20261223T150000
-DTEND;TZID=America/New_York:20261223T160000
-LOCATION:St. Peter
-DESCRIPTION:Extra confession before Christmas.\nSource: St. Julie Billiar
- t family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/
- 40512/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-120-cond0ce47-20261223@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
-SUMMARY:Sacrament of Penance
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T200000
-LOCATION:St. Peter
-DESCRIPTION:Extra confession before Christmas.\nSource: St. Julie Billiar
- t family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/
- 40512/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-120-con7146cd-20261223@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
-SUMMARY:Sacrament of Penance at St. Julie Billiart
-DTSTART;TZID=America/New_York:20261223T183000
-DTEND;TZID=America/New_York:20261223T193000
-LOCATION:Church\, St. Julie Billiart\, St. Julie Billiart\, North Ridgevi
- lle\, OH
-DESCRIPTION:Extra confession before Christmas.\nSource: St. Julie Billiar
- t family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/
- 40512/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-120-litf1ef3a-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Eve Mass at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T180000
@@ -87,7 +38,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-lit8e7863-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Eve Mass at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -100,7 +51,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -112,7 +63,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-litb61450-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -124,7 +75,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-litade0a5-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -136,7 +87,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-eve748f8d-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Eve Choir Concert
 DTSTART;TZID=America/New_York:20261224T213000
 DTEND;TZID=America/New_York:20261224T223000
@@ -148,7 +99,7 @@ DESCRIPTION:St. Peter choir Christmas music before 10pm Mass.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-lit412e08-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Day Mass at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -161,7 +112,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-litf5aca9-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Day Mass at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -174,7 +125,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-lit3b6ad5-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -186,7 +137,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-lit208aae-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -198,7 +149,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-lit960d0d-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T120000
 DTEND;TZID=America/New_York:20261225T130000
@@ -210,7 +161,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-dea25096e-20270104@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Women's Fellowship Breakfast RSVP Deadline
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -222,7 +173,7 @@ DESCRIPTION:Contact St. Peter website or parish office.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-fel5cf231-20270109@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Women's Fellowship Breakfast at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270109T083000
 DTEND;TZID=America/New_York:20270109T100000
@@ -233,7 +184,7 @@ DESCRIPTION:RSVP by January 4th.\nSource: St. Julie Billiart family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-dea78b627-20270111@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Men's Breakfast RSVP Deadline
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -245,7 +196,7 @@ DESCRIPTION:RSVP via invite or sjspbreakfast@gmail.com.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-lita9ac9c-20270115@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Catholic Renewal Ministries Healing Mass at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T200000
@@ -257,12 +208,12 @@ DESCRIPTION:Praise 7:00pm\, Mass 7:30pm\; Fr. Bob Franco celebrant.\nEnd
  12/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-120-conbf6e84-20261223@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+UID:CLE-120-conbf6e84-20261230@bulletin-to-calendar
+DTSTAMP:20261224T193703Z
 SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261223T090000
-DTEND;TZID=America/New_York:20261223T093000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270322T045959Z
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
 LOCATION:St. Peter
 DESCRIPTION:After 8:15am Mass.\nStart time worked out from the Mass time 
  printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St
@@ -272,11 +223,11 @@ DESCRIPTION:After 8:15am Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-conf08f79-20261226@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
 LOCATION:St. Peter
 DESCRIPTION:Regular weekly confession.\nSource: St. Julie Billiart family
   bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/40512/bu
@@ -284,11 +235,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Julie Billiart family
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-con071f67-20261226@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Confession at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
 LOCATION:Library by PSR Office\, St. Julie Billiart\, St. Julie Billiart\
  , North Ridgeville\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Julie Billiart family
@@ -297,11 +248,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Julie Billiart family
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-adocc3167-20261229@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T181500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270322T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
 LOCATION:St. Peter
 DESCRIPTION:Evening Prayer begins at 6:00pm.\nSource: St. Julie Billiart 
  family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/40
@@ -309,12 +260,12 @@ DESCRIPTION:Evening Prayer begins at 6:00pm.\nSource: St. Julie Billiart
  .
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-120-adoaee4e5-20261223@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+UID:CLE-120-adoaee4e5-20261230@bulletin-to-calendar
+DTSTAMP:20261224T193703Z
 SUMMARY:Adoration at St. Julie Billiart
-DTSTART;TZID=America/New_York:20261223T140000
-DTEND;TZID=America/New_York:20261223T170000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270322T045959Z
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
 LOCATION:Church\, St. Julie Billiart\, St. Julie Billiart\, North Ridgevi
  lle\, OH
 DESCRIPTION:Evening Prayer begins at 4:45pm.\nSource: St. Julie Billiart 
@@ -324,11 +275,11 @@ DESCRIPTION:Evening Prayer begins at 4:45pm.\nSource: St. Julie Billiart
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-litfbfcab-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Divine Mercy Chaplet
 DTSTART;TZID=America/New_York:20261225T150000
 DTEND;TZID=America/New_York:20261225T160000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270322T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
 LOCATION:Online
 DESCRIPTION:Prayed online at St. Peter website or Facebook.\nEnd time not
   printed\, so it is set to 1 hour.\nSource: St. Julie Billiart family bu
@@ -337,11 +288,11 @@ DESCRIPTION:Prayed online at St. Peter website or Facebook.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-lita09b43-20261228@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Miraculous Medal Novena
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270321
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270322
 LOCATION:St. Peter
 DESCRIPTION:After 8:15am Mass.\nNo time printed.\nSource: St. Julie Billi
  art family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.co
@@ -350,7 +301,7 @@ DESCRIPTION:After 8:15am Mass.\nNo time printed.\nSource: St. Julie Billi
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-felc9788a-20261226@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Men's Fellowship Breakfast at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261226T082000
 DTEND;TZID=America/New_York:20261226T094500

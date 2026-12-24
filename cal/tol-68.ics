@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-68-lita6214e-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -39,7 +39,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-68-lit046cf3-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -53,7 +53,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-68-litb78fee-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -67,7 +67,7 @@ DESCRIPTION:Christmas Mass.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-68-lit345c98-20270101@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:New Year Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -81,7 +81,7 @@ DESCRIPTION:New Year Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-68-eve1fe624-20270124@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Let God Inspire You Through Robert Rogers' Story
 DTSTART;TZID=America/New_York:20270124T183000
 DTEND;TZID=America/New_York:20270124T193000
@@ -95,11 +95,11 @@ DESCRIPTION:One-night event by Robert Rogers\, Mighty in the Land Ministr
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-68-con744f64-20261226@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
 LOCATION:Church\, St. Mary\, St. Mary\, Clyde\, OH
 DESCRIPTION:Also any time when requested.\nSource: St. Mary family bullet
  in\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.com/download

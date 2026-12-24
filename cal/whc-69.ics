@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-69-eve27ed0c-20261223@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
-SUMMARY:Children's Christmas Play Practice at Sacred Heart
-DTSTART;TZID=America/New_York:20261223T183000
-DTEND;TZID=America/New_York:20261223T193000
-LOCATION:Sacred Heart\, Sacred Heart\, Chester\, OH
-DESCRIPTION:Practice before Christmas Eve play.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 
- 2026\, page 2. https://sacredheartchester.org/download/bulletin-12-20-26
- /?wpdmdl=1094&refresh=6b29abf145d8b1797893105\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-69-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Eve Mass
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -51,7 +38,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-evec171e8-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Children's Christmas Eve Play at Sacred Heart
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -64,7 +51,7 @@ DESCRIPTION:Children's Christmas Eve play.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit92907a-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Eve Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261224T183000
 DTEND;TZID=America/New_York:20261224T193000
@@ -77,7 +64,7 @@ DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit015b9d-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -90,7 +77,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit9c92d5-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Day Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -103,7 +90,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-eve3f20c0-20261229@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Divine Mercy Cenacle Meeting at Sacred Heart
 DTSTART;TZID=America/New_York:20261229T093000
 DTEND;TZID=America/New_York:20261229T103000
@@ -117,7 +104,7 @@ DESCRIPTION:Divine Mercy Cenacle meeting in library.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Solemnity of Mary Mass
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -130,7 +117,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit3d45d1-20261231@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Solemnity of Mary Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -143,7 +130,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Solemnity of Mary Mass
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -156,7 +143,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit25b0e3-20270101@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Solemnity of Mary Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -168,11 +155,11 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
  efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-69-evea813b8-20261223@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+UID:WHC-69-evea813b8-20261230@bulletin-to-calendar
+DTSTAMP:20261224T193703Z
 SUMMARY:Exodus-90 Men's Renewal at Sacred Heart
-DTSTART;TZID=America/New_York:20261223T180000
-DTEND;TZID=America/New_York:20261223T190000
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
 LOCATION:Sacred Heart Library\, Sacred Heart\, Sacred Heart\, Chester\, O
  H

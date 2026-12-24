@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-17-lit443eef-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Vigil of the Nativity Low Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261224T070000
 DTEND;TZID=America/New_York:20261224T080000
@@ -39,7 +39,7 @@ DESCRIPTION:Vigil of the Nativity\, not Christmas Day Mass.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-litac05c6-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Vigil of the Nativity Low Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261224T123000
 DTEND;TZID=America/New_York:20261224T133000
@@ -53,7 +53,7 @@ DESCRIPTION:Vigil of the Nativity\, not Christmas Day Mass.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-lit67fb8e-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Matins at Sacred Heart
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -67,7 +67,7 @@ DESCRIPTION:Traditional night office\, sermon follows.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-lite38712-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Midnight Mass (Mass at Night) at Sacred Heart
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -81,7 +81,7 @@ DESCRIPTION:Candlelit sung Mass\, Huron Carol procession.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-litfc28a9-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Mass at Dawn (Low Mass) at Sacred Heart
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -95,7 +95,7 @@ DESCRIPTION:Christmas Day low Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-lita8f0c9-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Mass of Christmas Day (Sung Mass) at Sacred Heart
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -109,7 +109,7 @@ DESCRIPTION:Christmas Day sung Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-lit15c849-20261226@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Feast of St. Stephen Sung Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T100000
@@ -123,7 +123,7 @@ DESCRIPTION:Altar guild investiture during Mass.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-fel8c1708-20261226@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Altar Guild Reception at Sacred Heart
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
@@ -136,7 +136,7 @@ DESCRIPTION:Following the 9:00 am Mass.\nNo time printed.\nSource: Sacred
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-eve31a31b-20261227@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Carols at Sacred Heart
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -150,11 +150,11 @@ DESCRIPTION:Regina Caeli Choir\, one hour\, after 10:00 am Mass.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-con0b7da5-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Confessions at Sacred Heart
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270321
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270322
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
 DESCRIPTION:30 minutes before Mass.\nNo time printed.\nSource: Sacred Hea
  rt\, Fort Wayne family bulletin\, Dec 20\, 2026\, page 2. https://bullet
@@ -164,11 +164,11 @@ DESCRIPTION:30 minutes before Mass.\nNo time printed.\nSource: Sacred Hea
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-conf8d17a-20261227@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Confessions at Sacred Heart
 DTSTART;TZID=America/New_York:20261227T073000
 DTEND;TZID=America/New_York:20261227T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  acred Heart\, Fort Wayne family bulletin\, Dec 20\, 2026\, page 2. https
@@ -179,11 +179,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-con987775-20261227@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Confessions at Sacred Heart
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  acred Heart\, Fort Wayne family bulletin\, Dec 20\, 2026\, page 2. https
@@ -194,11 +194,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-conc8a4a0-20261227@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Confessions at Sacred Heart
 DTSTART;TZID=America/New_York:20261227T124500
 DTEND;TZID=America/New_York:20261227T131500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  acred Heart\, Fort Wayne family bulletin\, Dec 20\, 2026\, page 2. https

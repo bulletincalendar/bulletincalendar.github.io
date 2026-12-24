@@ -24,33 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-59-ado5606a3-20261223@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
-SUMMARY:Holy Hour & Confessions at St. Michael
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:Follows 6:00 p.m. Mass.\nNo time printed.\nSource: St. Michae
- l family bulletin\, Dec 20\, 2026\, page 2. https://www.saintmichael-cd.
- org/wp-content/uploads/2026/12/church-bulletin-12-20-2026.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-59-evef37554-20261223@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
-SUMMARY:OCIA at St. Michael
-DTSTART;TZID=America/New_York:20261223T193000
-DTEND;TZID=America/New_York:20261223T203000
-LOCATION:Parish Ministry Center Meeting Room (UMR)\, St. Michael\, St. Mi
- chael\, Worthington\, OH
-DESCRIPTION:OCIA session.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Michael family bulletin\, Dec 20\, 2026\, page 2. https://
- www.saintmichael-cd.org/wp-content/uploads/2026/12/church-bulletin-12-20
- -2026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-59-lit005ed2-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Vigil Mass at St. Michael
 DTSTART;TZID=America/New_York:20261224T160000
 DTEND;TZID=America/New_York:20261224T170000
@@ -62,7 +37,7 @@ DESCRIPTION:With music and incense.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-lit1af339-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Vigil Mass at St. Michael
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T190000
@@ -74,7 +49,7 @@ DESCRIPTION:With music.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-lit841e27-20261224@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Mass at Night at St. Michael
 DTSTART;TZID=America/New_York:20261224T220000
 DTEND;TZID=America/New_York:20261224T230000
@@ -86,7 +61,7 @@ DESCRIPTION:With music and incense.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-litc9944d-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Midnight Mass at St. Michael
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -98,7 +73,7 @@ DESCRIPTION:With music and incense.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-litb74ed9-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Day Mass at St. Michael
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -110,7 +85,7 @@ DESCRIPTION:Without music or incense.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-litefbd11-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Day Mass at St. Michael
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -122,7 +97,7 @@ DESCRIPTION:With music.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-lit73561e-20261225@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Christmas Day Mass at St. Michael
 DTSTART;TZID=America/New_York:20261225T123000
 DTEND;TZID=America/New_York:20261225T133000
@@ -134,7 +109,7 @@ DESCRIPTION:Without music or incense.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-felc2830e-20270109@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Euchre Tournament & Chili Night at St. Michael
 DTSTART;TZID=America/New_York:20270109T173000
 DTEND;TZID=America/New_York:20270109T183000
@@ -148,11 +123,11 @@ DESCRIPTION:Doors 5:30 p.m.\; play begins 6:30 p.m.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-conf93d54-20261227@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Confession at St. Michael
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270321
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
 LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
 DESCRIPTION:Before 8:30 and 10:30 a.m. Masses.\nNo time printed.\nSource:
   St. Michael family bulletin\, Dec 20\, 2026\, page 2. https://www.saint
@@ -161,11 +136,11 @@ DESCRIPTION:Before 8:30 and 10:30 a.m. Masses.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-eve4f12f4-20261227@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:OCIA at St. Michael
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
 LOCATION:Parish Ministry Center Meeting Room (UMR)\, St. Michael\, St. Mi
  chael\, Worthington\, OH
 DESCRIPTION:Sunday OCIA session.\nEnd time not printed\, so it is set to 
@@ -175,11 +150,11 @@ DESCRIPTION:Sunday OCIA session.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-adoc88caa-20261228@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Eucharistic Exposition at St. Michael
 DTSTART;TZID=America/New_York:20261228T080000
 DTEND;TZID=America/New_York:20261228T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270322T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
 LOCATION:Adoration Chapel\, St. Michael\, St. Michael\, Worthington\, OH
 DESCRIPTION:Weekly exposition.\nEnd time not printed\, so it is set to 1 
  hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, page 2. htt
@@ -188,7 +163,7 @@ DESCRIPTION:Weekly exposition.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-evefed198-20261229@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Advent Journey Through the Gospels at St. Michael
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T100000
@@ -203,7 +178,7 @@ DESCRIPTION:Advent study.\nListed on this weekday in more than one week\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-con708d4f-20261226@bulletin-to-calendar
-DTSTAMP:20261223T230248Z
+DTSTAMP:20261224T193703Z
 SUMMARY:Confessions at St. Michael
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T150000
