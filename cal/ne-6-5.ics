@@ -25,21 +25,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-6-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20261224T202909Z
+DTSTAMP:20261224T205644Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
 LOCATION:St. Gaspar Family of Parishes
-DESCRIPTION:Free\; register through Flocknote or the St. Paul office.\nEn
- d time not printed\, so it is set to 1 hour.\nSource: St. Gaspar family 
- bulletin\, Dec 13\, 2026\, page 8. https://bulletins.discovermass.com/do
- wnload.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7
- kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnoffi
- cial. Check the bulletin before you go.
+DESCRIPTION:Free\; register via Flocknote or St. Paul office.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Gaspar family bulletin
+ \, Dec 27\, 2026\, page 8. https://bulletins.discovermass.com/download.p
+ hp?bulletin=wihX7qZCl0gLmnljxHOZYEkLje9UyUyhyIRiQSfEe%2Fx1aTquN9Ru6c3M%2
+ FkQaeCrtW5c8M6YtDfjBddAfuckGWbseOMItCBTHgo8tjuomrcY%3D\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit15ff06-20261224@bulletin-to-calendar
-DTSTAMP:20261224T202909Z
+DTSTAMP:20261224T205644Z
 SUMMARY:Christmas Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T150000
 DTEND;TZID=America/New_York:20261224T160000
@@ -53,7 +53,7 @@ DESCRIPTION:Caroling 30 minutes before Mass.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit8cfaba-20261224@bulletin-to-calendar
-DTSTAMP:20261224T202909Z
+DTSTAMP:20261224T205644Z
 SUMMARY:Christmas Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261224T173000
 DTEND;TZID=America/New_York:20261224T183000
@@ -67,7 +67,7 @@ DESCRIPTION:Caroling 30 minutes before Mass.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit67990a-20261225@bulletin-to-calendar
-DTSTAMP:20261224T202909Z
+DTSTAMP:20261224T205644Z
 SUMMARY:Christmas Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -80,7 +80,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit7f74b7-20270101@bulletin-to-calendar
-DTSTAMP:20261224T202909Z
+DTSTAMP:20261224T205644Z
 SUMMARY:Solemnity of Mary Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -92,8 +92,23 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NE-6-eve4c251d-20261230@bulletin-to-calendar
+DTSTAMP:20261224T205644Z
+SUMMARY:Program & Lunch
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T140000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:St. Gaspar Family of Parishes
+DESCRIPTION:Sponsored by Brookhaven\; reservations required.\nListed on t
+ his weekday in more than one week\, so shown weekly.\nSource: St. Gaspar
+  family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermas
+ s.com/download.php?bulletin=wihX7qZCl0gLmnljxHOZYEkLje9UyUyhyIRiQSfEe%2F
+ x1aTquN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBddAfuckGWbseOMItCBTHgo8tjuomrcY%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-6-con62a1d6-20261224@bulletin-to-calendar
-DTSTAMP:20261224T202909Z
+DTSTAMP:20261224T205644Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261224T113000
 DTEND;TZID=America/New_York:20261224T115000
@@ -106,7 +121,7 @@ DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-conb759a4-20261226@bulletin-to-calendar
-DTSTAMP:20261224T202909Z
+DTSTAMP:20261224T205644Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T113000
 DTEND;TZID=America/New_York:20261226T115000
@@ -119,7 +134,7 @@ DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-conb2d9dc-20261226@bulletin-to-calendar
-DTSTAMP:20261224T202909Z
+DTSTAMP:20261224T205644Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T162000
@@ -132,7 +147,7 @@ DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-con23790a-20261229@bulletin-to-calendar
-DTSTAMP:20261224T202909Z
+DTSTAMP:20261224T205644Z
 SUMMARY:Advent Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261229T113000
 DTEND;TZID=America/New_York:20261229T120000
