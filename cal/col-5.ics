@@ -24,62 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-5-litc4d5a9-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Children's Vigil Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Parish Activity Center\, St. Joseph\, St. Joseph\, Plain City\, 
- OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 3. htt
- ps://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjAvN2
- UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-5-lite6c44d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Vigil Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Plain City\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 3. htt
- ps://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjAvN2
- UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-5-litca27de-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Spanish Vigil Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261224T185000
-DTEND;TZID=America/New_York:20261224T195000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Plain City\, OH
-DESCRIPTION:Christmas Eve Spanish Mass.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, pag
- e 3. https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMT
- IvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-5-lit3a55fc-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Vigil Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:Parish Activity Center\, St. Joseph\, St. Joseph\, Plain City\, 
- OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 3. htt
- ps://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjAvN2
- UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-5-lit0459a4-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Midnight Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -92,7 +38,7 @@ DESCRIPTION:Christmas Day Midnight Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-litc4e9c0-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Christmas Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -105,7 +51,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-dea3625de-20261231@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:iGiveCatholic Giving Deadline at St. Joseph
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -118,7 +64,7 @@ DESCRIPTION:Now through Dec 31\; return envelopes by end of December.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Catholic Man of the Year Nominations Due
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -131,7 +77,7 @@ DESCRIPTION:Nominations accepted through Dec 31\, 2026.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-lit42452f-20261231@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Feast of Mary\, Mother of God Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -144,7 +90,7 @@ DESCRIPTION:New Year's Holy Day of Obligation.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-lit9943a8-20270101@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Feast of Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -157,7 +103,7 @@ DESCRIPTION:New Year's Holy Day of Obligation.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-evea5c15c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:SEEK 2027 Ever Ancient\, Ever New
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -170,7 +116,7 @@ DESCRIPTION:Jan 1–5 in Columbus\, OH.\nNo time printed.\nSource: St. Jose
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Holy Mass with Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -183,7 +129,7 @@ DESCRIPTION:Maria Stein Shrine\; not at St. Joseph.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-you2ce11c-20270110@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Middle School Youth Group at St. Joseph
 DTSTART;TZID=America/New_York:20270110T160000
 DTEND;TZID=America/New_York:20270110T170000
@@ -197,7 +143,7 @@ DESCRIPTION:Junior High religious education classes resume Jan 10.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-you8a936d-20270111@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Elementary Religious Education Classes Resume at St. Joseph
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -210,7 +156,7 @@ DESCRIPTION:No religious education classes Jan 17–18.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-eve2a366b-20270128@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Millions of Monica's at St. Joseph
 DTSTART;TZID=America/New_York:20270128T190000
 DTEND;TZID=America/New_York:20270128T200000
@@ -223,7 +169,7 @@ DESCRIPTION:Jan 28 event.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-you307d5d-20270129@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Retreat for Religious Education 5Th-8th Grade at St. Joseph
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T210000
@@ -236,7 +182,7 @@ DESCRIPTION:Religious education retreat.\nSource: St. Joseph family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-you90b23c-20270130@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Mandatory Confirmation Retreat 7Th-8th Grade at St. Joseph
 DTSTART;TZID=America/New_York:20270130T090000
 DTEND;TZID=America/New_York:20270130T180000
@@ -250,7 +196,7 @@ DESCRIPTION:Religious education retreat\; includes family Vigil Mass.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-lit921bd0-20270130@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Vigil Mass for Family at St. Joseph
 DTSTART;TZID=America/New_York:20270130T170000
 DTEND;TZID=America/New_York:20270130T180000
@@ -264,7 +210,7 @@ DESCRIPTION:Part of Confirmation retreat.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Catholic Man of the Year Luncheon
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -277,11 +223,11 @@ DESCRIPTION:Bishop Earl Fernandes awards 2027 Catholic Man of the Year.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-conb146b4-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T093000
 DTEND;TZID=America/New_York:20261226T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
  30 minutes.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 1
@@ -291,11 +237,11 @@ DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-condb0e36-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
  30 minutes.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 1
@@ -304,12 +250,12 @@ DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to
  . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-5-ado0ec8e1-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+UID:COL-5-ado0ec8e1-20261228@bulletin-to-calendar
+DTSTAMP:20261225T011115Z
 SUMMARY:Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20261224T060000
-DTEND;TZID=America/New_York:20261224T110000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261228T060000
+DTEND;TZID=America/New_York:20261228T110000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
  \, Dec 20\, 2026\, page 1. https://files.tilmaplatform.com/system/resour
@@ -317,12 +263,12 @@ DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
  6sjcc1220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-5-ado328175-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+UID:COL-5-ado328175-20261228@bulletin-to-calendar
+DTSTAMP:20261225T011115Z
 SUMMARY:Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
  \, Dec 20\, 2026\, page 1. https://files.tilmaplatform.com/system/resour
@@ -331,11 +277,11 @@ DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-ado4319aa-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261225T060000
 DTEND;TZID=America/New_York:20261225T080000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
  \, Dec 20\, 2026\, page 1. https://files.tilmaplatform.com/system/resour
@@ -344,11 +290,11 @@ DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-ado772165-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T110000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
  \, Dec 20\, 2026\, page 1. https://files.tilmaplatform.com/system/resour
@@ -357,11 +303,11 @@ DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-ado83ef42-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261225T163000
 DTEND;TZID=America/New_York:20261225T183000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
  \, Dec 20\, 2026\, page 1. https://files.tilmaplatform.com/system/resour

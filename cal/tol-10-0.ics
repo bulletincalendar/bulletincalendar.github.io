@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-10-lita899e5-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Vigil of the Nativity of the Lord Mass at Holy Family
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Holy Family\, Holy Family\, New Cleveland (Ottawa)\, OH
-DESCRIPTION:Intentions L&D Pam Schroeder Family\, †Ned Inkrott\, †Mark Kl
- ear.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Famil
- y and St. Nicholas family bulletin\, Dec 20\, 2026\, page 4. https://stn
- icholasholyfamily.org/wp-content/uploads/2026/12/combinepdf-2026-12-19T1
- 03804.262.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-10-litc0486c-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Nativity of the Lord Mass at Holy Family
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -51,7 +38,7 @@ DESCRIPTION:Holy Day of Obligation\; intention People of the Parishes.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-felc0c888-20261227@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Holy Family Feast Breakfast at Holy Family
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -65,7 +52,7 @@ DESCRIPTION:Feast of the Holy Family\; after 8:30 am Mass.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-you136437-20261230@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:No Live Jesus High School Youth Night
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -77,7 +64,7 @@ DESCRIPTION:Merry Christmas and Happy New Year.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-you693a80-20270127@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:No High School Youth Night
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
@@ -88,12 +75,12 @@ DESCRIPTION:Possible makeup night.\nNo time printed.\nSource: Holy Family
  3804.262.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-10-conb3837b-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+UID:TOL-10-conb3837b-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011115Z
 SUMMARY:Confessions at Holy Family
-DTSTART;TZID=America/New_York:20261224T174500
-DTEND;TZID=America/New_York:20261224T181500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T174500
+DTEND;TZID=America/New_York:20261231T181500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:Holy Family\, Holy Family\, New Cleveland (Ottawa)\, OH
 DESCRIPTION:Regular Thursday confession.\nSource: Holy Family and St. Nic
  holas family bulletin\, Dec 20\, 2026\, page 2. https://stnicholasholyfa
@@ -102,12 +89,12 @@ DESCRIPTION:Regular Thursday confession.\nSource: Holy Family and St. Nic
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-ado5f8f28-20261230@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Eucharistic Exposition with Evening Prayer & Benediction at Holy 
  Family
 DTSTART;TZID=America/New_York:20261230T083000
 DTEND;TZID=America/New_York:20261230T184000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Holy Family\, Holy Family\, New Cleveland (Ottawa)\, OH
 DESCRIPTION:Canceled if Wednesday funeral or school delay.\nSource: Holy 
  Family and St. Nicholas family bulletin\, Dec 20\, 2026\, page 2. https:
@@ -116,7 +103,7 @@ DESCRIPTION:Canceled if Wednesday funeral or school delay.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-you693dd1-20261230@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Live Jesus Youth Night (Small Groups)
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T203000

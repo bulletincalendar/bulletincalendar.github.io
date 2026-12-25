@@ -24,57 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-6-lit67ba9c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, St. Mary\, St. Mary\, Delaware\, OH
-DESCRIPTION:Music by St. Mary School Choir.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, p
- age 3. https://www.delawarestmary.org/_files/ugd/9021a1_aaed566755574af9
- 85a5f135ed634958.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-6-lita09765-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Gym\, St. Mary\, St. Mary\, Delaware\, OH
-DESCRIPTION:Gym overflow\; music by Annette and Kenn Schwartz.\nEnd time 
- not printed\, so it is set to 1 hour.\nSource: St. Mary family bulletin\
- , Dec 20\, 2026\, page 3. https://www.delawarestmary.org/_files/ugd/9021
- a1_aaed566755574af985a5f135ed634958.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-6-lit6609b9-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:Church\, St. Mary\, St. Mary\, Delaware\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ary family bulletin\, Dec 20\, 2026\, page 3. https://www.delawarestmary
- .org/_files/ugd/9021a1_aaed566755574af985a5f135ed634958.pdf\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-6-litf013d4-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Prelude Music at St. Mary
-DTSTART;TZID=America/New_York:20261224T233000
-DTEND;TZID=America/New_York:20261225T003000
-LOCATION:Church\, St. Mary\, St. Mary\, Delaware\, OH
-DESCRIPTION:Prelude before Midnight Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, pag
- e 3. https://www.delawarestmary.org/_files/ugd/9021a1_aaed566755574af985
- a5f135ed634958.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-6-lit9b8959-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Christmas Mass (Midnight) at St. Mary
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -86,7 +37,7 @@ DESCRIPTION:Full St. Mary Choir\; livestreamed.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-litfa3d4e-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Christmas Day Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -98,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-lit71b3ca-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Christmas Day Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -110,7 +61,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-lit0cfe61-20261231@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:New Year's Eve Mass\, Solemnity of Mary at St. Mary
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -122,7 +73,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-lit854f4e-20270101@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:New Year's Day Mass\, Solemnity of Mary at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -134,7 +85,7 @@ DESCRIPTION:Entrusting the year ahead to Mary.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-litb71842-20270101@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Blessing for Expectant Couples at St. Mary
 DTSTART;TZID=America/New_York:20270101T101500
 DTEND;TZID=America/New_York:20270101T111500
@@ -147,7 +98,7 @@ DESCRIPTION:After 9:00 a.m. Mass\; adoptive families welcome.\nStart time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-fel93603c-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Men's Group
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T083000
@@ -158,7 +109,7 @@ DESCRIPTION:Source: St. Mary family bulletin\, Dec 20\, 2026\, page 4. ht
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-evec6c90a-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Spanish Choir Practice at St. Mary
 DTSTART;TZID=America/New_York:20261226T130000
 DTEND;TZID=America/New_York:20261226T143000
@@ -169,7 +120,7 @@ DESCRIPTION:Source: St. Mary family bulletin\, Dec 20\, 2026\, page 4. ht
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-fel9aa379-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Dad's Playing Basketball at St. Mary
 DTSTART;TZID=America/New_York:20261226T180000
 DTEND;TZID=America/New_York:20261226T200000
@@ -180,7 +131,7 @@ DESCRIPTION:Source: St. Mary family bulletin\, Dec 20\, 2026\, page 4. ht
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-lit593e83-20261227@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Baptism at St. Mary
 DTSTART;TZID=America/New_York:20261227T101500
 DTEND;TZID=America/New_York:20261227T110000
@@ -191,7 +142,7 @@ DESCRIPTION:Source: St. Mary family bulletin\, Dec 20\, 2026\, page 4. ht
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-eved33ee6-20261227@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Spanish Rosary at St. Mary
 DTSTART;TZID=America/New_York:20261227T133000
 DTEND;TZID=America/New_York:20261227T140000
@@ -202,7 +153,7 @@ DESCRIPTION:Source: St. Mary family bulletin\, Dec 20\, 2026\, page 4. ht
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-dea261d1b-20261229@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Washington D.C. Pilgrimage Registration Deadline at St. Mary
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
@@ -214,7 +165,7 @@ DESCRIPTION:Five seats remaining\; registration closes Dec 29.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-felb8aea0-20261229@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:55+ Club Cards and Games at St. Mary
 DTSTART;TZID=America/New_York:20261229T130000
 DTEND;TZID=America/New_York:20261229T140000
@@ -226,7 +177,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-fel5b55c2-20261231@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:55+ Club New Year's Eve
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -238,7 +189,7 @@ DESCRIPTION:All welcome.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-dea9b5e85-20261231@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Ohio Tax Credit Gift Deadline (Emmaus Road Scholarship Fund) at S
  t. Mary
 DTSTART;VALUE=DATE:20261231
@@ -251,7 +202,7 @@ DESCRIPTION:Gifts by Dec 31 qualify for Ohio tax credit.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Catholic Man of the Year Nominations Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -263,7 +214,7 @@ DESCRIPTION:Diocese of Columbus award\; nominate by Dec 31.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-feld298d2-20270102@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Epiphany Party at St. Mary
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -275,7 +226,7 @@ DESCRIPTION:Nativity play\, potluck\, procession\; after 4:30 p.m. Mass.\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-evea5c15c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Making Missionary Disciples Track
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -287,7 +238,7 @@ DESCRIPTION:FOCUS conference\, Jan 1-5\, 2027.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-eve94428c-20270129@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Designer Purse Bingo
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T230000
@@ -299,11 +250,11 @@ DESCRIPTION:Knights of Columbus fundraiser\; tickets on sale now.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-con392298-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T084500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Mary\, St. Mary\, Delaware\, OH
 DESCRIPTION:No 8:00 a.m. confessions Dec 26.\nSource: St. Mary family bul
  letin\, Dec 20\, 2026\, page 2. https://www.delawarestmary.org/_files/ug
@@ -312,11 +263,11 @@ DESCRIPTION:No 8:00 a.m. confessions Dec 26.\nSource: St. Mary family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-6-con302080-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T161000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Mary\, St. Mary\, Delaware\, OH
 DESCRIPTION:Source: St. Mary family bulletin\, Dec 20\, 2026\, page 2. ht
  tps://www.delawarestmary.org/_files/ugd/9021a1_aaed566755574af985a5f135e

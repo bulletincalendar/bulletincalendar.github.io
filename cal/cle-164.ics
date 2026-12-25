@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-164-lit31de41-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Children's Mass at St. Stephen
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:Church\, St. Stephen\, St. Stephen\, Cleveland\, OH
-DESCRIPTION:Christmas Eve vigil for parishioners.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: St. Stephen\, Cleveland family bulleti
- n\, Dec 20\, 2026\, page 2. https://ststephencleveland.org/wp-content/up
- loads/bsk-pdf-manager/2026/12/26_12_20_bulletin.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-164-lit2fe6be-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Mass at Night at St. Stephen
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Church\, St. Stephen\, St. Stephen\, Cleveland\, OH
-DESCRIPTION:Christmas Eve\, English Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Stephen\, Cleveland family bulletin\, Dec 
- 20\, 2026\, page 2. https://ststephencleveland.org/wp-content/uploads/bs
- k-pdf-manager/2026/12/26_12_20_bulletin.pdf\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-164-lit3b361b-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Latin Mass\, Nativity of the Lord at St. Stephen
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -64,7 +38,7 @@ DESCRIPTION:Christmas Day\, Latin.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-lit2559b6-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Mass\, Nativity of the Lord at St. Stephen
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -77,7 +51,7 @@ DESCRIPTION:Christmas Day\, English\; no confessions that day.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-lit50855b-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Latin Mass\, Feast of St. Stephen at St. Stephen
 DTSTART;TZID=America/New_York:20261226T093000
 DTEND;TZID=America/New_York:20261226T103000
@@ -90,7 +64,7 @@ DESCRIPTION:Page 4 also prints 10:00am.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-lit9c3898-20261231@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Vigil\, Solemnity of Mary at St. Stephen
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -103,7 +77,7 @@ DESCRIPTION:New Year's Eve\, English Mass.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-lite4e0d5-20270101@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Latin Mass\, Solemnity of Mary at St. Stephen
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -116,7 +90,7 @@ DESCRIPTION:New Year's Day\; no confessions that day.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-lit763364-20270101@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Mass\, Solemnity of Mary at St. Stephen
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -128,21 +102,8 @@ DESCRIPTION:New Year's Day\, English Mass.\nEnd time not printed\, so it
  etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-164-dea271cf8-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Dean's Greenhouse Fundraiser Deadline
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-LOCATION:Dean's Greenhouse\, 3984 Porter Rd.\, Westlake\, Ohio
-DESCRIPTION:Mention St. Stephen\; parish receives 20% of order.\nNo time 
- printed.\nSource: St. Stephen\, Cleveland family bulletin\, Dec 20\, 202
- 6\, page 3. https://ststephencleveland.org/wp-content/uploads/bsk-pdf-ma
- nager/2026/12/26_12_20_bulletin.pdf\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-164-deac83e72-20270103@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Giving Tree Gifts Due at St. Stephen
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -156,7 +117,7 @@ DESCRIPTION:Cleveland Pregnancy Center picks up week after New Year.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-lit0414da-20270103@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Heiligenbluter Krippenmesse (German Mass) at St. Stephen
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T120000
@@ -169,7 +130,7 @@ DESCRIPTION:Gottscheer Heimatchor sings\; bulletin also says Jan 4.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-eve8110eb-20270121@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:March for Life Pilgrimage Bus Departs
 DTSTART;TZID=America/New_York:20270121T070000
 DTEND;TZID=America/New_York:20270121T080000
@@ -182,11 +143,11 @@ DESCRIPTION:Bus $75\; returns about 11pm Jan 22.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-ado730c50-20261230@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Holy Hour\, Confession and Benediction at St. Stephen
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Stephen\, St. Stephen\, Cleveland\, OH
 DESCRIPTION:Weekly.\nSource: St. Stephen\, Cleveland family bulletin\, De
  c 20\, 2026\, page 1. https://ststephencleveland.org/wp-content/uploads/
@@ -195,11 +156,11 @@ DESCRIPTION:Weekly.\nSource: St. Stephen\, Cleveland family bulletin\, De
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-con7f8f54-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Confession at St. Stephen
 DTSTART;TZID=America/New_York:20261226T161500
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church\, Confessional Box\, St. Stephen\, St. Stephen\, Clevelan
  d\, OH
 DESCRIPTION:Private confession by calling Parish Office.\nSource: St. Ste
@@ -209,11 +170,11 @@ DESCRIPTION:Private confession by calling Parish Office.\nSource: St. Ste
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-con72ebb1-20261227@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Confession at St. Stephen
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
 LOCATION:Church\, Confessional Box\, St. Stephen\, St. Stephen\, Clevelan
  d\, OH
 DESCRIPTION:Before 9:30am Mass.\nNo time printed.\nSource: St. Stephen\, 
@@ -223,11 +184,11 @@ DESCRIPTION:Before 9:30am Mass.\nNo time printed.\nSource: St. Stephen\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-eve842237-20261227@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Rosary at St. Stephen
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Stephen\, St. Stephen\, Cleveland\, OH
 DESCRIPTION:Weekly.\nEnd time not printed\, so it is set to 1 hour.\nSour
  ce: St. Stephen\, Cleveland family bulletin\, Dec 20\, 2026\, page 1. ht
@@ -236,11 +197,11 @@ DESCRIPTION:Weekly.\nEnd time not printed\, so it is set to 1 hour.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-eved529d9-20261231@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:OCIA Classes at St. Stephen
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 EXDATE;TZID=America/New_York:20261224T183000
 LOCATION:Club Rm\, St. Stephen\, St. Stephen\, Cleveland\, OH
 DESCRIPTION:Classes in progress\; cancelled Dec 24.\nSource: St. Stephen\
@@ -250,11 +211,11 @@ DESCRIPTION:Classes in progress\; cancelled Dec 24.\nSource: St. Stephen\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-litef431c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Mass and Benediction at St. Stephen
 DTSTART;TZID=America/New_York:20270101T183000
 DTEND;TZID=America/New_York:20270101T193000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Stephen\, St. Stephen\, Cleveland\, OH
 DESCRIPTION:Monthly first Friday.\nEnd time not printed\, so it is set to
   1 hour.\nSource: St. Stephen\, Cleveland family bulletin\, Dec 20\, 202
@@ -264,11 +225,11 @@ DESCRIPTION:Monthly first Friday.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-lit722bb6-20270102@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Mass and Lecture at St. Stephen
 DTSTART;TZID=America/New_York:20270102T093000
 DTEND;TZID=America/New_York:20270102T103000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Stephen\, St. Stephen\, Cleveland\, OH
 DESCRIPTION:Monthly first Saturday.\nEnd time not printed\, so it is set 
  to 1 hour.\nSource: St. Stephen\, Cleveland family bulletin\, Dec 20\, 2
@@ -278,7 +239,7 @@ DESCRIPTION:Monthly first Saturday.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-164-eve0c34ed-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Confirmation / First Communion Class
 DTSTART;TZID=America/New_York:20261226T103000
 DTEND;TZID=America/New_York:20261226T113000

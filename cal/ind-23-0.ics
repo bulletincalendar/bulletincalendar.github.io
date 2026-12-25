@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-23-litb44640-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Mass at St. Mark
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:St. Mark\, St. Mark\, Tell City\, OH
-DESCRIPTION:Intentions: Linus James and family\; Ida\, Victor Kenneth & R
- ebecca Goffinet.\nEnd time not printed\, so it is set to 1 hour.\nSource
- : St. Mark family bulletin\, Dec 20\, 2026\, page 1. https://irp.cdn-web
- site.com/a29c7199/files/uploaded/Decermber+20-+2026+bulletin+pdf+for+web
- site.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-23-lit7ea901-20261231@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Solemnity of Mary Mass at St. Mark
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -50,11 +37,11 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-con257c69-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Confession at St. Mark
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Mark\, St. Mark\, Tell City\, OH
 DESCRIPTION:Saturday confession.\nSource: St. Mark family bulletin\, Dec 
  20\, 2026\, page 2. https://irp.cdn-website.com/a29c7199/files/uploaded/

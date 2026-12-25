@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-29-lita2b30c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Christmas Eve Mass at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Fort Wayne\, OH
-DESCRIPTION:Prelude 3:30 p.m.\; biggest Mass\, arrive early.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: St. Charles Borromeo family
-  bulletin\, Dec 13\, 2026\, page 4. https://www.stcharlesfortwayne.org/D
- ata/1213042.pdf?Revision=RJy&Timestamp=TsKwGk\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-29-lit91fe6f-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Christmas Eve Mass at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T193000
-LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Fort Wayne\, OH
-DESCRIPTION:Incense used\; prelude 6:15 p.m.\; children's choir.\nEnd tim
- e not printed\, so it is set to 1 hour.\nSource: St. Charles Borromeo fa
- mily bulletin\, Dec 13\, 2026\, page 4. https://www.stcharlesfortwayne.o
- rg/Data/1213042.pdf?Revision=RJy&Timestamp=TsKwGk\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-29-lit964929-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Midnight Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -64,7 +38,7 @@ DESCRIPTION:Incense used\; prelude 11:25 p.m.\; candlelit Silent Night.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-29-lit404338-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Christmas Day Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -77,7 +51,7 @@ DESCRIPTION:No 7:30 a.m. or 5:00 p.m. Mass\; music 8:45 a.m.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-29-lit67f340-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Christmas Day Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -90,7 +64,7 @@ DESCRIPTION:Contemporary choir\; prelude 10:50 a.m.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-29-eve88ee76-20261228@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Cupertino Classic 2026: Fort Wayne vs. South Bend
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T193000
@@ -103,7 +77,7 @@ DESCRIPTION:Priests and seminarians\; Holy Hour 3:00 p.m.\, Mass 4:00 p.m
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-29-eve4e93de-20270113@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Baptism Class for Parents at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T200000
@@ -116,12 +90,12 @@ DESCRIPTION:Next class Wednesday\, March 10.\nEnd time not printed\, so i
   go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-29-conafeba7-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+UID:FWSB-29-conafeba7-20261225@bulletin-to-calendar
+DTSTAMP:20261225T011115Z
 SUMMARY:Confessions at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261224T073000
-DTEND;TZID=America/New_York:20261224T080000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T080000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Fort Wayne\, OH
 DESCRIPTION:Listed as this week's times.\nSource: St. Charles Borromeo fa
  mily bulletin\, Dec 13\, 2026\, page 4. https://www.stcharlesfortwayne.o
@@ -130,11 +104,11 @@ DESCRIPTION:Listed as this week's times.\nSource: St. Charles Borromeo fa
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-29-con9a264d-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Confessions at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Fort Wayne\, OH
 DESCRIPTION:Listed as this week's times.\nSource: St. Charles Borromeo fa
  mily bulletin\, Dec 13\, 2026\, page 4. https://www.stcharlesfortwayne.o
@@ -143,11 +117,11 @@ DESCRIPTION:Listed as this week's times.\nSource: St. Charles Borromeo fa
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-29-evedd789d-20270105@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Nazi Holocaust Course (7 Weeks)
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Stillwater Hospice\, 4920 Homestead Road
 DESCRIPTION:Begins Jan 5\; $5 materials.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 13\,
@@ -156,12 +130,12 @@ DESCRIPTION:Begins Jan 5\; $5 materials.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-29-eve1c132f-20270111@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Alzheimer's and Dementia Caregiver Support Group at St. Charles B
  orromeo
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T190000
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270324T045959Z
 LOCATION:Community Room\, St. Charles Borromeo\, St. Charles Borromeo\, F
  ort Wayne\, OH
 DESCRIPTION:Meets 2nd Monday of each month.\nEnd time not printed\, so it
@@ -172,11 +146,11 @@ DESCRIPTION:Meets 2nd Monday of each month.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-29-eve311458-20270118@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Supporting Mental Health Through Faith\, Hope\, and Healing
 DTSTART;TZID=America/New_York:20270118T190000
 DTEND;TZID=America/New_York:20270118T200000
-RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270324T045959Z
 LOCATION:Church Gathering Space\, 2304 Lower Huntington Rd
 DESCRIPTION:New meeting begins Dec 21\, 2026.\nEnd time not printed\, so 
  it is set to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec

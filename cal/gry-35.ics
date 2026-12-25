@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-35-lit33be97-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Christmas Eve - Vigil Mass at St. Thomas More
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T183000
-LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
-DESCRIPTION:Christmas Eve vigil Mass.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Thomas More family bulletin\, Dec 13\, 2026\, 
- page 7. https://irp.cdn-website.com/7d79b069/files/uploaded/20261213B.pd
- f\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-35-eve4981da-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Carols by All Seasons Chorale at St. Thomas More
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
-DESCRIPTION:Before Midnight Mass\; start time unclear.\nNo time printed.\
- nSource: St. Thomas More family bulletin\, Dec 13\, 2026\, page 7. https
- ://irp.cdn-website.com/7d79b069/files/uploaded/20261213B.pdf\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-35-lit640291-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Midnight Mass at St. Thomas More
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -61,7 +37,7 @@ DESCRIPTION:Christmas Day\, The Nativity of the Lord.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-lit646e54-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Christmas Day Mass at St. Thomas More
 DTSTART;TZID=America/New_York:20261225T063000
 DTEND;TZID=America/New_York:20261225T073000
@@ -73,7 +49,7 @@ DESCRIPTION:The Nativity of the Lord.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-lit526147-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Christmas Day Mass at St. Thomas More
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -85,7 +61,7 @@ DESCRIPTION:The Nativity of the Lord.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-lit8c6256-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Christmas Day Mass at St. Thomas More
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -97,7 +73,7 @@ DESCRIPTION:The Nativity of the Lord.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-lit29d610-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Christmas Day Mass at St. Thomas More
 DTSTART;TZID=America/New_York:20261225T120000
 DTEND;TZID=America/New_York:20261225T130000
@@ -109,7 +85,7 @@ DESCRIPTION:The Nativity of the Lord.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-deadc951f-20270104@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Five Gifts Registration Deadline at St. Thomas More
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -121,7 +97,7 @@ DESCRIPTION:Register at stm-church.com/events?id=175.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-fel7052d1-20270120@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:STM Seniors New Year Gathering at St. Thomas More
 DTSTART;TZID=America/New_York:20270120T130000
 DTEND;TZID=America/New_York:20270120T140000
@@ -133,11 +109,11 @@ DESCRIPTION:Holiday stories and update on events.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-con8e16d5-20261226@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Confessions at St. Thomas More
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
 DESCRIPTION:First Friday also after 8:30 am Mass.\nSource: St. Thomas Mor
  e family bulletin\, Dec 13\, 2026\, page 14. https://irp.cdn-website.com
@@ -146,11 +122,11 @@ DESCRIPTION:First Friday also after 8:30 am Mass.\nSource: St. Thomas Mor
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-eve7342df-20261228@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Parent Bible Study at St. Thomas More
 DTSTART;TZID=America/New_York:20261228T173000
 DTEND;TZID=America/New_York:20261228T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Weis Center Room 101\, St. Thomas More\, St. Thomas More\, Munst
  er\, OH
 DESCRIPTION:Weekly study.\nEnd time not printed\, so it is set to 1 hour.
@@ -160,11 +136,11 @@ DESCRIPTION:Weekly study.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-felae9fc4-20261228@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Knights of Columbus at St. Thomas More
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Weis Center Room 102\, St. Thomas More\, St. Thomas More\, Munst
  er\, OH
 DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
@@ -174,11 +150,11 @@ DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-fel5db880-20261228@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Emotions Anonymous at St. Thomas More
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Weis Center Room 101\, St. Thomas More\, St. Thomas More\, Munst
  er\, OH
 DESCRIPTION:12-step recovery program.\nEnd time not printed\, so it is se
@@ -188,11 +164,11 @@ DESCRIPTION:12-step recovery program.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-eve804f7f-20261229@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Advent Bible Study & Share Series at St. Thomas More
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Weis Center Room 107\, St. Thomas More\, St. Thomas More\, Munst
  er\, OH
 DESCRIPTION:Advent series\; end date not printed.\nEnd time not printed\,
@@ -202,11 +178,11 @@ DESCRIPTION:Advent series\; end date not printed.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-you9ad9cf-20261230@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Tiger Scouts Den Meeting at St. Thomas More
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Weis Center Room 101\, St. Thomas More\, St. Thomas More\, Munst
  er\, OH
 DESCRIPTION:Weekly den meeting.\nEnd time not printed\, so it is set to 1
@@ -216,11 +192,11 @@ DESCRIPTION:Weekly den meeting.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-youe26102-20270104@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Rainbows Grief Support Group at St. Thomas More
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T190000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270324T045959Z
 LOCATION:Parish Chapel\, St. Thomas More\, St. Thomas More\, Munster\, OH
 DESCRIPTION:Elementary children\; contact Emily Hackett.\nEnd time not pr
  inted\, so it is set to 1 hour.\nSource: St. Thomas More family bulletin
@@ -229,11 +205,11 @@ DESCRIPTION:Elementary children\; contact Emily Hackett.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-eve1469d0-20261230@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Five Gifts One Body (Evening Session) at St. Thomas More
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
 DESCRIPTION:Jan 6 to Feb 3\; family dinner 5:30 PM.\nSource: St. Thomas M
  ore family bulletin\, Dec 13\, 2026\, page 6. https://irp.cdn-website.co
@@ -241,12 +217,12 @@ DESCRIPTION:Jan 6 to Feb 3\; family dinner 5:30 PM.\nSource: St. Thomas M
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-35-evec29637-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+UID:GRY-35-evec29637-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011115Z
 SUMMARY:Five Gifts One Body (Morning Session) at St. Thomas More
-DTSTART;TZID=America/New_York:20261224T093000
-DTEND;TZID=America/New_York:20261224T103000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T093000
+DTEND;TZID=America/New_York:20261231T103000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
 DESCRIPTION:Jan 7 to Feb 4\; coffee at 9:15 AM.\nSource: St. Thomas More 
  family bulletin\, Dec 13\, 2026\, page 6. https://irp.cdn-website.com/7d

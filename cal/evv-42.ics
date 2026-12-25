@@ -24,47 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:EVV-42-litfe49bc-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Mass at St. Peter
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Peter\, St. Peter\, Montgomery\, OH
-DESCRIPTION:Intention: Don\, Betty\, Anna Craney.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: St. Peter family bulletin\, Dec 20\, 2
- 026\, page 1. https://stpetermontgomery.org/wp-content/uploads/2026/12/O
- fficial-Bulletin-Template-30.pdf\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-42-you46b78e-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Children's Christmas Eve Procession at St. Peter
-DTSTART;TZID=America/New_York:20261224T174500
-DTEND;TZID=America/New_York:20261224T184500
-LOCATION:Cry Room\, St. Peter\, St. Peter\, Montgomery\, OH
-DESCRIPTION:Costumes\; RSVP to Jami by Monday\, Dec 21.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Peter family bulletin\, Dec 
- 20\, 2026\, page 3. https://stpetermontgomery.org/wp-content/uploads/202
- 6/12/Official-Bulletin-Template-30.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-42-lit0fd16d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
-SUMMARY:Mass at St. Peter
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:St. Peter\, St. Peter\, Montgomery\, OH
-DESCRIPTION:Choir starts 5:30\; intention People of the Parish.\nEnd time
-  not printed\, so it is set to 1 hour.\nSource: St. Peter family bulleti
- n\, Dec 20\, 2026\, page 1. https://stpetermontgomery.org/wp-content/upl
- oads/2026/12/Official-Bulletin-Template-30.pdf\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-42-lit727172-20261225@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Mass at St. Peter
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -77,7 +38,7 @@ DESCRIPTION:Intention: Jim Wade/Jerry Walker.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-42-youc97658-20270106@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Religious Education Resumes
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -89,11 +50,11 @@ DESCRIPTION:Returns after semester break.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-42-fel77c404-20270112@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Soul Sisters' Women's Club
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270322
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270323
 LOCATION:St. Peter Family of Parishes
 DESCRIPTION:2nd Tuesday of the month.\nNo time printed.\nSource: St. Pete
  r family bulletin\, Dec 20\, 2026\, page 3. https://stpetermontgomery.or
@@ -102,11 +63,11 @@ DESCRIPTION:2nd Tuesday of the month.\nNo time printed.\nSource: St. Pete
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-42-fel945bc7-20270126@bulletin-to-calendar
-DTSTAMP:20261224T225306Z
+DTSTAMP:20261225T011115Z
 SUMMARY:Men's Club at All Saints
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270322
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270323
 LOCATION:All Saints\, All Saints\, Cannelburg\, OH
 DESCRIPTION:4th Tuesday of the month.\nNo time printed.\nSource: St. Pete
  r family bulletin\, Dec 20\, 2026\, page 3. https://stpetermontgomery.or
