@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-3-litfd76e4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mass at St. Augustine
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -38,8 +38,22 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
  nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NE-3-lit3a1544-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at St. Augustine
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:St. Augustine\, 44 E Washington St\, Jamestown\, OH 45335
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
+ 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
+ 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
+ VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-3-ado7b3217-20270107@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration at St. Augustine
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000

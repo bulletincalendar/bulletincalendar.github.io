@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-68-lit13a2b5-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mass at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20261231T083000
 DTEND;TZID=America/New_York:20261231T093000
@@ -39,7 +39,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-lit9ca1c4-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mass at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -53,7 +53,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-lit045702-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mass at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -67,7 +67,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-litcdf6d4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mass at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -81,7 +81,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-lite81a07-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mass at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -94,8 +94,64 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
  letin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:COL-68-lit7763e5-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at St. Stephen the Martyr
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
+DESCRIPTION:Celebrant's intention.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Stephen the Martyr family bulletin\, Dec 20\, 202
+ 6\, page 2. https://bulletins.discovermass.com/download.php?bulletin=tjT
+ gSEH%2BTIT%2BYN8XzMYKzl9njmTZmhWgxwNnTJrhEUBs5xRC9zN2%2F4p6J8ne3AP9yi1s0
+ md3%2FBvo05lbcpVjXxrN4BlLOoyMAwyX7A0ASX4%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-68-lit446cab-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at St. Stephen the Martyr
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
+DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Stephen the Martyr family bulletin\, Dec 20\, 2026\, page 
+ 4. https://bulletins.discovermass.com/download.php?bulletin=tjTgSEH%2BTI
+ T%2BYN8XzMYKzl9njmTZmhWgxwNnTJrhEUBs5xRC9zN2%2F4p6J8ne3AP9yi1s0md3%2FBvo
+ 05lbcpVjXxrN4BlLOoyMAwyX7A0ASX4%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-68-lit389ba1-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:La Natividad del Señor at St. Stephen the Martyr
+DTSTART;TZID=America/New_York:20261225T113000
+DTEND;TZID=America/New_York:20261225T123000
+LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
+DESCRIPTION:Misa en español.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Stephen the Martyr family bulletin\, Dec 20\, 2026\, pa
+ ge 4. https://bulletins.discovermass.com/download.php?bulletin=tjTgSEH%2
+ BTIT%2BYN8XzMYKzl9njmTZmhWgxwNnTJrhEUBs5xRC9zN2%2F4p6J8ne3AP9yi1s0md3%2F
+ Bvo05lbcpVjXxrN4BlLOoyMAwyX7A0ASX4%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-68-lit2e53fe-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at St. Stephen the Martyr
+DTSTART;TZID=America/New_York:20261225T190000
+DTEND;TZID=America/New_York:20261225T200000
+LOCATION:St. Stephen the Martyr\, St. Stephen the Martyr\, Columbus\, OH
+DESCRIPTION:Celebrant's intention.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Stephen the Martyr family bulletin\, Dec 20\, 202
+ 6\, page 2. https://bulletins.discovermass.com/download.php?bulletin=tjT
+ gSEH%2BTIT%2BYN8XzMYKzl9njmTZmhWgxwNnTJrhEUBs5xRC9zN2%2F4p6J8ne3AP9yi1s0
+ md3%2FBvo05lbcpVjXxrN4BlLOoyMAwyX7A0ASX4%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-68-con686c7f-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T183000
@@ -110,7 +166,7 @@ DESCRIPTION:Confesión.\nEnd time not printed\, so it is set to 30 minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-con0fac6e-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20261226T180000
 DTEND;TZID=America/New_York:20261226T183000
@@ -124,7 +180,7 @@ DESCRIPTION:Confesión.\nSource: St. Stephen the Martyr family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-evebfb9ed-20270113@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Baptism Parent and Godparent Preparation Class at St. Stephen the
   Martyr
 DTSTART;VALUE=DATE:20270113
@@ -139,7 +195,7 @@ DESCRIPTION:Bring Bible and notebook.\nNo time printed.\nSource: St. Step
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-eve882c89-20261229@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Saint Bernard (Apologetic Group) at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T210000
@@ -153,7 +209,7 @@ DESCRIPTION:Apologetics group meeting.\nSource: St. Stephen the Martyr fa
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-fel8cfc5d-20261225@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Evangelizing Community (CERS) at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20261225T200000
 DTEND;TZID=America/New_York:20261225T210000
@@ -168,7 +224,7 @@ DESCRIPTION:Evangelizing community gathering.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-you23cc09-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Youth Group (Grupo de Adolescentes LSP) at St. Stephen the Martyr
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T120000
@@ -182,7 +238,7 @@ DESCRIPTION:Youth group meeting.\nSource: St. Stephen the Martyr family b
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-you371fe6-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Missionary Children (Chiquitines Misioneros LSP) at St. Stephen t
  he Martyr
 DTSTART;TZID=America/New_York:20261226T100000
@@ -197,7 +253,7 @@ DESCRIPTION:Missionary children meeting.\nSource: St. Stephen the Martyr
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-68-you1f760d-20261227@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Young Adults Group (Grupo de Jovenes Adultos LSP) at St. Stephen 
  the Martyr
 DTSTART;TZID=America/New_York:20261227T170000

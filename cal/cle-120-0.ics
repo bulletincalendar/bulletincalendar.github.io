@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-120-litb08d54-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -38,7 +38,7 @@ DESCRIPTION:Solemnity of Mary Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-eve1ca8b8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Parish Offices Close Early
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -51,7 +51,7 @@ DESCRIPTION:Offices reopen Mon Jan 4.\nNo time printed.\nSource: St. Juli
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Parish Contribution Cutoff for 2026
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -64,7 +64,7 @@ DESCRIPTION:Postmarked on or before Dec 31 counts for 2026.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-lite53b61-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Mary\, Mother of God Mass at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -77,7 +77,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-fel5cf231-20270109@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Women's Fellowship Breakfast at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270109T083000
 DTEND;TZID=America/New_York:20270109T100000
@@ -89,7 +89,7 @@ DESCRIPTION:Talk by Fr. Bob on St. Carlo Acutis\; RSVP by Jan 4.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-lita9ac9c-20270115@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Charismatic Healing Mass at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T200000
@@ -101,8 +101,34 @@ DESCRIPTION:Praise 7:00pm\, liturgy 7:30pm\, healing prayer after.\nEnd t
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:CLE-120-lit412e08-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040846Z
+SUMMARY:Christmas Day Mass at St. Julie Billiart
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Church\, St. Julie Billiart\, St. Julie Billiart\, North Ridgevi
+ lle\, OH
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Julie Billiart and St. Peter\, North Ridgeville family bu
+ lletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/40512/bulle
+ tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-litf5aca9-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040846Z
+SUMMARY:Christmas Day Mass at St. Julie Billiart
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Church\, St. Julie Billiart\, St. Julie Billiart\, North Ridgevi
+ lle\, OH
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Julie Billiart and St. Peter\, North Ridgeville family bu
+ lletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/40512/bulle
+ tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:CLE-120-adoaee4e5-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Adoration at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261230T140000
 DTEND;TZID=America/New_York:20261230T170000
@@ -115,7 +141,7 @@ DESCRIPTION:Evening Prayer begins 4:45pm.\nSource: St. Julie Billiart and
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-con071f67-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Confession at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
@@ -128,7 +154,7 @@ DESCRIPTION:Source: St. Julie Billiart and St. Peter\, North Ridgeville f
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-felc9788a-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Men's Fellowship Breakfast at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261226T082000
 DTEND;TZID=America/New_York:20261226T094500

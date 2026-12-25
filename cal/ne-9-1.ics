@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-9-lit58c571-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:New Year's Day Mass at St. Henry
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -37,7 +37,7 @@ DESCRIPTION:Mass on New Year's Day.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-eve8a57a3-20270108@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Rosary Outside Dayton Surgical Center
 DTSTART;TZID=America/New_York:20270108T090000
 DTEND;TZID=America/New_York:20270108T100000
@@ -50,7 +50,7 @@ DESCRIPTION:Vineyard & Wheatland Rosary Ministry\, outside facility.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-youe55957-20270123@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Free Throw Competition at St. Henry
 DTSTART;TZID=America/New_York:20270123T180000
 DTEND;TZID=America/New_York:20270123T190000
@@ -63,7 +63,7 @@ DESCRIPTION:Ages 9-14\; hosted by St. Henry Knights of Columbus.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-you6d03f3-20270211@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:ScienceFEST
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
@@ -75,7 +75,7 @@ DESCRIPTION:Bishop Leibold School volunteer opportunity.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Manning High School Scholarship Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -87,7 +87,7 @@ DESCRIPTION:Apply at scholarship.kofc14400.org.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-fela87a53-20270113@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:St. Mary Council #14400 Meeting
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -99,7 +99,7 @@ DESCRIPTION:Following 7:00 PM Mass.\nNo time printed.\nSource: Saint John
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-fel5110e3-20270116@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Pint with the Knights
 DTSTART;TZID=America/New_York:20270116T160000
 DTEND;TZID=America/New_York:20270116T170000
@@ -110,8 +110,20 @@ DESCRIPTION:Start the New Year together in fellowship.\nEnd time not prin
  ns/14/1793/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NE-9-lit57057e-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at St. Henry
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Henry\, 6696 N Springboro Pike\, Dayton\, OH 45449
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Saint
+  John Paul II family bulletin\, Dec 20\, 2026\, page 10. https://contain
+ er.parishesonline.com/bulletins/14/1793/20261220B.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-9-cona56901-20261227@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Henry
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T101500
@@ -123,7 +135,7 @@ DESCRIPTION:Sunday confession.\nSource: Saint John Paul II family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-con0af759-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T164500
@@ -136,7 +148,7 @@ DESCRIPTION:Saturday confession.\nSource: Saint John Paul II family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-ado93baf9-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration at St. Henry
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -149,7 +161,7 @@ DESCRIPTION:After 9:00 AM Mass until 2:00 PM.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-eve4061be-20270106@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Blessings in a Bag
 DTSTART;TZID=America/New_York:20270106T174500
 DTEND;TZID=America/New_York:20270106T184500
@@ -163,7 +175,7 @@ DESCRIPTION:Weekend food for children\; no packing 12/30.\nSource: Saint
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-you5c66f3-20261227@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Intramural Basketball PreK-Kinder at St. Henry
 DTSTART;TZID=America/New_York:20261227T120000
 DTEND;TZID=America/New_York:20261227T130000
@@ -176,7 +188,7 @@ DESCRIPTION:Six weeks Jan/Feb\; sign-ups open.\nSource: Saint John Paul I
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-you4debcd-20261227@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Intramural Basketball 1St-2nd at St. Henry
 DTSTART;TZID=America/New_York:20261227T130000
 DTEND;TZID=America/New_York:20261227T140000
@@ -189,7 +201,7 @@ DESCRIPTION:Six weeks Jan/Feb\; sign-ups open.\nSource: Saint John Paul I
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-fel94231b-20261228@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Council #14882 Business Meeting at St. Henry
 DTSTART;TZID=America/New_York:20261228T191500
 DTEND;TZID=America/New_York:20261228T201500
@@ -202,7 +214,7 @@ DESCRIPTION:Officers 6:20 PM\; rosary 6:45 PM.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-you80ab35-20270103@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:JPII Faith Friends at St. Henry
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T101500
@@ -215,7 +227,7 @@ DESCRIPTION:Source: Saint John Paul II family bulletin\, Dec 27\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-eve430057-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Unlocking the Mystery of the Bible at St. Henry
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T210000

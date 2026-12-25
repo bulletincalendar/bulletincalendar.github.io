@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-10-evec268b0-20270103@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Christmas Party at St. Peter
 DTSTART;TZID=America/New_York:20270103T140000
 DTEND;TZID=America/New_York:20270103T150000
@@ -38,7 +38,7 @@ DESCRIPTION:Hosted by Knights of Columbus #4424.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-eved6284f-20270109@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Visio Divina at St. Peter
 DTSTART;TZID=America/New_York:20270109T093000
 DTEND;TZID=America/New_York:20270109T113000
@@ -51,7 +51,7 @@ DESCRIPTION:Free\; RSVP APARKER@SGFP.ORG\; St. Hildegard art.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-fel2f12a4-20270117@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Pancake Breakfast at St. Peter
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -64,7 +64,7 @@ DESCRIPTION:After 8:30am Mass.\nNo time printed.\nSource: St. Gabriel fam
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-evecc3478-20270130@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Blood Drive at St. Peter
 DTSTART;TZID=America/New_York:20270130T083000
 DTEND;TZID=America/New_York:20270130T120000
@@ -77,7 +77,7 @@ DESCRIPTION:Hoodie for donors Dec 27-Jan 30\; while supplies last.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-fel5874ce-20270131@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Coffee and Donuts at St. Peter
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -90,7 +90,7 @@ DESCRIPTION:Hosted by Early Childhood Center\; after Masses.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-lit6bacc6-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:New Year's Eve Mass (Spanish) at St. Peter
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -102,7 +102,7 @@ DESCRIPTION:Vigil Mass in Spanish.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-litfe69ea-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mary\, Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -114,7 +114,7 @@ DESCRIPTION:New Year's Day Mass\; livestreamed.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-lit18b1d9-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mary\, Mother of God Mass (Spanish) at St. Peter
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -125,8 +125,32 @@ DESCRIPTION:New Year's Day Mass in Spanish.\nEnd time not printed\, so it
  7B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NE-10-litc6e7ed-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at St. Peter
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
+DESCRIPTION:Livestreamed.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Gabriel family bulletin\, Dec 20\, 2026\, page 3. https://
+ container.parishesonline.com/bulletins/14/1804/20261220B.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lit98378e-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at St. Peter
+DTSTART;TZID=America/New_York:20261225T150000
+DTEND;TZID=America/New_York:20261225T160000
+LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
+DESCRIPTION:In Spanish.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Gabriel family bulletin\, Dec 20\, 2026\, page 3. https://co
+ ntainer.parishesonline.com/bulletins/14/1804/20261220B.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-10-eveae39c3-20270116@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Springs in the Desert Catholic Small Group
 DTSTART;TZID=America/New_York:20270116T093000
 DTEND;TZID=America/New_York:20270116T110000
@@ -139,7 +163,7 @@ DESCRIPTION:Women's infertility small group\; begins Jan 16\, 2027\; brea
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-ado4fadc2-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration with Shepherds of Christ at St. Peter
 DTSTART;TZID=America/New_York:20261230T133000
 DTEND;TZID=America/New_York:20261230T143000
@@ -152,7 +176,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-adoeeb2cf-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T181500
@@ -164,7 +188,7 @@ DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-ado336570-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration (Spanish) at St. Peter
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -177,7 +201,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-ado395838-20261225@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T140000
@@ -189,7 +213,7 @@ DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-ado10e602-20270115@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Noon Prayers for Priests at St. Peter
 DTSTART;TZID=America/New_York:20270115T120000
 DTEND;TZID=America/New_York:20270115T130000
@@ -202,7 +226,7 @@ DESCRIPTION:Third Friday\; part of Friday adoration.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-conba0529-20261227@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession (Spanish) at St. Peter
 DTSTART;TZID=America/New_York:20261227T160000
 DTEND;TZID=America/New_York:20261227T163000
@@ -214,7 +238,7 @@ DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-coneea580-20261229@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Peter
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
@@ -227,7 +251,7 @@ DESCRIPTION:After 6:30am Mass.\nNo time printed.\nSource: St. Gabriel fam
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-con65e22a-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T181500
@@ -239,7 +263,7 @@ DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-con4b3983-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession (Spanish) at St. Peter
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T180000
@@ -251,7 +275,7 @@ DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-con43df3d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20270101T173000
 DTEND;TZID=America/New_York:20270101T181500
@@ -263,7 +287,7 @@ DESCRIPTION:First Friday.\nSource: St. Gabriel family bulletin\, Dec 27\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-con2a0432-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Peter
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
@@ -276,7 +300,7 @@ DESCRIPTION:After 8:30am Mass.\nNo time printed.\nSource: St. Gabriel fam
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-cone8814e-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000

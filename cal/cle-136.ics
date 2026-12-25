@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-136-lit87fdec-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:New Year's Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -39,7 +39,7 @@ DESCRIPTION:Holiday office closed Dec 31 and Jan 1.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-136-lita16166-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Mass (Spanish) at St. Mary
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T210000
@@ -53,7 +53,7 @@ DESCRIPTION:New Year's Eve Spanish Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-136-lit54f46a-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -67,7 +67,7 @@ DESCRIPTION:Holy day Mass\; office closed Jan 1.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-136-litd01693-20270103@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Epiphany Mass at St. Mary
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T090000
@@ -81,7 +81,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-136-lit9810e8-20270103@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Epiphany Mass at St. Mary
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
@@ -95,7 +95,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-136-litbf0e12-20270103@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Epiphany Mass at St. Mary
 DTSTART;TZID=America/New_York:20270103T120000
 DTEND;TZID=America/New_York:20270103T130000
@@ -109,7 +109,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-136-lita652e7-20270103@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Epiphany Mass at St. Mary
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T190000
@@ -122,8 +122,36 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  o.
 END:VEVENT
 BEGIN:VEVENT
+UID:CLE-136-lita73601-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040846Z
+SUMMARY:Christmas Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:St. Mary\, St. Mary\, Painesville\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary\, Painesville family bulletin\, Dec 20\, 2026\,
+  page 3. https://bulletins.discovermass.com/download.php?bulletin=HjEKLF
+ LhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQV1%2FOyf9ZzVoTlnRCpJ4Pa
+ IGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-136-litb9133e-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040846Z
+SUMMARY:Christmas Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Mary\, St. Mary\, Painesville\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary\, Painesville family bulletin\, Dec 20\, 2026\,
+  page 3. https://bulletins.discovermass.com/download.php?bulletin=HjEKLF
+ LhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQV1%2FOyf9ZzVoTlnRCpJ4Pa
+ IGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:CLE-136-eveb8b90f-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Clothing Room Volunteers at St. Mary
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T120000

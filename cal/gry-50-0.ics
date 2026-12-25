@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-50-litdce1ce-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mary\, Mother of God Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -39,7 +39,7 @@ DESCRIPTION:Intention for Sue Ellen Dalton.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-dea78b627-20270111@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:RSVP Deadline\, Ladies Night Out
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -51,8 +51,22 @@ DESCRIPTION:RSVP by Flocknotes or email.\nNo time printed.\nSource: Holy
  KMaX8%2Fk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:GRY-50-lit11ef37-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at Holy Spirit
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://bulletins.discovermass.com/download.php?bulletin=Tj8mMnYe6yeNC1qRz
+ CuDcScLeF8r0Ed8rTHMWdXNZ6vNxSywZGsEijpO9%2B3zLLO7K%2FB6%2B8DAbeWoODSsXPZ
+ uaRnefgpeGuG5jZddWCnlmiA%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
 UID:GRY-50-con63ae36-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at Holy Spirit
 DTSTART;TZID=America/New_York:20261231T074500
 DTEND;TZID=America/New_York:20261231T081500
@@ -67,7 +81,7 @@ DESCRIPTION:Before Thursday 8:30 am Mass.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-conad0e87-20261227@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261227T081500
 DTEND;TZID=America/New_York:20261227T084500
@@ -82,7 +96,7 @@ DESCRIPTION:Before 9 am Mass\; also by appointment.\nStart time worked ou
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-ado42a328-20261229@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration at Holy Spirit
 DTSTART;TZID=America/New_York:20261229T073000
 DTEND;TZID=America/New_York:20261229T082500
@@ -96,7 +110,7 @@ DESCRIPTION:Rosary 8:00 am\, Mass 8:30 am.\nSource: Holy Spirit family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-adoc6b136-20270112@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Holy Hour at Holy Spirit
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
@@ -111,7 +125,7 @@ DESCRIPTION:Holy Hour on 2nd and 4th Tuesdays.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-eve610d29-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adult Choir at Holy Spirit
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T183000
@@ -126,7 +140,7 @@ DESCRIPTION:Adult Choir.\nListed on this weekday in more than one week\,
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-eve981cdb-20261229@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Explore Your Faith – OCIA Inquiry Session
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-18-lit4c3cfa-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:New Year's Day Mass at St. Patrick Mission
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -37,8 +37,21 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  go.
 END:VEVENT
 BEGIN:VEVENT
+UID:WHC-18-lit754e1b-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040846Z
+SUMMARY:Midnight Mass at St. Patrick Mission
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Patrick Mission\, St. Patrick Mission\, Bancroft\, OH
+DESCRIPTION:Intention: Emma Gatens (Angie Bell).\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Christ the King family bulletin\, Dec 2
+ 0\, 2026\, page 2. https://triparishwv.org/download/december-20-2026-bul
+ letin/?wpdmdl=2311&refresh=6b25578ad0f981797609354\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-18-eve4ae3f8-20270113@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Gabriel Project Walk-In Service at St. Patrick Mission
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114

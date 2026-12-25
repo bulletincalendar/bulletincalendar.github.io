@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-84-litc6a2ce-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Clare
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -37,7 +37,7 @@ DESCRIPTION:Holy day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-lit10d6cc-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Mary\, Mother of God Mass at St. Clare
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -49,7 +49,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-lit0b136e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Mary\, Mother of God Mass at St. Clare
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -61,7 +61,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-dea541fed-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Year-End Offertory and Donation Envelopes Deadline at St. Clare
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T160000
@@ -72,7 +72,7 @@ DESCRIPTION:Final day to accept envelopes.\nSource: St. Clare family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-deaf17b1a-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Year-End Offertory and Donation Envelopes Deadline at St. Clare
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T120000
@@ -83,7 +83,7 @@ DESCRIPTION:Final day to accept envelopes.\nSource: St. Clare family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-eve3dc1e8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Calendar Raffle Final Drawing at St. Clare
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -95,7 +95,7 @@ DESCRIPTION:Calendar Raffle concludes this day.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Cleveland Blessed Fulton Sheen Guild Conference
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -107,7 +107,7 @@ DESCRIPTION:Dr. Mary Keen Kirchoff\; CME credits available.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-eveaf2992-20270207@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Early Bird Prize Drawing
 DTSTART;TZID=America/New_York:20270207T140000
 DTEND;TZID=America/New_York:20270207T150000
@@ -118,8 +118,44 @@ DESCRIPTION:Cash prizes\; second prize $1\,000.\nEnd time not printed\, s
  official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:CLE-84-lit7c8df0-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040846Z
+SUMMARY:Christmas Day Mass at St. Clare
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:CK\, St. Clare\, St. Clare\, Lyndhurst\, OH
+DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Clare family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://files.ecatholic.com/40750/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-84-lit56f6ad-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040846Z
+SUMMARY:Christmas Day Mass at St. Clare
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:SN\, St. Clare\, St. Clare\, Lyndhurst\, OH
+DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Clare family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://files.ecatholic.com/40750/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-84-lit4626e9-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040846Z
+SUMMARY:Christmas Day Mass at St. Clare
+DTSTART;TZID=America/New_York:20261225T163000
+DTEND;TZID=America/New_York:20261225T173000
+LOCATION:CK\, St. Clare\, St. Clare\, Lyndhurst\, OH
+DESCRIPTION:Lopardo Family intention.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Clare family bulletin\, Dec 20\, 2026\, page 2
+ . https://files.ecatholic.com/40750/bulletins/20261220.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:CLE-84-lita2b66c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Pray the Rosary & Divine Mercy Chaplet at St. Clare
 DTSTART;TZID=America/New_York:20261225T075000
 DTEND;TZID=America/New_York:20261225T085000
@@ -132,7 +168,7 @@ DESCRIPTION:Daily\; come join us.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-con297471-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Confession at St. Clare
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
@@ -144,7 +180,7 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Clare family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-cone59bba-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Confession at St. Clare
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T130000
@@ -156,7 +192,7 @@ DESCRIPTION:During Adoration\, or by appointment.\nSource: St. Clare fami
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-eve68e446-20261229@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Cenacle at St. Clare
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T100000
@@ -169,7 +205,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-ado3781d3-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Adoration at St. Clare
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T130000

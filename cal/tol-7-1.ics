@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-7-lit784235-20261225@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Midnight Mass
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -40,7 +40,7 @@ DESCRIPTION:Christmas midnight Mass\; no church printed.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-litf0b271-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mary\, Mother of God Mass at Epiphany of the Lord - St. Stephen c
  ampus
 DTSTART;TZID=America/New_York:20270101T100000
@@ -55,7 +55,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Epiph
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-lit81988c-20270110@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mass (Spanish) at Epiphany of the Lord - St. Stephen campus
 DTSTART;TZID=America/New_York:20270110T140000
 DTEND;TZID=America/New_York:20270110T150000
@@ -69,8 +69,22 @@ DESCRIPTION:Begins Jan 10\, 2027\; Sundays.\nEnd time not printed\, so it
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:TOL-7-litf170f0-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Midnight Mass at Epiphany of the Lord - St. Stephen campus
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
+  - St. Stephen campus\, Toledo\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Epiph
+ any of the Lord family bulletin\, Dec 20\, 2026\, page 4. https://bullet
+ ins.discovermass.com/download.php?bulletin=vFRU8%2B7t9sLPhqsSxSLstCxMXVY
+ CRuqH6M5v4SCnOriOuWDgqCAxaBMw6qeq4RdOut0qdmDkKb0DGQI9%2FvkH8CWTnm1Y701As
+ eQmitOE8h8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:TOL-7-con45293f-20261225@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at Epiphany of the Lord - St. Stephen campus
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T082000
@@ -85,7 +99,7 @@ DESCRIPTION:Prior to Thursday and Friday morning Mass.\nSource: Epiphany
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-con9026e8-20261227@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at Epiphany of the Lord - St. Stephen campus
 DTSTART;TZID=America/New_York:20261227T083000
 DTEND;TZID=America/New_York:20261227T091500
@@ -100,7 +114,7 @@ DESCRIPTION:Prior to Sunday morning Mass.\nSource: Epiphany of the Lord f
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-adob540ef-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration on First Friday at Epiphany of the Lord - St. Stephen c
  ampus
 DTSTART;VALUE=DATE:20270101
@@ -116,7 +130,7 @@ DESCRIPTION:After 8:30 AM Mass\, 1 hour.\nNo time printed.\nSource: Epiph
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-fel160150-20261229@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Free Community Dinner for the Poor
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230

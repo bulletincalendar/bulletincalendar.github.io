@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-13-lit3177e7-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy Trinity & St. Joseph parishioners.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-litea46e9-20270102@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Vocation Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -53,7 +53,7 @@ DESCRIPTION:Special intention Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-lit429bd9-20270103@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Epiphany Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T113000
@@ -67,7 +67,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-lit1fa9dd-20270103@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Rosary at St. Joseph
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
@@ -81,7 +81,7 @@ DESCRIPTION:Rosary.\nEnd time not printed\, so it is set to 1 hour.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-eve14fdea-20270131@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Catholic Schools Week
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -94,8 +94,22 @@ DESCRIPTION:Runs through Feb 6.\nNo time printed.\nSource: Holy Trinity (
  ou go.
 END:VEVENT
 BEGIN:VEVENT
+UID:TOL-13-litc6730b-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Midnight Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:Christmas midnight Mass.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Holy Trinity (Bucyrus) and St. Joseph (Galion) fami
+ ly bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com
+ /download.php?bulletin=cXYaK%2BMBLlHR6MK%2BTU2lLA7MY9m%2FvN1ABs2dEG%2BYC
+ oI%2BAtGIU0iFAPaowPG4Eiew55p9Ce1n5HJrWFDqbJxLpvkytKy2ND7nMC4qAgI8ek8%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:TOL-13-conc3109b-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261230T163000
 DTEND;TZID=America/New_York:20261230T170000
@@ -111,7 +125,7 @@ DESCRIPTION:Before Wednesday Mass.\nStart time worked out from the Mass t
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-cone6807b-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T110000
 DTEND;TZID=America/New_York:20261226T113000
@@ -125,7 +139,7 @@ DESCRIPTION:When available.\nSource: Holy Trinity (Bucyrus) and St. Josep
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-con787b45-20270106@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Joseph
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -140,7 +154,7 @@ DESCRIPTION:After Mass\, first Wednesday.\nNo time printed.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-evec616ab-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:OCIA
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000
@@ -155,7 +169,7 @@ DESCRIPTION:Location alternates monthly.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-eve4e4816-20261229@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Rosary for Peace at St. Joseph
 DTSTART;TZID=America/New_York:20261229T123000
 DTEND;TZID=America/New_York:20261229T133000
@@ -171,7 +185,7 @@ DESCRIPTION:Rosary for Peace.\nListed on this weekday in more than one we
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-eve6e2a4a-20261229@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Men's Scripture Study at St. Joseph
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000

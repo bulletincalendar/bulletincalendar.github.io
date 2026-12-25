@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-12-lit554dee-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Basilica of the Co-Cathedral o
  f the Sacred Heart
 DTSTART;TZID=America/New_York:20261231T173000
@@ -42,7 +42,7 @@ DESCRIPTION:New Year's Eve vigil for Solemnity of Mary.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-12-lit5b0928-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Mary\, Mother of God Mass at Basilica of the Co-Cathedral of the 
  Sacred Heart
 DTSTART;TZID=America/New_York:20270101T100000
@@ -57,7 +57,7 @@ DESCRIPTION:Only Mass for the day.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-12-liteaca55-20270102@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Epiphany Vigil Mass at Basilica of the Co-Cathedral of the Sacred
   Heart
 DTSTART;TZID=America/New_York:20270102T173000
@@ -73,7 +73,7 @@ DESCRIPTION:Vigil for Solemnity of the Epiphany.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-12-lit71dd1a-20270103@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Epiphany Mass at Basilica of the Co-Cathedral of the Sacred Heart
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T090000
@@ -88,7 +88,7 @@ DESCRIPTION:Solemnity of the Epiphany of the Lord.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-12-lit88c034-20270103@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Epiphany Mass at Basilica of the Co-Cathedral of the Sacred Heart
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T113000
@@ -103,7 +103,7 @@ DESCRIPTION:Solemnity of the Epiphany of the Lord.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-12-lit4a3e52-20270103@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Epiphany Mass at Basilica of the Co-Cathedral of the Sacred Heart
 DTSTART;TZID=America/New_York:20270103T170000
 DTEND;TZID=America/New_York:20270103T180000
@@ -118,7 +118,7 @@ DESCRIPTION:Solemnity of the Epiphany of the Lord.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-12-eve19d271-20270117@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Exemplification of Charity\, Unity and Fraternity at Basilica of 
  the Co-Cathedral of the Sacred Heart
 DTSTART;TZID=America/New_York:20270117T114500
@@ -133,8 +133,37 @@ DESCRIPTION:Knights of Columbus\, after 10:30 Mass.\nEnd time not printed
   go.
 END:VEVENT
 BEGIN:VEVENT
+UID:WHC-12-lit5650a9-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040846Z
+SUMMARY:Midnight Mass at Basilica of the Co-Cathedral of the Sacred Heart
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Basilica of the Co-Cathedral of the Sacred Heart\, Basilica of t
+ he Co-Cathedral of the Sacred Heart\, Charleston\, OH
+DESCRIPTION:Christmas Eve midnight Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Basilica of the Co-Cathedral of the Sacred Hear
+ t family bulletin\, Dec 20\, 2026\, page 2. https://sacredheartcocathedr
+ al.com/download/week-of-12-20-2026/?wpdmdl=6186&refresh=6b29ab3b75d0b179
+ 7892923\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-12-litb24957-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040846Z
+SUMMARY:Christmas Day Mass at Basilica of the Co-Cathedral of the Sacred 
+ Heart
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Basilica of the Co-Cathedral of the Sacred Heart\, Basilica of t
+ he Co-Cathedral of the Sacred Heart\, Charleston\, OH
+DESCRIPTION:Only Mass for the day\, with Bishop Brennan.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: Basilica of the Co-Cathedral of
+  the Sacred Heart family bulletin\, Dec 20\, 2026\, page 2. https://sacr
+ edheartcocathedral.com/download/week-of-12-20-2026/?wpdmdl=6186&refresh=
+ 6b29ab3b75d0b1797892923\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-12-conbcaa3a-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Confession at Basilica of the Co-Cathedral of the Sacred Heart
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T170000
@@ -149,7 +178,7 @@ DESCRIPTION:Or by appointment\, 304-342-8175.\nSource: Basilica of the Co
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-12-ado8c0149-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040846Z
 SUMMARY:Adoration at Basilica of the Co-Cathedral of the Sacred Heart
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T170000

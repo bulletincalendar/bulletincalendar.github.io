@@ -24,8 +24,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:TOL-17-lit4df10a-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Midnight Mass
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Historic St. Patrick
+DESCRIPTION:Monsignor Chris celebrant.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 20\, 
+ 2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin=
+ 8nBIRx7Q%2FseqZ3MTok8manaIeGZnjrOKkfI%2F9eH1BlcjP0I94FS6gzUUzrtgJ82Mlnsn
+ HWyOu0exovzbyn81%2BqIH086J3JAXowtCjbMCa1g%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:TOL-17-con3e1ca7-20261227@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T100000

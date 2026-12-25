@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-3-eve0cd5c8-20261228@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Blood Drive at Sacred Heart
 DTSTART;TZID=America/New_York:20261228T130000
 DTEND;TZID=America/New_York:20261228T170000
@@ -40,7 +40,7 @@ DESCRIPTION:Mobile drive\; register at donate.versitidayton.org.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-lit9d99c4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -54,7 +54,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-lit93c5c5-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mass (Spanish) at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -67,8 +67,36 @@ DESCRIPTION:Spanish Mass\; holy day of obligation.\nEnd time not printed\
  cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NE-3-litd96fe2-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 202
+ 6\, page 20. https://bulletins.discovermass.com/download.php?bulletin=5T
+ 4OzrJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilf
+ VH2DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-lit37844f-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass (Spanish) at Sacred Heart
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:Sacred Heart\, 209 W Lake Ave\, New Carlisle\, OH 45344
+DESCRIPTION:Misa en Español.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Michael the Archangel family bulletin\, Dec 20\, 2026\,
+  page 20. https://bulletins.discovermass.com/download.php?bulletin=5T4Oz
+ rJHnVrdlmcdM%2Fp91PIizt5sOjql1rCpNanAm4EebSCEZLUqhMYuKfny5%2FEQAkEilfVH2
+ DYH1ajIXdWNCuJ6mnbG1tH74P7hYi6k%2BCI%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-3-felf97597-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Coffee Klatsch at Sacred Heart
 DTSTART;TZID=America/New_York:20261230T093000
 DTEND;TZID=America/New_York:20261230T103000
@@ -84,7 +112,7 @@ DESCRIPTION:Calendar lists 9:30\; page 11 says after 9 a.m. Mass.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-ado1b41d8-20261229@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
@@ -98,7 +126,7 @@ DESCRIPTION:Benediction at 8 p.m.\nSource: St. Michael the Archangel fami
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-concd418f-20261229@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T193000
@@ -113,7 +141,7 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-eveaf1f5b-20261228@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Seasons for Hope at Sacred Heart
 DTSTART;TZID=America/New_York:20261228T133000
 DTEND;TZID=America/New_York:20261228T153000

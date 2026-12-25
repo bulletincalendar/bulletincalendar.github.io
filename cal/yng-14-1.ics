@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-14-litcc5e69-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -38,7 +38,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-deac3961c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:YSU Scholarship Application Deadline
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -52,7 +52,7 @@ DESCRIPTION:Knights family preference\; minimum 3.0 GPA.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-eve7da4e4-20270216@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Parish Mission
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
@@ -65,7 +65,7 @@ DESCRIPTION:Dates as printed\; times not printed.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-eveeee550-20270217@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Parish Mission
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
@@ -78,7 +78,7 @@ DESCRIPTION:Dates as printed\; times not printed.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-evec378d9-20270219@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Parish Mission
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -90,8 +90,34 @@ DESCRIPTION:Dates as printed\; times not printed.\nNo time printed.\nSour
  lmcsta_2026-12-25.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:YNG-14-lit600079-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Our Lady of Mount Carmel Basilica\, St. Anthony of Padua\, St. A
+ nthony of Padua\, Youngstown\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Mount Carmel and St. Anthony of Padua Parish family bulletin\, De
+ c 20\, 2026\, page 10. https://olmcsta.com/wp-content/uploads/olmcsta_20
+ 26-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-14-liteb1b8b-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Our Lady of Mount Carmel Basilica\, St. Anthony of Padua\, St. A
+ nthony of Padua\, Youngstown\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Mount Carmel and St. Anthony of Padua Parish family bulletin\, De
+ c 20\, 2026\, page 10. https://olmcsta.com/wp-content/uploads/olmcsta_20
+ 26-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:YNG-14-con756e2b-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
@@ -104,7 +130,7 @@ DESCRIPTION:Or call parish office to book.\nSource: Our Lady of Mount Car
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-eve700e37-20261227@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Spaghetti Dinner Volunteers
 DTSTART;TZID=America/New_York:20261227T110000
 DTEND;TZID=America/New_York:20261227T160000

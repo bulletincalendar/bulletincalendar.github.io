@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-13-lit56dd51-20261228@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Holy Innocents Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T100000
@@ -39,7 +39,7 @@ DESCRIPTION:Feast of the Holy Innocents.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-lit6606df-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -53,7 +53,7 @@ DESCRIPTION:Holy Trinity & St. Joseph parishioners.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-lit502a81-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mary\, Mother of God Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -67,7 +67,7 @@ DESCRIPTION:Holy Trinity & St. Joseph parishioners.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-litc7bf59-20270103@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Epiphany Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20270103T083000
 DTEND;TZID=America/New_York:20270103T093000
@@ -81,7 +81,7 @@ DESCRIPTION:Holy Trinity & St. Joseph parishioners.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-eve14fdea-20270131@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Catholic Schools Week
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -94,8 +94,22 @@ DESCRIPTION:Runs through Feb 6.\nNo time printed.\nSource: Holy Trinity (
  ou go.
 END:VEVENT
 BEGIN:VEVENT
+UID:TOL-13-lit5f6eed-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Holy Trinity\, Holy Trinity\, Bucyrus\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Holy Trinity (Bucyrus) and St. Joseph (Galion) family bu
+ lletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/down
+ load.php?bulletin=cXYaK%2BMBLlHR6MK%2BTU2lLA7MY9m%2FvN1ABs2dEG%2BYCoI%2B
+ AtGIU0iFAPaowPG4Eiew55p9Ce1n5HJrWFDqbJxLpvkytKy2ND7nMC4qAgI8ek8%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:TOL-13-conc61229-20261225@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
@@ -110,7 +124,7 @@ DESCRIPTION:After each morning Mass.\nNo time printed.\nSource: Holy Trin
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-con17abcc-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
@@ -125,7 +139,7 @@ DESCRIPTION:Half hour before Saturday evening Mass.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-13-evec616ab-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:OCIA
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000

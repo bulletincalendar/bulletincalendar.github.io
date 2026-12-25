@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-53-lita50c45-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -37,7 +37,7 @@ DESCRIPTION:New Year's Eve solemnity Mass.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-ado515a75-20270108@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270108T100000
 DTEND;TZID=America/New_York:20270108T190000
@@ -50,7 +50,7 @@ DESCRIPTION:January First Friday moved here\; closes with 7:00 p.m. Mass.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-fela2e7a7-20270110@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Sacred Heart Little Christmas Pot-Luck at Sacred Heart
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -61,8 +61,20 @@ DESCRIPTION:After 11:30 a.m. Mass\; RSVP sheets to follow.\nNo time print
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:COL-53-litb96ede-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20261225T113000
+DTEND;TZID=America/New_York:20261225T123000
+LOCATION:Sacred Heart\, Sacred Heart\, Columbus\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 2. h
+ ttps://files.ecatholic.com/39977/bulletins/20261220.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-53-fel5b477f-20261227@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Coffee and Donuts at Sacred Heart
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -75,7 +87,7 @@ DESCRIPTION:After Sunday Mass\, all welcome.\nNo time printed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-lit4234f2-20270104@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Syro-Malabar Masses at Sacred Heart
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T210000
@@ -87,7 +99,7 @@ DESCRIPTION:First Monday of each month.\nSource: Sacred Heart family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-adof01e2c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T190000
@@ -101,7 +113,7 @@ DESCRIPTION:First Friday\; closes with 7:00 p.m. Mass.\nSource: Sacred He
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-adoa5b3e7-20261225@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration/Benediction/Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261225T180000
 DTEND;TZID=America/New_York:20261225T190000
@@ -114,7 +126,7 @@ DESCRIPTION:Mass at 7:00 p.m. follows.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-con1fe388-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227

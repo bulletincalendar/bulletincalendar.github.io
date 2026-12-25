@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-7-lit9f2458-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:New Year's Day Mass at St. Anthony the Abbot\, St. Anthony
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -38,8 +38,21 @@ DESCRIPTION:Fr. Mike Williams celebrant\; Mary the Mother of God.\nEnd ti
  ins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:OWB-7-lit2fbeba-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at St. Anthony the Abbot\, St. Anthony
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Anthony the Abbot\, St. Anthony\, St. Anthony the Abbot\, St
+ . Anthony\, Hardinsburg\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Anthony family bulletin\, Dec 20\, 2026\, page 3. ht
+ tps://files.ecatholic.com/35991/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:OWB-7-con3951a1-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Anthony the Abbot\, St. Anthony
 DTSTART;TZID=America/New_York:20261226T171500
 DTEND;TZID=America/New_York:20261226T174500
@@ -52,7 +65,7 @@ DESCRIPTION:Saturday confession at St. Anthony.\nSource: St. Anthony fami
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-con6648ce-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Anthony the Abbot\, St. Anthony
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -66,7 +79,7 @@ DESCRIPTION:After 8AM Mass at St. Anthony.\nStart time worked out from th
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-ado4a3ebb-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration at St. Anthony the Abbot\, St. Anthony
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -79,7 +92,7 @@ DESCRIPTION:Follows 8AM Mass.\nNo time printed.\nSource: St. Anthony fami
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-youe258cc-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:PREP Class
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T190000

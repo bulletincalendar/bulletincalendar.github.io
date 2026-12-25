@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-20-litae77c3-20261228@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Holy Innocents Mass at St. Bernadette
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
@@ -37,7 +37,7 @@ DESCRIPTION:Intention for families who lost a child.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-lit560be4-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:New Year's Eve Mass at St. Bernadette
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -49,7 +49,7 @@ DESCRIPTION:Vigil of Solemnity of Mary\, holy day.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-lite363d6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Mary\, Mother of God Mass at St. Bernadette
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -60,8 +60,32 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:COL-20-lit353fd1-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Midnight Mass at St. Bernadette
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Church\, St. Bernadette\, St. Bernadette\, Lancaster\, OH
+DESCRIPTION:Preceded by carols at 11:30 PM.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Bernadette family bulletin\, Dec 20\, 20
+ 26\, page 4. https://files.ecatholic.com/11858/bulletins/20261220.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-20-litb9ac3e-20261225@bulletin-to-calendar
+DTSTAMP:20261225T040845Z
+SUMMARY:Christmas Day Mass at St. Bernadette
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Church\, St. Bernadette\, St. Bernadette\, Lancaster\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Bernadette family bulletin\, Dec 20\, 2026\, page 4.
+  https://files.ecatholic.com/11858/bulletins/20261220.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-20-ado50ca1b-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration at St. Bernadette
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T140000
@@ -73,7 +97,7 @@ DESCRIPTION:Exposition 9 AM\; Benediction 2 PM.\nSource: St. Bernadette f
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-ado5a1226-20270107@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Adoration at St. Bernadette
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
@@ -89,7 +113,7 @@ DESCRIPTION:Overnight to Fri 8 AM\; none Dec 31 or Jan 1\; Runs past midn
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-con2e86a0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Bernadette
 DTSTART;TZID=America/New_York:20261226T081500
 DTEND;TZID=America/New_York:20261226T084500
@@ -102,7 +126,7 @@ DESCRIPTION:Saturday morning confessions.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-con90d9db-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Bernadette
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
@@ -115,7 +139,7 @@ DESCRIPTION:Saturday afternoon confessions.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-con86cc34-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035918Z
+DTSTAMP:20261225T040845Z
 SUMMARY:Confession at St. Bernadette
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T173000
