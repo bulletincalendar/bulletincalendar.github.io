@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-45-litfe3451-20261231@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
-SUMMARY:Holy Day Mass\, Mary Mother of God at St. Jude
+DTSTAMP:20261225T035918Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Jude
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
@@ -38,8 +38,8 @@ DESCRIPTION:Holy Day of Obligation\; other notices say 6:00 PM.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-45-lit5abfb6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
-SUMMARY:Solemnity of Mary Mass at St. Jude
+DTSTAMP:20261225T035918Z
+SUMMARY:Mary\, Mother of God Mass at St. Jude
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
@@ -50,8 +50,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-45-lit1841de-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
-SUMMARY:Solemnity of Mary Mass at St. Jude
+DTSTAMP:20261225T035918Z
+SUMMARY:Mary\, Mother of God Mass at St. Jude
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T180000
 LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
@@ -62,8 +62,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-45-concaac7b-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
-SUMMARY:Reconciliation at St. Jude
+DTSTAMP:20261225T035918Z
+SUMMARY:Confession at St. Jude
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
@@ -75,8 +75,8 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Jude family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-45-cond07327-20261225@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
-SUMMARY:Reconciliation at St. Jude
+DTSTAMP:20261225T035918Z
+SUMMARY:Confession at St. Jude
 DTSTART;TZID=America/New_York:20261225T071500
 DTEND;TZID=America/New_York:20261225T073000
 RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270324T045959Z
@@ -89,7 +89,7 @@ DESCRIPTION:Before weekday morning Mass.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-45-evedbfe63-20261229@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
+DTSTAMP:20261225T035918Z
 SUMMARY:Rosary at St. Jude
 DTSTART;TZID=America/New_York:20261229T110000
 DTEND;TZID=America/New_York:20261229T120000
@@ -103,7 +103,7 @@ DESCRIPTION:Weather permitting.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-45-you0e24c7-20261227@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
+DTSTAMP:20261225T035918Z
 SUMMARY:PSR (Parish School of Religion) at St. Jude
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T110000

@@ -26,9 +26,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-36-lit344291-20270101@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at St. Joseph Cathedr
- al
+DTSTAMP:20261225T035918Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph Cathedral
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Joseph Cathedral\, St. Joseph Cathedral\, Columbus\, OH
@@ -41,7 +40,7 @@ DESCRIPTION:Holy Day of Obligation\; intention of Rose Crane.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-36-eve585620-20270124@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
+DTSTAMP:20261225T035918Z
 SUMMARY:St. Joseph Cathedral Music Concert with Jim Garvey\, Organist at 
  St. Joseph Cathedral
 DTSTART;TZID=America/New_York:20270124T150000
@@ -56,8 +55,8 @@ DESCRIPTION:Funded in part by Mirolo Charitable Foundation.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-36-cona77005-20261227@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
-SUMMARY:Sacrament of Reconciliation at St. Joseph Cathedral
+DTSTAMP:20261225T035918Z
+SUMMARY:Confession at St. Joseph Cathedral
 DTSTART;TZID=America/New_York:20261227T091500
 DTEND;TZID=America/New_York:20261227T100000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
@@ -70,8 +69,8 @@ DESCRIPTION:Regular weekly confessions.\nSource: St. Joseph Cathedral and
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-36-cona9f860-20261229@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
-SUMMARY:Sacrament of Reconciliation at St. Joseph Cathedral
+DTSTAMP:20261225T035918Z
+SUMMARY:Confession at St. Joseph Cathedral
 DTSTART;TZID=America/New_York:20261229T104500
 DTEND;TZID=America/New_York:20261229T114500
 RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
@@ -84,7 +83,7 @@ DESCRIPTION:Regular weekly confessions.\nSource: St. Joseph Cathedral and
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-36-adoc1c80d-20261230@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
+DTSTAMP:20261225T035918Z
 SUMMARY:Exposition of the Blessed Sacrament with Confessions at St. Josep
  h Cathedral
 DTSTART;TZID=America/New_York:20261230T170000
@@ -99,8 +98,8 @@ DESCRIPTION:Regular weekly exposition.\nSource: St. Joseph Cathedral and
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-36-ado1c6bcc-20261226@bulletin-to-calendar
-DTSTAMP:20261225T035727Z
-SUMMARY:Adoration & Confession at Holy Cross
+DTSTAMP:20261225T035918Z
+SUMMARY:Adoration and Confession at Holy Cross
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323
