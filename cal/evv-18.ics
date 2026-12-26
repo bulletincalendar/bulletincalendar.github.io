@@ -24,73 +24,116 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:EVV-18-eve27f581-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adult Bible Study at Blessed Sacrament
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+LOCATION:Blessed Sacrament\, Blessed Sacrament\, Oakland City\, OH
+DESCRIPTION:Tuesday Bible study\, Central time.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Blessed Sacrament family bulletin\, Dec 
+ 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
+ etin=eCxZziZbhI4%2FaWrfz8F7iTLvJGlfjd7BfSYzU5UwvVHmsdeQ%2FQ%2B4gL3vd7C5B
+ Y2%2F2d8Ge0l1iv3NBAICe%2BelhDxHMGVPO9ep698jAVtUoeI%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:EVV-18-litfb7a69-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:New Year's Eve Mass (Solemnity of Mary\, Vigil) at Blessed Sacram
- ent
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Blessed Sacrament
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:Blessed Sacrament\, Blessed Sacrament\, Oakland City\, OH
-DESCRIPTION:Central time.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Blessed Sacrament family bulletin\, Dec 13\, 2026\, page 2. ht
- tps://bulletins.discovermass.com/download.php?bulletin=8vyx%2BgYLxmMP12w
- 6h0VQJXSt5HTL%2BjeleJDNVmjeaKTy1679u7mDrXB9UQe6EkvoRn145cAJ8PoseaqqjakE8
- PcavBwGfIyeEwBd8LlpOdw%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day Mass\, Central time.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Blessed Sacrament family bulletin\, Dec 27\, 2
+ 026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=e
+ CxZziZbhI4%2FaWrfz8F7iTLvJGlfjd7BfSYzU5UwvVHmsdeQ%2FQ%2B4gL3vd7C5BY2%2F2
+ d8Ge0l1iv3NBAICe%2BelhDxHMGVPO9ep698jAVtUoeI%3D\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-18-lit6b880d-20270101@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
-LOCATION:Blessed Sacrament Family of Parishes
-DESCRIPTION:Sts. Peter & Paul\; Eastern time\; Holy Day of Obligation.\nE
- nd time not printed\, so it is set to 1 hour.\nSource: Blessed Sacrament
-  family bulletin\, Dec 13\, 2026\, page 2. https://bulletins.discovermas
- s.com/download.php?bulletin=8vyx%2BgYLxmMP12w6h0VQJXSt5HTL%2BjeleJDNVmje
- aKTy1679u7mDrXB9UQe6EkvoRn145cAJ8PoseaqqjakE8PcavBwGfIyeEwBd8LlpOdw%3D\n
- Unofficial. Check the bulletin before you go.
+LOCATION:Sts. Peter & Paul
+DESCRIPTION:Holy day Mass\, Eastern time.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Blessed Sacrament family bulletin\, Dec 27\, 2
+ 026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=e
+ CxZziZbhI4%2FaWrfz8F7iTLvJGlfjd7BfSYzU5UwvVHmsdeQ%2FQ%2B4gL3vd7C5BY2%2F2
+ d8Ge0l1iv3NBAICe%2BelhDxHMGVPO9ep698jAVtUoeI%3D\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-18-confc8215-20261227@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+UID:EVV-18-eve1c8c8b-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:First Friday Devotion
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+LOCATION:Sts. Peter & Paul
+DESCRIPTION:Rosary and confessions\, Eastern time.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Blessed Sacrament family bulletin\, D
+ ec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
+ ulletin=eCxZziZbhI4%2FaWrfz8F7iTLvJGlfjd7BfSYzU5UwvVHmsdeQ%2FQ%2B4gL3vd7
+ C5BY2%2F2d8Ge0l1iv3NBAICe%2BelhDxHMGVPO9ep698jAVtUoeI%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-18-cona9ff22-20261227@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
 SUMMARY:Confession at Blessed Sacrament
-DTSTART;TZID=America/New_York:20261227T073000
-DTEND;TZID=America/New_York:20261227T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
 LOCATION:Blessed Sacrament\, Blessed Sacrament\, Oakland City\, OH
-DESCRIPTION:30 min before Sunday Mass.\nSource: Blessed Sacrament family 
- bulletin\, Dec 13\, 2026\, page 2. https://bulletins.discovermass.com/do
- wnload.php?bulletin=8vyx%2BgYLxmMP12w6h0VQJXSt5HTL%2BjeleJDNVmjeaKTy1679
- u7mDrXB9UQe6EkvoRn145cAJ8PoseaqqjakE8PcavBwGfIyeEwBd8LlpOdw%3D\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:30 min before each weekend Mass.\nNo time printed.\nSource: B
+ lessed Sacrament family bulletin\, Dec 27\, 2026\, page 2. https://bulle
+ tins.discovermass.com/download.php?bulletin=eCxZziZbhI4%2FaWrfz8F7iTLvJG
+ lfjd7BfSYzU5UwvVHmsdeQ%2FQ%2B4gL3vd7C5BY2%2F2d8Ge0l1iv3NBAICe%2BelhDxHMG
+ VPO9ep698jAVtUoeI%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-18-conbc8eda-20261226@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+UID:EVV-18-conaa99f7-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
 SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261226T160000
-DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
-LOCATION:Blessed Sacrament Family of Parishes
-DESCRIPTION:Sts. Peter & Paul\; 30 min before Saturday Mass.\nSource: Ble
- ssed Sacrament family bulletin\, Dec 13\, 2026\, page 3. https://bulleti
- ns.discovermass.com/download.php?bulletin=8vyx%2BgYLxmMP12w6h0VQJXSt5HTL
- %2BjeleJDNVmjeaKTy1679u7mDrXB9UQe6EkvoRn145cAJ8PoseaqqjakE8PcavBwGfIyeEw
- Bd8LlpOdw%3D\nUnofficial. Check the bulletin before you go.
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270324
+LOCATION:Sts. Peter & Paul
+DESCRIPTION:30 min before each weekend Mass.\nNo time printed.\nSource: B
+ lessed Sacrament family bulletin\, Dec 27\, 2026\, page 3. https://bulle
+ tins.discovermass.com/download.php?bulletin=eCxZziZbhI4%2FaWrfz8F7iTLvJG
+ lfjd7BfSYzU5UwvVHmsdeQ%2FQ%2B4gL3vd7C5BY2%2F2d8Ge0l1iv3NBAICe%2BelhDxHMG
+ VPO9ep698jAVtUoeI%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-18-con03f4ac-20261227@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261227T103000
-DTEND;TZID=America/New_York:20261227T110000
+UID:EVV-18-evedf2081-20270110@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Sunday School at Blessed Sacrament
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
+LOCATION:Blessed Sacrament\, Blessed Sacrament\, Oakland City\, OH
+DESCRIPTION:Resumes Jan 10.\nNo time printed.\nSource: Blessed Sacrament 
+ family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass
+ .com/download.php?bulletin=eCxZziZbhI4%2FaWrfz8F7iTLvJGlfjd7BfSYzU5UwvVH
+ msdeQ%2FQ%2B4gL3vd7C5BY2%2F2d8Ge0l1iv3NBAICe%2BelhDxHMGVPO9ep698jAVtUoeI
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-18-evea6737b-20270110@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Sunday School
+DTSTART;TZID=America/New_York:20270110T100000
+DTEND;TZID=America/New_York:20270110T110000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
-LOCATION:Blessed Sacrament Family of Parishes
-DESCRIPTION:Sts. Peter & Paul\; 30 min before Sunday Mass.\nSource: Bless
- ed Sacrament family bulletin\, Dec 13\, 2026\, page 3. https://bulletins
- .discovermass.com/download.php?bulletin=8vyx%2BgYLxmMP12w6h0VQJXSt5HTL%2
- BjeleJDNVmjeaKTy1679u7mDrXB9UQe6EkvoRn145cAJ8PoseaqqjakE8PcavBwGfIyeEwBd
- 8LlpOdw%3D\nUnofficial. Check the bulletin before you go.
+LOCATION:Sts. Peter & Paul
+DESCRIPTION:Starting Jan 10\, Eastern time.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Blessed Sacrament family bulletin\, Dec 27\,
+  2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin
+ =eCxZziZbhI4%2FaWrfz8F7iTLvJGlfjd7BfSYzU5UwvVHmsdeQ%2FQ%2B4gL3vd7C5BY2%2
+ F2d8Ge0l1iv3NBAICe%2BelhDxHMGVPO9ep698jAVtUoeI%3D\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 END:VCALENDAR

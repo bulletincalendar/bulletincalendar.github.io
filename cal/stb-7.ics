@@ -24,16 +24,113 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-7-con8ac357-20261226@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:No Confession
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+UID:STB-7-lit1b72d7-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:New Year's Eve Mass at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Francis\, St. Francis of Assisi\, St. Francis of Assisi\, To
+ ronto\, OH
+DESCRIPTION:New Year's Eve Mass schedule.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Toronto Roman Catholic Parishes family bulleti
+ n\, Dec 27\, 2026\, page 1. https://www.sfsjtoronto.com/wp-content/uploa
+ ds/2026/12/December-27-2026-The-Holy-Family-of-Jesus-Mary-Joseph-.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-7-lit367399-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Toronto\, OH
+DESCRIPTION:Holy Day of Obligation\; day of prayer for peace.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Toronto Roman Catholic Par
+ ishes family bulletin\, Dec 27\, 2026\, page 1. https://www.sfsjtoronto.
+ com/wp-content/uploads/2026/12/December-27-2026-The-Holy-Family-of-Jesus
+ -Mary-Joseph-.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-7-eve2cbd32-20270105@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mardi Gras Planning Meeting
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
 LOCATION:Toronto Roman Catholic Parishes Family of Parishes
-DESCRIPTION:No confessions listed for Saturday.\nNo time printed.\nSource
- : Toronto Roman Catholic Parishes family bulletin\, Dec 20\, 2026\, page
-  1. https://www.sfsjtoronto.com/wp-content/uploads/2026/12/December-20-2
- 026-Fourth-Sunday-of-Advent-.pdf\nUnofficial. Check the bulletin before 
- you go.
+DESCRIPTION:Planning meeting in the rectory\; all welcome.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: Toronto Roman Catholic Parish
+ es family bulletin\, Dec 27\, 2026\, page 1. https://www.sfsjtoronto.com
+ /wp-content/uploads/2026/12/December-27-2026-The-Holy-Family-of-Jesus-Ma
+ ry-Joseph-.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-7-eve77d849-20270109@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Nativity Scene Storage at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T110000
+LOCATION:St. Francis\, St. Francis of Assisi\, St. Francis of Assisi\, To
+ ronto\, OH
+DESCRIPTION:Both parishes\; starts at St. Francis\; volunteers needed.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: Toronto Roman Cat
+ holic Parishes family bulletin\, Dec 27\, 2026\, page 2. https://www.sfs
+ jtoronto.com/wp-content/uploads/2026/12/December-27-2026-The-Holy-Family
+ -of-Jesus-Mary-Joseph-.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-7-eve63670c-20270130@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mardi Gras at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270130T180000
+DTEND;TZID=America/New_York:20270130T190000
+LOCATION:St. Francis Church Hall\, St. Francis of Assisi\, St. Francis of
+  Assisi\, Toronto\, OH
+DESCRIPTION:Mardi Gras party in church hall.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Toronto Roman Catholic Parishes family bull
+ etin\, Dec 27\, 2026\, page 1. https://www.sfsjtoronto.com/wp-content/up
+ loads/2026/12/December-27-2026-The-Holy-Family-of-Jesus-Mary-Joseph-.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-7-fel6f2a7e-20270207@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Coffee and Donuts
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:Toronto Roman Catholic Parishes Family of Parishes
+DESCRIPTION:Monthly coffee and donuts resume after January pause.\nNo tim
+ e printed.\nSource: Toronto Roman Catholic Parishes family bulletin\, De
+ c 27\, 2026\, page 1. https://www.sfsjtoronto.com/wp-content/uploads/202
+ 6/12/December-27-2026-The-Holy-Family-of-Jesus-Mary-Joseph-.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-7-eve1fbc1d-20270214@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Super Bowl LXI Pool
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+LOCATION:Toronto Roman Catholic Parishes Family of Parishes
+DESCRIPTION:Squares $20 each\; sales begin the weekend after Jan 3.\nNo t
+ ime printed.\nSource: Toronto Roman Catholic Parishes family bulletin\, 
+ Dec 27\, 2026\, page 1. https://www.sfsjtoronto.com/wp-content/uploads/2
+ 026/12/December-27-2026-The-Holy-Family-of-Jesus-Mary-Joseph-.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-7-con68d176-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261226T103000
+DTEND;TZID=America/New_York:20261226T110000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Toronto\, OH
+DESCRIPTION:Day inferred from layout of schedule.\nListed on this weekday
+  in more than one week\, so shown weekly.\nEnd time not printed\, so it 
+ is set to 30 minutes.\nSource: Toronto Roman Catholic Parishes family bu
+ lletin\, Dec 27\, 2026\, page 1. https://www.sfsjtoronto.com/wp-content/
+ uploads/2026/12/December-27-2026-The-Holy-Family-of-Jesus-Mary-Joseph-.p
+ df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

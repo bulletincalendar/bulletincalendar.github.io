@@ -23,4 +23,147 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-123-eve12de53-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Cruzados at St. Ambrose
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T204500
+LOCATION:St. Ambrose\, St. Ambrose\, Seymour\, OH
+DESCRIPTION:Listed in this week's schedule.\nSource: St. Ambrose family b
+ ulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/b
+ ulletins/01/1328/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-123-evefdb2f4-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Aomenatos de Fe at St. Ambrose
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T193000
+LOCATION:Cafeteria\, St. Ambrose\, St. Ambrose\, Seymour\, OH
+DESCRIPTION:Listed in this week's schedule.\nSource: St. Ambrose family b
+ ulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/b
+ ulletins/01/1328/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-123-eve9210de-20261230@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Legion of Mary at St. Ambrose
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T143000
+LOCATION:St. Ambrose\, St. Ambrose\, Seymour\, OH
+DESCRIPTION:Listed in this week's schedule.\nSource: St. Ambrose family b
+ ulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/b
+ ulletins/01/1328/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-123-litb257c0-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Ambrose
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Ambrose\, St. Ambrose\, Seymour\, OH
+DESCRIPTION:New Year's Eve vigil Mass.\nSource: St. Ambrose family bullet
+ in\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bullet
+ ins/01/1328/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-123-deafddc4c-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Year-End Giving Deadline at St. Ambrose
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Ambrose\, St. Ambrose\, Seymour\, OH
+DESCRIPTION:Gifts received or postmarked by Dec 31 count for 2026.\nNo ti
+ me printed.\nSource: St. Ambrose family bulletin\, Dec 27\, 2026\, page 
+ 2. https://container.parishesonline.com/bulletins/01/1328/20261227B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-123-lit0fd6b8-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Mass at St. Ambrose
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Ambrose\, St. Ambrose\, Seymour\, OH
+DESCRIPTION:New Year's Day holy day Mass.\nSource: St. Ambrose family bul
+ letin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/bul
+ letins/01/1328/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-123-evee5b5d5-20270102@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:ESL Classes at St. Ambrose
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T120000
+LOCATION:Resource Room\, St. Ambrose\, St. Ambrose\, Seymour\, OH
+DESCRIPTION:Saturday ESL classes.\nSource: St. Ambrose family bulletin\, 
+ Dec 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/0
+ 1/1328/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-123-eve019a6b-20270102@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Apostoles de la Palabra Bible Study at St. Ambrose
+DTSTART;TZID=America/New_York:20270102T120000
+DTEND;TZID=America/New_York:20270102T140000
+LOCATION:Resource Room\, St. Ambrose\, St. Ambrose\, Seymour\, OH
+DESCRIPTION:Saturday Bible study.\nSource: St. Ambrose family bulletin\, 
+ Dec 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/0
+ 1/1328/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-123-eve1a861b-20270103@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:OCIA Spanish at St. Ambrose
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T170000
+LOCATION:St. Ambrose\, St. Ambrose\, Seymour\, OH
+DESCRIPTION:Sunday Spanish OCIA session.\nSource: St. Ambrose family bull
+ etin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/bull
+ etins/01/1328/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-123-fel115389-20270109@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Knights of Columbus Christmas Event at St. Ambrose
+DTSTART;TZID=America/New_York:20270109T173000
+DTEND;TZID=America/New_York:20270109T183000
+LOCATION:Parish Center\, St. Ambrose\, St. Ambrose\, Seymour\, OH
+DESCRIPTION:Free\; sign up in Parish Center.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Ambrose family bulletin\, Dec 27\, 2026
+ \, page 2. https://container.parishesonline.com/bulletins/01/1328/202612
+ 27B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-123-confb100d-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. Ambrose
+DTSTART;TZID=America/New_York:20261226T163000
+DTEND;TZID=America/New_York:20261226T171000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH,SA;UNTIL=20270325T045959Z
+LOCATION:St. Ambrose\, St. Ambrose\, Seymour\, OH
+DESCRIPTION:Regular weekly confession times.\nSource: St. Ambrose family 
+ bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline.com/
+ bulletins/01/1328/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-123-adob71ac2-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration at St. Ambrose
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324
+LOCATION:St. Ambrose\, St. Ambrose\, Seymour\, OH
+DESCRIPTION:First Friday of month\; time not printed.\nNo time printed.\n
+ Source: St. Ambrose family bulletin\, Dec 27\, 2026\, page 1. https://co
+ ntainer.parishesonline.com/bulletins/01/1328/20261227B.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

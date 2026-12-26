@@ -24,379 +24,476 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-3-evefdaf82-20261227@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Blood Pressure Screening at St. John Fisher
+UID:S-3-dea39fd45-20261227@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:SGG Advent Giving Tree Drop-Off Deadline at Guardian Angels
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-LOCATION:Gathering Space\, St. John Fisher\, 3227 Church St\, Cincinnati\
+LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
+DESCRIPTION:Last weekend for GA Giving Tree donations.\nNo time printed.\
+ nSource: St. Gregory the Great family bulletin\, Dec 27\, 2026\, page 10
+ . https://bulletins.discovermass.com/download.php?bulletin=86AcKTA4zppGu
+ b6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYz
+ cdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-eve5d6ca0-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:True Devotion to Mary at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20261228T094500
+DTEND;TZID=America/New_York:20261228T104500
+LOCATION:Blessed Mother Room\, Immaculate Heart of Mary\, 7820 Beechmont 
+ Ave\, Cincinnati\, OH 45255
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
+ etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
+ dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
+ SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-evefa1d8a-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Women's Bible Study at Guardian Angels
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+LOCATION:Room B\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 
+ 45230
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
+ etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
+ dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
+ SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-eve26de53-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Pastoral Council at St. John Fisher
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+LOCATION:Conference Room\, St. John Fisher\, 3227 Church St\, Cincinnati\
  , OH 45244
-DESCRIPTION:Held after Sunday Masses.\nNo time printed.\nSource: St. Greg
- ory the Great family bulletin\, Dec 20\, 2026\, page 9. https://bulletin
- s.discovermass.com/download.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BF
- Cqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vaf
- uhVGXs%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
+ etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
+ dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
+ SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-eve4d70ef-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:St. Vincent de Paul at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+LOCATION:St. Matthew East\, Immaculate Heart of Mary\, 7820 Beechmont Ave
+ \, Cincinnati\, OH 45255
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
+ etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
+ dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
+ SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-evee0e6fd-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Intercessory Prayer at Guardian Angels
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+LOCATION:Church\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 
+ 45230
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
+ etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
+ dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
+ SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-eve36e4fd-20261230@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Legion of Mary at Guardian Angels
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T150000
+LOCATION:Room B\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 
+ 45230
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
+ etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
+ dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
+ SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-litcf1e83-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Guardian Angels
 DTSTART;TZID=America/New_York:20261231T153000
 DTEND;TZID=America/New_York:20261231T163000
 LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
 DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Gregory the Great family bulletin\, Dec 20
- \, 2026\, page 4. https://bulletins.discovermass.com/download.php?bullet
- in=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhs
- U4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Check the bulle
- tin before you go.
+ s set to 1 hour.\nSource: St. Gregory the Great family bulletin\, Dec 27
+ \, 2026\, page 11. https://bulletins.discovermass.com/download.php?bulle
+ tin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCp
+ DJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bu
+ lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-lit398829-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. John Fisher
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
-DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Gregory the Great family bulletin\, Dec 20
- \, 2026\, page 4. https://bulletins.discovermass.com/download.php?bullet
- in=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhs
- U4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-3-dea9998ae-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Grade-Level Auction Basket Deadline at Immaculate Heart of Mary
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
- 45255
-DESCRIPTION:Voluntary contributions\; contact grade-level lead.\nNo time 
- printed.\nSource: St. Gregory the Great family bulletin\, Dec 20\, 2026\
- , page 6. https://bulletins.discovermass.com/download.php?bulletin=iqvbf
- 97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMIY2
- ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Check the bulletin befo
- re you go.
+DESCRIPTION:Holy Day vigil\; incense-free Mass.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Gregory the Great family bulletin\, 
+ Dec 27\, 2026\, page 11. https://bulletins.discovermass.com/download.php
+ ?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQj
+ OE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:2026 Tax-Year Donation Deadline
+DTSTAMP:20261226T182822Z
+SUMMARY:Donation Deadline for 2026 Tax Year
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 LOCATION:St. Gregory the Great Family of Parishes
-DESCRIPTION:Gifts must be postmarked or received by church office.\nNo ti
- me printed.\nSource: St. Gregory the Great family bulletin\, Dec 20\, 20
- 26\, page 11. https://bulletins.discovermass.com/download.php?bulletin=i
- qvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uL
- MIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Postmarked or received by church office Dec 31.\nNo time prin
+ ted.\nSource: St. Gregory the Great family bulletin\, Dec 27\, 2026\, pa
+ ge 11. https://bulletins.discovermass.com/download.php?bulletin=86AcKTA4
+ zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjX
+ oQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bulletin befor
+ e you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-lit84d017-20270101@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Solemnity of Mary\, Mother of God at Immaculate Heart of Mary
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Mass at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
  45255
 DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Gregory the Great family bulletin\, Dec 20\, 202
- 6\, page 4. https://bulletins.discovermass.com/download.php?bulletin=iqv
- bf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMI
- Y2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Check the bulletin be
- fore you go.
+ to 1 hour.\nSource: St. Gregory the Great family bulletin\, Dec 27\, 202
+ 6\, page 11. https://bulletins.discovermass.com/download.php?bulletin=86
+ AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJ
+ NfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-lit8f13c7-20270101@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Solemnity of Mary\, Mother of God at St. John Fisher
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Mass at St. John Fisher
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T180000
 LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Gregory the Great family bulletin\, Dec 20\, 202
- 6\, page 4. https://bulletins.discovermass.com/download.php?bulletin=iqv
- bf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMI
- Y2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Check the bulletin be
- fore you go.
+DESCRIPTION:Holy Day\; incense-free Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Gregory the Great family bulletin\, Dec 27
+ \, 2026\, page 11. https://bulletins.discovermass.com/download.php?bulle
+ tin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCp
+ DJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-fel5566d3-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Catholic Men's Prayer Group at St. John Fisher
+DTSTART;TZID=America/New_York:20270101T074500
+DTEND;TZID=America/New_York:20270101T084500
+LOCATION:Nativity Room\, St. John Fisher\, 3227 Church St\, Cincinnati\, 
+ OH 45244
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
+ etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
+ dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
+ SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-eve50aa45-20270106@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Continuing God's Mission for Man at Immaculate Heart of Mary
+DTSTAMP:20261226T182822Z
+SUMMARY:Cor: God's Mission for Man at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270106T193000
 DTEND;TZID=America/New_York:20270106T210000
 LOCATION:Blessed Mother Room\, Immaculate Heart of Mary\, 7820 Beechmont 
  Ave\, Cincinnati\, OH 45255
-DESCRIPTION:Video and discussion on work-family balance.\nSource: St. Gre
- gory the Great family bulletin\, Dec 20\, 2026\, page 8. https://bulleti
- ns.discovermass.com/download.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2B
- FCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45va
- fuhVGXs%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Work-life and family balance discussion and prayer.\nSource: 
+ St. Gregory the Great family bulletin\, Dec 27\, 2026\, page 12. https:/
+ /bulletins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTb
+ XgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFp
+ RN3IeSljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-dea6744be-20270107@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Registration Deadline for Union Terminal Tour
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:St. Gregory the Great Family of Parishes
+DESCRIPTION:Call (513) 232-4009 by Jan 7.\nNo time printed.\nSource: St. 
+ Gregory the Great family bulletin\, Dec 27\, 2026\, page 10. https://bul
+ letins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgji
+ WdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3I
+ eSljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-fele7ef38-20270108@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Father's Team at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270108T060300
 DTEND;TZID=America/New_York:20270108T070300
 LOCATION:St. Matthew Room\, Immaculate Heart of Mary\, 7820 Beechmont Ave
  \, Cincinnati\, OH 45255
-DESCRIPTION:Also GA Conference Room B and SJF Nativity Room.\nSource: St.
-  Gregory the Great family bulletin\, Dec 20\, 2026\, page 8. https://bul
- letins.discovermass.com/download.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgke
- I%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj
- 45vafuhVGXs%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Sunday Mass readings discussion\; also GA and SJF.\nSource: S
+ t. Gregory the Great family bulletin\, Dec 27\, 2026\, page 12. https://
+ bulletins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbX
+ gjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpR
+ N3IeSljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-3-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Men's Ignatian Weekend Retreat
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-LOCATION:St. Gregory the Great Family of Parishes
-DESCRIPTION:Silent retreat through Jan 10 at Jesuit Spiritual Center\, Mi
- lford.\nNo time printed.\nSource: St. Gregory the Great family bulletin\
- , Dec 20\, 2026\, page 8. https://bulletins.discovermass.com/download.ph
- p?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7Td
- NawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-3-dead64924-20270115@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Auction Donations Due at Immaculate Heart of Mary
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-LOCATION:Parish Office\, Immaculate Heart of Mary\, 7820 Beechmont Ave\, 
- Cincinnati\, OH 45255
-DESCRIPTION:For 2027 IHM Mardi Gras Gala.\nNo time printed.\nSource: St. 
- Gregory the Great family bulletin\, Dec 20\, 2026\, page 6. https://bull
- etins.discovermass.com/download.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI
- %2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj4
- 5vafuhVGXs%3D\nUnofficial. Check the bulletin before you go.
+UID:S-3-youd277db-20270114@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Young Women's Faith & Fellowship at Guardian Angels
+DTSTART;TZID=America/New_York:20270114T201500
+DTEND;TZID=America/New_York:20270114T211500
+LOCATION:Room B\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 
+ 45230
+DESCRIPTION:Source: St. Gregory the Great family bulletin\, Dec 27\, 2026
+ \, page 12. https://bulletins.discovermass.com/download.php?bulletin=86A
+ cKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJN
+ fEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-evee6b4b5-20270121@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Union Terminal Rotunda Tour
 DTSTART;TZID=America/New_York:20270121T110000
 DTEND;TZID=America/New_York:20270121T123000
 LOCATION:St. Gregory the Great Family of Parishes
-DESCRIPTION:60+ group\; free\, limited to 40\; parking $6.\nSource: St. G
- regory the Great family bulletin\, Dec 20\, 2026\, page 10. https://bull
- etins.discovermass.com/download.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI
- %2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj4
- 5vafuhVGXs%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Free SGG 60+ tour\; limited to 40 people.\nSource: St. Gregor
+ y the Great family bulletin\, Dec 27\, 2026\, page 10. https://bulletins
+ .discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%
+ 2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNE
+ QWluShk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-3-felc594c2-20270122@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Knights of Columbus Euchre Tournament at Immaculate Heart of Mary
-DTSTART;TZID=America/New_York:20270122T190000
-DTEND;TZID=America/New_York:20270122T200000
+UID:S-3-eveca74fc-20270218@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Reflect Synod Town Hall at Guardian Angels
+DTSTART;TZID=America/New_York:20270218T190000
+DTEND;TZID=America/New_York:20270218T200000
+LOCATION:Undercroft\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\,
+  OH 45230
+DESCRIPTION:Parish synodal conversation.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Gregory the Great family bulletin\, Dec 27\
+ , 2026\, page 10. https://bulletins.discovermass.com/download.php?bullet
+ in=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpD
+ JWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-evee70e83-20270220@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Reflect Synod Town Hall at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270220T090000
+DTEND;TZID=America/New_York:20270220T100000
 LOCATION:Heritage Hall\, Immaculate Heart of Mary\, 7820 Beechmont Ave\, 
  Cincinnati\, OH 45255
-DESCRIPTION:Doors 6:30 pm\; $15 entry\; RSVP Tom Geers.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Gregory the Great family bul
- letin\, Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/down
- load.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGT
- xvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. 
- Check the bulletin before you go.
+DESCRIPTION:Parish synodal conversation.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Gregory the Great family bulletin\, Dec 27\
+ , 2026\, page 10. https://bulletins.discovermass.com/download.php?bullet
+ in=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpD
+ JWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-3-fel9770c5-20270123@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Knights of Columbus Euchre Tournament at Immaculate Heart of Mary
-DTSTART;TZID=America/New_York:20270123T190000
-DTEND;TZID=America/New_York:20270123T200000
-LOCATION:Heritage Hall\, Immaculate Heart of Mary\, 7820 Beechmont Ave\, 
- Cincinnati\, OH 45255
-DESCRIPTION:Doors 6:30 pm\; $15 entry\; second night.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Gregory the Great family bulle
- tin\, Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/downlo
- ad.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxv
- ZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Ch
- eck the bulletin before you go.
+UID:S-3-eve30841b-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Tuesday at 10 Bible Study at St. John Fisher
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T110000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:Resurrection Room\, St. John Fisher\, 3227 Church St\, Cincinnat
+ i\, OH 45244
+DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Gregory the Great family bulletin\, Dec 27\, 2026\, 
+ page 12. https://bulletins.discovermass.com/download.php?bulletin=86AcKT
+ A4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEK
+ jXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-3-eve5b1e2b-20270206@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:2027 IHM Mardi Gras Gala at Immaculate Heart of Mary
-DTSTART;TZID=America/New_York:20270206T180000
-DTEND;TZID=America/New_York:20270206T190000
-LOCATION:Little Miami Brewing Event Center\, Immaculate Heart of Mary\, 7
- 820 Beechmont Ave\, Cincinnati\, OH 45255
-DESCRIPTION:Proceeds fund IHM teacher and staff recognition bonuses.\nEnd
-  time not printed\, so it is set to 1 hour.\nSource: St. Gregory the Gre
- at family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discoverm
- ass.com/download.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9x
- JvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\n
- Unofficial. Check the bulletin before you go.
+UID:S-3-conbf9b17-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
+ 45255
+DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
+ ily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.co
+ m/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZds
+ yf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-3-ado634e02-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Adoration at Guardian Angels
-DTSTART;TZID=America/New_York:20261231T190000
-DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
-LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
-DESCRIPTION:Weekly adoration.\nSource: St. Gregory the Great family bulle
- tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
- d.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZ
- H7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-3-ado0e6583-20270101@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Adoration at Guardian Angels
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T200000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
-LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
-DESCRIPTION:First Friday adoration.\nSource: St. Gregory the Great family
-  bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/d
- ownload.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vz
- kGTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficia
- l. Check the bulletin before you go.
+UID:S-3-conf08d78-20261230@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. John Fisher
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
+DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
+ ily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.co
+ m/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZds
+ yf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-con31558a-20261226@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Confession at Guardian Angels
 DTSTART;TZID=America/New_York:20261226T140000
 DTEND;TZID=America/New_York:20261226T150000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
-DESCRIPTION:Weekly reconciliation.\nSource: St. Gregory the Great family 
- bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/do
- wnload.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzk
- GTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-3-ado051bd7-20261229@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Adoration at Immaculate Heart of Mary
-DTSTART;TZID=America/New_York:20261229T060000
-DTEND;TZID=America/New_York:20261229T220000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
-LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
- 45255
-DESCRIPTION:Exposition\; Adoration Chapel open daily.\nSource: St. Gregor
- y the Great family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.
- discovermass.com/download.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCq
- lrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuh
- VGXs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-3-conbf9b17-20261229@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Confession at Immaculate Heart of Mary
-DTSTART;TZID=America/New_York:20261229T183000
-DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
-LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
- 45255
-DESCRIPTION:Weekly reconciliation.\nSource: St. Gregory the Great family 
- bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/do
- wnload.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzk
- GTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
+ ily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.co
+ m/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZds
+ yf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-con8e7e89-20261226@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Confession at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
  45255
-DESCRIPTION:Weekly reconciliation.\nSource: St. Gregory the Great family 
- bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/do
- wnload.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzk
- GTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
+ ily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.co
+ m/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZds
+ yf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-ado634e02-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration at Guardian Angels
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
+DESCRIPTION:Regular weekly adoration.\nSource: St. Gregory the Great fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsy
+ f%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-ado0e6583-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration at Guardian Angels
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T200000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
+LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
+DESCRIPTION:First Friday adoration.\nSource: St. Gregory the Great family
+  bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%
+ 2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-ado051bd7-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Exposition and Adoration at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20261229T060000
+DTEND;TZID=America/New_York:20261229T220000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:Church\, Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinn
+ ati\, OH 45255
+DESCRIPTION:Exposition in church.\nSource: St. Gregory the Great family b
+ ulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2B
+ PAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-adof70b3f-20261230@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Adoration at St. John Fisher
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
-DESCRIPTION:Weekly adoration.\nSource: St. Gregory the Great family bulle
- tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
- d.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZ
- H7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Che
- ck the bulletin before you go.
+DESCRIPTION:Regular weekly adoration.\nSource: St. Gregory the Great fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsy
+ f%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-3-conf08d78-20261230@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Confession at St. John Fisher
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
-LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
-DESCRIPTION:Weekly reconciliation.\nSource: St. Gregory the Great family 
- bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/do
- wnload.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzk
- GTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-3-evea70b6d-20270104@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Monday Nights with the Chosen\, Season 4 at St. John Fisher
+UID:S-3-felf61bdc-20270104@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Monday Nights with the Chosen at St. John Fisher
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270223T045959Z
 LOCATION:Resurrection Room\, St. John Fisher\, 3227 Church St\, Cincinnat
  i\, OH 45244
-DESCRIPTION:Starts Jan 4\; RSVP angelm@sjfchurch.org.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Gregory the Great family bulle
- tin\, Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/downlo
- ad.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxv
- ZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:Starting Jan 4\; through Feb 22\; RSVP requested.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Gregory the Great fami
+ ly bulletin\, Dec 27\, 2026\, page 8. https://bulletins.discovermass.com
+ /download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsy
+ f%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-3-fel49e0b9-20270112@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+UID:S-3-eve4c5d1a-20270112@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Messiah Bible Study at St. John Fisher
+DTSTART;TZID=America/New_York:20270112T100000
+DTEND;TZID=America/New_York:20270112T113000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
+DESCRIPTION:Starting Jan 12\; eight sessions.\nSource: St. Gregory the Gr
+ eat family bulletin\, Dec 27\, 2026\, page 8. https://bulletins.discover
+ mass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw
+ 9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-evec7426d-20270112@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
 SUMMARY:Faith Forward at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T203000
 RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270325T045959Z
 LOCATION:St. Matthew Room\, IHM Welcome Center\, Immaculate Heart of Mary
  \, 7820 Beechmont Ave\, Cincinnati\, OH 45255
-DESCRIPTION:Women's faith series\; contact Rosanne Thomas.\nSource: St. G
- regory the Great family bulletin\, Dec 20\, 2026\, page 8. https://bulle
- tins.discovermass.com/download.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%
- 2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45
- vafuhVGXs%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Women's series\; starting Jan 12 through May.\nSource: St. Gr
+ egory the Great family bulletin\, Dec 27\, 2026\, page 8. https://bullet
+ ins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdV
+ aU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSl
+ jNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-3-youbf1f9a-20261230@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Young Women's Faith & Fellowship at Guardian Angels
-DTSTART;TZID=America/New_York:20261230T201500
-DTEND;TZID=America/New_York:20261230T211500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270114T045959Z
+UID:S-3-you8a411d-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Young Men's Faith & Fellowship at Guardian Angels
+DTSTART;TZID=America/New_York:20261228T200000
+DTEND;TZID=America/New_York:20261228T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270112T045959Z
 LOCATION:Room B\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 
  45230
-DESCRIPTION:womensfaith@gaparish.org.\nListed on this weekday in more tha
- n one week\, so shown weekly.\nSource: St. Gregory the Great family bull
- etin\, Dec 20\, 2026\, page 8. https://bulletins.discovermass.com/downlo
- ad.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxv
- ZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:Topic: The Cornerstone.\nListed on this weekday in more than 
+ one week\, so shown weekly.\nSource: St. Gregory the Great family bullet
+ in\, Dec 27\, 2026\, page 12. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdv
+ vquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

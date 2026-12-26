@@ -23,4 +23,78 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-33-lit5c831b-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Mass at Notre Dame
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Notre Dame Campus\, Notre Dame\, Notre Dame\, Michigan City\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Mary\, Mother of Mercy family bulletin\, Dec 27\, 20
+ 26\, page 5. https://container.parishesonline.com/bulletins/01/2066/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-33-lit3039bf-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Mass at Notre Dame
+DTSTART;TZID=America/New_York:20270101T160000
+DTEND;TZID=America/New_York:20270101T170000
+LOCATION:Notre Dame Campus\, Notre Dame\, Notre Dame\, Michigan City\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Mary\, Mother of Mercy family bulletin\, Dec 27\, 20
+ 26\, page 5. https://container.parishesonline.com/bulletins/01/2066/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-33-eve9523ff-20270120@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mass and March for Life
+DTSTART;TZID=America/New_York:20270120T070000
+DTEND;TZID=America/New_York:20270120T173000
+LOCATION:Depart Our Lady Queen of Martyrs\, Merrillville
+DESCRIPTION:Diocese of Gary\; register at dcgary.org\; $40.\nSource: Mary
+ \, Mother of Mercy family bulletin\, Dec 27\, 2026\, page 5. https://con
+ tainer.parishesonline.com/bulletins/01/2066/20261227B.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-33-evea70aac-20270206@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mardi Gras Gala at Notre Dame
+DTSTART;TZID=America/New_York:20270206T180000
+DTEND;TZID=America/New_York:20270206T190000
+LOCATION:Grand Beach Village Clubhouse\, New Buffalo MI\, Notre Dame\, No
+ tre Dame\, Michigan City\, OH
+DESCRIPTION:Notre Dame Catholic School fundraiser\; tickets on sale soon.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: Mary\, Mother 
+ of Mercy family bulletin\, Dec 27\, 2026\, page 9. https://container.par
+ ishesonline.com/bulletins/01/2066/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-33-conbaa058-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at Notre Dame
+DTSTART;TZID=America/New_York:20261226T144500
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Notre Dame Campus\, Notre Dame\, Notre Dame\, Michigan City\, OH
+DESCRIPTION:Source: Mary\, Mother of Mercy family bulletin\, Dec 27\, 202
+ 6\, page 1. https://container.parishesonline.com/bulletins/01/2066/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-33-conc7d133-20261227@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at Notre Dame
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T094500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:Notre Dame Campus\, Notre Dame\, Notre Dame\, Michigan City\, OH
+DESCRIPTION:Source: Mary\, Mother of Mercy family bulletin\, Dec 27\, 202
+ 6\, page 1. https://container.parishesonline.com/bulletins/01/2066/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

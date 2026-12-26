@@ -23,4 +23,92 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-70-lit933f68-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mass\, Seventh Day Within Octave of Nativity at St. Peter
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T100000
+LOCATION:St. Peter\, St. Peter\, Fort Wayne\, OH
+DESCRIPTION:Intention: Teddy Kilkis.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, page 4.
+  https://container.parishesonline.com/bulletins/01/0064/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-70-litdda216-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God at St. Peter
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Peter\, St. Peter\, Fort Wayne\, OH
+DESCRIPTION:Intention: People of the Parish.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Peter family bulletin\, Dec 27\, 2026\,
+  page 4. https://container.parishesonline.com/bulletins/01/0064/20261227
+ B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-70-evec5eca1-20270109@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Faith Formation at St. Peter
+DTSTART;TZID=America/New_York:20270109T093000
+DTEND;TZID=America/New_York:20270109T103000
+LOCATION:St. Peter\, St. Peter\, Fort Wayne\, OH
+DESCRIPTION:Moved from first Saturday\; Mass at 9:00 am.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Peter family bulletin\, Dec
+  27\, 2026\, page 5. https://container.parishesonline.com/bulletins/01/0
+ 064/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-70-con70a494-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. Peter
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270324
+LOCATION:St. Peter\, St. Peter\, Fort Wayne\, OH
+DESCRIPTION:30 min before weekday Masses\, or by appointment.\nNo time pr
+ inted.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, page 1. http
+ s://container.parishesonline.com/bulletins/01/0064/20261227B.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-70-con16a470-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. Peter
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270324
+LOCATION:St. Peter\, St. Peter\, Fort Wayne\, OH
+DESCRIPTION:1 hour before weekend Masses\, or by appointment.\nNo time pr
+ inted.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, page 1. http
+ s://container.parishesonline.com/bulletins/01/0064/20261227B.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-70-adoc509cf-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration at St. Peter
+DTSTART;TZID=America/New_York:20261229T080000
+DTEND;TZID=America/New_York:20261229T090000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:St. Peter\, St. Peter\, Fort Wayne\, OH
+DESCRIPTION:Canceled until February while Fr. Bartholomew travels.\nSourc
+ e: St. Peter family bulletin\, Dec 27\, 2026\, page 5. https://container
+ .parishesonline.com/bulletins/01/0064/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-70-ado69ff73-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration at St. Peter
+DTSTART;TZID=America/New_York:20261229T093000
+DTEND;TZID=America/New_York:20261229T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:St. Peter\, St. Peter\, Fort Wayne\, OH
+DESCRIPTION:Canceled until February while Fr. Bartholomew travels.\nSourc
+ e: St. Peter family bulletin\, Dec 27\, 2026\, page 5. https://container
+ .parishesonline.com/bulletins/01/0064/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
 END:VCALENDAR

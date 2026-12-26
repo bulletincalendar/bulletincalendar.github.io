@@ -23,4 +23,115 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-35-con361fe8-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. Margaret Mary
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+LOCATION:St. Margaret Mary\, St. Margaret Mary\, Terre Haute\, OH
+DESCRIPTION:Saturday reconciliation.\nEnd time not printed\, so it is set
+  to 30 minutes.\nSource: St. Margaret Mary family bulletin\, Dec 27\, 20
+ 26\, page 1. https://container.parishesonline.com/bulletins/01/2061/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-35-con8ac357-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+LOCATION:St. Patrick
+DESCRIPTION:After Saturday 6:00 PM Mass.\nNo time printed.\nSource: St. M
+ argaret Mary family bulletin\, Dec 27\, 2026\, page 1. https://container
+ .parishesonline.com/bulletins/01/2061/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-35-eve8924a0-20261227@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Organ Concert: Nate Pultorak\, Organist
+DTSTART;TZID=America/New_York:20261227T150000
+DTEND;TZID=America/New_York:20261227T160000
+LOCATION:St. Joseph University Parish\, 115 S. 5Th St.
+DESCRIPTION:Free will offering.\nSource: St. Margaret Mary family bulleti
+ n\, Dec 27\, 2026\, page 5. https://container.parishesonline.com/bulleti
+ ns/01/2061/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-35-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:New Year's Day Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Patrick
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Margaret Mary family bulletin\, Dec 27\, 2026\, page 1. h
+ ttps://container.parishesonline.com/bulletins/01/2061/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-35-lit7881fe-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:New Year's Day Mass at St. Margaret Mary
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Margaret Mary\, St. Margaret Mary\, Terre Haute\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Margaret Mary family bulletin\, Dec 27\, 2026\, page 1. h
+ ttps://container.parishesonline.com/bulletins/01/2061/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-35-dea22c079-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Early Bulletin Deadline at St. Margaret Mary
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Margaret Mary\, St. Margaret Mary\, Terre Haute\, OH
+DESCRIPTION:For the Jan 10 bulletin.\nNo time printed.\nSource: St. Marga
+ ret Mary family bulletin\, Dec 27\, 2026\, page 3. https://container.par
+ ishesonline.com/bulletins/01/2061/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-35-dea064578-20270105@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Pro-Life Billboard Requests Due
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+LOCATION:St. Margaret Mary Family of Parishes
+DESCRIPTION:Billboards posted Jan 22\, 2027.\nNo time printed.\nSource: S
+ t. Margaret Mary family bulletin\, Dec 27\, 2026\, page 5. https://conta
+ iner.parishesonline.com/bulletins/01/2061/20261227B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-35-lit277ffe-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Communion Service
+DTSTART;TZID=America/New_York:20261228T071500
+DTEND;TZID=America/New_York:20261228T081500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20270101T071500
+LOCATION:St. Patrick
+DESCRIPTION:No Communion Service on Jan 1.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Margaret Mary family bulletin\, Dec 27\, 
+ 2026\, page 1. https://container.parishesonline.com/bulletins/01/2061/20
+ 261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-35-adofe72eb-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20261226T100000
+DTEND;TZID=America/New_York:20261226T110000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:St. Patrick
+DESCRIPTION:Saturday adoration.\nListed on this weekday in more than one 
+ week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Margaret Mary family bulletin\, Dec 27\, 2026\, page 1. htt
+ ps://container.parishesonline.com/bulletins/01/2061/20261227B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

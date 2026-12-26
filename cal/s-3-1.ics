@@ -24,116 +24,200 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:S-3-dea39fd45-20261227@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:SGG Advent Giving Tree Drop-Off Deadline at Guardian Angels
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
+DESCRIPTION:Last weekend for GA Giving Tree donations.\nNo time printed.\
+ nSource: St. Gregory the Great family bulletin\, Dec 27\, 2026\, page 10
+ . https://bulletins.discovermass.com/download.php?bulletin=86AcKTA4zppGu
+ b6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYz
+ cdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-evefa1d8a-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Women's Bible Study at Guardian Angels
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+LOCATION:Room B\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 
+ 45230
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
+ etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
+ dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
+ SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-evee0e6fd-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Intercessory Prayer at Guardian Angels
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+LOCATION:Church\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 
+ 45230
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
+ etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
+ dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
+ SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-eve36e4fd-20261230@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Legion of Mary at Guardian Angels
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T150000
+LOCATION:Room B\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 
+ 45230
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
+ etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
+ dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
+ SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:S-3-litcf1e83-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Guardian Angels
 DTSTART;TZID=America/New_York:20261231T153000
 DTEND;TZID=America/New_York:20261231T163000
 LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
 DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Gregory the Great family bulletin\, Dec 20
- \, 2026\, page 4. https://bulletins.discovermass.com/download.php?bullet
- in=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhs
- U4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Check the bulle
- tin before you go.
+ s set to 1 hour.\nSource: St. Gregory the Great family bulletin\, Dec 27
+ \, 2026\, page 11. https://bulletins.discovermass.com/download.php?bulle
+ tin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCp
+ DJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bu
+ lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:2026 Tax-Year Donation Deadline
+DTSTAMP:20261226T182822Z
+SUMMARY:Donation Deadline for 2026 Tax Year
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 LOCATION:St. Gregory the Great Family of Parishes
-DESCRIPTION:Gifts must be postmarked or received by church office.\nNo ti
- me printed.\nSource: St. Gregory the Great family bulletin\, Dec 20\, 20
- 26\, page 11. https://bulletins.discovermass.com/download.php?bulletin=i
- qvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uL
- MIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Check the bulletin 
+DESCRIPTION:Postmarked or received by church office Dec 31.\nNo time prin
+ ted.\nSource: St. Gregory the Great family bulletin\, Dec 27\, 2026\, pa
+ ge 11. https://bulletins.discovermass.com/download.php?bulletin=86AcKTA4
+ zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjX
+ oQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-dea6744be-20270107@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Registration Deadline for Union Terminal Tour
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:St. Gregory the Great Family of Parishes
+DESCRIPTION:Call (513) 232-4009 by Jan 7.\nNo time printed.\nSource: St. 
+ Gregory the Great family bulletin\, Dec 27\, 2026\, page 10. https://bul
+ letins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgji
+ WdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3I
+ eSljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-youd277db-20270114@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Young Women's Faith & Fellowship at Guardian Angels
+DTSTART;TZID=America/New_York:20270114T201500
+DTEND;TZID=America/New_York:20270114T211500
+LOCATION:Room B\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 
+ 45230
+DESCRIPTION:Source: St. Gregory the Great family bulletin\, Dec 27\, 2026
+ \, page 12. https://bulletins.discovermass.com/download.php?bulletin=86A
+ cKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJN
+ fEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bulletin 
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-3-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Men's Ignatian Weekend Retreat
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-LOCATION:St. Gregory the Great Family of Parishes
-DESCRIPTION:Silent retreat through Jan 10 at Jesuit Spiritual Center\, Mi
- lford.\nNo time printed.\nSource: St. Gregory the Great family bulletin\
- , Dec 20\, 2026\, page 8. https://bulletins.discovermass.com/download.ph
- p?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7Td
- NawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-3-evee6b4b5-20270121@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Union Terminal Rotunda Tour
 DTSTART;TZID=America/New_York:20270121T110000
 DTEND;TZID=America/New_York:20270121T123000
 LOCATION:St. Gregory the Great Family of Parishes
-DESCRIPTION:60+ group\; free\, limited to 40\; parking $6.\nSource: St. G
- regory the Great family bulletin\, Dec 20\, 2026\, page 10. https://bull
- etins.discovermass.com/download.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI
- %2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj4
- 5vafuhVGXs%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Free SGG 60+ tour\; limited to 40 people.\nSource: St. Gregor
+ y the Great family bulletin\, Dec 27\, 2026\, page 10. https://bulletins
+ .discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%
+ 2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNE
+ QWluShk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-eveca74fc-20270218@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Reflect Synod Town Hall at Guardian Angels
+DTSTART;TZID=America/New_York:20270218T190000
+DTEND;TZID=America/New_York:20270218T200000
+LOCATION:Undercroft\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\,
+  OH 45230
+DESCRIPTION:Parish synodal conversation.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Gregory the Great family bulletin\, Dec 27\
+ , 2026\, page 10. https://bulletins.discovermass.com/download.php?bullet
+ in=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpD
+ JWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-3-con31558a-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at Guardian Angels
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T150000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
+DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
+ ily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.co
+ m/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZds
+ yf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-ado634e02-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Adoration at Guardian Angels
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
-DESCRIPTION:Weekly adoration.\nSource: St. Gregory the Great family bulle
- tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
- d.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZ
- H7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Che
- ck the bulletin before you go.
+DESCRIPTION:Regular weekly adoration.\nSource: St. Gregory the Great fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsy
+ f%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-ado0e6583-20270101@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Adoration at Guardian Angels
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T200000
 RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
 DESCRIPTION:First Friday adoration.\nSource: St. Gregory the Great family
-  bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/d
- ownload.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vz
- kGTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficia
- l. Check the bulletin before you go.
+  bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%
+ 2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-3-con31558a-20261226@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Confession at Guardian Angels
-DTSTART;TZID=America/New_York:20261226T140000
-DTEND;TZID=America/New_York:20261226T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
-LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
-DESCRIPTION:Weekly reconciliation.\nSource: St. Gregory the Great family 
- bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/do
- wnload.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzk
- GTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-3-youbf1f9a-20261230@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Young Women's Faith & Fellowship at Guardian Angels
-DTSTART;TZID=America/New_York:20261230T201500
-DTEND;TZID=America/New_York:20261230T211500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270114T045959Z
+UID:S-3-you8a411d-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Young Men's Faith & Fellowship at Guardian Angels
+DTSTART;TZID=America/New_York:20261228T200000
+DTEND;TZID=America/New_York:20261228T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270112T045959Z
 LOCATION:Room B\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 
  45230
-DESCRIPTION:womensfaith@gaparish.org.\nListed on this weekday in more tha
- n one week\, so shown weekly.\nSource: St. Gregory the Great family bull
- etin\, Dec 20\, 2026\, page 8. https://bulletins.discovermass.com/downlo
- ad.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxv
- ZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:Topic: The Cornerstone.\nListed on this weekday in more than 
+ one week\, so shown weekly.\nSource: St. Gregory the Great family bullet
+ in\, Dec 27\, 2026\, page 12. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiWdVaU%2FhBsRzJw9HeyZdsyf%2BPAdv
+ vquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3IeSljNEQWluShk%3D\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

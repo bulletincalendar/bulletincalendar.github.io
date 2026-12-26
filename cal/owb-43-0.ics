@@ -25,28 +25,40 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-43-lit42c7b5-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Columba
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Columba family bulletin\, Dec 20\, 2026\, page 5. https:/
- /files.ecatholic.com/15043/bulletins/20261220.pdf\nUnofficial. Check the
-  bulletin before you go.
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Columba family bulletin\, Dec 27\, 2026\, page 4. h
+ ttps://files.ecatholic.com/15043/bulletins/20261227.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-43-fel754021-20270103@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Donut Sunday at St. Columba
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ olumba family bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic
+ .com/15043/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-43-evea10058-20261227@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Adult Scripture Study at St. Columba
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270103T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
 LOCATION:St. Columba\, St. Columba\, Lewisport\, OH
-DESCRIPTION:Sunday adult scripture study.\nListed on this weekday in more
-  than one week\, so shown weekly.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. Columba family bulletin\, Dec 20\, 2026\, page 4.
-  https://files.ecatholic.com/15043/bulletins/20261220.pdf\nUnofficial. C
- heck the bulletin before you go.
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Columba 
+ family bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/15
+ 043/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go
+ .
 END:VEVENT
 END:VCALENDAR

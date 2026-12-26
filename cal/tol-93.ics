@@ -23,4 +23,18 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-93-con39bf31-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Toledo\, OH
+DESCRIPTION:Or any time\, just ask the Priest.\nSource: Sts. Peter and Pa
+ ul family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discoverm
+ ass.com/download.php?bulletin=ykbGnXOqK%2FNxQKlWzht8dQ0rYpQILvIHHBaWReUE
+ BqTFdhpiaAADlVSwwWzxMI8G6trgWF3jBBbZZDWRepDEAyXpt3aby3M30MLzkNYrd4U%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

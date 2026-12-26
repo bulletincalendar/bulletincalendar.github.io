@@ -24,60 +24,58 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-8-eve167954-20261229@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Belmont County District Library Bookmobile at St. Frances Cabrini
-DTSTART;TZID=America/New_York:20261229T104500
-DTEND;TZID=America/New_York:20261229T114500
-LOCATION:Church Parking Lot\, St. Frances Cabrini\, St. Frances Cabrini\,
-  Colerain\, OH
-DESCRIPTION:Community bookmobile visit.\nSource: St. Mary Church St. Clai
- rsville with St. Frances Cabrini Colerain family bulletin\, Dec 20\, 202
- 6\, page 5. https://files.ecatholic.com/25518/bulletins/20261220.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:STB-8-litd7e7c9-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:New Year's Eve Mass (Solemnity of Mary) at St. Frances Cabrini
+DTSTAMP:20261226T182822Z
+SUMMARY:Mass at St. Frances Cabrini
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
-LOCATION:Church\, St. Frances Cabrini\, St. Frances Cabrini\, Colerain\, 
- OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Mary Church St. Clairsville with St. Frances Cabrini Cole
- rain family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.c
- om/25518/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
- ou go.
+LOCATION:St. Frances Cabrini\, St. Frances Cabrini\, Colerain\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God\; Bill Soos.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Mary Church St. Clairsvil
+ le with St. Frances Cabrini Colerain family bulletin\, Dec 27\, 2026\, p
+ age 2. https://files.ecatholic.com/25518/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:STB-8-eve618b65-20270110@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+UID:STB-8-fela8d22f-20270110@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
 SUMMARY:Snow Day Getaway at St. Frances Cabrini
 DTSTART;TZID=America/New_York:20270110T130000
 DTEND;TZID=America/New_York:20270110T140000
 LOCATION:The Gathering Center\, St. Frances Cabrini\, St. Frances Cabrini
  \, Colerain\, OH
-DESCRIPTION:Parish event.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Mary Church St. Clairsville with St. Frances Cabrini Coler
- ain family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.co
- m/25518/bulletins/20261220.pdf\nUnofficial. Check the bulletin before yo
- u go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary Church St. Clairsville with St. Frances Cabrini Colerain family bull
+ etin\, Dec 27\, 2026\, page 9. https://files.ecatholic.com/25518/bulleti
+ ns/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-8-fel664c53-20270120@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Knights of Columbus Christmas Party at St. Frances Cabrini
+DTSTART;TZID=America/New_York:20270120T180000
+DTEND;TZID=America/New_York:20270120T190000
+LOCATION:The Gathering Center\, St. Frances Cabrini\, St. Frances Cabrini
+ \, Colerain\, OH
+DESCRIPTION:Council #11195.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Mary Church St. Clairsville with St. Frances Cabrini Col
+ erain family bulletin\, Dec 27\, 2026\, page 9. https://files.ecatholic.
+ com/25518/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-con913005-20261226@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Confession at St. Frances Cabrini
 DTSTART;TZID=America/New_York:20261226T180000
 DTEND;TZID=America/New_York:20261226T183000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270103T045959Z
-LOCATION:Church\, St. Frances Cabrini\, St. Frances Cabrini\, Colerain\, 
- OH
-DESCRIPTION:Before Sunday Vigil Mass.\nStart time worked out from the Mas
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:St. Frances Cabrini\, St. Frances Cabrini\, Colerain\, OH
+DESCRIPTION:Before Sunday vigil Mass.\nStart time worked out from the Mas
  s time printed. Listed on this weekday in more than one week\, so shown 
  weekly.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St.
   Mary Church St. Clairsville with St. Frances Cabrini Colerain family bu
- lletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/25518/bulle
- tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+ lletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/25518/bulle
+ tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

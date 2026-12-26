@@ -23,4 +23,60 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-53-litbdc262-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, the Holy Mother of God - Holy Day of Obligation at St. Mar
+ y Mother of God
+DTSTART;TZID=America/New_York:20270101T104500
+DTEND;TZID=America/New_York:20270101T114500
+LOCATION:St. Mary Mother of God\, St. Mary Mother of God\, Fort Wayne\, O
+ H
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Mary Mother of God family bulletin\, Dec 27
+ \, 2026\, page 3. https://container.parishesonline.com/bulletins/01/0015
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-53-fel3e9263-20270110@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Annual Parish Potluck at St. Mary Mother of God
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Mary Mother of God\, St. Mary Mother of God\, Fort Wayne\, O
+ H
+DESCRIPTION:Bring a dish to share\; drinks provided.\nNo time printed.\nS
+ ource: St. Mary Mother of God family bulletin\, Dec 27\, 2026\, page 3. 
+ https://container.parishesonline.com/bulletins/01/0015/20261227B.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-53-youa7e480-20270103@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary's Kids at St. Mary Mother of God
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261227T093000
+LOCATION:St. Mary Mother of God\, St. Mary Mother of God\, Fort Wayne\, O
+ H
+DESCRIPTION:No class Dec 27\; classes resume Jan 3.\nSource: St. Mary Mot
+ her of God family bulletin\, Dec 27\, 2026\, page 1. https://container.p
+ arishesonline.com/bulletins/01/0015/20261227B.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-53-evec4b9d9-20270103@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Parish Pastoral Council at St. Mary Mother of God
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324
+LOCATION:St. Mary Mother of God\, St. Mary Mother of God\, Fort Wayne\, O
+ H
+DESCRIPTION:Meets Jan\, Mar\, May\, Nov after Mass.\nNo time printed.\nSo
+ urce: St. Mary Mother of God family bulletin\, Dec 27\, 2026\, page 1. h
+ ttps://container.parishesonline.com/bulletins/01/0015/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

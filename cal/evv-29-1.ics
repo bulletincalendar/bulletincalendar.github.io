@@ -23,4 +23,124 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:EVV-29-ado85e0f2-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration and Confession at St. Henry
+DTSTART;TZID=America/New_York:20261228T070000
+DTEND;TZID=America/New_York:20261228T080000
+LOCATION:St. Henry\, St. Henry\, St. Henry\, OH
+DESCRIPTION:Mass at 7:30 AM follows.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Christ the King family bulletin\, Dec 27\, 2026\, p
+ age 1. https://container.parishesonline.com/bulletins/01/1397/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-29-ado8db0e9-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T130000
+LOCATION:Chapel of Our Sorrowful Mother
+DESCRIPTION:Pat and Ruth Lueken intention.\nSource: Christ the King famil
+ y bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline.co
+ m/bulletins/01/1397/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-29-lit334165-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:New Year's Eve Mass at St. Henry
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Henry\, St. Henry\, St. Henry\, OH
+DESCRIPTION:August Krampe intention.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Christ the King family bulletin\, Dec 27\, 2026\, p
+ age 1. https://container.parishesonline.com/bulletins/01/1397/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-29-litf2788f-20270102@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:First Saturday Mass
+DTSTART;TZID=America/New_York:20270102T073000
+DTEND;TZID=America/New_York:20270102T083000
+LOCATION:Chapel of Our Sorrowful Mother
+DESCRIPTION:First Saturday devotion.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Christ the King family bulletin\, Dec 27\, 2026\, p
+ age 1. https://container.parishesonline.com/bulletins/01/1397/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-29-lit2c5d9d-20270103@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Candlelit Mass at St. Henry
+DTSTART;TZID=America/New_York:20270103T073000
+DTEND;TZID=America/New_York:20270103T083000
+LOCATION:St. Henry\, St. Henry\, St. Henry\, OH
+DESCRIPTION:Epiphany of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Christ the King family bulletin\, Dec 27\, 2026\, page
+  1. https://container.parishesonline.com/bulletins/01/1397/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-29-felb89860-20270103@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Donut Sunday
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Christ the King Family of Parishes
+DESCRIPTION:Date listed on calendar.\nNo time printed.\nSource: Christ th
+ e King family bulletin\, Dec 27\, 2026\, page 3. https://container.paris
+ hesonline.com/bulletins/01/1397/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-29-you713b4e-20270124@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Savio Group
+DTSTART;TZID=America/New_York:20270124T180000
+DTEND;TZID=America/New_York:20270124T203000
+LOCATION:St. Mary\, Ireland
+DESCRIPTION:13-18 year-old boys.\nSource: Christ the King family bulletin
+ \, Dec 27\, 2026\, page 7. https://container.parishesonline.com/bulletin
+ s/01/1397/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-29-con9e7d0d-20261227@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. Henry
+DTSTART;TZID=America/New_York:20261227T070000
+DTEND;TZID=America/New_York:20261227T072500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:St. Henry\, St. Henry\, St. Henry\, OH
+DESCRIPTION:Source: Christ the King family bulletin\, Dec 27\, 2026\, pag
+ e 6. https://container.parishesonline.com/bulletins/01/1397/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-29-con4d57d2-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. Henry
+DTSTART;TZID=America/New_York:20261228T070000
+DTEND;TZID=America/New_York:20261228T073000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
+LOCATION:St. Henry\, St. Henry\, St. Henry\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: C
+ hrist the King family bulletin\, Dec 27\, 2026\, page 6. https://contain
+ er.parishesonline.com/bulletins/01/1397/20261227B.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-29-dea1537c7-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Bulletin Submissions Due
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T121500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
+LOCATION:Spiritual Life Center or Email Susan Blume
+DESCRIPTION:Due by noon Monday.\nSource: Christ the King family bulletin\
+ , Dec 27\, 2026\, page 2. https://container.parishesonline.com/bulletins
+ /01/1397/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

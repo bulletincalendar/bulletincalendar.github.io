@@ -24,88 +24,235 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:STB-8-lit8a27e1-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Holy Innocents\, Martyrs Mass at St. Mary
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T100000
+LOCATION:St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:Feast day\; Mass for Marion Fischer.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Mary Church St. Clairsville with St
+ . Frances Cabrini Colerain family bulletin\, Dec 27\, 2026\, page 2. htt
+ ps://files.ecatholic.com/25518/bulletins/20261227.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-8-litcc870f-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:BECI Mass at St. Mary
+DTSTART;TZID=America/New_York:20261229T140000
+DTEND;TZID=America/New_York:20261229T150000
+LOCATION:St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:Intention: Jack Snider.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Mary Church St. Clairsville with St. Frances Cab
+ rini Colerain family bulletin\, Dec 27\, 2026\, page 2. https://files.ec
+ atholic.com/25518/bulletins/20261227.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:STB-8-lit56ffcf-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:New Year's Eve Mass (Solemnity of Mary) at St. Mary
+DTSTAMP:20261226T182822Z
+SUMMARY:New Year's Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
-LOCATION:Church\, St. Mary\, St. Mary\, St. Clairsville\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Mary Church St. Clairsville with St. Frances Cabrini Cole
- rain family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.c
- om/25518/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
- ou go.
+LOCATION:St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Mary Church St. Clairsville with St. 
+ Frances Cabrini Colerain family bulletin\, Dec 27\, 2026\, page 2. https
+ ://files.ecatholic.com/25518/bulletins/20261227.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-litbfdda7-20270101@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:New Year's Day Mass (Solemnity of Mary) at St. Mary
+DTSTAMP:20261226T182822Z
+SUMMARY:New Year's Day Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Church\, St. Mary\, St. Mary\, St. Clairsville\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Mary Church St. Clairsville with St. Frances Cabrini Cole
- rain family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.c
- om/25518/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
- ou go.
+LOCATION:St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:Mass for Alzbeta Patakiova.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Mary Church St. Clairsville with St. Frances
+  Cabrini Colerain family bulletin\, Dec 27\, 2026\, page 2. https://file
+ s.ecatholic.com/25518/bulletins/20261227.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:STB-8-youd9ece8-20261227@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Faith Formation at St. Mary
-DTSTART;TZID=America/New_York:20261227T101000
-DTEND;TZID=America/New_York:20261227T111500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+UID:STB-8-lit05c64c-20270105@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:BECI Mass at St. Mary
+DTSTART;TZID=America/New_York:20270105T140000
+DTEND;TZID=America/New_York:20270105T150000
+LOCATION:St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:Intention: Eileen Fisher.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Mary Church St. Clairsville with St. Frances C
+ abrini Colerain family bulletin\, Dec 27\, 2026\, page 2. https://files.
+ ecatholic.com/25518/bulletins/20261227.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-8-eve821d21-20270109@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:First Penance/Communion Parent & Student Workshop at St. Mary
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T120000
 LOCATION:St. Mary's Central School\, St. Mary\, St. Mary\, St. Clairsvill
  e\, OH
-DESCRIPTION:Schedule printed for Dec 20-31.\nSource: St. Mary Church St. 
- Clairsville with St. Frances Cabrini Colerain family bulletin\, Dec 20\,
-  2026\, page 6. https://files.ecatholic.com/25518/bulletins/20261220.pdf
- \nUnofficial. Check the bulletin before you go.
+DESCRIPTION:For parents and students.\nSource: St. Mary Church St. Clairs
+ ville with St. Frances Cabrini Colerain family bulletin\, Dec 27\, 2026\
+ , page 2. https://files.ecatholic.com/25518/bulletins/20261227.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-8-eve6bb89f-20270109@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Faith and Family Formation Family Series - T.O.B. 101 at St. Mary
+DTSTART;TZID=America/New_York:20270109T173000
+DTEND;TZID=America/New_York:20270109T183000
+LOCATION:Marian Hall\, St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:Theology of the Body\; also webinar.\nSource: St. Mary Church
+  St. Clairsville with St. Frances Cabrini Colerain family bulletin\, Dec
+  27\, 2026\, page 2. https://files.ecatholic.com/25518/bulletins/2026122
+ 7.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-8-eve79bda6-20270110@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Sunday Morning Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20270110T101000
+DTEND;TZID=America/New_York:20270110T111000
+LOCATION:Parish Offices\, St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary Church St. Clairsville with St. Frances Cabrini Colerain family bull
+ etin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/25518/bulleti
+ ns/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-8-evee11d33-20270117@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Knights of Columbus Free Throw Tournament at St. Mary
+DTSTART;TZID=America/New_York:20270117T133000
+DTEND;TZID=America/New_York:20270117T143000
+LOCATION:St. Mary School Gymnasium\, St. Mary\, St. Mary\, St. Clairsvill
+ e\, OH
+DESCRIPTION:Arrive by 1:00pm\; ages 9-14 eligible.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Mary Church St. Clairsville with 
+ St. Frances Cabrini Colerain family bulletin\, Dec 27\, 2026\, page 3. h
+ ttps://files.ecatholic.com/25518/bulletins/20261227.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-8-evea31435-20270110@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Catechesis of the Good Shepherd at St. Mary
+DTSTART;TZID=America/New_York:20270110T084500
+DTEND;TZID=America/New_York:20270110T101000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261227T084500
+EXDATE;TZID=America/New_York:20261228T084500
+EXDATE;TZID=America/New_York:20261229T084500
+EXDATE;TZID=America/New_York:20261230T084500
+EXDATE;TZID=America/New_York:20261231T084500
+EXDATE;TZID=America/New_York:20270101T084500
+EXDATE;TZID=America/New_York:20270102T084500
+EXDATE;TZID=America/New_York:20270103T084500
+LOCATION:SMC\, St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:No classes Dec 27 - Jan 3\; resume Jan 10.\nSource: St. Mary 
+ Church St. Clairsville with St. Frances Cabrini Colerain family bulletin
+ \, Dec 27\, 2026\, page 10. https://files.ecatholic.com/25518/bulletins/
+ 20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-8-eve7c2c46-20270110@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:PSR (Grades 2-8) at St. Mary
+DTSTART;TZID=America/New_York:20270110T101000
+DTEND;TZID=America/New_York:20270110T111500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261227T101000
+EXDATE;TZID=America/New_York:20261228T101000
+EXDATE;TZID=America/New_York:20261229T101000
+EXDATE;TZID=America/New_York:20261230T101000
+EXDATE;TZID=America/New_York:20261231T101000
+EXDATE;TZID=America/New_York:20270101T101000
+EXDATE;TZID=America/New_York:20270102T101000
+EXDATE;TZID=America/New_York:20270103T101000
+LOCATION:SMC\, St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:No classes Dec 27 - Jan 3\; resume Jan 10.\nSource: St. Mary 
+ Church St. Clairsville with St. Frances Cabrini Colerain family bulletin
+ \, Dec 27\, 2026\, page 10. https://files.ecatholic.com/25518/bulletins/
+ 20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-8-fela9a500-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Bingo at St. Mary
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+LOCATION:Marian Hall\, St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:No bingo this week.\nListed on this weekday in more than one 
+ week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Mary Church St. Clairsville with St. Frances Cabrini Colera
+ in family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com
+ /25518/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-cond53c8e-20261226@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270103T045959Z
-LOCATION:Church\, St. Mary\, St. Mary\, St. Clairsville\, OH
-DESCRIPTION:Before Sunday Vigil Mass.\nStart time worked out from the Mas
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:Before Sunday vigil Mass.\nStart time worked out from the Mas
  s time printed. Listed on this weekday in more than one week\, so shown 
  weekly.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St.
   Mary Church St. Clairsville with St. Frances Cabrini Colerain family bu
- lletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/25518/bulle
- tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+ lletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/25518/bulle
+ tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-cone00ced-20261227@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270103T045959Z
-LOCATION:Church\, St. Mary\, St. Mary\, St. Clairsville\, OH
-DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270111T045959Z
+LOCATION:St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:Before 9:00am Mass.\nStart time worked out from the Mass time
   printed. Listed on this weekday in more than one week\, so shown weekly
  .\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Mary 
  Church St. Clairsville with St. Frances Cabrini Colerain family bulletin
- \, Dec 20\, 2026\, page 2. https://files.ecatholic.com/25518/bulletins/2
- 0261220.pdf\nUnofficial. Check the bulletin before you go.
+ \, Dec 27\, 2026\, page 2. https://files.ecatholic.com/25518/bulletins/2
+ 0261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-conf44413-20261227@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270103T045959Z
-LOCATION:Church\, St. Mary\, St. Mary\, St. Clairsville\, OH
-DESCRIPTION:Before 11:30 Mass.\nStart time worked out from the Mass time 
- printed. Listed on this weekday in more than one week\, so shown weekly.
- \nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Mary C
- hurch St. Clairsville with St. Frances Cabrini Colerain family bulletin\
- , Dec 20\, 2026\, page 2. https://files.ecatholic.com/25518/bulletins/20
- 261220.pdf\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270111T045959Z
+LOCATION:St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:Before 11:30am Mass.\nStart time worked out from the Mass tim
+ e printed. Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Mary
+  Church St. Clairsville with St. Frances Cabrini Colerain family bulleti
+ n\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/25518/bulletins/
+ 20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-8-eveb66246-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:OCIA at St. Mary
+DTSTART;TZID=America/New_York:20261231T181500
+DTEND;TZID=America/New_York:20261231T191500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
+LOCATION:Parish Offices\, St. Mary\, St. Mary\, St. Clairsville\, OH
+DESCRIPTION:No OCIA Dec 31.\nListed on this weekday in more than one week
+ \, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Mary Church St. Clairsville with St. Frances Cabrini Colerain f
+ amily bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/255
+ 18/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

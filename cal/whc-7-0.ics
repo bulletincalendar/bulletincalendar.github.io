@@ -23,4 +23,60 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-7-lit36cfdd-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:New Year's Eve Mass at St. Anthony
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:St. Anthony\, St. Anthony\, Fairmont\, OH
+DESCRIPTION:Intention: For the People.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Anthony family bulletin\, Dec 27\, 2026\, pag
+ e 2. https://bulletins.discovermass.com/download.php?bulletin=cDbFPQZNjA
+ xRuodNxsX539GsiU9jnXK%2FF0FLudEj2c93%2B4ovNXKwfqvRhAFaEnsqF5pAIScDmsUyeU
+ Cvs5DJDB%2FpZiNdkfXOicybjyIwXUI%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-7-litbae94e-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Rosary at St. Anthony
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270324
+LOCATION:St. Anthony\, St. Anthony\, Fairmont\, OH
+DESCRIPTION:30 minutes before Mass.\nNo time printed.\nSource: St. Anthon
+ y family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discoverma
+ ss.com/download.php?bulletin=cDbFPQZNjAxRuodNxsX539GsiU9jnXK%2FF0FLudEj2
+ c93%2B4ovNXKwfqvRhAFaEnsqF5pAIScDmsUyeUCvs5DJDB%2FpZiNdkfXOicybjyIwXUI%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-7-conf605b2-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. Anthony
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270324
+LOCATION:St. Anthony\, St. Anthony\, Fairmont\, OH
+DESCRIPTION:30 minutes before Mass.\nNo time printed.\nSource: St. Anthon
+ y family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discoverma
+ ss.com/download.php?bulletin=cDbFPQZNjAxRuodNxsX539GsiU9jnXK%2FF0FLudEj2
+ c93%2B4ovNXKwfqvRhAFaEnsqF5pAIScDmsUyeUCvs5DJDB%2FpZiNdkfXOicybjyIwXUI%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-7-dea62eb16-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Bulletin Announcements Due at St. Anthony
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T121500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
+LOCATION:Parish Office\, St. Anthony\, St. Anthony\, Fairmont\, OH
+DESCRIPTION:Due 5 days before publication.\nSource: St. Anthony family bu
+ lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
+ load.php?bulletin=cDbFPQZNjAxRuodNxsX539GsiU9jnXK%2FF0FLudEj2c93%2B4ovNX
+ KwfqvRhAFaEnsqF5pAIScDmsUyeUCvs5DJDB%2FpZiNdkfXOicybjyIwXUI%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

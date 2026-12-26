@@ -24,27 +24,78 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-21-eve12016e-20270121@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:The Chosen Season 6 Group Viewing at St. Joseph
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-LOCATION:Parish Hall\, St. Joseph\, St. Joseph\, Tiltonsville\, OH
-DESCRIPTION:Runs through Feb 25\; free.\nNo time printed.\nSource: St. Jo
- seph Tiltonsville family bulletin\, Dec 20\, 2026\, page 3. https://file
- s.ecatholic.com/30681/bulletins/20261220.pdf\nUnofficial. Check the bull
- etin before you go.
+UID:STB-21-eve7490f5-20261227@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:OCIA at St. Joseph
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:St. Joseph\, St. Joseph\, Tiltonsville\, OH
+DESCRIPTION:Christmas break\, no OCIA session.\nNo time printed.\nSource:
+  St. Joseph Tiltonsville family bulletin\, Dec 27\, 2026\, page 3. https
+ ://files.ecatholic.com/30681/bulletins/20261227.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:STB-21-con756e26-20261226@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261226T151500
-DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+UID:STB-21-lit0138dd-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mass of Mother of God & New Year's Eve at St. Joseph
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Joseph\, St. Joseph\, Tiltonsville\, OH
-DESCRIPTION:Or by appointment.\nSource: St. Joseph Tiltonsville family bu
- lletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/30681/bulle
- tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holyday of obligation\, Solemnity of Mary.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Joseph Tiltonsville family bu
+ lletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/30681/bulle
+ tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-21-lit4d8f91-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mass of Mother of God & New Year's Day at St. Joseph
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Joseph\, St. Joseph\, Tiltonsville\, OH
+DESCRIPTION:Holyday of obligation\, Solemnity of Mary.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Joseph Tiltonsville family bu
+ lletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/30681/bulle
+ tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-21-dea1da4a8-20270131@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Bulletin Business Ad and Memorial Sponsorship Renewal at St. Jose
+ ph
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:St. Joseph\, St. Joseph\, Tiltonsville\, OH
+DESCRIPTION:Renew by Jan 31\; $75 or two $40 payments.\nNo time printed.\
+ nSource: St. Joseph Tiltonsville family bulletin\, Dec 27\, 2026\, page 
+ 3. https://files.ecatholic.com/30681/bulletins/20261227.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-21-eve992300-20270121@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:The Chosen\, Season 6 Group Viewing at St. Joseph
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270225
+LOCATION:Parish Hall\, St. Joseph\, St. Joseph\, Tiltonsville\, OH
+DESCRIPTION:Starting Jan 21\; through Feb 25.\nNo time printed.\nSource: 
+ St. Joseph Tiltonsville family bulletin\, Dec 27\, 2026\, page 3. https:
+ //files.ecatholic.com/30681/bulletins/20261227.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-21-eve7c9172-20261227@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:OCIA - Order of Christian Initiation of Adults at St. Joseph
+DTSTART;TZID=America/New_York:20261227T113000
+DTEND;TZID=America/New_York:20261227T133000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
+LOCATION:Parish Hall\, St. Joseph\, St. Joseph\, Tiltonsville\, OH
+DESCRIPTION:Sunday OCIA session.\nListed on this weekday in more than one
+  week\, so shown weekly.\nSource: St. Joseph Tiltonsville family bulleti
+ n\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/30681/bulletins/
+ 20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

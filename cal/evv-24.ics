@@ -24,71 +24,155 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:EVV-24-evede5b9f-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Saint Wendel Quilters at St. Wendel
+DTSTART;TZID=America/New_York:20261228T130000
+DTEND;TZID=America/New_York:20261228T140000
+LOCATION:Rose of Lima Room\, St. Wendel\, St. Wendel\, Evansville\, OH
+DESCRIPTION:Quilters meet in Rose of Lima Room.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Wendel family bulletin\, Dec 27\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=3x
+ GzSCzwGA4znsA3XEyz3AjNgRxTw43WVLVIXR8%2FQEpjWVnsKcxRvil9lfa2aWe4rCSks9A1
+ UlV%2BVUSJ1n9I0UgsdL6fsyGQ8zXeRUgPMek%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-24-litbaeea9-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mass for Vocations
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T203000
+LOCATION:Sacred Heart Church
+DESCRIPTION:Mass for vocations.\nSource: St. Wendel family bulletin\, Dec
+  27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bul
+ letin=3xGzSCzwGA4znsA3XEyz3AjNgRxTw43WVLVIXR8%2FQEpjWVnsKcxRvil9lfa2aWe4
+ rCSks9A1UlV%2BVUSJ1n9I0UgsdL6fsyGQ8zXeRUgPMek%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:EVV-24-litc72427-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:New Year's Eve Mass at St. Wendel
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
-LOCATION:Saint Wendel Church\, St. Wendel\, St. Wendel\, Evansville\, OH
+LOCATION:St. Wendel\, St. Wendel\, Evansville\, OH
 DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Wendel family bulletin\, Dec 20\, 2026\, page 4. ht
- tps://bulletins.discovermass.com/download.php?bulletin=fASN4fDgd9pUCQ94n
- L5XWanA39JtHJGtLTvZjK13bsiSnfdlL9uzd6lywSmPe1qsxQ4uA7AxHqSyW19tG%2FqrnDS
- mh3HfUvE%2BLlxgMNcjtzo%3D\nUnofficial. Check the bulletin before you go.
+ 1 hour.\nSource: St. Wendel family bulletin\, Dec 27\, 2026\, page 3. ht
+ tps://bulletins.discovermass.com/download.php?bulletin=3xGzSCzwGA4znsA3X
+ Eyz3AjNgRxTw43WVLVIXR8%2FQEpjWVnsKcxRvil9lfa2aWe4rCSks9A1UlV%2BVUSJ1n9I0
+ UgsdL6fsyGQ8zXeRUgPMek%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-24-dea88c558-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Year-End Giving Deadline at St. Wendel
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Wendel\, St. Wendel\, Evansville\, OH
+DESCRIPTION:Check must be dated no later than Dec 31.\nNo time printed.\n
+ Source: St. Wendel family bulletin\, Dec 27\, 2026\, page 2. https://bul
+ letins.discovermass.com/download.php?bulletin=3xGzSCzwGA4znsA3XEyz3AjNgR
+ xTw43WVLVIXR8%2FQEpjWVnsKcxRvil9lfa2aWe4rCSks9A1UlV%2BVUSJ1n9I0UgsdL6fsy
+ GQ8zXeRUgPMek%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-24-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:New Year's Day Mass
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:Saint Francis Xavier Church
 DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Wendel family bulletin\, Dec 20\, 2026\, page 4. ht
- tps://bulletins.discovermass.com/download.php?bulletin=fASN4fDgd9pUCQ94n
- L5XWanA39JtHJGtLTvZjK13bsiSnfdlL9uzd6lywSmPe1qsxQ4uA7AxHqSyW19tG%2FqrnDS
- mh3HfUvE%2BLlxgMNcjtzo%3D\nUnofficial. Check the bulletin before you go.
+ 1 hour.\nSource: St. Wendel family bulletin\, Dec 27\, 2026\, page 3. ht
+ tps://bulletins.discovermass.com/download.php?bulletin=3xGzSCzwGA4znsA3X
+ Eyz3AjNgRxTw43WVLVIXR8%2FQEpjWVnsKcxRvil9lfa2aWe4rCSks9A1UlV%2BVUSJ1n9I0
+ UgsdL6fsyGQ8zXeRUgPMek%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-24-you054b5b-20270120@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Teen Pilgrimage: Indiana March for Life
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-LOCATION:Indiana Convention Center\, Indianapolis
-DESCRIPTION:Grades 8-12\; rally\, Mass\, march\; $75 cost.\nNo time print
- ed.\nSource: St. Wendel family bulletin\, Dec 20\, 2026\, page 5. https:
- //bulletins.discovermass.com/download.php?bulletin=fASN4fDgd9pUCQ94nL5XW
- anA39JtHJGtLTvZjK13bsiSnfdlL9uzd6lywSmPe1qsxQ4uA7AxHqSyW19tG%2FqrnDSmh3H
- fUvE%2BLlxgMNcjtzo%3D\nUnofficial. Check the bulletin before you go.
+UID:EVV-24-eveadfce9-20270103@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Religious Ed Classes
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T093000
+LOCATION:Saint Francis Xavier Campus
+DESCRIPTION:No classes Dec 27 (Christmas break).\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Wendel family bulletin\, Dec 27\, 2
+ 026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=3
+ xGzSCzwGA4znsA3XEyz3AjNgRxTw43WVLVIXR8%2FQEpjWVnsKcxRvil9lfa2aWe4rCSks9A
+ 1UlV%2BVUSJ1n9I0UgsdL6fsyGQ8zXeRUgPMek%3D\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-24-cond6fcef-20270105@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Confession at St. Wendel
-DTSTART;TZID=America/New_York:20270105T180000
-DTEND;TZID=America/New_York:20270105T190000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270325T045959Z
-LOCATION:Saint Wendel Church\, St. Wendel\, St. Wendel\, Evansville\, OH
-DESCRIPTION:Or schedule an appointment by phoning Father Ed.\nSource: St.
-  Wendel family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.disc
- overmass.com/download.php?bulletin=fASN4fDgd9pUCQ94nL5XWanA39JtHJGtLTvZj
- K13bsiSnfdlL9uzd6lywSmPe1qsxQ4uA7AxHqSyW19tG%2FqrnDSmh3HfUvE%2BLlxgMNcjt
- zo%3D\nUnofficial. Check the bulletin before you go.
+UID:EVV-24-dea876fae-20270122@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Trivia Night Entry Form Due
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Saint Wendel School
+DESCRIPTION:Entry form and payment due.\nNo time printed.\nSource: St. We
+ ndel family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discove
+ rmass.com/download.php?bulletin=3xGzSCzwGA4znsA3XEyz3AjNgRxTw43WVLVIXR8%
+ 2FQEpjWVnsKcxRvil9lfa2aWe4rCSks9A1UlV%2BVUSJ1n9I0UgsdL6fsyGQ8zXeRUgPMek%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-24-eve94205b-20270129@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Trivia Night
+DTSTART;TZID=America/New_York:20270129T190000
+DTEND;TZID=America/New_York:20270129T200000
+LOCATION:Cafetorium at Saint Wendel School
+DESCRIPTION:Doors 6:30 pm\; $25/person\; must be 21.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Wendel family bulletin\, Dec 27
+ \, 2026\, page 4. https://bulletins.discovermass.com/download.php?bullet
+ in=3xGzSCzwGA4znsA3XEyz3AjNgRxTw43WVLVIXR8%2FQEpjWVnsKcxRvil9lfa2aWe4rCS
+ ks9A1UlV%2BVUSJ1n9I0UgsdL6fsyGQ8zXeRUgPMek%3D\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-24-litc07858-20270106@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Monthly Mass
 DTSTART;TZID=America/New_York:20270106T133000
 DTEND;TZID=America/New_York:20270106T143000
 RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270325T045959Z
 LOCATION:New Harmony Health Care Center Main Dining Room
-DESCRIPTION:Mass with Catholic residents\; begins January.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: St. Wendel family bulletin\, 
- Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
- bulletin=fASN4fDgd9pUCQ94nL5XWanA39JtHJGtLTvZjK13bsiSnfdlL9uzd6lywSmPe1q
- sxQ4uA7AxHqSyW19tG%2FqrnDSmh3HfUvE%2BLlxgMNcjtzo%3D\nUnofficial. Check t
- he bulletin before you go.
+DESCRIPTION:Starting Jan\; open to parishioners.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Wendel family bulletin\, Dec 27\, 2
+ 026\, page 3. https://bulletins.discovermass.com/download.php?bulletin=3
+ xGzSCzwGA4znsA3XEyz3AjNgRxTw43WVLVIXR8%2FQEpjWVnsKcxRvil9lfa2aWe4rCSks9A
+ 1UlV%2BVUSJ1n9I0UgsdL6fsyGQ8zXeRUgPMek%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-24-evebcdcb5-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Saint Francis Xavier Quilting
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T100000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+LOCATION:Saint Francis Xavier Rectory Basement
+DESCRIPTION:Quilting group.\nListed on this weekday in more than one week
+ \, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Wendel family bulletin\, Dec 27\, 2026\, page 2. https://bullet
+ ins.discovermass.com/download.php?bulletin=3xGzSCzwGA4znsA3XEyz3AjNgRxTw
+ 43WVLVIXR8%2FQEpjWVnsKcxRvil9lfa2aWe4rCSks9A1UlV%2BVUSJ1n9I0UgsdL6fsyGQ8
+ zXeRUgPMek%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-24-ado231f28-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration at St. Wendel
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T220000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+LOCATION:St. Wendel\, St. Wendel\, Evansville\, OH
+DESCRIPTION:Evening adoration.\nListed on this weekday in more than one w
+ eek\, so shown weekly.\nSource: St. Wendel family bulletin\, Dec 27\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=3x
+ GzSCzwGA4znsA3XEyz3AjNgRxTw43WVLVIXR8%2FQEpjWVnsKcxRvil9lfa2aWe4rCSks9A1
+ UlV%2BVUSJ1n9I0UgsdL6fsyGQ8zXeRUgPMek%3D\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,4 +24,87 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-33-lit41f5ce-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary the Immaculate Concep
+ tion
+DTSTART;TZID=America/New_York:20261231T073000
+DTEND;TZID=America/New_York:20261231T083000
+LOCATION:St. Mary Campus\, St. Mary the Immaculate Conception\, St. Mary 
+ the Immaculate Conception\, Michigan City\, OH
+DESCRIPTION:Does not fulfill Holy Day obligation.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: Mary\, Mother of Mercy family bulletin
+ \, Dec 27\, 2026\, page 5. https://container.parishesonline.com/bulletin
+ s/01/2066/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-33-lit74f9c5-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mass in Spanish\, Solemnity of Mary at St. Mary the Immaculate Co
+ nception
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. Mary Campus\, St. Mary the Immaculate Conception\, St. Mary 
+ the Immaculate Conception\, Michigan City\, OH
+DESCRIPTION:Hispanic Community Holy Day Mass.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Mary\, Mother of Mercy family bulletin\, D
+ ec 27\, 2026\, page 5. https://container.parishesonline.com/bulletins/01
+ /2066/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-33-eve1b349c-20270113@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:13Th Rosary Group\, Rosary and Divine Mercy Chaplet at St. Mary t
+ he Immaculate Conception
+DTSTART;TZID=America/New_York:20270113T150000
+DTEND;TZID=America/New_York:20270113T160000
+LOCATION:In Front of Statue of Jesus\, St. Mary the Immaculate Conception
+ \, St. Mary the Immaculate Conception\, Michigan City\, OH
+DESCRIPTION:Rain: church or Angela House\; Hour of Mercy.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: Mary\, Mother of Mercy family 
+ bulletin\, Dec 27\, 2026\, page 5. https://container.parishesonline.com/
+ bulletins/01/2066/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-33-eved583c9-20270213@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:13Th Rosary Group\, Rosary and Divine Mercy Chaplet at St. Mary t
+ he Immaculate Conception
+DTSTART;TZID=America/New_York:20270213T150000
+DTEND;TZID=America/New_York:20270213T160000
+LOCATION:In Front of Statue of Jesus\, St. Mary the Immaculate Conception
+ \, St. Mary the Immaculate Conception\, Michigan City\, OH
+DESCRIPTION:Rain: church or Angela House\; Hour of Mercy.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: Mary\, Mother of Mercy family 
+ bulletin\, Dec 27\, 2026\, page 5. https://container.parishesonline.com/
+ bulletins/01/2066/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-33-eve9523ff-20270120@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mass and March for Life
+DTSTART;TZID=America/New_York:20270120T070000
+DTEND;TZID=America/New_York:20270120T173000
+LOCATION:Depart Our Lady Queen of Martyrs\, Merrillville
+DESCRIPTION:Diocese of Gary\; register at dcgary.org\; $40.\nSource: Mary
+ \, Mother of Mercy family bulletin\, Dec 27\, 2026\, page 5. https://con
+ tainer.parishesonline.com/bulletins/01/2066/20261227B.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-33-con1019a1-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. Mary the Immaculate Conception
+DTSTART;TZID=America/New_York:20261226T074500
+DTEND;TZID=America/New_York:20261226T083000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Mary Campus\, St. Mary the Immaculate Conception\, St. Mary 
+ the Immaculate Conception\, Michigan City\, OH
+DESCRIPTION:Source: Mary\, Mother of Mercy family bulletin\, Dec 27\, 202
+ 6\, page 1. https://container.parishesonline.com/bulletins/01/2066/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

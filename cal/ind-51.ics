@@ -23,4 +23,130 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-51-lit70bfbf-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Paul Catholic Center
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
+ n\, OH
+DESCRIPTION:Holy day Mass\; Solemnity of Mary\, Mother of God.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Paul Catholic Center 
+ family bulletin\, Dec 6\, 2026\, page 4. https://container.parishesonlin
+ e.com/bulletins/01/0935/20261206B.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-51-lit683a9e-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Mass at St. Paul Catholic Center
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
+ n\, OH
+DESCRIPTION:Holy day Mass\; Solemnity of Mary\, Mother of God.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Paul Catholic Center 
+ family bulletin\, Dec 6\, 2026\, page 4. https://container.parishesonlin
+ e.com/bulletins/01/0935/20261206B.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-51-con8e060e-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. Paul Catholic Center
+DTSTART;TZID=America/New_York:20261228T114500
+DTEND;TZID=America/New_York:20261228T121500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
+LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
+ n\, OH
+DESCRIPTION:Weekday confession.\nSource: St. Paul Catholic Center family 
+ bulletin\, Dec 6\, 2026\, page 3. https://container.parishesonline.com/b
+ ulletins/01/0935/20261206B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-51-confd7175-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. Paul Catholic Center
+DTSTART;TZID=America/New_York:20261228T163000
+DTEND;TZID=America/New_York:20261228T173000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270325T045959Z
+LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
+ n\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Paul Catholic Center family b
+ ulletin\, Dec 6\, 2026\, page 3. https://container.parishesonline.com/bu
+ lletins/01/0935/20261206B.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-51-conbe66b9-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at St. Paul Catholic Center
+DTSTART;TZID=America/New_York:20261229T200000
+DTEND;TZID=America/New_York:20261229T210000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270325T045959Z
+LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
+ n\, OH
+DESCRIPTION:When IU is in session.\nSource: St. Paul Catholic Center fami
+ ly bulletin\, Dec 6\, 2026\, page 3. https://container.parishesonline.co
+ m/bulletins/01/0935/20261206B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-51-ado24062e-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration at St. Paul Catholic Center
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
+LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
+ n\, OH
+DESCRIPTION:Weekday adoration.\nSource: St. Paul Catholic Center family b
+ ulletin\, Dec 6\, 2026\, page 3. https://container.parishesonline.com/bu
+ lletins/01/0935/20261206B.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-51-ado181800-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration at St. Paul Catholic Center
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270325T045959Z
+LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
+ n\, OH
+DESCRIPTION:Evening adoration.\nSource: St. Paul Catholic Center family b
+ ulletin\, Dec 6\, 2026\, page 3. https://container.parishesonline.com/bu
+ lletins/01/0935/20261206B.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-51-adoc7cca2-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration at St. Paul Catholic Center
+DTSTART;TZID=America/New_York:20270101T124500
+DTEND;TZID=America/New_York:20270101T173000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
+ n\, OH
+DESCRIPTION:Friday adoration.\nSource: St. Paul Catholic Center family bu
+ lletin\, Dec 6\, 2026\, page 3. https://container.parishesonline.com/bul
+ letins/01/0935/20261206B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-51-eve5e3b15-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Women's Bible Study at St. Paul Catholic Center
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T113000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:St. Paul's and Zoom\, St. Paul Catholic Center\, St. Paul Cathol
+ ic Center\, Bloomington\, OH
+DESCRIPTION:Weekly\; in person and on Zoom.\nSource: St. Paul Catholic Ce
+ nter family bulletin\, Dec 6\, 2026\, page 7. https://container.parishes
+ online.com/bulletins/01/0935/20261206B.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
 END:VCALENDAR

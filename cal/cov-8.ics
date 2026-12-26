@@ -24,62 +24,119 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:COV-8-litd32282-20261228@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Feast of the Holy Innocents Mass at St. Benedict
+DTSTART;TZID=America/New_York:20261228T080000
+DTEND;TZID=America/New_York:20261228T090000
+LOCATION:St. Benedict\, St. Benedict\, Covington\, OH
+DESCRIPTION:Feast of the Holy Innocents.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Benedict family bulletin\, Dec 27\, 2026\, 
+ page 2. https://bulletins.discovermass.com/download.php?bulletin=uEBvtWH
+ qnz2l00IOC7eLbbabM9THwAVqUEOQW2ClRZ1JOMB5QaOlXvbmD3TaMDJ6ltQSLB6uBkFx4VZ
+ ONQs5oOOgd6GyCkSYWxOCM1SI%2FLA%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COV-8-litb58467-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Holy Day of Obligation Mass at St. Benedict
+DTSTAMP:20261226T182822Z
+SUMMARY:Holy Day Vigil Mass at St. Benedict
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:St. Benedict\, St. Benedict\, Covington\, OH
-DESCRIPTION:Volunteers needed for this Mass.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Benedict family bulletin\, Dec 20\, 202
- 6\, page 3. https://bulletins.discovermass.com/download.php?bulletin=vau
- bPJo3zByPZtA7mmff7FDgDCq6pmtZT8yDU64hm3jlGhOjw0k0gai0a%2F59IfdPOsrBgO6LB
- 4GzZGX%2FcF1zqilQ44C1nws9S7d8ztXk4sg%3D\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Vigil for Solemnity of Mary\; no 8am Mass.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Benedict family bulletin\, De
+ c 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bu
+ lletin=uEBvtWHqnz2l00IOC7eLbbabM9THwAVqUEOQW2ClRZ1JOMB5QaOlXvbmD3TaMDJ6l
+ tQSLB6uBkFx4VZONQs5oOOgd6GyCkSYWxOCM1SI%2FLA%3D\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-lit507afd-20270101@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Holy Day of Obligation Mass at St. Benedict
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Mass at St. Benedict
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Benedict\, St. Benedict\, Covington\, OH
-DESCRIPTION:Volunteers needed for this Mass.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Benedict family bulletin\, Dec 20\, 202
- 6\, page 3. https://bulletins.discovermass.com/download.php?bulletin=vau
- bPJo3zByPZtA7mmff7FDgDCq6pmtZT8yDU64hm3jlGhOjw0k0gai0a%2F59IfdPOsrBgO6LB
- 4GzZGX%2FcF1zqilQ44C1nws9S7d8ztXk4sg%3D\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Benedict family bulletin\, Dec 27\, 2026\, page 
+ 2. https://bulletins.discovermass.com/download.php?bulletin=uEBvtWHqnz2l
+ 00IOC7eLbbabM9THwAVqUEOQW2ClRZ1JOMB5QaOlXvbmD3TaMDJ6ltQSLB6uBkFx4VZONQs5
+ oOOgd6GyCkSYWxOCM1SI%2FLA%3D\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-dea711c7f-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Charitable Donations Postmark Deadline at St. Benedict
+DTSTAMP:20261226T182822Z
+SUMMARY:2026 Charitable Gifts Postmark Deadline at St. Benedict
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 LOCATION:St. Benedict\, St. Benedict\, Covington\, OH
-DESCRIPTION:2026 gifts must be postmarked by 12/31.\nNo time printed.\nSo
- urce: St. Benedict family bulletin\, Dec 20\, 2026\, page 3. https://bul
- letins.discovermass.com/download.php?bulletin=vaubPJo3zByPZtA7mmff7FDgDC
- q6pmtZT8yDU64hm3jlGhOjw0k0gai0a%2F59IfdPOsrBgO6LB4GzZGX%2FcF1zqilQ44C1nw
- s9S7d8ztXk4sg%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Gifts must be postmarked by 12/31.\nNo time printed.\nSource:
+  St. Benedict family bulletin\, Dec 27\, 2026\, page 3. https://bulletin
+ s.discovermass.com/download.php?bulletin=uEBvtWHqnz2l00IOC7eLbbabM9THwAV
+ qUEOQW2ClRZ1JOMB5QaOlXvbmD3TaMDJ6ltQSLB6uBkFx4VZONQs5oOOgd6GyCkSYWxOCM1S
+ I%2FLA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-8-felcf6000-20270104@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Holy Name Raffle & Party at St. Benedict
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+LOCATION:St. Benedict\, St. Benedict\, Covington\, OH
+DESCRIPTION:Raffle at 8:00pm\; for ticket sellers and buyers.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Benedict family bullet
+ in\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download
+ .php?bulletin=uEBvtWHqnz2l00IOC7eLbbabM9THwAVqUEOQW2ClRZ1JOMB5QaOlXvbmD3
+ TaMDJ6ltQSLB6uBkFx4VZONQs5oOOgd6GyCkSYWxOCM1SI%2FLA%3D\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-dea497fd0-20270104@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Stewardship Forms Deadline at St. Benedict
+DTSTAMP:20261226T182822Z
+SUMMARY:Stewardship Forms Due at St. Benedict
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 LOCATION:St. Benedict\, St. Benedict\, Covington\, OH
-DESCRIPTION:Return forms by Jan 4 or mailed reminder sent.\nNo time print
- ed.\nSource: St. Benedict family bulletin\, Dec 20\, 2026\, page 3. http
- s://bulletins.discovermass.com/download.php?bulletin=vaubPJo3zByPZtA7mmf
- f7FDgDCq6pmtZT8yDU64hm3jlGhOjw0k0gai0a%2F59IfdPOsrBgO6LB4GzZGX%2FcF1zqil
- Q44C1nws9S7d8ztXk4sg%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Mailed reminder sent if not received.\nNo time printed.\nSour
+ ce: St. Benedict family bulletin\, Dec 27\, 2026\, page 3. https://bulle
+ tins.discovermass.com/download.php?bulletin=uEBvtWHqnz2l00IOC7eLbbabM9TH
+ wAVqUEOQW2ClRZ1JOMB5QaOlXvbmD3TaMDJ6ltQSLB6uBkFx4VZONQs5oOOgd6GyCkSYWxOC
+ M1SI%2FLA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-8-eved1b129-20270130@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Gaming Night Fundraiser at St. Benedict
+DTSTART;TZID=America/New_York:20270130T183000
+DTEND;TZID=America/New_York:20270130T233000
+LOCATION:St. Benedict\, St. Benedict\, Covington\, OH
+DESCRIPTION:18+ fundraiser for summer storm repairs.\nSource: St. Benedic
+ t family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discoverma
+ ss.com/download.php?bulletin=uEBvtWHqnz2l00IOC7eLbbabM9THwAVqUEOQW2ClRZ1
+ JOMB5QaOlXvbmD3TaMDJ6ltQSLB6uBkFx4VZONQs5oOOgd6GyCkSYWxOCM1SI%2FLA%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-8-adoe16524-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Quiet Time in Church at St. Benedict
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324
+EXDATE;VALUE=DATE:20261224
+EXDATE;VALUE=DATE:20261231
+LOCATION:St. Benedict\, St. Benedict\, Covington\, OH
+DESCRIPTION:Continues\; no adoration Dec 24 and 31.\nNo time printed.\nSo
+ urce: St. Benedict family bulletin\, Dec 27\, 2026\, page 2. https://bul
+ letins.discovermass.com/download.php?bulletin=uEBvtWHqnz2l00IOC7eLbbabM9
+ THwAVqUEOQW2ClRZ1JOMB5QaOlXvbmD3TaMDJ6ltQSLB6uBkFx4VZONQs5oOOgd6GyCkSYWx
+ OCM1SI%2FLA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-ado5dd76b-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Adoration at St. Benedict
 DTSTART;TZID=America/New_York:20261231T083000
 DTEND;TZID=America/New_York:20261231T153000
@@ -87,14 +144,14 @@ RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261224T083000
 LOCATION:St. Benedict\, St. Benedict\, Covington\, OH
 DESCRIPTION:Not held Dec 24 per bulletin.\nSource: St. Benedict family bu
- lletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/down
- load.php?bulletin=vaubPJo3zByPZtA7mmff7FDgDCq6pmtZT8yDU64hm3jlGhOjw0k0ga
- i0a%2F59IfdPOsrBgO6LB4GzZGX%2FcF1zqilQ44C1nws9S7d8ztXk4sg%3D\nUnofficial
- . Check the bulletin before you go.
+ lletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/down
+ load.php?bulletin=uEBvtWHqnz2l00IOC7eLbbabM9THwAVqUEOQW2ClRZ1JOMB5QaOlXv
+ bmD3TaMDJ6ltQSLB6uBkFx4VZONQs5oOOgd6GyCkSYWxOCM1SI%2FLA%3D\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-con839ce8-20261226@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Confession at St. Benedict
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T161500
@@ -102,14 +159,14 @@ RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Benedict\, St. Benedict\, Covington\, OH
 DESCRIPTION:Before Saturday Vigil Mass.\nStart time worked out from the M
  ass time printed.\nEnd time not printed\, so it is set to 30 minutes.\nS
- ource: St. Benedict family bulletin\, Dec 20\, 2026\, page 1. https://bu
- lletins.discovermass.com/download.php?bulletin=vaubPJo3zByPZtA7mmff7FDgD
- Cq6pmtZT8yDU64hm3jlGhOjw0k0gai0a%2F59IfdPOsrBgO6LB4GzZGX%2FcF1zqilQ44C1n
- ws9S7d8ztXk4sg%3D\nUnofficial. Check the bulletin before you go.
+ ource: St. Benedict family bulletin\, Dec 27\, 2026\, page 1. https://bu
+ lletins.discovermass.com/download.php?bulletin=uEBvtWHqnz2l00IOC7eLbbabM
+ 9THwAVqUEOQW2ClRZ1JOMB5QaOlXvbmD3TaMDJ6ltQSLB6uBkFx4VZONQs5oOOgd6GyCkSYW
+ xOCM1SI%2FLA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-cond02497-20261227@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Confession at St. Benedict
 DTSTART;TZID=America/New_York:20261227T091500
 DTEND;TZID=America/New_York:20261227T094500
@@ -117,23 +174,23 @@ RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Benedict\, St. Benedict\, Covington\, OH
 DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
   printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: S
- t. Benedict family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.
- discovermass.com/download.php?bulletin=vaubPJo3zByPZtA7mmff7FDgDCq6pmtZT
- 8yDU64hm3jlGhOjw0k0gai0a%2F59IfdPOsrBgO6LB4GzZGX%2FcF1zqilQ44C1nws9S7d8z
- tXk4sg%3D\nUnofficial. Check the bulletin before you go.
+ t. Benedict family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.
+ discovermass.com/download.php?bulletin=uEBvtWHqnz2l00IOC7eLbbabM9THwAVqU
+ EOQW2ClRZ1JOMB5QaOlXvbmD3TaMDJ6ltQSLB6uBkFx4VZONQs5oOOgd6GyCkSYWxOCM1SI%
+ 2FLA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-dea163249-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Bulletin Deadline at St. Benedict
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T121500
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Benedict\, St. Benedict\, Covington\, OH
 DESCRIPTION:Submit bulletin items by Thursday noon.\nSource: St. Benedict
-  family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermas
- s.com/download.php?bulletin=vaubPJo3zByPZtA7mmff7FDgDCq6pmtZT8yDU64hm3jl
- GhOjw0k0gai0a%2F59IfdPOsrBgO6LB4GzZGX%2FcF1zqilQ44C1nws9S7d8ztXk4sg%3D\n
- Unofficial. Check the bulletin before you go.
+  family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermas
+ s.com/download.php?bulletin=uEBvtWHqnz2l00IOC7eLbbabM9THwAVqUEOQW2ClRZ1J
+ OMB5QaOlXvbmD3TaMDJ6ltQSLB6uBkFx4VZONQs5oOOgd6GyCkSYWxOCM1SI%2FLA%3D\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

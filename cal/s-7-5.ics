@@ -24,65 +24,118 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:S-7-litceefc2-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Mary\, Mother of God Mass at St. Bernard
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. Bernard\, 735 Derby Ave\, Cincinnati\, OH 45232
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, Dec 
+ 27\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bull
+ etin=u6bmlURNGhdZ9o%2F41OVepoREoyvb4R%2BtszvAMJVtoGEJe4J4neNfLxo6gEtsJvc
+ 9auhQpde47LJBV7iyc1vyB5kggu64l0pjtuhKj3x2AM8%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-lit78835a-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:World Day of Peace Mass
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:Church of the Resurrection\, Bond Hill
+DESCRIPTION:Multicultural celebration of Mass.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Our Lady of Divine Providence family bull
+ etin\, Dec 27\, 2026\, page 12. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=u6bmlURNGhdZ9o%2F41OVepoREoyvb4R%2BtszvAMJVtoGEJe4J4neN
+ fLxo6gEtsJvc9auhQpde47LJBV7iyc1vyB5kggu64l0pjtuhKj3x2AM8%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-felc2f0e3-20270124@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Pastor Welcome Reception at St. Bernard
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:St. Bernard\, 735 Derby Ave\, Cincinnati\, OH 45232
+DESCRIPTION:Follows 11:00 AM Mass.\nNo time printed.\nSource: Our Lady of
+  Divine Providence family bulletin\, Dec 27\, 2026\, page 9. https://bul
+ letins.discovermass.com/download.php?bulletin=u6bmlURNGhdZ9o%2F41OVepoRE
+ oyvb4R%2BtszvAMJVtoGEJe4J4neNfLxo6gEtsJvc9auhQpde47LJBV7iyc1vyB5kggu64l0
+ pjtuhKj3x2AM8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:S-7-dead8313f-20261229@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
+DTSTAMP:20261226T182822Z
 SUMMARY:Exodus 90 Interest Deadline
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 LOCATION:Our Lady of Divine Providence Family of Parishes
-DESCRIPTION:Contact Ben Hom: 513-267-0716.\nNo time printed.\nSource: Our
-  Lady of Divine Providence family bulletin\, Dec 20\, 2026\, page 6. htt
- ps://bulletins.discovermass.com/download.php?bulletin=3C4jgmC24CRx6A4qHh
- q%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7W
- M8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Contact Ben Hom by this date.\nNo time printed.\nSource: Our 
+ Lady of Divine Providence family bulletin\, Dec 27\, 2026\, page 8. http
+ s://bulletins.discovermass.com/download.php?bulletin=u6bmlURNGhdZ9o%2F41
+ OVepoREoyvb4R%2BtszvAMJVtoGEJe4J4neNfLxo6gEtsJvc9auhQpde47LJBV7iyc1vyB5k
+ ggu64l0pjtuhKj3x2AM8%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-eve58e35a-20270201@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:Spiritual Book Club: A Faith Interrupted
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
+UID:S-7-fel569e2a-20270220@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:OLODP Square Dance
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
 LOCATION:Our Lady of Divine Providence Family of Parishes
-DESCRIPTION:Alice L. Camille & Joel Schorn book.\nNo time printed.\nSourc
- e: Our Lady of Divine Providence family bulletin\, Dec 20\, 2026\, page 
- 7. https://bulletins.discovermass.com/download.php?bulletin=3C4jgmC24CRx
- 6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3
- nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin befor
- e you go.
+DESCRIPTION:Details to come.\nNo time printed.\nSource: Our Lady of Divin
+ e Providence family bulletin\, Dec 27\, 2026\, page 8. https://bulletins
+ .discovermass.com/download.php?bulletin=u6bmlURNGhdZ9o%2F41OVepoREoyvb4R
+ %2BtszvAMJVtoGEJe4J4neNfLxo6gEtsJvc9auhQpde47LJBV7iyc1vyB5kggu64l0pjtuhK
+ j3x2AM8%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-eve062ecd-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:The Chosen Season 6\, Episode 3 at St. Bernard
-DTSTART;TZID=America/New_York:20261231T113000
-DTEND;TZID=America/New_York:20261231T123000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270108T045959Z
+UID:S-7-fel695ff7-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Overeaters Anonymous at St. Bernard
+DTSTART;TZID=America/New_York:20261226T103000
+DTEND;TZID=America/New_York:20261226T113000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Shappelle Center\, St. Bernard\, 735 Derby Ave\, Cincinnati\, OH
   45232
-DESCRIPTION:Watch and discuss The Chosen\, Season 6.\nListed on this week
- day in more than one week\, so shown weekly.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Our Lady of Divine Providence family bulle
- tin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/downloa
- d.php?bulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2
- BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:Weekly Saturday meeting.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, Dec
+  27\, 2026\, page 9. https://bulletins.discovermass.com/download.php?bul
+ letin=u6bmlURNGhdZ9o%2F41OVepoREoyvb4R%2BtszvAMJVtoGEJe4J4neNfLxo6gEtsJv
+ c9auhQpde47LJBV7iyc1vyB5kggu64l0pjtuhKj3x2AM8%3D\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-eve6eade3-20261231@bulletin-to-calendar
-DTSTAMP:20261226T173211Z
-SUMMARY:The Chosen Season 6\, Episode 3 at St. Bernard
-DTSTART;TZID=America/New_York:20261231T190000
-DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270108T045959Z
+UID:S-7-eve062ecd-20270107@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:The Chosen Season 6 Viewing at St. Bernard
+DTSTART;TZID=America/New_York:20270107T113000
+DTEND;TZID=America/New_York:20270107T123000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Shappelle Center\, St. Bernard\, 735 Derby Ave\, Cincinnati\, OH
   45232
-DESCRIPTION:Watch and discuss The Chosen\, Season 6.\nListed on this week
- day in more than one week\, so shown weekly.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Our Lady of Divine Providence family bulle
- tin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/downloa
- d.php?bulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2
- BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:Starting Jan 7\; resumes with Episode 3.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Our Lady of Divine Providence famil
+ y bulletin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/
+ download.php?bulletin=u6bmlURNGhdZ9o%2F41OVepoREoyvb4R%2BtszvAMJVtoGEJe4
+ J4neNfLxo6gEtsJvc9auhQpde47LJBV7iyc1vyB5kggu64l0pjtuhKj3x2AM8%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-eve6eade3-20270107@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:The Chosen Season 6 Viewing at St. Bernard
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:Shappelle Center\, St. Bernard\, 735 Derby Ave\, Cincinnati\, OH
+  45232
+DESCRIPTION:Starting Jan 7\; resumes with Episode 3.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Our Lady of Divine Providence famil
+ y bulletin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/
+ download.php?bulletin=u6bmlURNGhdZ9o%2F41OVepoREoyvb4R%2BtszvAMJVtoGEJe4
+ J4neNfLxo6gEtsJvc9auhQpde47LJBV7iyc1vyB5kggu64l0pjtuhKj3x2AM8%3D\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -23,4 +23,171 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:EVV-13-deaadb1f7-20261230@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Last Day for 2026 Tithing Contributions at Corpus Christi
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T121500
+LOCATION:Parish Office\, Corpus Christi\, Corpus Christi\, Evansville\, O
+ H
+DESCRIPTION:Office closed Dec 31\; last day for 2026 tithing.\nSource: Co
+ rpus Christi family bulletin\, Dec 27\, 2026\, page 2. https://container
+ .parishesonline.com/bulletins/01/1755/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-13-lit977b27-20261231@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:New Year's Eve Mass at Corpus Christi
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Corpus Christi\, Corpus Christi\, Evansville\, OH
+DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Corpus Christi family bulletin\, Dec 27\, 2026\, page 3
+ . https://container.parishesonline.com/bulletins/01/1755/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-13-lit1d7933-20270101@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:New Year's Day Mass at Corpus Christi
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Corpus Christi\, Corpus Christi\, Evansville\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Corpus Christi family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://container.parishesonline.com/bulletins/01/1755/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-13-lit35bdfb-20270103@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Epiphany Home Blessing Chalk at Corpus Christi
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Back of Church\, Corpus Christi\, Corpus Christi\, Evansville\, 
+ OH
+DESCRIPTION:Chalk and instructions to bless homes.\nNo time printed.\nSou
+ rce: Corpus Christi family bulletin\, Dec 27\, 2026\, page 2. https://co
+ ntainer.parishesonline.com/bulletins/01/1755/20261227B.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-13-deaa5f50c-20270106@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Bible Timeline Registration Deadline at Corpus Christi
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:Parish Office\, Corpus Christi\, Corpus Christi\, Evansville\, O
+ H
+DESCRIPTION:Call parish office to register.\nNo time printed.\nSource: Co
+ rpus Christi family bulletin\, Dec 27\, 2026\, page 2. https://container
+ .parishesonline.com/bulletins/01/1755/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-13-eve304b07-20270121@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Tradition Lottery First Drawing
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+LOCATION:Corpus Christi Family of Parishes
+DESCRIPTION:Benefits Mater Dei & Memorial\; $100 tickets.\nNo time printe
+ d.\nSource: Corpus Christi family bulletin\, Dec 27\, 2026\, page 3. htt
+ ps://container.parishesonline.com/bulletins/01/1755/20261227B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-13-ado2cfb19-20270205@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:First Friday Adoration at Corpus Christi
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324
+EXDATE;VALUE=DATE:20270101
+LOCATION:Corpus Christi\, Corpus Christi\, Evansville\, OH
+DESCRIPTION:No adoration Jan 1.\nNo time printed.\nSource: Corpus Christi
+  family bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonl
+ ine.com/bulletins/01/1755/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-13-con9bdec7-20261226@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at Corpus Christi
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Corpus Christi\, Corpus Christi\, Evansville\, OH
+DESCRIPTION:Or call parish office for appointment.\nSource: Corpus Christ
+ i family bulletin\, Dec 27\, 2026\, page 1. https://container.parisheson
+ line.com/bulletins/01/1755/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-13-conda532e-20261227@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at Corpus Christi
+DTSTART;TZID=America/New_York:20261227T070000
+DTEND;TZID=America/New_York:20261227T073000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:Corpus Christi\, Corpus Christi\, Evansville\, OH
+DESCRIPTION:Or call parish office for appointment.\nSource: Corpus Christ
+ i family bulletin\, Dec 27\, 2026\, page 1. https://container.parisheson
+ line.com/bulletins/01/1755/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-13-cone6f42e-20261227@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Confession at Corpus Christi
+DTSTART;TZID=America/New_York:20261227T093000
+DTEND;TZID=America/New_York:20261227T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:Corpus Christi\, Corpus Christi\, Evansville\, OH
+DESCRIPTION:Or call parish office for appointment.\nSource: Corpus Christ
+ i family bulletin\, Dec 27\, 2026\, page 1. https://container.parisheson
+ line.com/bulletins/01/1755/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-13-eve18ca36-20270113@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:The Bible Timeline Bible Study at Corpus Christi
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324
+LOCATION:Corpus Christi\, Corpus Christi\, Evansville\, OH
+DESCRIPTION:Starting Jan 13\; 24 sessions\; Wednesday mornings.\nNo time 
+ printed.\nSource: Corpus Christi family bulletin\, Dec 27\, 2026\, page 
+ 2. https://container.parishesonline.com/bulletins/01/1755/20261227B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-13-eve743459-20270114@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:The Bible Timeline Bible Study at Corpus Christi
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324
+LOCATION:Corpus Christi\, Corpus Christi\, Evansville\, OH
+DESCRIPTION:Starting Jan 13\; Thursday evening option.\nNo time printed.\
+ nSource: Corpus Christi family bulletin\, Dec 27\, 2026\, page 2. https:
+ //container.parishesonline.com/bulletins/01/1755/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-13-adoce2e20-20261229@bulletin-to-calendar
+DTSTAMP:20261226T182822Z
+SUMMARY:Adoration and Benediction
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:Grotto at St. Boniface
+DESCRIPTION:Every Tuesday\; prayer for US and diocese.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Corpus Christi family bulletin\, 
+ Dec 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/0
+ 1/1755/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR
