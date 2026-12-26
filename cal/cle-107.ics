@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-107-litb585bc-20261231@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Joan of Arc
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -37,7 +37,7 @@ DESCRIPTION:Holy Day of Obligation Mass\; New Year's Eve.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-107-lit630b43-20270101@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mary\, Mother of God Mass at St. Joan of Arc
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -50,7 +50,7 @@ DESCRIPTION:Holy Day of Obligation\; intention list says 12pm.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-107-eve2e2324-20270102@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Christmas Praise and Worship
 DTSTART;TZID=America/New_York:20270102T190000
 DTEND;TZID=America/New_York:20270102T203000
@@ -62,23 +62,23 @@ DESCRIPTION:Eucharistic Adoration\, worship\, individual prayer.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-107-con246507-20261226@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confession at St. Joan of Arc
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Joan of Arc\, St. Joan of Arc\, Chagrin Falls\, OH
 DESCRIPTION:Or by appointment.\nSource: St. Joan of Arc family bulletin\,
   Dec 27\, 2026\, page 1. https://container.parishesonline.com/bulletins/
  14/0216/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-107-eve9a2d53-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+UID:CLE-107-eve9a2d53-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173211Z
 SUMMARY:Daily Rosary at St. Joan of Arc
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261228T083000
+DTEND;TZID=America/New_York:20261228T093000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:St. Joan of Arc\, St. Joan of Arc\, Chagrin Falls\, OH
 DESCRIPTION:Before the 9am Mass.\nStart time worked out from the Mass tim
  e printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. 
@@ -88,11 +88,11 @@ DESCRIPTION:Before the 9am Mass.\nStart time worked out from the Mass tim
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-107-adod41219-20261230@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Adoration at St. Joan of Arc
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324
 LOCATION:St. Joan of Arc\, St. Joan of Arc\, Chagrin Falls\, OH
 DESCRIPTION:Begins after the 9am Mass.\nNo time printed.\nSource: St. Joa
  n of Arc family bulletin\, Dec 27\, 2026\, page 1. https://container.par
@@ -100,12 +100,12 @@ DESCRIPTION:Begins after the 9am Mass.\nNo time printed.\nSource: St. Joa
  ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-107-ado797620-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+UID:CLE-107-ado797620-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173211Z
 SUMMARY:Perpetual Adoration at St. Joan of Arc
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270323
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324
 LOCATION:Adoration Chapel\, St. Joan of Arc\, St. Joan of Arc\, Chagrin F
  alls\, OH
 DESCRIPTION:Open 24 hours\, 7 days a week.\nNo time printed.\nSource: St.
@@ -115,11 +115,11 @@ DESCRIPTION:Open 24 hours\, 7 days a week.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-107-evebe69a0-20270106@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Angels in Scripture and Our World Bible Study at St. Joan of Arc
 DTSTART;TZID=America/New_York:20270106T083000
 DTEND;TZID=America/New_York:20270106T100000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Church Hall\, St. Joan of Arc\, St. Joan of Arc\, Chagrin Falls\
  , OH
 DESCRIPTION:Starting Jan 6\, approx. 15 weeks.\nSource: St. Joan of Arc f
@@ -129,11 +129,11 @@ DESCRIPTION:Starting Jan 6\, approx. 15 weeks.\nSource: St. Joan of Arc f
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-107-eveda971c-20261230@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Rosary in the Garden at St. Joan of Arc
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T110000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Garden for Life\, St. Joan of Arc\, St. Joan of Arc\, Chagrin Fa
  lls\, OH
 DESCRIPTION:Rain or shine.\nEnd time not printed\, so it is set to 1 hour
@@ -142,11 +142,11 @@ DESCRIPTION:Rain or shine.\nEnd time not printed\, so it is set to 1 hour
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-107-you785300-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+UID:CLE-107-you785300-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173211Z
 SUMMARY:Little Crusaders Club
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270220T045959Z
 LOCATION:St. Joan of Arc Family of Parishes
 DESCRIPTION:Ages 2-4 with an adult\; register online.\nListed on this wee

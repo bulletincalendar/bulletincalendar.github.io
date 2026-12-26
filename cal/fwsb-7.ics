@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-7-litd65742-20261228@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Holy Hour and Mass for Vocations
 DTSTART;TZID=America/New_York:20261228T150000
 DTEND;TZID=America/New_York:20261228T160000
@@ -37,7 +37,7 @@ DESCRIPTION:Holy Hour before Cupertino Classic.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-7-eve08609e-20261228@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Cupertino Classic Basketball Game
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
@@ -48,25 +48,12 @@ DESCRIPTION:Doors open 6 p.m.\nEnd time not printed\, so it is set to 1 h
  .26.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-7-lit7026d8-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
-SUMMARY:Christmas Day Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Immaculate Conception\, Immaculate Conception\, Auburn\, OH
-DESCRIPTION:The Nativity of the Lord\; Holy Day of Obligation.\nEnd time 
- not printed\, so it is set to 1 hour.\nSource: Immaculate Conception\, A
- uburn family bulletin\, Dec 20\, 2026\, page 1. https://irp.cdn-website.
- com/cf051328/files/uploaded/12.20.26.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-7-you438269-20270104@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:The Flame Bible Study
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270324
 LOCATION:The Tilma Cafe
 DESCRIPTION:High school teens\; encounter Scripture with peers.\nNo time 
  printed.\nSource: Immaculate Conception\, Auburn family bulletin\, Dec 2

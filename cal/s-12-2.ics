@@ -23,28 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:S-12-lit9642ab-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Antonio
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Guadalupe family bulletin\, Dec 20\, 2026\, page 3. https://conta
- iner.parishesonline.com/bulletins/14/1423/20261220B.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-12-litb3ddec-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
-SUMMARY:Christmas Day Mass at St. Leo the Great
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Leo the Great\, 2573 St Leo Pl\, Cincinnati\, OH 45225
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Guadalupe family bulletin\, Dec 20\, 2026\, page 3. https://conta
- iner.parishesonline.com/bulletins/14/1423/20261220B.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
 END:VCALENDAR

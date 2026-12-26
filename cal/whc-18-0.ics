@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-18-lit62af55-20261231@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:New Year's Eve Mass at Christ the King
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -38,7 +38,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-lit8bd84b-20270103@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Rosary for World Peace at Christ the King
 DTSTART;TZID=America/New_York:20270103T103500
 DTEND;TZID=America/New_York:20270103T113500
@@ -51,7 +51,7 @@ DESCRIPTION:Led by Freddie White for world peace.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-fele4bd5c-20270103@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:First Sunday Social at Christ the King
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -63,7 +63,7 @@ DESCRIPTION:Continental breakfast\; bring a favorite.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-eveda9180-20270103@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Shampoo Drive for Food Pantry at Christ the King
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -72,18 +72,5 @@ DESCRIPTION:Bring shampoo for the Food Pantry.\nNo time printed.\nSource:
   Christ the King family bulletin\, Dec 27\, 2026\, page 3. https://tripa
  rishwv.org/download/december-27-2026-bulletin/?wpdmdl=2312&refresh=6b2d7
  6a7211291798141607\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-18-litb97bb5-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
-SUMMARY:Christmas Day Mass at Christ the King
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Christ the King\, Christ the King\, Dunbar\, OH
-DESCRIPTION:Sanctuary candlelight intention: Arthur & Aida Pinero.\nEnd t
- ime not printed\, so it is set to 1 hour.\nSource: Christ the King famil
- y bulletin\, Dec 20\, 2026\, page 2. https://triparishwv.org/download/de
- cember-20-2026-bulletin/?wpdmdl=2311&refresh=6b25578ad0f981797609354\nUn
- official. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

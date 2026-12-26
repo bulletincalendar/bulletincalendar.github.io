@@ -24,54 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-17-lite5c7a0-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
-SUMMARY:Midnight Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Immaculate Conception\, Immaculate Conception\, Toledo\, OH
-DESCRIPTION:Father Rudi celebrant.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 20\, 2026
- \, page 3. https://bulletins.discovermass.com/download.php?bulletin=8nBI
- Rx7Q%2FseqZ3MTok8manaIeGZnjrOKkfI%2F9eH1BlcjP0I94FS6gzUUzrtgJ82MlnsnHWyO
- u0exovzbyn81%2BqIH086J3JAXowtCjbMCa1g%3D\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-17-lit4df10a-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
-SUMMARY:Midnight Mass
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Historic St. Patrick
-DESCRIPTION:Monsignor Chris celebrant.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 20\, 
- 2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin=
- 8nBIRx7Q%2FseqZ3MTok8manaIeGZnjrOKkfI%2F9eH1BlcjP0I94FS6gzUUzrtgJ82Mlnsn
- HWyOu0exovzbyn81%2BqIH086J3JAXowtCjbMCa1g%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-17-lit1e7a78-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
-SUMMARY:Christmas Day Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Immaculate Conception\, Immaculate Conception\, Toledo\, OH
-DESCRIPTION:Monsignor Chris celebrant.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 20\, 
- 2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin=
- 8nBIRx7Q%2FseqZ3MTok8manaIeGZnjrOKkfI%2F9eH1BlcjP0I94FS6gzUUzrtgJ82Mlnsn
- HWyOu0exovzbyn81%2BqIH086J3JAXowtCjbMCa1g%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-17-conf2f1d0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confession at Immaculate Conception
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Immaculate Conception\, Immaculate Conception\, Toledo\, OH
 DESCRIPTION:Regular Saturday penance.\nEnd time not printed\, so it is se
  t to 30 minutes.\nSource: Immaculate Conception family bulletin\, Dec 27
@@ -82,11 +40,11 @@ DESCRIPTION:Regular Saturday penance.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-17-con3e1ca7-20261227@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Historic St. Patrick
 DESCRIPTION:Regular Sunday penance.\nEnd time not printed\, so it is set 
  to 30 minutes.\nSource: Immaculate Conception family bulletin\, Dec 27\,
@@ -97,11 +55,11 @@ DESCRIPTION:Regular Sunday penance.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-17-con3bd8db-20261227@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confession at Immaculate Conception
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Immaculate Conception\, Immaculate Conception\, Toledo\, OH
 DESCRIPTION:Regular Sunday penance.\nEnd time not printed\, so it is set 
  to 30 minutes.\nSource: Immaculate Conception family bulletin\, Dec 27\,

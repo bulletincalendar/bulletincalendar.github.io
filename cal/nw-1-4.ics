@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-1-dea396b03-20261228@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Bulletin Submissions Due
 DTSTART;TZID=America/New_York:20261228T080000
 DTEND;TZID=America/New_York:20261228T081500
@@ -37,7 +37,7 @@ DESCRIPTION:For Jan 10 bulletin\; email bulletin.holycrossfop@gmail.com.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-lit8e9621-20270101@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -49,7 +49,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-litca1326-20270101@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -61,7 +61,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-lit6991da-20270102@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Epiphany Water Blessing at St. Joseph
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -73,7 +73,7 @@ DESCRIPTION:After 9 am Mass\; bring own water and salt.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:St. Andre Bessette Relic Mass
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -85,7 +85,7 @@ DESCRIPTION:Relic veneration of St. Andre Bessette.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-lit244baf-20270108@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Vigil of Two Hearts Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270108T200000
 DTEND;TZID=America/New_York:20270108T210000
@@ -97,7 +97,7 @@ DESCRIPTION:Followed by Exposition of the Blessed Sacrament.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-adoa3f21a-20270108@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Vigil of Two Hearts Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20270108T203000
 DTEND;TZID=America/New_York:20270108T213000
@@ -110,7 +110,7 @@ DESCRIPTION:Overnight\; continues Jan 9 until 8:40 am\; Runs past midnigh
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-litd8f640-20270109@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Vigil of Two Hearts Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T100000
@@ -122,7 +122,7 @@ DESCRIPTION:Saturday Mass after overnight adoration.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-con12418f-20270109@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270109T093000
 DTEND;TZID=America/New_York:20270109T100000
@@ -134,7 +134,7 @@ DESCRIPTION:Saturday Vigil of Two Hearts.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-eve145ae5-20270116@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Second Grade Retreat
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T120000
@@ -145,24 +145,12 @@ DESCRIPTION:Coldwater High School\; parents encouraged.\nSource: Holy Cro
  etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-lita99852-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
-SUMMARY:Christmas Day Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-1-ado036f04-20261229@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261229T083000
 DTEND;TZID=America/New_York:20261229T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
 DESCRIPTION:Sign-up optional.\nSource: Holy Cross family bulletin\, Dec 2
  7\, 2026\, page 2. https://files.cdn-files-a.com/uploads/6703874/normal_
@@ -170,11 +158,11 @@ DESCRIPTION:Sign-up optional.\nSource: Holy Cross family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-ado9a21c1-20270101@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20270101T203000
 DTEND;TZID=America/New_York:20270101T213000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
 DESCRIPTION:Overnight into Saturday\; sign up via QR code\; Runs past mid
  night\, until 08:30 the next day.\nEnd time not printed\, so it is set t
@@ -183,11 +171,11 @@ DESCRIPTION:Overnight into Saturday\; sign up via QR code\; Runs past mid
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-con9bb7ab-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+UID:NW-1-con9bb7ab-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173211Z
 SUMMARY:Rosary & Confessions at St. Joseph
-DTSTART;TZID=America/New_York:20261225T190000
-DTEND;TZID=America/New_York:20261225T193000
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T193000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270110T045959Z
 LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
 DESCRIPTION:Vigil of Two Hearts\; date changed to Friday Jan 8.\nListed o
@@ -198,7 +186,7 @@ DESCRIPTION:Vigil of Two Hearts\; date changed to Friday Jan 8.\nListed o
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-youe0ef1c-20261231@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Daughters of the King (7Th-8th Grade) at St. Joseph
 DTSTART;TZID=America/New_York:20261231T181500
 DTEND;TZID=America/New_York:20261231T194500

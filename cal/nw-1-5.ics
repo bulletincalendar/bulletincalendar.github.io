@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-1-dea396b03-20261228@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Bulletin Submissions Due
 DTSTART;TZID=America/New_York:20261228T080000
 DTEND;TZID=America/New_York:20261228T081500
@@ -38,7 +38,7 @@ DESCRIPTION:For Jan 10 bulletin\; email bulletin.holycrossfop@gmail.com.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-lit0afd98-20261231@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Mary Help of Christians
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -51,7 +51,7 @@ DESCRIPTION:Vigil of Solemnity of Mary.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:St. Andre Bessette Relic Mass
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -63,7 +63,7 @@ DESCRIPTION:Relic veneration of St. Andre Bessette.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-eve89ab24-20270115@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Priest Roundtable at Mary Help of Christians
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T200000
@@ -77,7 +77,7 @@ DESCRIPTION:Social 6:30 pm\; questions due Jan 8\; RSVP Sarah.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-youf5f4af-20270116@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Holy Cross Youth Christmas Party at Mary Help of Christians
 DTSTART;TZID=America/New_York:20270116T180000
 DTEND;TZID=America/New_York:20270116T200000
@@ -90,7 +90,7 @@ DESCRIPTION:Ugly sweater contest\, pizza\, zero-dollar gift exchange.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-eve145ae5-20270116@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Second Grade Retreat
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T120000
@@ -102,7 +102,7 @@ DESCRIPTION:Coldwater High School\; parents encouraged.\nSource: Holy Cro
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-litfb6711-20270124@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confirmation Mass at Mary Help of Christians
 DTSTART;TZID=America/New_York:20270124T130000
 DTEND;TZID=America/New_York:20270124T140000
@@ -114,38 +114,12 @@ DESCRIPTION:Sunday\, Jan 24.\nEnd time not printed\, so it is set to 1 ho
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-lite45bea-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
-SUMMARY:Midnight Mass at Mary Help of Christians
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
-  45846
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-1-lite484ee-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
-SUMMARY:Christmas Day Mass at Mary Help of Christians
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
-  45846
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-1-adocd6891-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+UID:NW-1-adocd6891-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173211Z
 SUMMARY:Adoration at Mary Help of Christians
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T114500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T114500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
   45846
 DESCRIPTION:Sign-up optional.\nSource: Holy Cross family bulletin\, Dec 2
@@ -154,11 +128,11 @@ DESCRIPTION:Sign-up optional.\nSource: Holy Cross family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-youab70fd-20270112@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:To the Heights (6Th-8th Grade) at Mary Help of Christians
 DTSTART;TZID=America/New_York:20270112T153000
 DTEND;TZID=America/New_York:20270112T163000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261229T153000
 EXDATE;TZID=America/New_York:20270105T153000
 LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH

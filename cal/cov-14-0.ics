@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COV-14-litc377cf-20261231@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:New Year's Eve Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261231T080000
 DTEND;TZID=America/New_York:20261231T090000
@@ -39,7 +39,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-14-lit169443-20270101@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:New Year's Day Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -52,26 +52,12 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-14-lit030ec2-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
-SUMMARY:Christmas Day Mass at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Charles Borromeo and St. Rose of Lima family bulleti
- n\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.
- php?bulletin=37U9f37rgLFIJYlBQpgnnJaOrhwKIfnwKRRihG04GHTeMITwerpEgi439Pb
- Ju35XpvWGbDkWbQ1gPI1KM4VgXtR8QADC4rKZyJvCKQ4wLWI%3D\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-14-con4b3a32-20261230@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T185000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo and 
  St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 1. https://bulle
@@ -81,11 +67,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo and
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-14-con041bbc-20261226@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T165000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo and 
  St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 1. https://bulle
@@ -95,11 +81,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo and
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-14-ado0ba17c-20261230@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Adoration and Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T185000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
 DESCRIPTION:Regular weekly adoration with confessions.\nSource: St. Charl
  es Borromeo and St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 

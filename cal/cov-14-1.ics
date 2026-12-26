@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COV-14-lit4061cf-20261231@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:New Year's Eve Mass at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -38,26 +38,12 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-14-lit0a3d33-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
-SUMMARY:Christmas Day Mass at St. Rose of Lima
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Rose of Lima\, St. Rose of Lima\, Mays Lick\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Charles Borromeo and St. Rose of Lima family bulleti
- n\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.
- php?bulletin=37U9f37rgLFIJYlBQpgnnJaOrhwKIfnwKRRihG04GHTeMITwerpEgi439Pb
- Ju35XpvWGbDkWbQ1gPI1KM4VgXtR8QADC4rKZyJvCKQ4wLWI%3D\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-14-con5ab9a4-20261227@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confession at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261227T083000
 DTEND;TZID=America/New_York:20261227T085000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Mays Lick\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo and 
  St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 1. https://bulle
@@ -67,11 +53,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo and
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-14-conacfcae-20261229@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confession at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T185000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Mays Lick\, OH
 DESCRIPTION:Page 2 lists Tue 5.30-6.45 pm.\nSource: St. Charles Borromeo 
  and St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 1. https://b
@@ -81,11 +67,11 @@ DESCRIPTION:Page 2 lists Tue 5.30-6.45 pm.\nSource: St. Charles Borromeo
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-14-ado64518b-20261229@bulletin-to-calendar
-DTSTAMP:20261225T171409Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Adoration and Confession at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T184500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Mays Lick\, OH
 DESCRIPTION:Regular weekly adoration with confessions.\nSource: St. Charl
  es Borromeo and St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 

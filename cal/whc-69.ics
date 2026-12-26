@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-69-eve3f20c0-20261229@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Divine Mercy Cenacle Meeting at Sacred Heart
 DTSTART;TZID=America/New_York:20261229T093000
 DTEND;TZID=America/New_York:20261229T103000
@@ -38,7 +38,7 @@ DESCRIPTION:Divine Mercy Cenacle meeting.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit3d45d1-20261231@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -51,7 +51,7 @@ DESCRIPTION:Holy Day of Obligation\, New Year's Eve.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -64,7 +64,7 @@ DESCRIPTION:Holy Day of Obligation Mass\, other parish.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit25b0e3-20270101@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mary\, Mother of God Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -77,7 +77,7 @@ DESCRIPTION:Holy Day of Obligation\, New Year's Day.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -90,7 +90,7 @@ DESCRIPTION:Holy Day of Obligation Mass\, other parish.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-eve632669-20270112@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Parish Council Meeting at Sacred Heart
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T193000
@@ -102,38 +102,12 @@ DESCRIPTION:Parish council meeting.\nEnd time not printed\, so it is set
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-69-litb38b92-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:Immaculate Conception
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 2. h
- ttps://sacredheartchester.org/download/bulletin-12-20-26/?wpdmdl=1094&re
- fresh=6b29abf145d8b1797893105\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-69-lit9c92d5-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
-SUMMARY:Christmas Day Mass at Sacred Heart
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Sacred Heart\, Sacred Heart\, Chester\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 2. h
- ttps://sacredheartchester.org/download/bulletin-12-20-26/?wpdmdl=1094&re
- fresh=6b29abf145d8b1797893105\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-69-conc79c70-20261226@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Chester\, OH
 DESCRIPTION:Or by appointment.\nSource: Sacred Heart family bulletin\, De
  c 27\, 2026\, page 1. https://sacredheartchester.org/download/bulletin-1
@@ -142,11 +116,11 @@ DESCRIPTION:Or by appointment.\nSource: Sacred Heart family bulletin\, De
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit0d1eb9-20261227@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Communion Distribution
 DTSTART;TZID=America/New_York:20261227T121500
 DTEND;TZID=America/New_York:20261227T131500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Fox Nursing Home
 DESCRIPTION:Communion distribution at nursing home.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 2
@@ -156,7 +130,7 @@ DESCRIPTION:Communion distribution at nursing home.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-evea813b8-20261230@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Exodus-90 Men's Renewal at Sacred Heart
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000

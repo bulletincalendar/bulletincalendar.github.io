@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-36-lit40ebd0-20261228@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mass for Holy Innocents
 DTSTART;TZID=America/New_York:20261228T173000
 DTEND;TZID=America/New_York:20261228T183000
@@ -39,7 +39,7 @@ DESCRIPTION:Celebrated for both St. James and St. John parishes.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-36-litbd50ff-20261231@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. John
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -53,7 +53,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-36-lit6561df-20270101@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mass - NO MASS at St. John
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -67,7 +67,7 @@ DESCRIPTION:Mass of the Day at St. James\, 10 am.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-36-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -80,7 +80,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-36-eved3a392-20270103@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Concert for Christmas & Epiphany
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T160000
@@ -93,25 +93,12 @@ DESCRIPTION:Free admission\; donations to Catholic Charities.\nEnd time n
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-36-litc98ae2-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
-SUMMARY:Christmas Day Mass at St. John
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. John\, St. John\, Benwood\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. John family bulletin\, Dec 20\, 2026\, page 3. https
- ://bulletins.discovermass.com/download.php?bulletin=fR5nsakUpdHuxD9NSmot
- FbimyXMZX23plwVJR87N7khyO8rpzmUn9SUMf65t50cPa%2B9HeiLziP4rig3PZ2IwZglD22
- 4oSHtTyAqLeNv%2Bc04%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-36-lit1117dc-20261227@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Rosary at St. John
 DTSTART;TZID=America/New_York:20261227T102800
 DTEND;TZID=America/New_York:20261227T112800
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. John Church\, St. John\, St. John\, Benwood\, OH
 DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
   printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. J
@@ -122,11 +109,11 @@ DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-36-lit7f6545-20261231@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Miraculous Medal Novena at St. John
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324
 LOCATION:St. John Church\, St. John\, St. John\, Benwood\, OH
 DESCRIPTION:After Mass.\nNo time printed.\nSource: St. John family bullet
  in\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download
@@ -135,12 +122,12 @@ DESCRIPTION:After Mass.\nNo time printed.\nSource: St. John family bullet
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-36-ado4578ef-20261225@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+UID:WHC-36-ado4578ef-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173211Z
 SUMMARY:Holy Hour with Benediction at St. John
-DTSTART;TZID=America/New_York:20261225T180000
-DTEND;TZID=America/New_York:20261225T190000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:St. John Church\, St. John\, St. John\, Benwood\, OH
 DESCRIPTION:Adoration every Friday from 6:00 pm.\nSource: St. John family
   bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/d
@@ -150,11 +137,11 @@ DESCRIPTION:Adoration every Friday from 6:00 pm.\nSource: St. John family
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-36-cond97b67-20261231@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. John Church\, St. John\, St. John\, Benwood\, OH
 DESCRIPTION:Other times by appointment.\nSource: St. John family bulletin
  \, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.p
@@ -164,11 +151,11 @@ DESCRIPTION:Other times by appointment.\nSource: St. John family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-36-conf08f79-20261226@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. John Family of Parishes
 DESCRIPTION:Other times by appointment.\nSource: St. John family bulletin
  \, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.p
@@ -178,11 +165,11 @@ DESCRIPTION:Other times by appointment.\nSource: St. John family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-36-con8848f0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Reconciliation\, Around the Block
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. John Family of Parishes
 DESCRIPTION:St. Jude Church\, Glendale.\nSource: St. John family bulletin
  \, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.p
@@ -192,11 +179,11 @@ DESCRIPTION:St. Jude Church\, Glendale.\nSource: St. John family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-36-con9a2fab-20261226@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Reconciliation\, Around the Block
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. John Family of Parishes
 DESCRIPTION:St. Alphonsus\, Wheeling.\nSource: St. John family bulletin\,
   Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php
@@ -206,11 +193,11 @@ DESCRIPTION:St. Alphonsus\, Wheeling.\nSource: St. John family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-36-con240cc0-20261230@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Reconciliation\, Around the Block
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T174500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. John Family of Parishes
 DESCRIPTION:Our Lady of Peace\, Bethlehem.\nSource: St. John family bulle
  tin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -220,11 +207,11 @@ DESCRIPTION:Our Lady of Peace\, Bethlehem.\nSource: St. John family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-36-dea1537c7-20261228@bulletin-to-calendar
-DTSTAMP:20261225T171410Z
+DTSTAMP:20261226T173211Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. John Family of Parishes
 DESCRIPTION:Submissions to parish office.\nSource: St. John family bullet
  in\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download
