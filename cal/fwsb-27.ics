@@ -24,157 +24,169 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-27-ado0566fe-20261226@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
-SUMMARY:Adoration and Confession at St. Bernard
-DTSTART;TZID=America/New_York:20261226T160000
-DTEND;TZID=America/New_York:20261226T164500
-LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Adoration and confession until 4:45pm.\nSource: St. Bernard f
- amily bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.
- com/download.php?bulletin=mOVHi8EVn%2B6yV8%2Bnu2Wuns%2BXL3LG2AVs5KzEx7Yr
- BxJt3Z%2F%2B2R9iS8q5AL28K4%2F4ixyNy97vPi2vQeYXXXkAgnsd5arDj7xQ9uKmir9SpY
- s%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-27-youc9da48-20261227@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
+DTSTAMP:20261226T184800Z
 SUMMARY:Confirmation Class at St. Bernard
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T113000
 LOCATION:Zahn Hall\, St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Confirmation class.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, page 3. ht
- tps://bulletins.discovermass.com/download.php?bulletin=mOVHi8EVn%2B6yV8%
- 2Bnu2Wuns%2BXL3LG2AVs5KzEx7YrBxJt3Z%2F%2B2R9iS8q5AL28K4%2F4ixyNy97vPi2vQ
- eYXXXkAgnsd5arDj7xQ9uKmir9SpYs%3D\nUnofficial. Check the bulletin before
-  you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
+ ernard family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=bJfA9gcXezpNoqdUR1cUq7l8C1teyJjraS5U9k
+ 9QzUjIPXxqGrfDusyVGuDhXXj%2FmPQJl5JyFzaaa3w25xtXlF5gSD06Hl%2BD4kzbZO19YE
+ 8%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-27-youb5a678-20261227@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
-SUMMARY:MS/HS Ministry at St. Bernard
-DTSTART;TZID=America/New_York:20261227T180000
-DTEND;TZID=America/New_York:20261227T190000
+UID:FWSB-27-con8309a3-20261228@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:No Confession at St. Bernard
+DTSTART;TZID=America/New_York:20261228T164500
+DTEND;TZID=America/New_York:20261228T171500
 LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Middle and high school ministry.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026
- \, page 3. https://bulletins.discovermass.com/download.php?bulletin=mOVH
- i8EVn%2B6yV8%2Bnu2Wuns%2BXL3LG2AVs5KzEx7YrBxJt3Z%2F%2B2R9iS8q5AL28K4%2F4
- ixyNy97vPi2vQeYXXXkAgnsd5arDj7xQ9uKmir9SpYs%3D\nUnofficial. Check the bu
- lletin before you go.
+DESCRIPTION:No Confession this date.\nEnd time not printed\, so it is set
+  to 30 minutes.\nSource: St. Bernard family bulletin\, Dec 27\, 2026\, p
+ age 3. https://bulletins.discovermass.com/download.php?bulletin=bJfA9gcX
+ ezpNoqdUR1cUq7l8C1teyJjraS5U9k9QzUjIPXxqGrfDusyVGuDhXXj%2FmPQJl5JyFzaaa3
+ w25xtXlF5gSD06Hl%2BD4kzbZO19YE8%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-27-eveb8dc5f-20261228@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:OCIA at St. Bernard
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
+DESCRIPTION:No OCIA this date.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Bernard family bulletin\, Dec 27\, 2026\, page 3. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=bJfA9gcXezpNoqdUR1
+ cUq7l8C1teyJjraS5U9k9QzUjIPXxqGrfDusyVGuDhXXj%2FmPQJl5JyFzaaa3w25xtXlF5g
+ SD06Hl%2BD4kzbZO19YE8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-27-you0ce96b-20261229@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:MS/HS Ministry at St. Bernard
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
+ ernard family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=bJfA9gcXezpNoqdUR1cUq7l8C1teyJjraS5U9k
+ 9QzUjIPXxqGrfDusyVGuDhXXj%2FmPQJl5JyFzaaa3w25xtXlF5gSD06Hl%2BD4kzbZO19YE
+ 8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-27-con3b8a7a-20261230@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:No Confession at St. Bernard
+DTSTART;TZID=America/New_York:20261230T164500
+DTEND;TZID=America/New_York:20261230T171500
+LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
+DESCRIPTION:No Confession this date.\nEnd time not printed\, so it is set
+  to 30 minutes.\nSource: St. Bernard family bulletin\, Dec 27\, 2026\, p
+ age 3. https://bulletins.discovermass.com/download.php?bulletin=bJfA9gcX
+ ezpNoqdUR1cUq7l8C1teyJjraS5U9k9QzUjIPXxqGrfDusyVGuDhXXj%2FmPQJl5JyFzaaa3
+ w25xtXlF5gSD06Hl%2BD4kzbZO19YE8%3D\nUnofficial. Check the bulletin befor
+ e you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-lit998dfc-20261231@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
-SUMMARY:Holy Day Mass at St. Bernard
+DTSTAMP:20261226T184800Z
+SUMMARY:Holy Day Vigil Mass at St. Bernard
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Holy Mary Mother of God Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, 
- page 1. https://bulletins.discovermass.com/download.php?bulletin=mOVHi8E
- Vn%2B6yV8%2Bnu2Wuns%2BXL3LG2AVs5KzEx7YrBxJt3Z%2F%2B2R9iS8q5AL28K4%2F4ixy
- Ny97vPi2vQeYXXXkAgnsd5arDj7xQ9uKmir9SpYs%3D\nUnofficial. Check the bulle
- tin before you go.
+DESCRIPTION:Mary\, Mother of God holy day.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Bernard family bulletin\, Dec 27\, 2026\,
+  page 3. https://bulletins.discovermass.com/download.php?bulletin=bJfA9g
+ cXezpNoqdUR1cUq7l8C1teyJjraS5U9k9QzUjIPXxqGrfDusyVGuDhXXj%2FmPQJl5JyFzaa
+ a3w25xtXlF5gSD06Hl%2BD4kzbZO19YE8%3D\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-lit7f787f-20270101@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
+DTSTAMP:20261226T184800Z
 SUMMARY:Holy Day Mass at St. Bernard
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, page 1. https:/
- /bulletins.discovermass.com/download.php?bulletin=mOVHi8EVn%2B6yV8%2Bnu2
- Wuns%2BXL3LG2AVs5KzEx7YrBxJt3Z%2F%2B2R9iS8q5AL28K4%2F4ixyNy97vPi2vQeYXXX
- kAgnsd5arDj7xQ9uKmir9SpYs%3D\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Mary\, Mother of God holy day.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Bernard family bulletin\, Dec 27\, 2026\,
+  page 3. https://bulletins.discovermass.com/download.php?bulletin=bJfA9g
+ cXezpNoqdUR1cUq7l8C1teyJjraS5U9k9QzUjIPXxqGrfDusyVGuDhXXj%2FmPQJl5JyFzaa
+ a3w25xtXlF5gSD06Hl%2BD4kzbZO19YE8%3D\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-27-conf4ae5b-20261228@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
-SUMMARY:Confession at St. Bernard
-DTSTART;TZID=America/New_York:20261228T164500
-DTEND;TZID=America/New_York:20261228T171500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
-LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Weekly confession before Monday Mass.\nSource: St. Bernard fa
- mily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.c
- om/download.php?bulletin=mOVHi8EVn%2B6yV8%2Bnu2Wuns%2BXL3LG2AVs5KzEx7YrB
- xJt3Z%2F%2B2R9iS8q5AL28K4%2F4ixyNy97vPi2vQeYXXXkAgnsd5arDj7xQ9uKmir9SpYs
- %3D\nUnofficial. Check the bulletin before you go.
+UID:FWSB-27-eve087205-20270105@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:Capital Campaign Reception at St. Bernard
+DTSTART;TZID=America/New_York:20270105T120000
+DTEND;TZID=America/New_York:20270105T130000
+LOCATION:Church\, St. Bernard\, St. Bernard\, Wabash\, OH
+DESCRIPTION:Awake\, Arise\, Assemble campaign.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Bernard family bulletin\, Dec 27\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=bJ
+ fA9gcXezpNoqdUR1cUq7l8C1teyJjraS5U9k9QzUjIPXxqGrfDusyVGuDhXXj%2FmPQJl5Jy
+ Fzaaa3w25xtXlF5gSD06Hl%2BD4kzbZO19YE8%3D\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-27-con89e27e-20261229@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
-SUMMARY:Confession at St. Bernard
-DTSTART;TZID=America/New_York:20261229T090000
-DTEND;TZID=America/New_York:20261229T110000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
-LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Weekly Tuesday confession.\nSource: St. Bernard family bullet
- in\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download
- .php?bulletin=mOVHi8EVn%2B6yV8%2Bnu2Wuns%2BXL3LG2AVs5KzEx7YrBxJt3Z%2F%2B
- 2R9iS8q5AL28K4%2F4ixyNy97vPi2vQeYXXXkAgnsd5arDj7xQ9uKmir9SpYs%3D\nUnoffi
- cial. Check the bulletin before you go.
+UID:FWSB-27-evec9633d-20270105@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:Capital Campaign Reception at St. Bernard
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
+LOCATION:Zahn Hall\, St. Bernard\, St. Bernard\, Wabash\, OH
+DESCRIPTION:Awake\, Arise\, Assemble campaign.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Bernard family bulletin\, Dec 27\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=bJ
+ fA9gcXezpNoqdUR1cUq7l8C1teyJjraS5U9k9QzUjIPXxqGrfDusyVGuDhXXj%2FmPQJl5Jy
+ Fzaaa3w25xtXlF5gSD06Hl%2BD4kzbZO19YE8%3D\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-27-con5df0ea-20261229@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
-SUMMARY:Confession at St. Bernard
-DTSTART;TZID=America/New_York:20261229T120000
-DTEND;TZID=America/New_York:20261229T140000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
-LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Weekly Tuesday confession.\nSource: St. Bernard family bullet
- in\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download
- .php?bulletin=mOVHi8EVn%2B6yV8%2Bnu2Wuns%2BXL3LG2AVs5KzEx7YrBxJt3Z%2F%2B
- 2R9iS8q5AL28K4%2F4ixyNy97vPi2vQeYXXXkAgnsd5arDj7xQ9uKmir9SpYs%3D\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-27-con45e03f-20261229@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
-SUMMARY:Confession at St. Bernard
-DTSTART;TZID=America/New_York:20261229T150000
-DTEND;TZID=America/New_York:20261229T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
-LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Weekly Tuesday confession.\nSource: St. Bernard family bullet
- in\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download
- .php?bulletin=mOVHi8EVn%2B6yV8%2Bnu2Wuns%2BXL3LG2AVs5KzEx7YrBxJt3Z%2F%2B
- 2R9iS8q5AL28K4%2F4ixyNy97vPi2vQeYXXXkAgnsd5arDj7xQ9uKmir9SpYs%3D\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-27-conb9ac12-20261230@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
-SUMMARY:Confession at St. Bernard
-DTSTART;TZID=America/New_York:20261230T164500
-DTEND;TZID=America/New_York:20261230T171500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
-LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Weekly confession before Wednesday Mass.\nSource: St. Bernard
-  family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermas
- s.com/download.php?bulletin=mOVHi8EVn%2B6yV8%2Bnu2Wuns%2BXL3LG2AVs5KzEx7
- YrBxJt3Z%2F%2B2R9iS8q5AL28K4%2F4ixyNy97vPi2vQeYXXXkAgnsd5arDj7xQ9uKmir9S
- pYs%3D\nUnofficial. Check the bulletin before you go.
+UID:FWSB-27-eve2cab16-20270106@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:Capital Campaign Reception at St. Bernard
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+LOCATION:Zahn Hall\, St. Bernard\, St. Bernard\, Wabash\, OH
+DESCRIPTION:Awake\, Arise\, Assemble campaign.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Bernard family bulletin\, Dec 27\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=bJ
+ fA9gcXezpNoqdUR1cUq7l8C1teyJjraS5U9k9QzUjIPXxqGrfDusyVGuDhXXj%2FmPQJl5Jy
+ Fzaaa3w25xtXlF5gSD06Hl%2BD4kzbZO19YE8%3D\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-adoe81324-20261227@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
+DTSTAMP:20261226T184800Z
 SUMMARY:Adoration at St. Bernard
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T090000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Adoration before 9:00am Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, 
- page 3. https://bulletins.discovermass.com/download.php?bulletin=mOVHi8E
- Vn%2B6yV8%2Bnu2Wuns%2BXL3LG2AVs5KzEx7YrBxJt3Z%2F%2B2R9iS8q5AL28K4%2F4ixy
- Ny97vPi2vQeYXXXkAgnsd5arDj7xQ9uKmir9SpYs%3D\nUnofficial. Check the bulle
- tin before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
+ ernard family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=bJfA9gcXezpNoqdUR1cUq7l8C1teyJjraS5U9k
+ 9QzUjIPXxqGrfDusyVGuDhXXj%2FmPQJl5JyFzaaa3w25xtXlF5gSD06Hl%2BD4kzbZO19YE
+ 8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-27-ado7b72a7-20261226@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:Adoration and Confession at St. Bernard
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
+DESCRIPTION:First Saturday\, confession until 4:45pm.\nListed on this wee
+ kday in more than one week\, so shown weekly.\nSource: St. Bernard famil
+ y bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/
+ download.php?bulletin=bJfA9gcXezpNoqdUR1cUq7l8C1teyJjraS5U9k9QzUjIPXxqGr
+ fDusyVGuDhXXj%2FmPQJl5JyFzaaa3w25xtXlF5gSD06Hl%2BD4kzbZO19YE8%3D\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

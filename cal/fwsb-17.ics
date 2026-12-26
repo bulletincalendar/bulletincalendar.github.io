@@ -24,103 +24,161 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-17-lit15c849-20261226@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
-SUMMARY:Feast of St. Stephen Sung Mass at Sacred Heart
-DTSTART;TZID=America/New_York:20261226T090000
-DTEND;TZID=America/New_York:20261226T100000
-LOCATION:Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
-DESCRIPTION:Altar guild investiture during Mass.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: Sacred Heart\, Fort Wayne family bullet
- in\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download
- .php?bulletin=Gtx%2BAAjA7hcwkIQK1KVmNTZzFxVOut5Ra%2BR5JgwB6eBUpV3TX6p%2F
- e6fjjS0QLFZA%2FA6DnOlujv0GoiLGs%2FNGylSwXe6wOzRqJ2LpdsMt1Xs%3D\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-17-fel8c1708-20261226@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
-SUMMARY:Altar Guild Reception at Sacred Heart
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-LOCATION:Parish Hall\, Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
-DESCRIPTION:Following the 9:00 am Mass.\nNo time printed.\nSource: Sacred
-  Heart\, Fort Wayne family bulletin\, Dec 20\, 2026\, page 3. https://bu
- lletins.discovermass.com/download.php?bulletin=Gtx%2BAAjA7hcwkIQK1KVmNTZ
- zFxVOut5Ra%2BR5JgwB6eBUpV3TX6p%2Fe6fjjS0QLFZA%2FA6DnOlujv0GoiLGs%2FNGylS
- wXe6wOzRqJ2LpdsMt1Xs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-17-eve31a31b-20261227@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
+DTSTAMP:20261226T184800Z
 SUMMARY:Christmas Carols at Sacred Heart
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-LOCATION:Church\, Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
-DESCRIPTION:Regina Caeli Choir\, one hour\, after 10:00 am Mass.\nNo time
-  printed.\nSource: Sacred Heart\, Fort Wayne family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- Gtx%2BAAjA7hcwkIQK1KVmNTZzFxVOut5Ra%2BR5JgwB6eBUpV3TX6p%2Fe6fjjS0QLFZA%2
- FA6DnOlujv0GoiLGs%2FNGylSwXe6wOzRqJ2LpdsMt1Xs%3D\nUnofficial. Check the 
- bulletin before you go.
+LOCATION:Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
+DESCRIPTION:After 10:00 am Mass.\nNo time printed.\nSource: Sacred Heart\
+ , Fort Wayne family bulletin\, Dec 27\, 2026\, page 2. https://bulletins
+ .discovermass.com/download.php?bulletin=JjEKwp2faAtQSv2K%2BzO3B6mTwqUOrS
+ Aw1y9VnJHkTL0OVJ5vLV3bnCeR82M%2BJryH39HsUr%2FbGJQgZp0dO9N5Ey0MIhF2%2BF1P
+ O0%2FUhv9Ec0k%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-17-lit3ffd22-20270101@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:Holy Day Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
+DESCRIPTION:Octave of Christmas\, Holy Day of Obligation.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: Sacred Heart\, Fort Wayne fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=JjEKwp2faAtQSv2K%2BzO3B6mTwqUOrSAw1y9VnJHkTL0OVJ5
+ vLV3bnCeR82M%2BJryH39HsUr%2FbGJQgZp0dO9N5Ey0MIhF2%2BF1PO0%2FUhv9Ec0k%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-17-litd2ea96-20270101@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:Holy Day Mass (Sung) at Sacred Heart
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
+DESCRIPTION:Octave of Christmas\, Holy Day of Obligation.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: Sacred Heart\, Fort Wayne fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=JjEKwp2faAtQSv2K%2BzO3B6mTwqUOrSAw1y9VnJHkTL0OVJ5
+ vLV3bnCeR82M%2BJryH39HsUr%2FbGJQgZp0dO9N5Ey0MIhF2%2BF1PO0%2FUhv9Ec0k%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-17-lit8901d9-20270101@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:Holy Day Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20270101T123000
+DTEND;TZID=America/New_York:20270101T133000
+LOCATION:Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
+DESCRIPTION:Octave of Christmas\, Holy Day of Obligation.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: Sacred Heart\, Fort Wayne fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=JjEKwp2faAtQSv2K%2BzO3B6mTwqUOrSAw1y9VnJHkTL0OVJ5
+ vLV3bnCeR82M%2BJryH39HsUr%2FbGJQgZp0dO9N5Ey0MIhF2%2BF1PO0%2FUhv9Ec0k%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-17-fel97d657-20270103@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:Christmas Potluck at Sacred Heart
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
+DESCRIPTION:After 10:00 am Mass\; bring a dish to share.\nNo time printed
+ .\nSource: Sacred Heart\, Fort Wayne family bulletin\, Dec 27\, 2026\, p
+ age 3. https://bulletins.discovermass.com/download.php?bulletin=JjEKwp2f
+ aAtQSv2K%2BzO3B6mTwqUOrSAw1y9VnJHkTL0OVJ5vLV3bnCeR82M%2BJryH39HsUr%2FbGJ
+ QgZp0dO9N5Ey0MIhF2%2BF1PO0%2FUhv9Ec0k%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-17-fel1167a6-20270103@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:Coffee and Donuts at Sacred Heart
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324
+LOCATION:Parish Hall\, Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
+DESCRIPTION:After 8:00 am Mass\, 1st Sunday.\nNo time printed.\nSource: S
+ acred Heart\, Fort Wayne family bulletin\, Dec 27\, 2026\, page 2. https
+ ://bulletins.discovermass.com/download.php?bulletin=JjEKwp2faAtQSv2K%2Bz
+ O3B6mTwqUOrSAw1y9VnJHkTL0OVJ5vLV3bnCeR82M%2BJryH39HsUr%2FbGJQgZp0dO9N5Ey
+ 0MIhF2%2BF1PO0%2FUhv9Ec0k%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-17-felf6f1ff-20270103@bulletin-to-calendar
+DTSTAMP:20261226T184800Z
+SUMMARY:Coffee and Donuts at Sacred Heart
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+RRULE:FREQ=MONTHLY;BYDAY=1SU,3SU;UNTIL=20270324
+LOCATION:Parish Hall\, Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
+DESCRIPTION:After 10:00 am Mass\, 1st and 3rd Sunday.\nNo time printed.\n
+ Source: Sacred Heart\, Fort Wayne family bulletin\, Dec 27\, 2026\, page
+  2. https://bulletins.discovermass.com/download.php?bulletin=JjEKwp2faAt
+ QSv2K%2BzO3B6mTwqUOrSAw1y9VnJHkTL0OVJ5vLV3bnCeR82M%2BJryH39HsUr%2FbGJQgZ
+ p0dO9N5Ey0MIhF2%2BF1PO0%2FUhv9Ec0k%3D\nUnofficial. Check the bulletin be
+ fore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-con0b7da5-20261226@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
+DTSTAMP:20261226T184800Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270324
-LOCATION:Church\, Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
-DESCRIPTION:30 minutes before Mass.\nNo time printed.\nSource: Sacred Hea
- rt\, Fort Wayne family bulletin\, Dec 20\, 2026\, page 2. https://bullet
- ins.discovermass.com/download.php?bulletin=Gtx%2BAAjA7hcwkIQK1KVmNTZzFxV
- Out5Ra%2BR5JgwB6eBUpV3TX6p%2Fe6fjjS0QLFZA%2FA6DnOlujv0GoiLGs%2FNGylSwXe6
- wOzRqJ2LpdsMt1Xs%3D\nUnofficial. Check the bulletin before you go.
+LOCATION:Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
+DESCRIPTION:30 min before Mass.\nNo time printed.\nSource: Sacred Heart\,
+  Fort Wayne family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.
+ discovermass.com/download.php?bulletin=JjEKwp2faAtQSv2K%2BzO3B6mTwqUOrSA
+ w1y9VnJHkTL0OVJ5vLV3bnCeR82M%2BJryH39HsUr%2FbGJQgZp0dO9N5Ey0MIhF2%2BF1PO
+ 0%2FUhv9Ec0k%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-conf8d17a-20261227@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
+DTSTAMP:20261226T184800Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261227T073000
 DTEND;TZID=America/New_York:20261227T080000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
-LOCATION:Church\, Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
+LOCATION:Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- acred Heart\, Fort Wayne family bulletin\, Dec 20\, 2026\, page 2. https
- ://bulletins.discovermass.com/download.php?bulletin=Gtx%2BAAjA7hcwkIQK1K
- VmNTZzFxVOut5Ra%2BR5JgwB6eBUpV3TX6p%2Fe6fjjS0QLFZA%2FA6DnOlujv0GoiLGs%2F
- NGylSwXe6wOzRqJ2LpdsMt1Xs%3D\nUnofficial. Check the bulletin before you 
+ acred Heart\, Fort Wayne family bulletin\, Dec 27\, 2026\, page 1. https
+ ://bulletins.discovermass.com/download.php?bulletin=JjEKwp2faAtQSv2K%2Bz
+ O3B6mTwqUOrSAw1y9VnJHkTL0OVJ5vLV3bnCeR82M%2BJryH39HsUr%2FbGJQgZp0dO9N5Ey
+ 0MIhF2%2BF1PO0%2FUhv9Ec0k%3D\nUnofficial. Check the bulletin before you 
  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-con987775-20261227@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
+DTSTAMP:20261226T184800Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T100000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
-LOCATION:Church\, Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
+LOCATION:Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- acred Heart\, Fort Wayne family bulletin\, Dec 20\, 2026\, page 2. https
- ://bulletins.discovermass.com/download.php?bulletin=Gtx%2BAAjA7hcwkIQK1K
- VmNTZzFxVOut5Ra%2BR5JgwB6eBUpV3TX6p%2Fe6fjjS0QLFZA%2FA6DnOlujv0GoiLGs%2F
- NGylSwXe6wOzRqJ2LpdsMt1Xs%3D\nUnofficial. Check the bulletin before you 
+ acred Heart\, Fort Wayne family bulletin\, Dec 27\, 2026\, page 1. https
+ ://bulletins.discovermass.com/download.php?bulletin=JjEKwp2faAtQSv2K%2Bz
+ O3B6mTwqUOrSAw1y9VnJHkTL0OVJ5vLV3bnCeR82M%2BJryH39HsUr%2FbGJQgZp0dO9N5Ey
+ 0MIhF2%2BF1PO0%2FUhv9Ec0k%3D\nUnofficial. Check the bulletin before you 
  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-17-conc8a4a0-20261227@bulletin-to-calendar
-DTSTAMP:20261226T182822Z
+DTSTAMP:20261226T184800Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261227T124500
 DTEND;TZID=America/New_York:20261227T131500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
-LOCATION:Church\, Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
+LOCATION:Sacred Heart\, Sacred Heart\, Fort Wayne\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
- acred Heart\, Fort Wayne family bulletin\, Dec 20\, 2026\, page 2. https
- ://bulletins.discovermass.com/download.php?bulletin=Gtx%2BAAjA7hcwkIQK1K
- VmNTZzFxVOut5Ra%2BR5JgwB6eBUpV3TX6p%2Fe6fjjS0QLFZA%2FA6DnOlujv0GoiLGs%2F
- NGylSwXe6wOzRqJ2LpdsMt1Xs%3D\nUnofficial. Check the bulletin before you 
+ acred Heart\, Fort Wayne family bulletin\, Dec 27\, 2026\, page 1. https
+ ://bulletins.discovermass.com/download.php?bulletin=JjEKwp2faAtQSv2K%2Bz
+ O3B6mTwqUOrSAw1y9VnJHkTL0OVJ5vLV3bnCeR82M%2BJryH39HsUr%2FbGJQgZp0dO9N5Ey
+ 0MIhF2%2BF1PO0%2FUhv9Ec0k%3D\nUnofficial. Check the bulletin before you 
  go.
 END:VEVENT
 END:VCALENDAR
