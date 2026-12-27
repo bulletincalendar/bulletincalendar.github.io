@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-3-conb49762-20261226@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
-SUMMARY:Confession Before Mass at Good Shepherd
-DTSTART;TZID=America/New_York:20261226T150000
-DTEND;TZID=America/New_York:20261226T153000
-LOCATION:Good Shepherd\, Good Shepherd\, Frankfort\, OH
-DESCRIPTION:Saturday confessions before the 4:00pm Mass.\nEnd time not pr
- inted\, so it is set to 30 minutes.\nSource: Good Shepherd\, Frankfort f
- amily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.
- com/download.php?bulletin=dNlD58xByobpiEyC6vsDzGyz%2FqANEvDS0q1RMQaUU836
- KJlj1CgjbSdrwUJ%2BEfrAgafA%2FCrGKtsIdPbQljTRO7LLO1njv8GkBVf3mGrKtio%3D\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LEX-3-litc7a6b8-20261231@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
+DTSTAMP:20261227T190836Z
 SUMMARY:Evening Prayer at Good Shepherd
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -53,7 +39,7 @@ DESCRIPTION:Followed by all night adoration.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-3-ado3223e8-20261231@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
+DTSTAMP:20261227T190836Z
 SUMMARY:All Night Adoration at Good Shepherd
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -68,7 +54,7 @@ DESCRIPTION:Continues until Friday\, Jan 1 at 9:00am\; Runs past midnight
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-3-dea53a88f-20261231@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
+DTSTAMP:20261227T190836Z
 SUMMARY:Year-End Gift Deadline at Good Shepherd
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -82,7 +68,7 @@ DESCRIPTION:Gifts dated by Dec 31\, 2026\, received by Jan 10\, 2027.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-3-lit5f2c0c-20270101@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
+DTSTAMP:20261227T190836Z
 SUMMARY:Mary\, Mother of God Mass (English) at Good Shepherd
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -96,7 +82,7 @@ DESCRIPTION:Mother of God\, Holy Day of Obligation.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-3-lit500ed7-20270101@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
+DTSTAMP:20261227T190836Z
 SUMMARY:Mary\, Mother of God Mass (Spanish) at Good Shepherd
 DTSTART;TZID=America/New_York:20270101T113000
 DTEND;TZID=America/New_York:20270101T123000

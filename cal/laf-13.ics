@@ -23,18 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:LAF-13-conc5630b-20261226@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
-SUMMARY:Confession at St. Joan of Arc
-DTSTART;TZID=America/New_York:20261226T150000
-DTEND;TZID=America/New_York:20261226T153000
-LOCATION:Church\, St. Joan of Arc\, St. Joan of Arc\, Kokomo\, OH
-DESCRIPTION:Before 4:30 pm Mass.\nStart time worked out from the Mass tim
- e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
- St. Joan of Arc family bulletin\, Dec 20\, 2026\, page 8. https://bullet
- ins.discovermass.com/download.php?bulletin=t1bQQ1DOYlSXJLrQoYfsOe%2F%2Bl
- %2Brfl%2B1sJgbhFidRL%2Fc76htvYXxuChOloAdmobnCMig2NbzxsoQXi5HWxdkr0XyBU3A
- 7oyZVzlVaea6XUNc%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
 END:VCALENDAR

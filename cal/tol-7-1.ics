@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-7-litf0b271-20270101@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
+DTSTAMP:20261227T190836Z
 SUMMARY:Mary\, Mother of God Mass at Epiphany of the Lord - St. Stephen c
  ampus
 DTSTART;TZID=America/New_York:20270101T100000
@@ -41,7 +41,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Epiph
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-lit81988c-20270110@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
+DTSTAMP:20261227T190836Z
 SUMMARY:Mass (Spanish) at Epiphany of the Lord - St. Stephen campus
 DTSTART;TZID=America/New_York:20270110T140000
 DTEND;TZID=America/New_York:20270110T150000
@@ -56,11 +56,11 @@ DESCRIPTION:Begins Jan 10\, 2027\; Sundays.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-con45293f-20261231@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
+DTSTAMP:20261227T190836Z
 SUMMARY:Confession at Epiphany of the Lord - St. Stephen campus
 DTSTART;TZID=America/New_York:20261231T080000
 DTEND;TZID=America/New_York:20261231T082000
-RRULE:FREQ=WEEKLY;BYDAY=TH,FR;UNTIL=20270325T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH,FR;UNTIL=20270326T045959Z
 LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
   - St. Stephen campus\, Toledo\, OH
 DESCRIPTION:Prior to Thursday and Friday morning Mass.\nSource: Epiphany 
@@ -71,11 +71,11 @@ DESCRIPTION:Prior to Thursday and Friday morning Mass.\nSource: Epiphany
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-con9026e8-20261227@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
+DTSTAMP:20261227T190836Z
 SUMMARY:Confession at Epiphany of the Lord - St. Stephen campus
 DTSTART;TZID=America/New_York:20261227T083000
 DTEND;TZID=America/New_York:20261227T091500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326T045959Z
 LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
   - St. Stephen campus\, Toledo\, OH
 DESCRIPTION:Prior to Sunday morning Mass.\nSource: Epiphany of the Lord f
@@ -86,12 +86,12 @@ DESCRIPTION:Prior to Sunday morning Mass.\nSource: Epiphany of the Lord f
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-adob540ef-20270101@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
+DTSTAMP:20261227T190836Z
 SUMMARY:Adoration on First Friday at Epiphany of the Lord - St. Stephen c
  ampus
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325
 LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
   - St. Stephen campus\, Toledo\, OH
 DESCRIPTION:After 8:30 AM Mass\, 1 hour.\nNo time printed.\nSource: Epiph
@@ -102,11 +102,11 @@ DESCRIPTION:After 8:30 AM Mass\, 1 hour.\nNo time printed.\nSource: Epiph
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-fel160150-20261229@bulletin-to-calendar
-DTSTAMP:20261226T184800Z
+DTSTAMP:20261227T190836Z
 SUMMARY:Free Community Dinner for the Poor
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-RRULE:FREQ=MONTHLY;BYDAY=-1TU;UNTIL=20270324
+RRULE:FREQ=MONTHLY;BYDAY=-1TU;UNTIL=20270325
 LOCATION:Epiphany of the Lord Family of Parishes
 DESCRIPTION:Monthly\, last Tuesday.\nNo time printed.\nSource: Epiphany o
  f the Lord family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.d
