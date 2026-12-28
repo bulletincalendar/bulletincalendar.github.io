@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-2-eveeae028-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Diaper Drive
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -37,7 +37,7 @@ DESCRIPTION:Diapers for Choosing Life and Agape\; through Jan 24.\nNo tim
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-2-eveae295c-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Rosary Walk
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -49,8 +49,20 @@ DESCRIPTION:Prayer walk every first Friday.\nEnd time not printed\, so it
  7B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NW-2-con746dce-20261229@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at St. Teresa
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T185500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270327T045959Z
+LOCATION:St. Teresa\, 4227 OH-707\, Rockford\, OH 45882
+DESCRIPTION:Reconciliation times.\nSource: St. Isidore family bulletin\, 
+ Dec 27\, 2026\, page 2. https://container.parishesonline.com/bulletins/1
+ 4/1085/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NW-2-eve34fbea-20261228@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Disciples Radiate Christ at St. Teresa
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000

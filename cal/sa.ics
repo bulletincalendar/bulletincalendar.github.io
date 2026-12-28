@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-3-litfd76e4-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mass at St. Augustine
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -39,7 +39,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-ado7b3217-20270107@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Adoration at St. Augustine
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -50,5 +50,20 @@ DESCRIPTION:Benediction at 7:30 p.m.\nSource: St. Michael the Archangel f
  com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ
  2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%
  3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-con4306f9-20270103@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at St. Augustine
+DTSTART;TZID=America/New_York:20270103T073000
+DTEND;TZID=America/New_York:20270103T080000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
+LOCATION:St. Augustine\, 44 E Washington St\, Jamestown\, OH 45335
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Michael the Archangel family bulletin\, D
+ ec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
+ ulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZX
+ tX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

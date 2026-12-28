@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-51-lit4aea1b-20261228@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Holy Innocents\, Martyrs Mass at Queen of the Holy Rosary Parish
 DTSTART;TZID=America/New_York:20261228T080000
 DTEND;TZID=America/New_York:20261228T090000
@@ -39,7 +39,7 @@ DESCRIPTION:Feast of the Holy Innocents.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-litd66e1d-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Octave of the Nativity Holy Day Mass at Queen of the Holy Rosary 
  Parish
 DTSTART;TZID=America/New_York:20270101T080000
@@ -54,7 +54,7 @@ DESCRIPTION:Holy Day of Obligation\; no 6:00pm Mass.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-litd306c3-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Octave of the Nativity Sung Mass at Queen of the Holy Rosary Pari
  sh
 DTSTART;TZID=America/New_York:20270101T100000
@@ -69,7 +69,7 @@ DESCRIPTION:Holy Day of Obligation\; no 6:00pm Mass.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-lit0c0034-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Octave of the Nativity Mass at Queen of the Holy Rosary Parish
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -83,7 +83,7 @@ DESCRIPTION:Holy Day of Obligation\; no 6:00pm Mass.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-lit8a7ba8-20270103@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Blessing of Epiphany Water at Queen of the Holy Rosary Parish
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -96,7 +96,7 @@ DESCRIPTION:Bring labeled bottle after 11:00am Mass.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-evedc73d5-20270110@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Hearts for Music Christmas Concert at Queen of the Holy Rosary Pa
  rish
 DTSTART;TZID=America/New_York:20270110T130000
@@ -111,7 +111,7 @@ DESCRIPTION:Children and teens may participate\; contact Mitzi Madej.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-con1393ee-20261228@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at Queen of the Holy Rosary Parish
 DTSTART;TZID=America/New_York:20261228T073000
 DTEND;TZID=America/New_York:20261228T075000
@@ -125,7 +125,7 @@ DESCRIPTION:Source: Queen of the Holy Rosary Parish family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-con05ce46-20261229@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at Queen of the Holy Rosary Parish
 DTSTART;TZID=America/New_York:20261229T063000
 DTEND;TZID=America/New_York:20261229T065000
@@ -139,7 +139,7 @@ DESCRIPTION:Source: Queen of the Holy Rosary Parish family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-con063d35-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at Queen of the Holy Rosary Parish
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T075000
@@ -153,7 +153,7 @@ DESCRIPTION:Source: Queen of the Holy Rosary Parish family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-con205ac7-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at Queen of the Holy Rosary Parish
 DTSTART;TZID=America/New_York:20270101T173000
 DTEND;TZID=America/New_York:20270101T175000
@@ -167,7 +167,7 @@ DESCRIPTION:Source: Queen of the Holy Rosary Parish family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-confa44f8-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at Queen of the Holy Rosary Parish
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T085000
@@ -180,22 +180,23 @@ DESCRIPTION:Printed as "8:30-8:50am and following".\nSource: Queen of the
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-51-con7ed149-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+UID:YNG-51-con7fcf82-20270103@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at Queen of the Holy Rosary Parish
-DTSTART;TZID=America/New_York:20270102T153000
-DTEND;TZID=America/New_York:20270102T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+DTSTART;TZID=America/New_York:20270103T153000
+DTEND;TZID=America/New_York:20270103T155000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
 LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
  h\, Vienna\, OH
-DESCRIPTION:Printed as 3:30-3:50pm\; layout unclear.\nSource: Queen of th
- e Holy Rosary Parish family bulletin\, Dec 27\, 2026\, page 1. https://w
- ww.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\
- nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Before 4:00pm Mass.\nStart time worked out from the Mass time
+  printed.\nSource: Queen of the Holy Rosary Parish family bulletin\, Dec
+  27\, 2026\, page 1. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6
+ d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-adocd057f-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Holy Hour at Queen of the Holy Rosary Parish
 DTSTART;TZID=America/New_York:20270102T080000
 DTEND;TZID=America/New_York:20270102T085000
@@ -209,7 +210,7 @@ DESCRIPTION:Weekly Holy Hour.\nSource: Queen of the Holy Rosary Parish fa
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-ado9ef281-20270103@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Benediction of the Most Blessed Sacrament at Queen of the Holy Ro
  sary Parish
 DTSTART;VALUE=DATE:20270103
@@ -224,7 +225,7 @@ DESCRIPTION:Follows all Masses.\nNo time printed.\nSource: Queen of the H
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-ado9c0786-20270124@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Benediction of the Most Blessed Sacrament at Queen of the Holy Ro
  sary Parish
 DTSTART;VALUE=DATE:20270124
@@ -239,7 +240,7 @@ DESCRIPTION:Follows all Masses or by request.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-lit8e53ee-20261230@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Miraculous Medal Novena at Queen of the Holy Rosary Parish
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -253,7 +254,7 @@ DESCRIPTION:Following Wednesday Mass.\nNo time printed.\nSource: Queen of
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-lit0ea4ae-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Divine Infant of Prague Novena at Queen of the Holy Rosary Parish
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -267,22 +268,22 @@ DESCRIPTION:Following Thursday Mass.\nNo time printed.\nSource: Queen of
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-lit43f7cb-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Stations of the Cross at Queen of the Holy Rosary Parish
+DTSTAMP:20261228T044323Z
+SUMMARY:Blessing of Sacramentals at Queen of the Holy Rosary Parish
 DTSTART;TZID=America/New_York:20270101T084000
 DTEND;TZID=America/New_York:20270101T094000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270327T045959Z
 LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
  h\, Vienna\, OH
-DESCRIPTION:Printed as Fridays during Lent.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: Queen of the Holy Rosary Parish family bulle
- tin\, Dec 27\, 2026\, page 1. https://www.qhrparish.com/_files/ugd/d6e79
- 6_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin b
- efore you go.
+DESCRIPTION:During Lent\, Stations of the Cross instead.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: Queen of the Holy Rosary Parish
+  family bulletin\, Dec 27\, 2026\, page 1. https://www.qhrparish.com/_fi
+ les/ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-lit06e97e-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Litany of Loreto and Act of Consecration to Blessed Virgin Mary a
  t Queen of the Holy Rosary Parish
 DTSTART;VALUE=DATE:20270102
@@ -297,7 +298,7 @@ DESCRIPTION:Before Mass.\nNo time printed.\nSource: Queen of the Holy Ros
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-litd0feb3-20270103@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mothers of Lu Prayers at Queen of the Holy Rosary Parish
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -311,7 +312,7 @@ DESCRIPTION:Publicly prayed after morning Masses.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-fel07f5e4-20270109@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Men's Group at Queen of the Holy Rosary Parish
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -325,7 +326,7 @@ DESCRIPTION:Time and place set monthly via Signal App.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-evec07c9e-20261229@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Legion of Mary at Queen of the Holy Rosary Parish
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
@@ -340,7 +341,7 @@ DESCRIPTION:Contact Fr. Fongemie or Mollie Baker.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-eve606546-20261230@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Rosary Making Group at Queen of the Holy Rosary Parish
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T113000
@@ -354,7 +355,7 @@ DESCRIPTION:Materials and instructions provided.\nSource: Queen of the Ho
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-you0aac30-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Little Flowers Girls' Club at Queen of the Holy Rosary Parish
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -369,7 +370,7 @@ DESCRIPTION:Girls ages 5-11\; after 8:00am Mass\; January canceled.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-fel1855e0-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:QHR Homeschool Social Group at Queen of the Holy Rosary Parish
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -383,7 +384,7 @@ DESCRIPTION:After 8:00am Mass\; January canceled.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-51-youfd44c4-20270116@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Little Women Hospitality Program at Queen of the Holy Rosary Pari
  sh
 DTSTART;TZID=America/New_York:20270116T100000
@@ -398,17 +399,48 @@ DESCRIPTION:Girls ages 8+\; contact Mitzi Madej for location.\nEnd time n
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-51-you12e7a0-20270115@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+UID:YNG-51-you78ad6a-20270115@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
 SUMMARY:Youth Group at Queen of the Holy Rosary Parish
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270326
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T190000
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270327T045959Z
 LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
  h\, Vienna\, OH
-DESCRIPTION:Ages 13-17\; talk by Fr. Kick\, food\, games.\nNo time printe
- d.\nSource: Queen of the Holy Rosary Parish family bulletin\, Dec 27\, 2
- 026\, page 2. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e
- 87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Ages 13-17\; 6pm Mass then talk by Fr. Kick\, food\, games.\n
+ End time not printed\, so it is set to 1 hour.\nSource: Queen of the Hol
+ y Rosary Parish family bulletin\, Dec 27\, 2026\, page 2. https://www.qh
+ rparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-conc11204-20270103@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20270103T071500
+DTEND;TZID=America/New_York:20270103T075000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Before 8:00am Mass.\nStart time worked out from the Mass time
+  printed.\nSource: Queen of the Holy Rosary Parish family bulletin\, Dec
+  27\, 2026\, page 1. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6
+ d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-con7fb980-20270103@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20270103T101500
+DTEND;TZID=America/New_York:20270103T105000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Before 11:00am Mass.\nStart time worked out from the Mass tim
+ e printed.\nSource: Queen of the Holy Rosary Parish family bulletin\, De
+ c 27\, 2026\, page 1. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f
+ 6d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 END:VCALENDAR

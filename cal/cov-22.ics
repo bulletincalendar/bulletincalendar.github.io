@@ -24,47 +24,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-22-litd7936e-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Holy Day Mass at Holy Spirit
-DTSTART;TZID=America/New_York:20270101T063000
-DTEND;TZID=America/New_York:20270101T073000
+UID:COV-22-litd384dd-20270101@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Mary\, Mother of God Mass at Holy Spirit
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Holy Spirit\, Holy Spirit\, Newport\, OH
-DESCRIPTION:Holy day schedule.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026\, page 1. htt
- ps://bulletins.discovermass.com/download.php?bulletin=oZ5WkjFPLdPICAyT%2
- B14GCovLcSTYc9iL1JcZnYfmheGjiu0A6j0TPfiYlzyRq3RKrgyiiXlN9jWxMgv%2F0p0FfF
- JV9H9uIV1grA5cCuoAoNE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-22-lit5214e7-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Holy Day Mass at Holy Spirit
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T090000
-LOCATION:Holy Spirit\, Holy Spirit\, Newport\, OH
-DESCRIPTION:Holy day schedule.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026\, page 1. htt
- ps://bulletins.discovermass.com/download.php?bulletin=oZ5WkjFPLdPICAyT%2
- B14GCovLcSTYc9iL1JcZnYfmheGjiu0A6j0TPfiYlzyRq3RKrgyiiXlN9jWxMgv%2F0p0FfF
- JV9H9uIV1grA5cCuoAoNE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-22-lit1f3bbb-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Holy Day Mass at Holy Spirit
-DTSTART;TZID=America/New_York:20270101T190000
-DTEND;TZID=America/New_York:20270101T200000
-LOCATION:Holy Spirit\, Holy Spirit\, Newport\, OH
-DESCRIPTION:Holy day schedule.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026\, page 1. htt
- ps://bulletins.discovermass.com/download.php?bulletin=oZ5WkjFPLdPICAyT%2
- B14GCovLcSTYc9iL1JcZnYfmheGjiu0A6j0TPfiYlzyRq3RKrgyiiXlN9jWxMgv%2F0p0FfF
- JV9H9uIV1grA5cCuoAoNE%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day.\nEnd time not printed\, so it is set to 1 hour.\nSo
+ urce: Holy Spirit family bulletin\, Dec 20\, 2026\, page 3. https://bull
+ etins.discovermass.com/download.php?bulletin=oZ5WkjFPLdPICAyT%2B14GCovLc
+ STYc9iL1JcZnYfmheGjiu0A6j0TPfiYlzyRq3RKrgyiiXlN9jWxMgv%2F0p0FfFJV9H9uIV1
+ grA5cCuoAoNE%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-dea732989-20270107@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Outreach Raffle First Drawing at Holy Spirit
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -77,8 +51,22 @@ DESCRIPTION:Buy tickets before drawing\; proceeds to Outreach.\nNo time p
  .
 END:VEVENT
 BEGIN:VEVENT
+UID:COV-22-lit3d007c-20261231@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Holy Spirit
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Holy Spirit\, Holy Spirit\, Newport\, OH
+DESCRIPTION:New Year's Eve vigil.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026\, page 3. 
+ https://bulletins.discovermass.com/download.php?bulletin=oZ5WkjFPLdPICAy
+ T%2B14GCovLcSTYc9iL1JcZnYfmheGjiu0A6j0TPfiYlzyRq3RKrgyiiXlN9jWxMgv%2F0p0
+ FfFJV9H9uIV1grA5cCuoAoNE%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
 UID:COV-22-ado6a5bfc-20261229@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Adoration at Holy Spirit
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T190000
@@ -92,7 +80,7 @@ DESCRIPTION:Exposition\, ending with Benediction.\nSource: Holy Spirit fa
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-con15829b-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at Holy Spirit
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000

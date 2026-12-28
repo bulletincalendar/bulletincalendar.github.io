@@ -25,8 +25,41 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:LAF-2-evee790d3-20261229@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Parents Night Out at Cathedral of St. Mary of the Immaculate Conc
+ eption
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T210000
+LOCATION:Bishops Memorial Hall\, Cathedral of St. Mary of the Immaculate 
+ Conception\, Cathedral of St. Mary of the Immaculate Conception\, Lafaye
+ tte\, OH
+DESCRIPTION:Childcare ages 3-12 with dinner\, movie and activities.\nSour
+ ce: Cathedral of St. Mary of the Immaculate Conception family bulletin\,
+  Nov 29\, 2026\, page 6. https://bulletins.discovermass.com/download.php
+ ?bulletin=Yq9o7SsOZScJjq4GNyffqqe%2FDaLoGNbPQOvdhGJ446TgiifvC1exony6n2PV
+ hgfrJQkkeA93LYdPMFOEilqpjr6rfNa3j%2FGRRD7Rh5tnmzk%3D\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-2-evef19285-20270220@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:The Song of Hope Concert at Cathedral of St. Mary of the Immacula
+ te Conception
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:Cathedral of St. Mary of the Immaculate Conception\, Cathedral o
+ f St. Mary of the Immaculate Conception\, Lafayette\, OH
+DESCRIPTION:Details to come.\nNo time printed.\nSource: Cathedral of St. 
+ Mary of the Immaculate Conception family bulletin\, Nov 29\, 2026\, page
+  9. https://bulletins.discovermass.com/download.php?bulletin=Yq9o7SsOZSc
+ Jjq4GNyffqqe%2FDaLoGNbPQOvdhGJ446TgiifvC1exony6n2PVhgfrJQkkeA93LYdPMFOEi
+ lqpjr6rfNa3j%2FGRRD7Rh5tnmzk%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
 UID:LAF-2-adocf567e-20261228@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Adoration at Cathedral of St. Mary of the Immaculate Conception
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
@@ -42,7 +75,7 @@ DESCRIPTION:With Serra Club.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-2-conb94538-20261229@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at Cathedral of St. Mary of the Immaculate Conception
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T183000
@@ -58,7 +91,7 @@ DESCRIPTION:Regular confession time.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-2-conebda24-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at Cathedral of St. Mary of the Immaculate Conception
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T090000
@@ -74,7 +107,7 @@ DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-2-eve8bc703-20270113@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Women and the Word I at Cathedral of St. Mary of the Immaculate C
  onception
 DTSTART;TZID=America/New_York:20270113T093000
@@ -92,7 +125,7 @@ DESCRIPTION:Resumes January 13\, 2027.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-2-you4e23d2-20261229@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:High School Youth Ministry
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230

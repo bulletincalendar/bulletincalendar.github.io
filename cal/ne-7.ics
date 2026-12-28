@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-7-eve52469c-20261228@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Open House at St. Mary
 DTSTART;TZID=America/New_York:20261228T153000
 DTEND;TZID=America/New_York:20261228T173000
@@ -37,7 +37,7 @@ DESCRIPTION:Historic Twin Towers\, large Nativity\, decorated church.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-dea598c34-20270104@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Flower & Environment Fund Contribution Deadline at St. Helen
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -49,7 +49,7 @@ DESCRIPTION:Gifts acknowledged in bulletin if received by this date.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve8ce4b8-20270105@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Casserole Collection for St. Vincent de Paul at Immaculate Concep
  tion
 DTSTART;TZID=America/New_York:20270105T170000
@@ -63,7 +63,7 @@ DESCRIPTION:Monthly casseroles for St. Vincent DePaul guests.\nSource: Br
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-dea3366d7-20270115@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Address Change Deadline for Tax Letters at Immaculate Conception
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -75,7 +75,7 @@ DESCRIPTION:Send address changes to Martha before tax letters mailed.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-fel3168eb-20270123@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:St. Helen Athletics Fish Fry at St. Helen
 DTSTART;TZID=America/New_York:20270123T170000
 DTEND;TZID=America/New_York:20270123T230000
@@ -88,7 +88,7 @@ DESCRIPTION:Carry-out 5-6 pm\; presale tickets at sthelensports.org.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve2c7e47-20270110@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Baptism Workshop at Immaculate Conception
 DTSTART;TZID=America/New_York:20270110T093000
 DTEND;TZID=America/New_York:20270110T103000
@@ -101,7 +101,7 @@ DESCRIPTION:Required for baptism\; register online.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve62fda1-20270117@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Baptism Workshop at St. Helen
 DTSTART;TZID=America/New_York:20270117T130000
 DTEND;TZID=America/New_York:20270117T140000
@@ -113,8 +113,36 @@ DESCRIPTION:Required for baptism\; register online.\nEnd time not printed
  6/2026-12-20-EN.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NE-7-conac8afa-20270102@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at Holy Angels
+DTSTART;TZID=America/New_York:20270102T160000
+DTEND;TZID=America/New_York:20270102T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+LOCATION:Holy Angels\, 1322 Brown St\, Dayton\, OH 45409
+DESCRIPTION:Before 5:00 pm Mass.\nStart time worked out from the Mass tim
+ e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
+ Bread of Life / Pan de Vida family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-cone11aea-20270103@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20270103T091500
+DTEND;TZID=America/New_York:20270103T094500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
+LOCATION:St. Mary\, 310 Allen St\, Dayton\, OH 45410
+DESCRIPTION:Before 9:45 am Mass.\nStart time worked out from the Mass tim
+ e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
+ Bread of Life / Pan de Vida family bulletin\, Dec 20\, 2026\, page 3. ht
+ tps://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-7-con9c7878-20261229@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Adoration and Confession at St. Anthony
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T183000
@@ -128,7 +156,7 @@ DESCRIPTION:With Fr. Patrick Combs.\nListed on this weekday in more than
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve19bc6f-20261229@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Liturgy of the Hours\, Scripture Discussion & Faith Sharing at St
  . Anthony
 DTSTART;TZID=America/New_York:20261229T190000

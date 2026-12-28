@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LEX-31-fel4b83b0-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:BINGO Night at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T200000
@@ -39,7 +39,7 @@ DESCRIPTION:Sponsored by Seton Senior group.\nSource: St. Elizabeth Ann S
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-31-lit74bf55-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -54,7 +54,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-31-fel5a2ac6-20270103@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Feast Day Potluck at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270103T123000
 DTEND;TZID=America/New_York:20270103T133000
@@ -69,7 +69,7 @@ DESCRIPTION:Feast of Patron and Epiphany\; after 11:15am Mass.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-31-eve8bf8cb-20270109@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Dr. Everett McCorvey Unplugged Concert
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T200000
@@ -83,7 +83,7 @@ DESCRIPTION:Casual musical evening.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-31-eveb96eb2-20270129@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Catholic Charities Mardi Gras Gala
 DTSTART;TZID=America/New_York:20270129T183000
 DTEND;TZID=America/New_York:20270129T213000
@@ -96,7 +96,7 @@ DESCRIPTION:Live music\, cocktails\, auction.\nSource: St. Elizabeth Ann
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-31-liteb81a2-20270210@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Ash Wednesday at St. Elizabeth Ann Seton
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -110,8 +110,22 @@ DESCRIPTION:Lent begins early\; times not printed.\nNo time printed.\nSou
  go.
 END:VEVENT
 BEGIN:VEVENT
+UID:LEX-31-evec378d9-20270219@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Worldwide Marriage Encounter Weekend
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:St. Elizabeth Ann Seton Family of Parishes
+DESCRIPTION:Through Feb 21\; Holy Spirit Center\, Norwood\, OH.\nNo time 
+ printed.\nSource: St. Elizabeth Ann Seton family bulletin\, Dec 20\, 202
+ 6\, page 6. https://bulletins.discovermass.com/download.php?bulletin=4Nd
+ z5ERBnaikQ0VidZSsYdQcKDQ8DVgRxN20iod4X5yUVEt2aLbYCwlSgLG%2BvG5TeVoQIMONl
+ MWhtZe4Y25tksOxrVhBDSvHPX%2Bg0vG%2BEBA%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:LEX-31-ado913d68-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Adoration at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T163000
@@ -126,7 +140,7 @@ DESCRIPTION:Weekly adoration.\nSource: St. Elizabeth Ann Seton family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-31-cona3855e-20261230@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261230T161500
 DTEND;TZID=America/New_York:20261230T164500
@@ -141,7 +155,7 @@ DESCRIPTION:Weekly confession.\nSource: St. Elizabeth Ann Seton family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-31-con1b9aa4-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270102T154500
 DTEND;TZID=America/New_York:20270102T164500
@@ -156,7 +170,7 @@ DESCRIPTION:Or by appointment with Pastor.\nSource: St. Elizabeth Ann Set
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-31-evecd735a-20270111@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Young Adult Men Bible Study
 DTSTART;TZID=America/New_York:20270111T200000
 DTEND;TZID=America/New_York:20270111T210000
@@ -171,7 +185,7 @@ DESCRIPTION:Starts January 11.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-31-dea88d2ff-20261228@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Bulletin Deadline at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T121500

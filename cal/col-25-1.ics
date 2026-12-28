@@ -23,4 +23,46 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-25-conb4c565-20270102@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270102T163000
+DTEND;TZID=America/New_York:20270102T170000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Wellston\, OH
+DESCRIPTION:Half hour before Mass.\nSource: Divine Mercy Parish family bu
+ lletin\, Dec 6\, 2026\, page 1. https://files.tilmaplatform.com/system/r
+ esources/W1siZiIsIjIwMjYvMTIvMDkvMzN4bHRuMDBmbF9idWxsZXRpbl8yMDI2XzEyXzA
+ 2LnBkZiJdXQ/bulletin-2026-12-06.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-25-con82781a-20270103@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270103T170000
+DTEND;TZID=America/New_York:20270103T173000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Wellston\, OH
+DESCRIPTION:Half hour before Mass.\nSource: Divine Mercy Parish family bu
+ lletin\, Dec 6\, 2026\, page 1. https://files.tilmaplatform.com/system/r
+ esources/W1siZiIsIjIwMjYvMTIvMDkvMzN4bHRuMDBmbF9idWxsZXRpbl8yMDI2XzEyXzA
+ 2LnBkZiJdXQ/bulletin-2026-12-06.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-25-con99a0ba-20261231@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261231T113000
+DTEND;TZID=America/New_York:20261231T120000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327T045959Z
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Wellston\, OH
+DESCRIPTION:Half hour before Mass.\nSource: Divine Mercy Parish family bu
+ lletin\, Dec 6\, 2026\, page 1. https://files.tilmaplatform.com/system/r
+ esources/W1siZiIsIjIwMjYvMTIvMDkvMzN4bHRuMDBmbF9idWxsZXRpbl8yMDI2XzEyXzA
+ 2LnBkZiJdXQ/bulletin-2026-12-06.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-54-litca7fd3-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Bridget
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -39,11 +39,12 @@ DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-lit015fa3-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Mass at St. Gabriel
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Gabriel\, St. Gabriel\, Connersville\, OH
+LOCATION:St. Gabriel Church\, St. Gabriel\, St. Gabriel\, Connersville\, 
+ OH
 DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
  to 1 hour.\nSource: St. Bridget family bulletin\, Dec 20\, 2026\, page 4
  . https://bulletins.discovermass.com/download.php?bulletin=GB%2BfZuYFreL
@@ -53,7 +54,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-you2c032d-20270120@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Youth Group Meeting at St. Gabriel
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T193000
@@ -68,7 +69,7 @@ DESCRIPTION:Monthly youth meeting.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-deaf84d66-20270123@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Share the Light Early Ticket Deadline at St. Gabriel
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -83,7 +84,7 @@ DESCRIPTION:$50 tickets through Jan 23\; $55 Jan 24-29.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-eve88a0c7-20270205@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Legacy Gala
 DTSTART;TZID=America/New_York:20270205T173000
 DTEND;TZID=America/New_York:20270205T183000
@@ -97,7 +98,7 @@ DESCRIPTION:Archdiocesan fundraiser\; register online.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-eved86113-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Prayer Group at St. Bridget
 DTSTART;TZID=America/New_York:20261231T070000
 DTEND;TZID=America/New_York:20261231T080000
@@ -109,5 +110,50 @@ DESCRIPTION:Weekly prayer group.\nEnd time not printed\, so it is set to
  5EXdOjdvhOYWrdZactWcvLiooNZDSZWmrHo%2BI1GaNezkm9%2B4EdPTiTSkTsQ9S9bS7FY%
  2Fv3vRtL6gN0Dx63q%2Btk%2B6hrJyE%3D\nUnofficial. Check the bulletin befor
  e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-54-con298a77-20270102@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at St. Gabriel
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T103000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+EXDATE;TZID=America/New_York:20261226T090000
+LOCATION:St. Gabriel\, St. Gabriel\, Connersville\, OH
+DESCRIPTION:Canceled Dec 26.\nSource: St. Bridget family bulletin\, Dec 2
+ 0\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bulle
+ tin=GB%2BfZuYFreLFaQ5EXdOjdvhOYWrdZactWcvLiooNZDSZWmrHo%2BI1GaNezkm9%2B4
+ EdPTiTSkTsQ9S9bS7FY%2Fv3vRtL6gN0Dx63q%2Btk%2B6hrJyE%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-54-ado333de0-20270105@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:All Day Adoration at St. Gabriel
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270326
+EXDATE;VALUE=DATE:20261229
+LOCATION:St. Gabriel\, St. Gabriel\, Connersville\, OH
+DESCRIPTION:Canceled Dec 29.\nNo time printed.\nSource: St. Bridget famil
+ y bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/
+ download.php?bulletin=GB%2BfZuYFreLFaQ5EXdOjdvhOYWrdZactWcvLiooNZDSZWmrH
+ o%2BI1GaNezkm9%2B4EdPTiTSkTsQ9S9bS7FY%2Fv3vRtL6gN0Dx63q%2Btk%2B6hrJyE%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-54-ado9f2015-20270205@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:First Friday Adoration at St. Bridget
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270326
+EXDATE;VALUE=DATE:20270101
+LOCATION:St. Bridget\, St. Bridget\, Liberty\, OH
+DESCRIPTION:Canceled Jan 1.\nNo time printed.\nSource: St. Bridget family
+  bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=GB%2BfZuYFreLFaQ5EXdOjdvhOYWrdZactWcvLiooNZDSZWmrHo
+ %2BI1GaNezkm9%2B4EdPTiTSkTsQ9S9bS7FY%2Fv3vRtL6gN0Dx63q%2Btk%2B6hrJyE%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-21-litecc70d-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Mass at Epiphany of the Lord
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -37,8 +37,20 @@ DESCRIPTION:Bilingual Mass.\nEnd time not printed\, so it is set to 1 hou
  fore you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:WHC-21-eve0aa34e-20270113@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:OCIA Classes Resume at Epiphany of the Lord
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
+DESCRIPTION:No time printed.\nNo time printed.\nSource: Epiphany of the L
+ ord family bulletin\, Dec 20\, 2026\, page 6. https://epiphanychurchmoor
+ efield.org/download/december-20-2026/?wpdmdl=342&refresh=6b29ab43d47e817
+ 97892931\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-21-conef87bd-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at Epiphany of the Lord
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T154500
@@ -51,7 +63,7 @@ DESCRIPTION:Or by appointment.\nSource: Epiphany of the Lord family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-21-ado89bdc5-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Adoration at Epiphany of the Lord
 DTSTART;TZID=America/New_York:20261231T110000
 DTEND;TZID=America/New_York:20261231T120000

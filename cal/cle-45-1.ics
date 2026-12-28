@@ -23,4 +23,17 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-45-evedfade3-20270111@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Catholics Returning Home
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T203000
+LOCATION:St. Andrew the Apostle\, 4022 Johnson Road\, Norton
+DESCRIPTION:Mondays starting Jan 11\; also Jan 25\, Feb 1\, Feb 15\; no r
+ egistration.\nSource: SS. Peter & Paul (Doylestown)\, St. Anne family bu
+ lletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/bu
+ lletins/14/0920/20261227B.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
 END:VCALENDAR

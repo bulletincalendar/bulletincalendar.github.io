@@ -24,12 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-70-lit4bc51e-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Mary\, Mother of God Vigil Mass
+UID:TOL-70-lit09f6e9-20261231@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. Mary Family of Parishes
+LOCATION:St. Joseph\, St. Joseph\, Blakeslee\, OH
 DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
  Source: St. Mary family bulletin\, Dec 27\, 2026\, page 2. https://files
  .ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the bulle
@@ -37,19 +37,19 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Mary Family of Parishes
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 2. https://fi
- les.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the bu
- lletin before you go.
+LOCATION:St. Michael\, Hicksville
+DESCRIPTION:Holy day Mass at St. Michael\, Hicksville.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27
+ \, 2026\, page 2. https://files.ecatholic.com/29703/bulletins/20261227.p
+ df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-dea25096e-20270104@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Marian Ball Registration Deadline
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -61,11 +61,11 @@ DESCRIPTION:Register for Marian Ball by this date.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-you604d6d-20270110@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:The Marian Ball
 DTSTART;TZID=America/New_York:20270110T170000
 DTEND;TZID=America/New_York:20270110T200000
-LOCATION:St. Mary Family of Parishes
+LOCATION:Crystal Fountain Park\, Sherwood OH
 DESCRIPTION:Free\; register by Jan 4\, 2027\; hosted by St. Isidore Paris
  h.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3. https://f
  iles.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the b
@@ -73,7 +73,7 @@ DESCRIPTION:Free\; register by Jan 4\, 2027\; hosted by St. Isidore Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-feleaefed-20270110@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Soup Ministry Deliveries
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -85,7 +85,7 @@ DESCRIPTION:Confirmation candidates deliver soup\; call Sue Smethurst.\nN
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-eve735c73-20270213@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Lenten Women's Retreat
 DTSTART;TZID=America/New_York:20270213T083000
 DTEND;TZID=America/New_York:20270213T153000

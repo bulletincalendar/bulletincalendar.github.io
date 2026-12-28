@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-43-lit08201f-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -39,7 +39,7 @@ DESCRIPTION:Volunteers still needed.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-deacd7af7-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Visitation Campaign Deadline at St. Charles Borromeo
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -52,7 +52,7 @@ DESCRIPTION:Goal $100\,000\; $3\,530.41 remaining.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-lite09916-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -66,7 +66,7 @@ DESCRIPTION:Volunteers still needed.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-you50bb4f-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:SEEK (Jan 1-5\, 2027)
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -79,7 +79,7 @@ DESCRIPTION:Register via QR code or seek.focus.org.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-eve3efb7a-20270109@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Walking with Purpose Bible Study at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T100000
@@ -94,7 +94,7 @@ DESCRIPTION:Fearless and Free study\, video "Chosen".\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-evedbe15f-20270122@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Men of Ohio Catholic Men's Retreat
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -106,5 +106,35 @@ DESCRIPTION:Jan 22-24\; leader Deacon Art Miller\; register online.\nNo t
  LSNsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP
  2H4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the bulletin
   before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-43-con9ba72f-20270102@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270102T160000
+DTEND;TZID=America/New_York:20270102T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
+DESCRIPTION:Before Saturday evening Mass.\nStart time worked out from the
+  Mass time printed.\nSource: St. Charles Borromeo family bulletin\, Dec 
+ 20\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bull
+ etin=qCLSNsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDO
+ L7IuIYP2H4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-43-conb727b5-20261231@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261231T070000
+DTEND;TZID=America/New_York:20261231T073000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327T045959Z
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
+DESCRIPTION:Before Thursday Morning Prayer and Mass.\nStart time worked o
+ ut from the Mass time printed.\nSource: St. Charles Borromeo family bull
+ etin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=qCLSNsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8
+ ADLYHVZplDOL7IuIYP2H4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

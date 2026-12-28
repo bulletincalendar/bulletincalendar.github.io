@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-27-lit408580-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:8:15 AM Mass Canceled at Nativity of Blessed Virgin Mary
 DTSTART;TZID=America/New_York:20261231T081500
 DTEND;TZID=America/New_York:20261231T091500
@@ -42,7 +42,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-eve765203-20270117@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Pre-Baptism Class
 DTSTART;TZID=America/New_York:20270117T140000
 DTEND;TZID=America/New_York:20270117T150000
@@ -55,8 +55,39 @@ DESCRIPTION:Required by the Diocese.\nEnd time not printed\, so it is set
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:CLE-27-litd7507c-20261231@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Nativity of Blessed Virgin Mar
+ y
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Nativity of Blessed Virgin Mary\, Nativity of Blessed Virgin Mar
+ y\, Lorain\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Nativity of Blessed Virgin Mary\, Lorain family bull
+ etin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=Beh9liUOgojmnyvB5vNzXIfr7%2FTRG895ZYy%2BmymhxJpzg6Hhx0G4
+ rIEEZk5r3m%2FqHl%2Fi5wgz3lzxpeu9DAgcKpQqEyTP%2B5IoFY0exBPxgCU%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-27-litba5de9-20270101@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Mary\, Mother of God Mass at Nativity of Blessed Virgin Mary
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:Nativity of Blessed Virgin Mary\, Nativity of Blessed Virgin Mar
+ y\, Lorain\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Nativity of Blessed Virgin Mary\, Lorain family bull
+ etin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=Beh9liUOgojmnyvB5vNzXIfr7%2FTRG895ZYy%2BmymhxJpzg6Hhx0G4
+ rIEEZk5r3m%2FqHl%2Fi5wgz3lzxpeu9DAgcKpQqEyTP%2B5IoFY0exBPxgCU%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:CLE-27-conbbccf9-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at Nativity of Blessed Virgin Mary
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T153000
@@ -72,7 +103,7 @@ DESCRIPTION:Or call office for an appointment.\nSource: Nativity of Bless
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-adob9b1ff-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Eucharistic Holy Hour at Nativity of Blessed Virgin Mary
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T153000
@@ -87,7 +118,7 @@ DESCRIPTION:Every Saturday.\nSource: Nativity of Blessed Virgin Mary\, Lo
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-fel6bd5d3-20270118@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Prayer Group at Nativity of Blessed Virgin Mary
 DTSTART;TZID=America/New_York:20270118T190000
 DTEND;TZID=America/New_York:20270118T200000
@@ -103,7 +134,7 @@ DESCRIPTION:All are welcome.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-you7527ef-20270103@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Forming Faith Religion Classes Grades 1-8
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T113000
@@ -118,7 +149,7 @@ DESCRIPTION:Religion classes for grades 1-8.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-eved1fbc0-20270103@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:OCIA Classes
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T113000
@@ -130,5 +161,19 @@ DESCRIPTION:Catholic instruction for adults.\nEnd time not printed\, so i
  om/download.php?bulletin=Beh9liUOgojmnyvB5vNzXIfr7%2FTRG895ZYy%2BmymhxJp
  zg6Hhx0G4rIEEZk5r3m%2FqHl%2Fi5wgz3lzxpeu9DAgcKpQqEyTP%2B5IoFY0exBPxgCU%3
  D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-27-eve4b99ac-20261228@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Lorain's Little Town of Bethlehem Open House
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T210000
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270116T045959Z
+LOCATION:1046 W. 19Th St.\, Lorain\, Ohio
+DESCRIPTION:Open nightly through January 15.\nSource: Nativity of Blessed
+  Virgin Mary\, Lorain family bulletin\, Dec 20\, 2026\, page 4. https://
+ bulletins.discovermass.com/download.php?bulletin=Beh9liUOgojmnyvB5vNzXIf
+ r7%2FTRG895ZYy%2BmymhxJpzg6Hhx0G4rIEEZk5r3m%2FqHl%2Fi5wgz3lzxpeu9DAgcKpQ
+ qEyTP%2B5IoFY0exBPxgCU%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

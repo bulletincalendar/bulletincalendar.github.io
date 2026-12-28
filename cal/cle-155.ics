@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-155-fela404e3-20270113@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Ministry and Fellowship at St. Peter
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T193000
@@ -38,7 +38,7 @@ DESCRIPTION:Ministry and fellowship gathering.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-155-eve9cbda6-20270118@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Serra Club Meeting at St. Peter
 DTSTART;TZID=America/New_York:20270118T173000
 DTEND;TZID=America/New_York:20270118T183000
@@ -48,5 +48,18 @@ DESCRIPTION:Mass\, meeting and dinner\; prays for vocations.\nEnd time no
  t printed\, so it is set to 1 hour.\nSource: St. Peter\, Lorain family b
  ulletin\, Dec 13\, 2026\, page 11. https://files.ecatholic.com/29676/bul
  letins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-155-cond003fc-20270102@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at St. Peter
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+LOCATION:St. Peter\, St. Peter\, Lorain\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Peter\, Lorain family bulletin\, Dec 13\, 2026\, page 2. https://file
+ s.ecatholic.com/29676/bulletins/20261213.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 END:VCALENDAR

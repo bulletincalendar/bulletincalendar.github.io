@@ -25,11 +25,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-23-litd2de5a-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:New Year's Day Mass at Our Mother of Sorrows
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
-LOCATION:Our Mother of Sorrows\, Our Mother of Sorrows\, Louisville\, OH
+LOCATION:Our Mother of Sorrows\, Our Mother of Sorrows\, Our Mother of So
+ rrows\, Louisville\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. E
  lizabeth of Hungary family bulletin\, Dec 20\, 2026\, page 3. https://bu
  lletins.discovermass.com/download.php?bulletin=tAsTbJ9Za1ByyJ9A8G6VTFkqw
@@ -38,16 +39,31 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. E
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-23-eve1d66c9-20270206@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Trivia Night at Our Mother of Sorrows
 DTSTART;TZID=America/New_York:20270206T190000
 DTEND;TZID=America/New_York:20270206T200000
-LOCATION:Our Mother of Sorrows\, Our Mother of Sorrows\, Louisville\, OH
+LOCATION:Our Mother of Sorrows\, 774 Eastern Parkway\, Our Mother of Sorr
+ ows\, Our Mother of Sorrows\, Louisville\, OH
 DESCRIPTION:Ages 18+\; table reservations 502-724-6331.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: St. Elizabeth of Hungary family 
  bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/do
  wnload.php?bulletin=tAsTbJ9Za1ByyJ9A8G6VTFkqw6ynBo%2BXp1x0Ogo%2B2IJWrHDV
  ujUoJhEcCFmO60%2FSp6Tp%2BcfCRL8LxHhwhtX0FF5axMKn0iW9OfJRPT2EXd4%3D\nUnof
  ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-23-evef56896-20270221@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:GRACE Ministry Meeting at Our Mother of Sorrows
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:OMOS Cafeteria\, Our Mother of Sorrows\, Our Mother of Sorrows\,
+  Louisville\, OH
+DESCRIPTION:Following the 10:30 a.m. Mass.\nNo time printed.\nSource: St.
+  Elizabeth of Hungary family bulletin\, Dec 20\, 2026\, page 6. https://
+ bulletins.discovermass.com/download.php?bulletin=tAsTbJ9Za1ByyJ9A8G6VTFk
+ qw6ynBo%2BXp1x0Ogo%2B2IJWrHDVujUoJhEcCFmO60%2FSp6Tp%2BcfCRL8LxHhwhtX0FF5
+ axMKn0iW9OfJRPT2EXd4%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

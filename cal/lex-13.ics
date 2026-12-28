@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LEX-13-lit2e149c-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Mother of Good Counsel
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -37,7 +37,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-13-fel527090-20270103@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Epiphany Brunch at Mother of Good Counsel
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -49,7 +49,7 @@ DESCRIPTION:Time not printed.\nNo time printed.\nSource: Mother of Good C
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-13-evef9597f-20270105@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Becoming Catholic Classes at Mother of Good Counsel
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T210000
@@ -58,5 +58,18 @@ DESCRIPTION:All are welcome to attend.\nSource: Mother of Good Counsel fa
  mily bulletin\, Dec 20\, 2026\, page 2. https://mgccc.org/wp-content/upl
  oads/2026/12/Dec-20-2026.pdf\nUnofficial. Check the bulletin before you 
  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-13-cona83fe6-20270103@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at Mother of Good Counsel
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326
+LOCATION:Mother of Good Counsel\, Mother of Good Counsel\, Hazard\, OH
+DESCRIPTION:After Sunday Mass\; other times by appointment.\nNo time prin
+ ted.\nSource: Mother of Good Counsel family bulletin\, Dec 20\, 2026\, p
+ age 1. https://mgccc.org/wp-content/uploads/2026/12/Dec-20-2026.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LAF-44-lit343627-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -37,7 +37,7 @@ DESCRIPTION:Intention: +L. Bernard Barrett.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-lit5ad20c-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -49,7 +49,7 @@ DESCRIPTION:Intention: +Shirley Thurber.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-lit8c5eb8-20270103@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Epiphany Mass at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20270103T083000
 DTEND;TZID=America/New_York:20270103T093000
@@ -60,8 +60,44 @@ DESCRIPTION:Intention: People of the Pastorate.\nEnd time not printed\, s
  1227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:LAF-44-dea5f7498-20270103@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Deadline for 2026 Contributions
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Mary\, Alexandria Family of Parishes
+DESCRIPTION:Must reach the parish office to count for 2026.\nNo time prin
+ ted.\nSource: St. Mary\, Alexandria family bulletin\, Dec 27\, 2026\, pa
+ ge 8. https://files.ecatholic.com/17092/bulletins/20261227.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-44-evebc3e17-20270118@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Knights of Columbus Council Meeting
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T200000
+LOCATION:Ambrosion Hall
+DESCRIPTION:Important council and assembly business.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Mary\, Alexandria family bullet
+ in\, Dec 27\, 2026\, page 8. https://files.ecatholic.com/17092/bulletins
+ /20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-44-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:E6 Catholic Men's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:Lawrenceburg Event Center\, Lawrenceburg\, IN
+DESCRIPTION:Registration open.\nNo time printed.\nSource: St. Mary\, Alex
+ andria family bulletin\, Dec 27\, 2026\, page 8. https://files.ecatholic
+ .com/17092/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:LAF-44-con30b41f-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
@@ -73,7 +109,7 @@ DESCRIPTION:Saturdays.\nSource: St. Mary\, Alexandria family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-adof8312c-20270117@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Adoration at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20270117T093000
 DTEND;TZID=America/New_York:20270117T110000

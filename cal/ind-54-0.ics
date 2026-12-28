@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-54-litca7fd3-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Bridget
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-eve88a0c7-20270205@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Legacy Gala
 DTSTART;TZID=America/New_York:20270205T173000
 DTEND;TZID=America/New_York:20270205T183000
@@ -53,7 +53,7 @@ DESCRIPTION:Archdiocesan fundraiser\; register online.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-eved86113-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Prayer Group at St. Bridget
 DTSTART;TZID=America/New_York:20261231T070000
 DTEND;TZID=America/New_York:20261231T080000
@@ -65,5 +65,20 @@ DESCRIPTION:Weekly prayer group.\nEnd time not printed\, so it is set to
  5EXdOjdvhOYWrdZactWcvLiooNZDSZWmrHo%2BI1GaNezkm9%2B4EdPTiTSkTsQ9S9bS7FY%
  2Fv3vRtL6gN0Dx63q%2Btk%2B6hrJyE%3D\nUnofficial. Check the bulletin befor
  e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-54-ado9f2015-20270205@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:First Friday Adoration at St. Bridget
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270326
+EXDATE;VALUE=DATE:20270101
+LOCATION:St. Bridget\, St. Bridget\, Liberty\, OH
+DESCRIPTION:Canceled Jan 1.\nNo time printed.\nSource: St. Bridget family
+  bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=GB%2BfZuYFreLFaQ5EXdOjdvhOYWrdZactWcvLiooNZDSZWmrHo
+ %2BI1GaNezkm9%2B4EdPTiTSkTsQ9S9bS7FY%2Fv3vRtL6gN0Dx63q%2Btk%2B6hrJyE%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SW-3-lit84239e-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Solemnity of Mary\, Mother of God (Eve) Mass at St. Dominic
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -37,7 +37,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-lit62d89c-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Mass at St. Dominic
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -49,7 +49,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-eve040714-20270114@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Goldenaires 2027 Planning Meeting at St. Dominic
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T200000
@@ -63,7 +63,7 @@ DESCRIPTION:First half of 2027 events planning.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-dea1ff2b3-20270131@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Blackhawks Baseball Sign-Up Deadline at St. Dominic
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -74,73 +74,21 @@ DESCRIPTION:Sign up for 6U-14U.\nNo time printed.\nSource: Mary\, Queen o
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-conc6835f-20261228@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261228T193000
-DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270327T045959Z
-LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:Church not specified in bulletin.\nSource: Mary\, Queen of Al
- l Saints family bulletin\, Dec 27\, 2026\, page 3. https://container.par
- ishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-con42746e-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Confession
-DTSTART;TZID=America/New_York:20270101T160000
-DTEND;TZID=America/New_York:20270101T170000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327T045959Z
-LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:First Friday of the month\; church not specified.\nSource: Ma
- ry\, Queen of All Saints family bulletin\, Dec 27\, 2026\, page 3. https
- ://container.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-con13e50b-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Confession
+UID:SW-3-conaaf372-20270102@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at St. Dominic
 DTSTART;TZID=America/New_York:20270102T084500
 DTEND;TZID=America/New_York:20270102T093000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
-LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:Or by appointment\; church not specified.\nSource: Mary\, Que
- en of All Saints family bulletin\, Dec 27\, 2026\, page 3. https://conta
- iner.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-con756480-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Confession
-DTSTART;TZID=America/New_York:20270102T140000
-DTEND;TZID=America/New_York:20270102T143000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
-LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:Church not specified in bulletin.\nSource: Mary\, Queen of Al
- l Saints family bulletin\, Dec 27\, 2026\, page 3. https://container.par
- ishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-con8848f0-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Confession
-DTSTART;TZID=America/New_York:20270102T153000
-DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
-LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:Church not specified in bulletin.\nSource: Mary\, Queen of Al
- l Saints family bulletin\, Dec 27\, 2026\, page 3. https://container.par
- ishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the b
- ulletin before you go.
+LOCATION:St. Dominic\, 4551 Delhi Pike\, Cincinnati\, OH 45238
+DESCRIPTION:Or by appointment.\nSource: Mary\, Queen of All Saints family
+  bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com
+ /bulletins/14/1348/20261227B.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-ado482f2b-20261230@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Adoration at St. Dominic
 DTSTART;TZID=America/New_York:20261230T080000
 DTEND;TZID=America/New_York:20261230T120000
@@ -153,7 +101,7 @@ DESCRIPTION:Weekly Eucharistic adoration.\nSource: Mary\, Queen of All Sa
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-ado981aab-20261230@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Holy Hour of Reparation at St. Dominic
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T100000
@@ -166,7 +114,7 @@ DESCRIPTION:Weekly holy hour.\nSource: Mary\, Queen of All Saints family
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-felfc4a21-20270113@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Men for Christ
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T200000
@@ -176,5 +124,19 @@ DESCRIPTION:Video\, discussion and prayer\; all men invited.\nSource: Mar
  y\, Queen of All Saints family bulletin\, Dec 27\, 2026\, page 13. https
  ://container.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnoffic
  ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-adoa8563d-20270102@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Holy Hour for the Dying at St. Dominic
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+LOCATION:St. Dominic\, 4551 Delhi Pike\, Cincinnati\, OH 45238
+DESCRIPTION:After Rosary.\nStart time worked out from the Mass time print
+ ed.\nEnd time not printed\, so it is set to 1 hour.\nSource: Mary\, Quee
+ n of All Saints family bulletin\, Dec 27\, 2026\, page 3. https://contai
+ ner.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

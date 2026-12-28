@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-66-eve9f50b3-20261230@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Church Directory Photo Sessions at St. Pius X
 DTSTART;TZID=America/New_York:20261230T093000
 DTEND;TZID=America/New_York:20261230T153000
@@ -38,23 +38,23 @@ DESCRIPTION:Book at ucdir.com\; church code IN2105.\nSource: St. Pius X f
  D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-66-felda07fa-20270112@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+UID:IND-66-fel3d9f99-20270112@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
 SUMMARY:SPX Senior Fellowship: Online Security and Community Safety at St
  . Pius X
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+DTSTART;TZID=America/New_York:20270112T111500
+DTEND;TZID=America/New_York:20270112T121500
 LOCATION:St. Pius X\, St. Pius X\, Indianapolis\, OH
-DESCRIPTION:Mass 11:15am\; $17 lunch\; presentation follows.\nNo time pri
- nted.\nSource: St. Pius X family bulletin\, Dec 20\, 2026\, page 14. htt
- ps://bulletins.discovermass.com/download.php?bulletin=BDf5YfO2SHzJYY5urT
- mznT%2BrjetnEY7A9oWyzttH4fb0g4cdB49bd7%2F4vvRjNSuNkybzS%2Fcd4pVD0QgXIsi3
- BNmBQ0W%2FDwPRYGheO175BFc%3D\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Mass 11:15am\; $17 lunch at 11:45\; presentation follows.\nEn
+ d time not printed\, so it is set to 1 hour.\nSource: St. Pius X family 
+ bulletin\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=BDf5YfO2SHzJYY5urTmznT%2BrjetnEY7A9oWyzttH4fb0g4cdB
+ 49bd7%2F4vvRjNSuNkybzS%2Fcd4pVD0QgXIsi3BNmBQ0W%2FDwPRYGheO175BFc%3D\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-dea2457a8-20270107@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Senior Fellowship Registration Deadline at St. Pius X
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -67,8 +67,22 @@ DESCRIPTION:Return form with check or cash\; no reservations after.\nNo t
  re you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:IND-66-eve4cd343-20270123@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Sock Drive at St. Pius X
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+LOCATION:Narthex\, St. Pius X\, St. Pius X\, Indianapolis\, OH
+DESCRIPTION:Bring socks any time the weekend of Jan. 23 and 24.\nNo time 
+ printed.\nSource: St. Pius X family bulletin\, Dec 20\, 2026\, page 11. 
+ https://bulletins.discovermass.com/download.php?bulletin=BDf5YfO2SHzJYY5
+ urTmznT%2BrjetnEY7A9oWyzttH4fb0g4cdB49bd7%2F4vvRjNSuNkybzS%2Fcd4pVD0QgXI
+ si3BNmBQ0W%2FDwPRYGheO175BFc%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
 UID:IND-66-lit360c03-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Pius X
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -81,7 +95,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-litf0a5d6-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Mass at St. Pius X
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -94,7 +108,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-litba9705-20261231@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:9:00 AM Mass Canceled at St. Pius X
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T100000
@@ -108,7 +122,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-con7b8cd4-20261230@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at St. Pius X
 DTSTART;TZID=America/New_York:20261230T083000
 DTEND;TZID=America/New_York:20261230T085500
@@ -122,7 +136,7 @@ DESCRIPTION:Also available by appointment.\nSource: St. Pius X family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-con53363f-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Confession at St. Pius X
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T164500
@@ -136,7 +150,7 @@ DESCRIPTION:Also available by appointment.\nSource: St. Pius X family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-eved34e2c-20261228@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Church Directory Photo Sessions at St. Pius X
 DTSTART;TZID=America/New_York:20261228T130000
 DTEND;TZID=America/New_York:20261228T193000
@@ -152,7 +166,7 @@ DESCRIPTION:Book at ucdir.com\; church code IN2105.\nListed on this weekd
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-evefbd960-20261229@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Church Directory Photo Sessions at St. Pius X
 DTSTART;TZID=America/New_York:20261229T130000
 DTEND;TZID=America/New_York:20261229T193000
@@ -168,7 +182,7 @@ DESCRIPTION:Book at ucdir.com\; church code IN2105.\nListed on this weekd
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-eve6c6619-20261230@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Church Directory Photo Sessions at St. Pius X
 DTSTART;TZID=America/New_York:20261230T130000
 DTEND;TZID=America/New_York:20261230T193000

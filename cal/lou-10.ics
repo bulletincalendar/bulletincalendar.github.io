@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-10-lit850361-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Mary\, Mother of God Mass at St. Boniface
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -34,5 +34,17 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  .\nSource: St. Boniface family bulletin\, Dec 20\, 2026\, page 4. https:
  //www.stbonifaceparish.com/uploads/3/9/2/0/39209415/122026b.pdf\nUnoffic
  ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-10-con783541-20270103@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at St. Boniface
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
+LOCATION:St. Boniface\, St. Boniface\, Louisville\, OH
+DESCRIPTION:Source: St. Boniface family bulletin\, Dec 20\, 2026\, page 1
+ . https://www.stbonifaceparish.com/uploads/3/9/2/0/39209415/122026b.pdf\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

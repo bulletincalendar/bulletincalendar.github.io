@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SW-3-litdd7379-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Octave Day of the Nativity Mass at St. Aloysius on the Ohio
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -37,73 +37,22 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-3-conc6835f-20261228@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261228T193000
-DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270327T045959Z
-LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:Church not specified in bulletin.\nSource: Mary\, Queen of Al
- l Saints family bulletin\, Dec 27\, 2026\, page 3. https://container.par
- ishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-con42746e-20270101@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Confession
-DTSTART;TZID=America/New_York:20270101T160000
-DTEND;TZID=America/New_York:20270101T170000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327T045959Z
-LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:First Friday of the month\; church not specified.\nSource: Ma
- ry\, Queen of All Saints family bulletin\, Dec 27\, 2026\, page 3. https
- ://container.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-con13e50b-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Confession
-DTSTART;TZID=America/New_York:20270102T084500
-DTEND;TZID=America/New_York:20270102T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
-LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:Or by appointment\; church not specified.\nSource: Mary\, Que
- en of All Saints family bulletin\, Dec 27\, 2026\, page 3. https://conta
- iner.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-con756480-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Confession
-DTSTART;TZID=America/New_York:20270102T140000
-DTEND;TZID=America/New_York:20270102T143000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
-LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:Church not specified in bulletin.\nSource: Mary\, Queen of Al
- l Saints family bulletin\, Dec 27\, 2026\, page 3. https://container.par
- ishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-3-con8848f0-20270102@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
-SUMMARY:Confession
-DTSTART;TZID=America/New_York:20270102T153000
-DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
-LOCATION:Mary\, Queen of All Saints Family of Parishes
-DESCRIPTION:Church not specified in bulletin.\nSource: Mary\, Queen of Al
- l Saints family bulletin\, Dec 27\, 2026\, page 3. https://container.par
- ishesonline.com/bulletins/14/1348/20261227B.pdf\nUnofficial. Check the b
- ulletin before you go.
+UID:SW-3-litb1254c-20261231@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Solemnity of Mary\, Mother of God (Eve) Mass at St. Aloysius on t
+ he Ohio
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Aloysius on the Ohio\, 6218 Portage St\, Cincinnati\, OH 452
+ 33
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Mary\, Queen of All Saints family bulletin\, Dec 27\, 2026\, 
+ page 3. https://container.parishesonline.com/bulletins/14/1348/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-3-felfc4a21-20270113@bulletin-to-calendar
-DTSTAMP:20261228T041449Z
+DTSTAMP:20261228T044323Z
 SUMMARY:Men for Christ
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T200000
@@ -113,5 +62,18 @@ DESCRIPTION:Video\, discussion and prayer\; all men invited.\nSource: Mar
  y\, Queen of All Saints family bulletin\, Dec 27\, 2026\, page 13. https
  ://container.parishesonline.com/bulletins/14/1348/20261227B.pdf\nUnoffic
  ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-3-con82b741-20270102@bulletin-to-calendar
+DTSTAMP:20261228T044323Z
+SUMMARY:Confession at St. Aloysius on the Ohio
+DTSTART;TZID=America/New_York:20270102T160000
+DTEND;TZID=America/New_York:20270102T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+LOCATION:St. Aloysius on the Ohio\, 6218 Portage St\, Cincinnati\, OH 452
+ 33
+DESCRIPTION:Source: Mary\, Queen of All Saints family bulletin\, Dec 27\,
+  2026\, page 3. https://container.parishesonline.com/bulletins/14/1348/2
+ 0261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR
