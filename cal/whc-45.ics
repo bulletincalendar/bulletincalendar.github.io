@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-45-litfe3451-20261231@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Jude
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -37,8 +37,21 @@ DESCRIPTION:Holy Day of Obligation\; other notices say 6:00 PM.\nEnd time
  ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:WHC-45-lit791673-20261231@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
+SUMMARY:8:00 AM Mass Canceled at St. Jude
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T090000
+LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
+DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Jude famil
+ y bulletin\, Dec 27\, 2026\, page 2. https://stjudewv.com/download/decem
+ ber-27-2026/?wpdmdl=11535&refresh=6b29ab9e2e2a81797893022\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-45-lit5abfb6-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Mass at St. Jude
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -50,7 +63,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-45-lit1841de-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Mass at St. Jude
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T180000
@@ -62,11 +75,11 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-45-concaac7b-20270102@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at St. Jude
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
 LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Jude family bulleti
  n\, Dec 27\, 2026\, page 1. https://stjudewv.com/download/december-27-20
@@ -75,11 +88,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Jude family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-45-cond07327-20261229@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at St. Jude
 DTSTART;TZID=America/New_York:20261229T071500
 DTEND;TZID=America/New_York:20261229T073000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270327T045959Z
 LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
 DESCRIPTION:Before weekday morning Mass.\nStart time worked out from the 
  Mass time printed.\nSource: St. Jude family bulletin\, Dec 27\, 2026\, p
@@ -89,11 +102,11 @@ DESCRIPTION:Before weekday morning Mass.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-45-evedbfe63-20261229@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Rosary at St. Jude
 DTSTART;TZID=America/New_York:20261229T110000
 DTEND;TZID=America/New_York:20261229T120000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270327T045959Z
 LOCATION:Parish Hall or Fatima Shrine\, St. Jude\, St. Jude\, Glen Dale\,
   OH
 DESCRIPTION:Weather permitting.\nEnd time not printed\, so it is set to 1
@@ -102,12 +115,12 @@ DESCRIPTION:Weather permitting.\nEnd time not printed\, so it is set to 1
  2e2a81797893022\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-45-you0e24c7-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:WHC-45-you0e24c7-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:PSR (Parish School of Religion) at St. Jude
-DTSTART;TZID=America/New_York:20261227T100000
-DTEND;TZID=America/New_York:20261227T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326T045959Z
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
 LOCATION:St. Jude\, St. Jude\, Glen Dale\, OH
 DESCRIPTION:Grades K-12\, Sept-April.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: St. Jude family bulletin\, Dec 27\, 2026\, page 1.

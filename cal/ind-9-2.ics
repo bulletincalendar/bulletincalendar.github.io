@@ -25,37 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-9-eve7b3b86-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
-SUMMARY:Batesville Deanery Open House
-DTSTART;TZID=America/New_York:20261227T130000
-DTEND;TZID=America/New_York:20261227T170000
-LOCATION:Batesville Deanery Churches
-DESCRIPTION:All churches open for Lights of Christmas tour.\nSource: St. 
- Lawrence family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.dis
- covermass.com/download.php?bulletin=GecqudVzlA9QcLHDVmpyEPADcw%2FrB2cyqX
- tVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3ZxfIjmNkKQhVg2idh
- WGs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-eved95fa3-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
-SUMMARY:Cincinnati Symphony Ensemble Christmas Concert at St. Teresa Bene
- dicta of the Cross
-DTSTART;TZID=America/New_York:20261227T170000
-DTEND;TZID=America/New_York:20261227T180000
-LOCATION:St. Teresa Benedicta of the Cross\, St. Teresa Benedicta of the 
- Cross\, Bright\, OH
-DESCRIPTION:Free concert closing Lights of Christmas tour.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: St. Lawrence family bulletin\
- , Dec 20\, 2026\, page 5. https://bulletins.discovermass.com/download.ph
- p?bulletin=GecqudVzlA9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1
- zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-9-lit8b67e6-20261228@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mass of the Holy Innocents at St. Teresa Benedicta of the Cross
 DTSTART;TZID=America/New_York:20261228T174500
 DTEND;TZID=America/New_York:20261228T184500
@@ -70,7 +41,7 @@ DESCRIPTION:For families who lost a child\; ornament provided.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -83,7 +54,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lit8531de-20261231@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Teresa Benedicta of the Cr
  oss
 DTSTART;TZID=America/New_York:20261231T160000
@@ -98,7 +69,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lit948f32-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T083000
@@ -111,7 +82,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lita36f15-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T091500
 DTEND;TZID=America/New_York:20270101T101500
@@ -124,7 +95,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-litd74ef1-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Mass at St. Teresa Benedicta of the Cross
 DTSTART;TZID=America/New_York:20270101T091500
 DTEND;TZID=America/New_York:20270101T101500
@@ -139,7 +110,7 @@ DESCRIPTION:Holy Day Mass\; moved from St. Lawrence.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lit78835a-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -152,7 +123,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lita36867-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Mass at St. Teresa Benedicta of the Cross
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -166,7 +137,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lit2a9dba-20270106@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:No Daily Mass at St. Teresa Benedicta of the Cross
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -180,11 +151,11 @@ DESCRIPTION:Both priests attending SEEK 2027 in Columbus.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-eve39615b-20261228@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Community Prayer Day
 DTSTART;TZID=America/New_York:20261228T170000
 DTEND;TZID=America/New_York:20261228T180000
-RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270326T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270327T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:Aurora Churches Association\; colder months at City Hall.\nEn
  d time not printed\, so it is set to 1 hour.\nSource: St. Lawrence famil
@@ -195,11 +166,11 @@ DESCRIPTION:Aurora Churches Association\; colder months at City Hall.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-evec0e637-20270103@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Natural Family Planning Classes
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270326T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270327T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:Sympto-Thermal method\; $40 materials fee\; call or text to r
  eserve.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 9. 
@@ -210,11 +181,11 @@ DESCRIPTION:Sympto-Thermal method\; $40 materials fee\; call or text to r
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-con92a370-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Dearborn County Confession (12 Hours)
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T210000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270326T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:At St. Martin church.\nSource: St. Lawrence family bulletin\,
   Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/download.ph
@@ -224,11 +195,11 @@ DESCRIPTION:At St. Martin church.\nSource: St. Lawrence family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-con666315-20270115@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Dearborn County Confession (12 Hours)
 DTSTART;TZID=America/New_York:20270115T090000
 DTEND;TZID=America/New_York:20270115T210000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270326T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270327T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:At St. Mary's\, Aurora.\nSource: St. Lawrence family bulletin
  \, Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/download.
@@ -237,12 +208,12 @@ DESCRIPTION:At St. Mary's\, Aurora.\nSource: St. Lawrence family bulletin
  ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-9-conff75bd-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:IND-9-conff75bd-20270124@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Dearborn County Confession
-DTSTART;TZID=America/New_York:20261227T123000
-DTEND;TZID=America/New_York:20261227T130000
-RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270326T045959Z
+DTSTART;TZID=America/New_York:20270124T123000
+DTEND;TZID=America/New_York:20270124T130000
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270327T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:At St. Teresa until people stop coming.\nEnd time not printed
  \, so it is set to 30 minutes.\nSource: St. Lawrence family bulletin\, D

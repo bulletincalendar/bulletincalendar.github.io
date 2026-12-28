@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-65-ado645be8-20261231@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T190000
@@ -34,30 +34,5 @@ DESCRIPTION:Adoración eucarística.\nSource: St. Mary Magdalene family bul
  letin\, Dec 13\, 2026\, page 5. https://irp.cdn-website.com/53b45990/fil
  es/uploaded/Mary+Mag+Columbus+12-13.pdf\nUnofficial. Check the bulletin 
  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-65-lit43b317-20261231@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
-SUMMARY:Mary\, Mother of God Vigil Mass (Spanish)
-DTSTART;TZID=America/New_York:20261231T190000
-DTEND;TZID=America/New_York:20261231T200000
-LOCATION:St. Mary Magdalene Family of Parishes
-DESCRIPTION:Misa de Vigilia en español.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 13\, 20
- 26\, page 5. https://irp.cdn-website.com/53b45990/files/uploaded/Mary+Ma
- g+Columbus+12-13.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-65-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
-SUMMARY:Mary\, Mother of God Mass (English)
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Mary Magdalene Family of Parishes
-DESCRIPTION:Spanish version also listed at 10:00am.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\,
-  Dec 13\, 2026\, page 5. https://irp.cdn-website.com/53b45990/files/uplo
- aded/Mary+Mag+Columbus+12-13.pdf\nUnofficial. Check the bulletin before 
- you go.
 END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-68-lit203d5d-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -38,7 +38,7 @@ DESCRIPTION:Fr. Jim Conyers presiding.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-felb22c96-20270102@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Saturday Social at Sacred Heart
 DTSTART;TZID=America/New_York:20270102T190000
 DTEND;TZID=America/New_York:20270102T200000
@@ -50,7 +50,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-fel1dda43-20270103@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Sunday Social at Sacred Heart
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
@@ -62,7 +62,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-eve19e641-20270111@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:OCIA Class at Sacred Heart
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T190000
@@ -75,7 +75,7 @@ DESCRIPTION:No class Dec 28 and Jan 4.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-eve0ddb5c-20270111@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Knights of Columbus Meeting at Sacred Heart
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T190000
@@ -88,7 +88,7 @@ DESCRIPTION:Meets twice monthly on Mondays.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-fel39b33a-20270114@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:St. Anne's Altar Society Meeting at Sacred Heart
 DTSTART;TZID=America/New_York:20270114T100000
 DTEND;TZID=America/New_York:20270114T110000
@@ -101,7 +101,7 @@ DESCRIPTION:Sends cards to homebound\; runs Threads of Love.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-eve32c072-20270115@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Grief Support Group at Sacred Heart
 DTSTART;TZID=America/New_York:20270115T163000
 DTEND;TZID=America/New_York:20270115T173000
@@ -114,7 +114,7 @@ DESCRIPTION:Volunteer-run\; call church office to attend.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-lit1762bc-20270117@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Children's Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270117T090000
 DTEND;TZID=America/New_York:20270117T100000
@@ -127,11 +127,11 @@ DESCRIPTION:Faith formation session same day.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-coneca5df-20261230@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T173000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Bluefield\, OH
 DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
  30 minutes.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page
@@ -141,11 +141,11 @@ DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-con0aac4d-20270102@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20270102T174500
 DTEND;TZID=America/New_York:20270102T181500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Bluefield\, OH
 DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
  30 minutes.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page
@@ -154,12 +154,12 @@ DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to
  re you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-68-conb0894e-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:WHC-68-conb0894e-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at Sacred Heart
-DTSTART;TZID=America/New_York:20261227T083000
-DTEND;TZID=America/New_York:20261227T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326T045959Z
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T090000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Bluefield\, OH
 DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
  30 minutes.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page
@@ -169,11 +169,11 @@ DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-lit072184-20270102@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Rosary at Sacred Heart
 DTSTART;TZID=America/New_York:20270102T173000
 DTEND;TZID=America/New_York:20270102T183000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Bluefield\, OH
 DESCRIPTION:Before Saturday 6:00 PM Mass.\nStart time worked out from the
   Mass time printed.\nEnd time not printed\, so it is set to 1 hour.\nSou
@@ -182,12 +182,12 @@ DESCRIPTION:Before Saturday 6:00 PM Mass.\nStart time worked out from the
  fb3a11f931798306618\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-68-eve580e47-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:WHC-68-eve580e47-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Centering Prayer Group at Sacred Heart
-DTSTART;TZID=America/New_York:20261227T170000
-DTEND;TZID=America/New_York:20261227T180000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326T045959Z
+DTSTART;TZID=America/New_York:20270103T170000
+DTEND;TZID=America/New_York:20270103T180000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Bluefield\, OH
 DESCRIPTION:Silent contemplative prayer.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, 
@@ -197,11 +197,11 @@ DESCRIPTION:Silent contemplative prayer.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-eve8095cb-20261228@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Silver-Liners Line Dancing at Sacred Heart
 DTSTART;TZID=America/New_York:20261228T100000
 DTEND;TZID=America/New_York:20261228T110000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270327T045959Z
 LOCATION:School Gym\, Sacred Heart\, Sacred Heart\, Bluefield\, OH
 DESCRIPTION:Bring bag lunch\; lunch after class.\nEnd time not printed\, 
  so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\,
@@ -211,11 +211,11 @@ DESCRIPTION:Bring bag lunch\; lunch after class.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-eve9881ab-20261230@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Food Pantry at Sacred Heart
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T140000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Bluefield\, OH
 DESCRIPTION:Food pantry hours.\nSource: Sacred Heart family bulletin\, De
  c 27\, 2026\, page 2. https://sacredheartbluefield.org/download/december
@@ -224,11 +224,11 @@ DESCRIPTION:Food pantry hours.\nSource: Sacred Heart family bulletin\, De
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-adob95f0f-20261229@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270327T045959Z
 LOCATION:Sacred Heart Family of Parishes
 DESCRIPTION:Princeton\; Mass at 6:00 PM follows.\nEnd time not printed\, 
  so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\,
@@ -238,11 +238,11 @@ DESCRIPTION:Princeton\; Mass at 6:00 PM follows.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-con8848f0-20270102@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
 LOCATION:Sacred Heart Family of Parishes
 DESCRIPTION:Princeton.\nEnd time not printed\, so it is set to 30 minutes
  .\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 2. https:
@@ -250,12 +250,12 @@ DESCRIPTION:Princeton.\nEnd time not printed\, so it is set to 30 minutes
  h=6b2ffb3a11f931798306618\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-68-con03f4ac-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:WHC-68-con03f4ac-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261227T103000
-DTEND;TZID=America/New_York:20261227T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326T045959Z
+DTSTART;TZID=America/New_York:20270103T103000
+DTEND;TZID=America/New_York:20270103T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
 LOCATION:Sacred Heart Family of Parishes
 DESCRIPTION:Princeton.\nEnd time not printed\, so it is set to 30 minutes
  .\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 2. https:
@@ -264,11 +264,11 @@ DESCRIPTION:Princeton.\nEnd time not printed\, so it is set to 30 minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-lit363409-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mass
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270326T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327T045959Z
 LOCATION:Sacred Heart Family of Parishes
 DESCRIPTION:Princeton\; First Fridays.\nEnd time not printed\, so it is s
  et to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, pa
@@ -278,7 +278,7 @@ DESCRIPTION:Princeton\; First Fridays.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-68-eve82bdcc-20261229@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Men's Bible Study Prayer Group at Sacred Heart
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000

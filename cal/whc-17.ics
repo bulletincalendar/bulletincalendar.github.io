@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-17-lit922e5e-20261231@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Catherine of Siena
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-litee90d5-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -53,7 +53,7 @@ DESCRIPTION:Holy day of obligation\, New Year's Day.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-adof66bd9-20261231@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Adoration and Benediction at St. Catherine of Siena
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -68,7 +68,7 @@ DESCRIPTION:Before New Year's Eve Vigil Mass.\nStart time worked out from
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-lit8ffaf2-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:First Friday Devotions at St. Charles Borromeo
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -81,7 +81,7 @@ DESCRIPTION:Follows 8:30am Mass.\nNo time printed.\nSource: St. Charles B
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-lit602798-20270103@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Epiphany Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -95,7 +95,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-lit9788b3-20270103@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Epiphany Mass at St. Catherine of Siena
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T120000
@@ -109,11 +109,11 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-feldc24a2-20270109@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:That Man Is You at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270109T091500
 DTEND;TZID=America/New_York:20270109T101500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
 EXDATE;TZID=America/New_York:20261226T091500
 EXDATE;TZID=America/New_York:20270102T091500
 LOCATION:Parish Hall\, St. Charles Borromeo\, St. Charles Borromeo\, Whit
@@ -125,11 +125,11 @@ DESCRIPTION:No meeting Dec 26 or Jan 2\; resumes Jan 9 2027.\nEnd time no
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-17-feleb814c-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:WHC-17-feleb814c-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Knights of Columbus Officer Meeting
-DTSTART;TZID=America/New_York:20261227T150000
-DTEND;TZID=America/New_York:20261227T160000
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T160000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270125T045959Z
 LOCATION:St. Charles Borromeo Family of Parishes
 DESCRIPTION:Next officer meeting.\nListed on this weekday in more than on
@@ -141,7 +141,7 @@ DESCRIPTION:Next officer meeting.\nListed on this weekday in more than on
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-con19129b-20270102@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
@@ -156,11 +156,11 @@ DESCRIPTION:Before Saturday anticipated Mass.\nStart time worked out from
  h=6b2d8b923bd431798146962\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-17-con772fae-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:WHC-17-con772fae-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261227T083000
-DTEND;TZID=America/New_York:20261227T090000
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T090000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, White Sulphur Spri
  ngs\, OH
@@ -172,11 +172,11 @@ DESCRIPTION:Before 9:00am Mass.\nStart time worked out from the Mass time
  31798146962\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-17-con48c49b-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:WHC-17-con48c49b-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at St. Catherine of Siena
-DTSTART;TZID=America/New_York:20261227T121500
-DTEND;TZID=America/New_York:20261227T124500
+DTSTART;TZID=America/New_York:20270103T121500
+DTEND;TZID=America/New_York:20270103T124500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
 LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ronceverte\, O
  H
@@ -189,7 +189,7 @@ DESCRIPTION:Before 1:00pm Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-ado6d5e9e-20261229@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Adoration and Benediction at St. Catherine of Siena
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T180000
@@ -205,7 +205,7 @@ DESCRIPTION:Tuesday during Octave of Christmas.\nListed on this weekday i
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-adoa234a7-20261230@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Adoration and Benediction at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T180000

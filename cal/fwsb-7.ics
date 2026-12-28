@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-7-litd65742-20261228@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Holy Hour and Mass for Vocations
 DTSTART;TZID=America/New_York:20261228T150000
 DTEND;TZID=America/New_York:20261228T160000
@@ -37,7 +37,7 @@ DESCRIPTION:Holy Hour before Cupertino Classic.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-7-eve08609e-20261228@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Cupertino Classic Basketball Game
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
@@ -48,12 +48,62 @@ DESCRIPTION:Doors open 6 p.m.\nEnd time not printed\, so it is set to 1 h
  .26.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:FWSB-7-litf3df8e-20261231@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
+SUMMARY:Mass (Check the Bulletin) at Immaculate Conception
+DTSTART;TZID=America/New_York:20261231T120500
+DTEND;TZID=America/New_York:20261231T130500
+LOCATION:Immaculate Conception\, Immaculate Conception\, Auburn\, OH
+DESCRIPTION:Not on the parish's New Year's list. Check the bulletin.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: Immaculate Concepti
+ on\, Auburn family bulletin\, Dec 27\, 2026\, page 1. https://irp.cdn-we
+ bsite.com/cf051328/files/uploaded/12.27.26.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-7-litea6851-20261231@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
+SUMMARY:New Year's Eve Mass at Immaculate Conception
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Auburn\, OH
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Immaculate Conception\, Auburn family bulletin\, Dec
+  27\, 2026\, page 1. https://irp.cdn-website.com/cf051328/files/uploaded
+ /12.27.26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-7-lit75ada4-20270101@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
+SUMMARY:Mass (Check the Bulletin) at Immaculate Conception
+DTSTART;TZID=America/New_York:20270101T120500
+DTEND;TZID=America/New_York:20270101T130500
+LOCATION:Immaculate Conception\, Immaculate Conception\, Auburn\, OH
+DESCRIPTION:Not on the parish's New Year's list. Check the bulletin.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: Immaculate Concepti
+ on\, Auburn family bulletin\, Dec 27\, 2026\, page 1. https://irp.cdn-we
+ bsite.com/cf051328/files/uploaded/12.27.26.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-7-lit73e9b0-20270101@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
+SUMMARY:New Year's Day Mass at Immaculate Conception
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Auburn\, OH
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Immaculate Conception\, Auburn family bulletin\, Dec
+  27\, 2026\, page 1. https://irp.cdn-website.com/cf051328/files/uploaded
+ /12.27.26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:FWSB-7-you438269-20270104@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:The Flame Bible Study
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270325
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270326
 LOCATION:The Tilma Cafe
 DESCRIPTION:High school teens\; encounter Scripture with peers.\nNo time 
  printed.\nSource: Immaculate Conception\, Auburn family bulletin\, Dec 2

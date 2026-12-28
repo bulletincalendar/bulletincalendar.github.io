@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-72-lit13b29f-20261231@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Vigil Mass at Basilica of St. Joseph Proto Cathedral
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -40,8 +40,23 @@ DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:LOU-72-lit2c2a84-20261231@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
+SUMMARY:8:45 AM Mass Canceled at Basilica of St. Joseph Proto Cathedral
+DTSTART;TZID=America/New_York:20261231T084500
+DTEND;TZID=America/New_York:20261231T094500
+LOCATION:Basilica of St. Joseph Proto Cathedral\, Basilica of St. Joseph 
+ Proto Cathedral\, Bardstown\, OH
+DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: Basilica of St
+ . Joseph Proto-Cathedral family bulletin\, Dec 27\, 2026\, page 2. https
+ ://bulletins.discovermass.com/download.php?bulletin=i53FqbZaXOn%2FYWH6%2
+ FLF%2Fa1aXe2y4I4Q0xM3xbBPb7DAwC0SBhCPQV7joRzu9uMAb6FW8Coq0UioSvChVaLvFOw
+ 2LgwLTv2EKVppmmChOF9M%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:LOU-72-litf08316-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mass at Basilica of St. Joseph Proto Cathedral
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -56,7 +71,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-72-fel8488be-20270104@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:SJ Men's Club at Basilica of St. Joseph Proto Cathedral
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
@@ -71,7 +86,7 @@ DESCRIPTION:Men's club meeting.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-72-fel22300b-20270105@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Knights of Columbus at Basilica of St. Joseph Proto Cathedral
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
@@ -86,7 +101,7 @@ DESCRIPTION:Knights of Columbus meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-72-eve02cf6a-20270105@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Catholic Charities Community Conversation at Basilica of St. Jose
  ph Proto Cathedral
 DTSTART;TZID=America/New_York:20270105T083000
@@ -102,7 +117,7 @@ DESCRIPTION:Listening session with Catholic Charities leaders.\nSource: B
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-72-you02e0ac-20270113@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Young Adult at Basilica of St. Joseph Proto Cathedral
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T193000
@@ -117,7 +132,7 @@ DESCRIPTION:Young adult gathering.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-72-eve152d38-20270129@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Volunteer Ministers Thank-You Gathering at Basilica of St. Joseph
   Proto Cathedral
 DTSTART;TZID=America/New_York:20270129T173000
@@ -132,11 +147,11 @@ DESCRIPTION:Thank you for volunteer ministers.\nSource: Basilica of St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-72-con16a498-20270102@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at Basilica of St. Joseph Proto Cathedral
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
 LOCATION:Basilica of St. Joseph Proto Cathedral\, Basilica of St. Joseph 
  Proto Cathedral\, Bardstown\, OH
 DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
@@ -148,11 +163,11 @@ DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-72-dea8e4eea-20261228@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Bulletin Deadline at Basilica of St. Joseph Proto Cathedral
 DTSTART;TZID=America/New_York:20261228T130000
 DTEND;TZID=America/New_York:20261228T131500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270327T045959Z
 LOCATION:Parish Office\, Basilica of St. Joseph Proto Cathedral\, Basilic
  a of St. Joseph Proto Cathedral\, Bardstown\, OH
 DESCRIPTION:Email requests to Ashley Lawrence.\nSource: Basilica of St. J
@@ -163,7 +178,7 @@ DESCRIPTION:Email requests to Ashley Lawrence.\nSource: Basilica of St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-72-you0afba7-20261230@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Youth Group- Middle School at Basilica of St. Joseph Proto Cathed
  ral
 DTSTART;TZID=America/New_York:20261230T183000
@@ -181,7 +196,7 @@ DESCRIPTION:Middle school youth group.\nListed on this weekday in more th
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-72-you7add7e-20261230@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Youth Group- High School at Basilica of St. Joseph Proto Cathedra
  l
 DTSTART;TZID=America/New_York:20261230T193000
@@ -198,12 +213,12 @@ DESCRIPTION:High school youth group.\nListed on this weekday in more than
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-72-eve2c77a4-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:LOU-72-eve2c77a4-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Family Faith Formation Class at Basilica of St. Joseph Proto Cath
  edral
-DTSTART;TZID=America/New_York:20261227T100000
-DTEND;TZID=America/New_York:20261227T110000
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270125T045959Z
 LOCATION:Basilica of St. Joseph Proto Cathedral\, Basilica of St. Joseph 
  Proto Cathedral\, Bardstown\, OH

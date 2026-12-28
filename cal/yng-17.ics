@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-17-litc3ca83-20261231@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:New Year's Eve Mass at St. Catherine
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -40,8 +40,22 @@ DESCRIPTION:Parish office closed Dec 31 and Jan 1.\nEnd time not printed\
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:YNG-17-lit8d018b-20261231@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
+SUMMARY:9:00 AM Mass Canceled at St. Joseph
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T100000
+LOCATION:St. Joseph\, St. Joseph\, Newton Falls\, OH
+DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: Mahoning River
+  Catholic Pastorate (St. Joseph\, Newton Falls\, and Our Lady of the Lak
+ es\, Lake Milton) family bulletin\, Dec 27\, 2026\, page 1. https://www.
+ mahoningriverpastorate.com/_files/ugd/c44f36_ba361107f38b45edb4a8952e4aa
+ 97c8b.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:YNG-17-lit6bbc2c-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:New Year's Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -56,7 +70,7 @@ DESCRIPTION:Parish office closed Dec 31 and Jan 1.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-fel1dd72c-20270106@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:OLoL Women's Guild Meeting at St. Catherine
 DTSTART;TZID=America/New_York:20270106T103000
 DTEND;TZID=America/New_York:20270106T113000
@@ -71,7 +85,7 @@ DESCRIPTION:Next OLoL Women's Guild meeting.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-eveb1b7e4-20270106@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:American Red Cross Blood Drive
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -85,7 +99,7 @@ DESCRIPTION:Notices posted at all church entrances.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-fel704801-20270203@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:St. Mary & St. Joseph Ladies Guild Meeting at St. Joseph
 DTSTART;TZID=America/New_York:20270203T190000
 DTEND;TZID=America/New_York:20270203T200000
@@ -100,11 +114,11 @@ DESCRIPTION:No Ladies Guild meeting in January.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-con89dae0-20261228@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at St. Catherine
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270327T045959Z
 LOCATION:St. Catherine Church\, St. Catherine\, St. Catherine\, Lake Milt
  on\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: M
@@ -115,11 +129,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: M
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-con9de4fd-20270102@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
 LOCATION:St. Joseph Church\, St. Joseph\, St. Joseph\, Newton Falls\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: M
  ahoning River Catholic Pastorate (St. Joseph\, Newton Falls\, and Our La
@@ -129,11 +143,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: M
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-lit793dcd-20270106@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Rosary at Diocesan Cemeteries
 DTSTART;TZID=America/New_York:20270106T100000
 DTEND;TZID=America/New_York:20270106T110000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270326T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270327T045959Z
 LOCATION:All Four Diocesan Cemeteries\, in the Chapel
 DESCRIPTION:First Wednesday monthly\; all are welcome.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: Mahoning River Catholic Pastorate

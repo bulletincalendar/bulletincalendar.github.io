@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-148-eveb006e4-20261228@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Back Door Ministry
 DTSTART;TZID=America/New_York:20261228T100000
 DTEND;TZID=America/New_York:20261228T130000
@@ -37,7 +37,7 @@ DESCRIPTION:Ministry hours.\nSource: St. Patrick Bridge Avenue family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-eveef3234-20261228@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Monday Night Meal
 DTSTART;TZID=America/New_York:20261228T170000
 DTEND;TZID=America/New_York:20261228T180000
@@ -49,7 +49,7 @@ DESCRIPTION:Community meal.\nSource: St. Patrick Bridge Avenue family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-fel3ac8c5-20261228@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Stella Maris AA
 DTSTART;TZID=America/New_York:20261228T200000
 DTEND;TZID=America/New_York:20261228T210000
@@ -60,7 +60,7 @@ DESCRIPTION:AA meeting.\nSource: St. Patrick Bridge Avenue family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-eve1f2b1d-20261229@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Back Door Ministry
 DTSTART;TZID=America/New_York:20261229T100000
 DTEND;TZID=America/New_York:20261229T130000
@@ -72,7 +72,7 @@ DESCRIPTION:Ministry hours.\nSource: St. Patrick Bridge Avenue family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-eveb9ac96-20261229@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Martha Ministry at St. Malachi Oratory
 DTSTART;TZID=America/New_York:20261229T100000
 DTEND;TZID=America/New_York:20261229T110000
@@ -84,7 +84,7 @@ DESCRIPTION:Ministry gathering.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-eve9715f9-20261229@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Hot Meal at St. Patrick Bridge Avenue
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T180000
@@ -95,8 +95,22 @@ DESCRIPTION:Hot meal.\nSource: St. Patrick Bridge Avenue family bulletin\
  /14/1905/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:CLE-148-lite5c796-20270101@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
+SUMMARY:5:30 PM Mass Canceled at St. Patrick Bridge Avenue
+DTSTART;TZID=America/New_York:20270101T173000
+DTEND;TZID=America/New_York:20270101T183000
+LOCATION:St. Patrick Bridge Avenue\, St. Patrick Bridge Avenue\, Clevelan
+ d\, OH
+DESCRIPTION:The bulletin says no Mass at this time.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Patrick Bridge Avenue family bul
+ letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
+ letins/14/1905/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
 UID:CLE-148-fel45dc86-20261229@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:NA Meeting at St. Patrick Bridge Avenue
 DTSTART;TZID=America/New_York:20261229T181500
 DTEND;TZID=America/New_York:20261229T211500
@@ -108,7 +122,7 @@ DESCRIPTION:NA meeting.\nSource: St. Patrick Bridge Avenue family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-eve93975e-20261230@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Back Door Ministry
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T130000
@@ -120,7 +134,7 @@ DESCRIPTION:Ministry hours.\nSource: St. Patrick Bridge Avenue family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-ado8a86e0-20261230@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Adoration at St. Patrick Bridge Avenue
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T200000
@@ -133,7 +147,7 @@ DESCRIPTION:Eucharistic adoration.\nSource: St. Patrick Bridge Avenue fam
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-eve32a941-20261231@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Back Door Ministry
 DTSTART;TZID=America/New_York:20261231T100000
 DTEND;TZID=America/New_York:20261231T130000
@@ -145,7 +159,7 @@ DESCRIPTION:Ministry hours.\nSource: St. Patrick Bridge Avenue family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-lit46600b-20261231@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Patrick Bridge Avenue
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -158,7 +172,7 @@ DESCRIPTION:Vigil\; Holy Day of Obligation.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-fel5b55c2-20261231@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Old Angle AA Group
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T210000
@@ -169,7 +183,7 @@ DESCRIPTION:AA group.\nSource: St. Patrick Bridge Avenue family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-litab4927-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Mary\, Mother of God Mass at St. Malachi Oratory
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -182,7 +196,7 @@ DESCRIPTION:Only Mass of the day\; Holy Day of Obligation.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-eve6e5681-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Back Door Ministry
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T130000
@@ -194,7 +208,7 @@ DESCRIPTION:Ministry hours.\nSource: St. Patrick Bridge Avenue family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-fel880621-20270102@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Faith Keepers Men's Group at St. Patrick Bridge Avenue
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T093000
@@ -207,7 +221,7 @@ DESCRIPTION:Men's group.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-fel637731-20270102@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Malachi Runners Breakfast at St. Malachi Oratory
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T103000
@@ -218,7 +232,7 @@ DESCRIPTION:Breakfast.\nSource: St. Patrick Bridge Avenue family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-lit9c5a21-20270103@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Family Mass at St. Malachi Oratory
 DTSTART;TZID=America/New_York:20270103T163000
 DTEND;TZID=America/New_York:20270103T173000
@@ -230,7 +244,7 @@ DESCRIPTION:Family Mass.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-eve5b1409-20270106@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Welcome Table Series: The Living Word at St. Patrick Bridge Avenu
  e
 DTSTART;TZID=America/New_York:20270106T173000
@@ -245,7 +259,7 @@ DESCRIPTION:Mass and light supper\; all current Lectors should attend.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-dea0ff3aa-20270118@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:CHRISTLIFE Registration Deadline
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -256,12 +270,12 @@ DESCRIPTION:Register for Discovering Christ by Jan 18.\nNo time printed.\
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-148-fela0f727-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:CLE-148-fela0f727-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Coffee Hour at St. Patrick Bridge Avenue
-DTSTART;TZID=America/New_York:20261227T093000
-DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326T045959Z
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
 LOCATION:Lower Hall\, St. Patrick Bridge Avenue\, St. Patrick Bridge Aven
  ue\, Cleveland\, OH
 DESCRIPTION:Sunday coffee hour.\nEnd time not printed\, so it is set to 1
@@ -270,12 +284,12 @@ DESCRIPTION:Sunday coffee hour.\nEnd time not printed\, so it is set to 1
  227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-148-felcdd179-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:CLE-148-felcdd179-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Coffee Hour
-DTSTART;TZID=America/New_York:20261227T110000
-DTEND;TZID=America/New_York:20261227T120000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326T045959Z
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
 LOCATION:St. Malachi Hall
 DESCRIPTION:Sunday coffee hour.\nEnd time not printed\, so it is set to 1
   hour.\nSource: St. Patrick Bridge Avenue family bulletin\, Dec 27\, 202
@@ -283,12 +297,12 @@ DESCRIPTION:Sunday coffee hour.\nEnd time not printed\, so it is set to 1
  227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-148-fel96a54e-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:CLE-148-fel96a54e-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Coffee Hour at St. Patrick Bridge Avenue
-DTSTART;TZID=America/New_York:20261227T120000
-DTEND;TZID=America/New_York:20261227T130000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326T045959Z
+DTSTART;TZID=America/New_York:20270103T120000
+DTEND;TZID=America/New_York:20270103T130000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
 LOCATION:Lower Hall\, St. Patrick Bridge Avenue\, St. Patrick Bridge Aven
  ue\, Cleveland\, OH
 DESCRIPTION:Sunday coffee hour.\nEnd time not printed\, so it is set to 1
@@ -297,12 +311,12 @@ DESCRIPTION:Sunday coffee hour.\nEnd time not printed\, so it is set to 1
  227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-148-lit83aa49-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:CLE-148-lit83aa49-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Rosary for Life at St. Patrick Bridge Avenue
-DTSTART;TZID=America/New_York:20261227T170000
-DTEND;TZID=America/New_York:20261227T180000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326T045959Z
+DTSTART;TZID=America/New_York:20270103T170000
+DTEND;TZID=America/New_York:20270103T180000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
 LOCATION:Church\, St. Patrick Bridge Avenue\, St. Patrick Bridge Avenue\,
   Cleveland\, OH
 DESCRIPTION:Rosary for peace and life.\nEnd time not printed\, so it is s
@@ -312,11 +326,11 @@ DESCRIPTION:Rosary for peace and life.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-condbac6c-20261228@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at St. Patrick Bridge Avenue
 DTSTART;TZID=America/New_York:20261228T165000
 DTEND;TZID=America/New_York:20261228T172000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270327T045959Z
 LOCATION:Church\, St. Patrick Bridge Avenue\, St. Patrick Bridge Avenue\,
   Cleveland\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Patrick Bridge Avenue
@@ -326,11 +340,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Patrick Bridge Avenue
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-con767560-20270101@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at St. Malachi Oratory
 DTSTART;TZID=America/New_York:20270101T123000
 DTEND;TZID=America/New_York:20270101T130000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270327T045959Z
 LOCATION:St. Malachi Oratory\, St. Malachi Oratory\, Cleveland\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: St. Patrick Bridge Avenue family bulletin\, D
@@ -339,11 +353,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-148-eved9b432-20270127@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:CHRISTLIFE Celebration: Discovering Christ
 DTSTART;TZID=America/New_York:20270127T180000
 DTEND;TZID=America/New_York:20270127T203000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327T045959Z
 LOCATION:St. Patrick Bridge Avenue Family of Parishes
 DESCRIPTION:Starts Jan 27\; register by Jan 18.\nSource: St. Patrick Brid
  ge Avenue family bulletin\, Dec 27\, 2026\, page 3. https://container.pa

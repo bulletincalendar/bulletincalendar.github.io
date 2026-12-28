@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-29-fela28d12-20270112@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Father Jim's 70Th Birthday Open House at Regina Coeli
 DTSTART;TZID=America/New_York:20270112T150000
 DTEND;TZID=America/New_York:20270112T173000
@@ -39,11 +39,11 @@ DESCRIPTION:Everyone welcome\; RSVPs not required.\nSource: Regina Coeli
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-29-conc34650-20261230@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at Regina Coeli
 DTSTART;TZID=America/New_York:20261230T110000
 DTEND;TZID=America/New_York:20261230T113000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270326T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327T045959Z
 LOCATION:Regina Coeli\, Regina Coeli\, Toledo\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Regina Coeli and St. John the Baptist (Toledo
@@ -53,12 +53,12 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-29-con019e51-20261227@bulletin-to-calendar
-DTSTAMP:20261227T190836Z
+UID:TOL-29-con019e51-20270103@bulletin-to-calendar
+DTSTAMP:20261228T041449Z
 SUMMARY:Confession at Regina Coeli
-DTSTART;TZID=America/New_York:20261227T080000
-DTEND;TZID=America/New_York:20261227T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326T045959Z
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T083000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
 LOCATION:Regina Coeli\, Regina Coeli\, Toledo\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Regina Coeli and St. John the Baptist (Toledo
