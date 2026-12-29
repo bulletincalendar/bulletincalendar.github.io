@@ -7,29 +7,29 @@ X-WR-CALNAME:St. William (Bulletin to Calendar)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-18-litf07c04-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at St. William
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T090000
-LOCATION:St. William\, St. William\, Knottsville\, OH
+DTSTART;TZID=America/Chicago:20270101T080000
+DTEND;TZID=America/Chicago:20270101T090000
+LOCATION:St. William\, St. William\, Knottsville\, KY
 DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
  s set to 1 hour.\nSource: St. William family bulletin\, Dec 27\, 2026\, 
  page 3. https://container.parishesonline.com/bulletins/01/2052/20261227B
@@ -37,7 +37,7 @@ DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-18-eveb1b7e4-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Class: How Do We Know God Loves Us?
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -49,10 +49,10 @@ DESCRIPTION:Dec 23 was Christmas break\, no class.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-18-lit0525c3-20270206@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass with Bishop Medley
-DTSTART;TZID=America/New_York:20270206T163000
-DTEND;TZID=America/New_York:20270206T173000
+DTSTART;TZID=America/Chicago:20270206T163000
+DTEND;TZID=America/Chicago:20270206T173000
 LOCATION:St. Stephen Cathedral
 DESCRIPTION:Men's conference Mass.\nEnd time not printed\, so it is set t
  o 1 hour.\nSource: St. William family bulletin\, Dec 27\, 2026\, page 5.
@@ -61,7 +61,7 @@ DESCRIPTION:Men's conference Mass.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-18-eve41367e-20270206@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Catholic Men's Conference: Called to Witness - Men on Mission
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -73,10 +73,10 @@ DESCRIPTION:Men's conference\; Mass with Bishop Medley.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-18-eve14ac95-20270213@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:PTO Steak Dinner
-DTSTART;TZID=America/New_York:20270213T170000
-DTEND;TZID=America/New_York:20270213T180000
+DTSTART;TZID=America/Chicago:20270213T170000
+DTEND;TZID=America/Chicago:20270213T180000
 LOCATION:Mary Carrico Catholic School
 DESCRIPTION:Serving 5:30 PM\; $50/person\, $2\,500 grand prize.\nEnd time
   not printed\, so it is set to 1 hour.\nSource: St. William family bulle
@@ -86,23 +86,23 @@ DESCRIPTION:Serving 5:30 PM\; $50/person\, $2\,500 grand prize.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-18-con3925ed-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. William
-DTSTART;TZID=America/New_York:20270102T150000
-DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-LOCATION:St. William\, St. William\, Knottsville\, OH
+DTSTART;TZID=America/Chicago:20270102T150000
+DTEND;TZID=America/Chicago:20270102T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T055959Z
+LOCATION:St. William\, St. William\, Knottsville\, KY
 DESCRIPTION:Source: St. William family bulletin\, Dec 27\, 2026\, page 3.
   https://container.parishesonline.com/bulletins/01/2052/20261227B.pdf\nU
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-18-con5f7948-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T173000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20261231T170000
+DTEND;TZID=America/Chicago:20261231T173000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T055959Z
 LOCATION:St. Lawrence
 DESCRIPTION:Source: St. William family bulletin\, Dec 27\, 2026\, page 3.
   https://container.parishesonline.com/bulletins/01/2052/20261227B.pdf\nU
@@ -110,12 +110,12 @@ DESCRIPTION:Source: St. William family bulletin\, Dec 27\, 2026\, page 3.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-18-eveda75b9-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Rosary (Knights of Columbus) at St. William
-DTSTART;TZID=America/New_York:20270106T180000
-DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=MONTHLY;BYDAY=1WE,3WE;UNTIL=20270328T045959Z
-LOCATION:St. William\, St. William\, Knottsville\, OH
+DTSTART;TZID=America/Chicago:20270106T180000
+DTEND;TZID=America/Chicago:20270106T190000
+RRULE:FREQ=MONTHLY;BYDAY=1WE,3WE;UNTIL=20270328T055959Z
+LOCATION:St. William\, St. William\, Knottsville\, KY
 DESCRIPTION:All are welcome.\nEnd time not printed\, so it is set to 1 ho
  ur.\nSource: St. William family bulletin\, Dec 27\, 2026\, page 5. https
  ://container.parishesonline.com/bulletins/01/2052/20261227B.pdf\nUnoffic

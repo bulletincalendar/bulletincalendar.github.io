@@ -25,11 +25,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-59-evefc1048-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Baptism Preparation Class at St. Luke
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
-LOCATION:St. Luke Catholic Church\, St. Luke\, St. Luke\, Louisville\, OH
+LOCATION:St. Luke Catholic Church\, St. Luke\, St. Luke\, Louisville\, KY
 DESCRIPTION:Required for parents\; RSVP by January 2.\nEnd time not print
  ed\, so it is set to 1 hour.\nSource: St. Rita and St. Luke family bulle
  tin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/downloa
@@ -39,11 +39,11 @@ DESCRIPTION:Required for parents\; RSVP by January 2.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-lit8ce0df-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:English Baptism at St. Luke
 DTSTART;TZID=America/New_York:20270110T120000
 DTEND;TZID=America/New_York:20270110T130000
-LOCATION:St. Luke Catholic Church\, St. Luke\, St. Luke\, Louisville\, OH
+LOCATION:St. Luke Catholic Church\, St. Luke\, St. Luke\, Louisville\, KY
 DESCRIPTION:Arrive 15 minutes early.\nEnd time not printed\, so it is set
   to 1 hour.\nSource: St. Rita and St. Luke family bulletin\, Dec 20\, 20
  26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=28
@@ -53,12 +53,12 @@ DESCRIPTION:Arrive 15 minutes early.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-eve102112-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Chicken Dinner at St. Luke
 DTSTART;TZID=America/New_York:20270110T110000
 DTEND;TZID=America/New_York:20270110T140000
 LOCATION:St. Luke Catholic Church\, 4211 Jim Hawkins Dr\, St. Luke\, St. 
- Luke\, Louisville\, OH
+ Luke\, Louisville\, KY
 DESCRIPTION:St. Luke chicken dinner.\nSource: St. Rita and St. Luke famil
  y bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/
  download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxf
@@ -66,8 +66,36 @@ DESCRIPTION:St. Luke chicken dinner.\nSource: St. Rita and St. Luke famil
  cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:LOU-59-eve9da22f-20270113@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Baptism Preparation Class (Spanish)
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T200000
+LOCATION:St. Rita and St. Luke Family of Parishes
+DESCRIPTION:Spanish prebaptismal class.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Rita and St. Luke family bulletin\, Dec 20\,
+  2026\, page 6. https://bulletins.discovermass.com/download.php?bulletin
+ =28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4
+ SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eve307aef-20270120@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Baptism Preparation Class (Spanish)
+DTSTART;TZID=America/New_York:20270120T190000
+DTEND;TZID=America/New_York:20270120T200000
+LOCATION:St. Rita and St. Luke Family of Parishes
+DESCRIPTION:Spanish prebaptismal class.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Rita and St. Luke family bulletin\, Dec 20\,
+  2026\, page 6. https://bulletins.discovermass.com/download.php?bulletin
+ =28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4
+ SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:LOU-59-lita18552-20270123@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Baptism (Spanish)
 DTSTART;TZID=America/New_York:20270123T140000
 DTEND;TZID=America/New_York:20270123T150000
@@ -81,7 +109,7 @@ DESCRIPTION:Spanish baptisms.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-eveb89634-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:AA Meeting
 DTSTART;TZID=America/New_York:20261229T200000
 DTEND;TZID=America/New_York:20261229T210000
@@ -93,21 +121,5 @@ DESCRIPTION:No meeting on Thursdays\; more info 502-457-2643.\nEnd time n
  /download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvx
  fmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnoff
  icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-59-eve285570-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Baptism Preparation Class (Spanish)
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270121T045959Z
-LOCATION:St. Rita and St. Luke Family of Parishes
-DESCRIPTION:Spanish prebaptismal class.\nListed on this weekday in more t
- han one week\, so shown weekly.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Rita and St. Luke family bulletin\, Dec 20\, 2026\,
-  page 6. https://bulletins.discovermass.com/download.php?bulletin=28y%2B
- EuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmL
- SOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin bef
- ore you go.
 END:VEVENT
 END:VCALENDAR

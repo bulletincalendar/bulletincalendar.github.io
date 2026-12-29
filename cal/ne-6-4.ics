@@ -24,8 +24,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:NE-6-eve19c878-20270106@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Program & Lunch
+DTSTART;TZID=America/New_York:20270106T120000
+DTEND;TZID=America/New_York:20270106T140000
+LOCATION:St. Gaspar Family of Parishes
+DESCRIPTION:Sponsored by Brookhaven\; reservations required.\nSource: St.
+  Gaspar family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.disc
+ overmass.com/download.php?bulletin=wihX7qZCl0gLmnljxHOZYEkLje9UyUyhyIRiQ
+ SfEe%2Fx1aTquN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBddAfuckGWbseOMItCBTHgo8tjuomr
+ cY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-6-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -38,44 +51,99 @@ DESCRIPTION:Free\; register via Flocknote or St. Paul office.\nEnd time n
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NE-6-you9a2a58-20261229@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Youth Ministry Ice Skating
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:St. Gaspar Family of Parishes
+DESCRIPTION:Youth Ministry\; RiverScape MetroPark.\nSource: Downtown Dayt
+ on Bulletin\, Dec 27\, page 3. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=tEr09KbnzV0wOzuadnrVLnGapaddAGD6DRca0wNgIrHZ1qKC7hh6ax8Z
+ nt0KIR7yjTjRzi6XRGsL%2B78a4lx4OuoKtVE%2FUIqICfXb9fB9Aq4%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-6-lit2a77a2-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:New Year's Eve Solemnity of Mary Mass at Holy Trinity
+DTSTAMP:20261229T134453Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
- own Dayton Bulletin\, Dec 20\, page 9. https://bulletins.discovermass.co
- m/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2FKxB0wBOV4QmBBIMTekqPn0oh
- ce15ZPhpYV3fl%2F%2FP1H0hRpM%2BEQ7ONmgH4gfMf4zcQ95sOF6qizLvwsEMqsYUI%3D\n
- Unofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Downtown Dayton Bulletin\, Dec 27\, page 
+ 1. https://bulletins.discovermass.com/download.php?bulletin=tEr09KbnzV0w
+ OzuadnrVLnGapaddAGD6DRca0wNgIrHZ1qKC7hh6ax8Znt0KIR7yjTjRzi6XRGsL%2B78a4l
+ x4OuoKtVE%2FUIqICfXb9fB9Aq4%3D\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-eve4c251d-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Program & Lunch
-DTSTART;TZID=America/New_York:20261230T120000
-DTEND;TZID=America/New_York:20261230T140000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+UID:NE-6-eve8bf8cb-20270109@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Sixth Annual Epiphany Ball
+DTSTART;TZID=America/New_York:20270109T190000
+DTEND;TZID=America/New_York:20270109T230000
 LOCATION:St. Gaspar Family of Parishes
-DESCRIPTION:Sponsored by Brookhaven\; reservations required.\nListed on t
- his weekday in more than one week\, so shown weekly.\nSource: St. Gaspar
-  family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermas
- s.com/download.php?bulletin=wihX7qZCl0gLmnljxHOZYEkLje9UyUyhyIRiQSfEe%2F
- x1aTquN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBddAfuckGWbseOMItCBTHgo8tjuomrcY%3D\n
- Unofficial. Check the bulletin before you go.
+DESCRIPTION:Dayton Catholic Young Adults\; tickets $20 online.\nSource: D
+ owntown Dayton Bulletin\, Dec 27\, page 14. https://bulletins.discoverma
+ ss.com/download.php?bulletin=tEr09KbnzV0wOzuadnrVLnGapaddAGD6DRca0wNgIrH
+ Z1qKC7hh6ax8Znt0KIR7yjTjRzi6XRGsL%2B78a4lx4OuoKtVE%2FUIqICfXb9fB9Aq4%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-fel5474d0-20270124@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Pot Luck Breakfast at Holy Trinity
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
+DESCRIPTION:After 8:30 AM Mass\; speaker Anna Mitchell.\nNo time printed.
+ \nSource: Downtown Dayton Bulletin\, Dec 27\, page 7. https://bulletins.
+ discovermass.com/download.php?bulletin=tEr09KbnzV0wOzuadnrVLnGapaddAGD6D
+ Rca0wNgIrHZ1qKC7hh6ax8Znt0KIR7yjTjRzi6XRGsL%2B78a4lx4OuoKtVE%2FUIqICfXb9
+ fB9Aq4%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-con6ea85b-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T082500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
 LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
-DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
- ulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2F
- KxB0wBOV4QmBBIMTekqPn0ohce15ZPhpYV3fl%2F%2FP1H0hRpM%2BEQ7ONmgH4gfMf4zcQ9
- 5sOF6qizLvwsEMqsYUI%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Regular confession.\nSource: Downtown Dayton Bulletin\, Dec 2
+ 7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=tEr
+ 09KbnzV0wOzuadnrVLnGapaddAGD6DRca0wNgIrHZ1qKC7hh6ax8Znt0KIR7yjTjRzi6XRGs
+ L%2B78a4lx4OuoKtVE%2FUIqICfXb9fB9Aq4%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-ado364c3e-20270117@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Adoration and Benediction at Holy Trinity
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270327
+LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
+DESCRIPTION:After the 8:30 AM Mass.\nNo time printed.\nSource: Downtown D
+ ayton Bulletin\, Dec 27\, page 7. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=tEr09KbnzV0wOzuadnrVLnGapaddAGD6DRca0wNgIrHZ1qKC7hh6a
+ x8Znt0KIR7yjTjRzi6XRGsL%2B78a4lx4OuoKtVE%2FUIqICfXb9fB9Aq4%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-eveaca7d4-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Rosary at Holy Trinity
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T090000
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270328T045959Z
+LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
+DESCRIPTION:Before the 8:30 AM Mass.\nStart time worked out from the Mass
+  time printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: 
+ Downtown Dayton Bulletin\, Dec 27\, page 7. https://bulletins.discoverma
+ ss.com/download.php?bulletin=tEr09KbnzV0wOzuadnrVLnGapaddAGD6DRca0wNgIrH
+ Z1qKC7hh6ax8Znt0KIR7yjTjRzi6XRGsL%2B78a4lx4OuoKtVE%2FUIqICfXb9fB9Aq4%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

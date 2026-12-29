@@ -24,8 +24,68 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:TOL-75-you259dbc-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:FFF Family Day at St. Mary
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T104500
+LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
+DESCRIPTION:Before 11:00 am Mass.\nStart time worked out from the Mass ti
+ me printed.\nSource: St. Mary family bulletin\, Jan 3\, 2027\, page 1. h
+ ttps://files.ecatholic.com/27022/bulletins/20270103.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-you8d2af7-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Family Youth Mass at St. Mary
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
+LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
+DESCRIPTION:Family Day 9:30-10:45 am beforehand.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Mary family bulletin\, Jan 3\, 2027
+ \, page 1. https://files.ecatholic.com/27022/bulletins/20270103.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-you335c1d-20270110@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:FFF Sessions / High School Gather at St. Mary
+DTSTART;TZID=America/New_York:20270110T093000
+DTEND;TZID=America/New_York:20270110T104500
+LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
+DESCRIPTION:Before 11:00 am Mass.\nStart time worked out from the Mass ti
+ me printed.\nSource: St. Mary family bulletin\, Jan 3\, 2027\, page 1. h
+ ttps://files.ecatholic.com/27022/bulletins/20270103.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-evea1a8e6-20270121@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Stations of the Cross for Priests at St. Mary
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
+DESCRIPTION:After 9:00 am Mass\; contact Catherine Holmes 440-213-0086.\n
+ No time printed.\nSource: St. Mary family bulletin\, Jan 3\, 2027\, page
+  2. https://files.ecatholic.com/27022/bulletins/20270103.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-eve88947f-20270218@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Stations of the Cross for Priests at St. Mary
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
+DESCRIPTION:After 9:00 am Mass\; contact Catherine Holmes 440-213-0086.\n
+ No time printed.\nSource: St. Mary family bulletin\, Jan 3\, 2027\, page
+  2. https://files.ecatholic.com/27022/bulletins/20270103.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:TOL-75-litaa37d7-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:9:00 AM Mass Canceled at St. Mary
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T100000
@@ -36,8 +96,8 @@ DESCRIPTION:The bulletin says no Mass at this time.\nEnd time not printed
  nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-75-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+UID:TOL-75-lit745398-20270101@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -49,7 +109,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-litac131a-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -60,79 +120,43 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
  . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-75-lit2dd119-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Family Youth Mass at St. Mary
-DTSTART;TZID=America/New_York:20270103T110000
-DTEND;TZID=America/New_York:20270103T120000
-LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:Family youth Mass\, Epiphany weekend.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 20
- 26\, page 1. https://files.ecatholic.com/27022/bulletins/20261227.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-75-litac0dd6-20270121@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Stations of the Cross for Priests at St. Mary
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:After 9:00 am Mass\; contact Catherine Holmes 440-213-0086.\n
- No time printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, pag
- e 2. https://files.ecatholic.com/27022/bulletins/20261227.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-75-litbad6a7-20270218@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Stations of the Cross for Priests at St. Mary
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:After 9:00 am Mass\; contact Catherine Holmes 440-213-0086.\n
- No time printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, pag
- e 2. https://files.ecatholic.com/27022/bulletins/20261227.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-75-con5f30d1-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
 LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:Before Saturday 4:00 pm Mass.\nStart time worked out from the
-  Mass time printed.\nEnd time not printed\, so it is set to 30 minutes.\
- nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 1. https://file
- s.ecatholic.com/27022/bulletins/20261227.pdf\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Before 4:00 pm Mass.\nStart time worked out from the Mass tim
+ e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
+ St. Mary family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholi
+ c.com/27022/bulletins/20270103.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-75-adoebc3a1-20270105@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Silent Adoration at St. Mary
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
+DESCRIPTION:Starting Jan 5\; sign up in back of church.\nSource: St. Mary
+  family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/27
+ 022/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you go
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-75-cond40623-20270117@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Mary
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270327
 LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:Immediately after 11:00 am Mass\; Jan 17\, Feb 21\, Mar 21.\n
- No time printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, pag
- e 2. https://files.ecatholic.com/27022/bulletins/20261227.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-75-youc30b3e-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:FFF Family Day at St. Mary
-DTSTART;TZID=America/New_York:20270103T093000
-DTEND;TZID=America/New_York:20270103T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
-LOCATION:St. Mary\, St. Mary\, Wakeman\, OH
-DESCRIPTION:Family day before 11:00 am Family Youth Mass.\nListed on this
-  weekday in more than one week\, so shown weekly.\nSource: St. Mary fami
- ly bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/27022/
- bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:After 11 am Mass\; Jan 17\, Feb 21.\nNo time printed.\nSource
+ : St. Mary family bulletin\, Jan 3\, 2027\, page 2. https://files.ecatho
+ lic.com/27022/bulletins/20270103.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 END:VCALENDAR

@@ -7,30 +7,30 @@ X-WR-CALNAME:Parish of the Immaculate (Bulletin to Calendar)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-20-evec1fc16-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:That Man Is You at Immaculate\, Parish of the Immaculate
-DTSTART;TZID=America/New_York:20270106T061500
-DTEND;TZID=America/New_York:20270106T071500
+DTSTART;TZID=America/Chicago:20270106T061500
+DTEND;TZID=America/Chicago:20270106T071500
 LOCATION:Immaculate\, Parish of the Immaculate\, Immaculate\, Parish of t
- he Immaculate\, Owensboro\, OH
+ he Immaculate\, Owensboro\, KY
 DESCRIPTION:Wednesday morning event.\nEnd time not printed\, so it is set
   to 1 hour.\nSource: Parish of the Immaculate family bulletin\, Jan 3\, 
  2027\, page 4. https://container.parishesonline.com/bulletins/01/1625/20
@@ -38,12 +38,12 @@ DESCRIPTION:Wednesday morning event.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-fel50f343-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Parish Volunteer Dinner at Immaculate\, Parish of the Immaculate
-DTSTART;TZID=America/New_York:20270106T180000
-DTEND;TZID=America/New_York:20270106T190000
+DTSTART;TZID=America/Chicago:20270106T180000
+DTEND;TZID=America/Chicago:20270106T190000
 LOCATION:Immaculate\, Parish of the Immaculate\, Immaculate\, Parish of t
- he Immaculate\, Owensboro\, OH
+ he Immaculate\, Owensboro\, KY
 DESCRIPTION:Parish volunteer dinner.\nEnd time not printed\, so it is set
   to 1 hour.\nSource: Parish of the Immaculate family bulletin\, Jan 3\, 
  2027\, page 4. https://container.parishesonline.com/bulletins/01/1625/20
@@ -51,12 +51,12 @@ DESCRIPTION:Parish volunteer dinner.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-eve2b1bc1-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:OCIA at Immaculate\, Parish of the Immaculate
-DTSTART;TZID=America/New_York:20270107T183000
-DTEND;TZID=America/New_York:20270107T193000
+DTSTART;TZID=America/Chicago:20270107T183000
+DTEND;TZID=America/Chicago:20270107T193000
 LOCATION:Immaculate\, Parish of the Immaculate\, Immaculate\, Parish of t
- he Immaculate\, Owensboro\, OH
+ he Immaculate\, Owensboro\, KY
 DESCRIPTION:Order of Christian Initiation of Adults.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Parish of the Immaculate family bul
  letin\, Jan 3\, 2027\, page 4. https://container.parishesonline.com/bull
@@ -65,13 +65,13 @@ DESCRIPTION:Order of Christian Initiation of Adults.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-litdc4211-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Children's Liturgy of the Word at Immaculate\, Parish of the Imma
  culate
-DTSTART;TZID=America/New_York:20270110T100000
-DTEND;TZID=America/New_York:20270110T110000
+DTSTART;TZID=America/Chicago:20270110T100000
+DTEND;TZID=America/Chicago:20270110T110000
 LOCATION:Immaculate\, Parish of the Immaculate\, Immaculate\, Parish of t
- he Immaculate\, Owensboro\, OH
+ he Immaculate\, Owensboro\, KY
 DESCRIPTION:Volunteers needed\; training Jan 17.\nEnd time not printed\, 
  so it is set to 1 hour.\nSource: Parish of the Immaculate family bulleti
  n\, Jan 3\, 2027\, page 4. https://container.parishesonline.com/bulletin
@@ -79,12 +79,12 @@ DESCRIPTION:Volunteers needed\; training Jan 17.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-evee6b4fc-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Religious Education at Immaculate\, Parish of the Immaculate
-DTSTART;TZID=America/New_York:20270110T110000
-DTEND;TZID=America/New_York:20270110T120000
+DTSTART;TZID=America/Chicago:20270110T110000
+DTEND;TZID=America/Chicago:20270110T120000
 LOCATION:Immaculate\, Parish of the Immaculate\, Immaculate\, Parish of t
- he Immaculate\, Owensboro\, OH
+ he Immaculate\, Owensboro\, KY
 DESCRIPTION:Sunday religious education.\nEnd time not printed\, so it is 
  set to 1 hour.\nSource: Parish of the Immaculate family bulletin\, Jan 3
  \, 2027\, page 4. https://container.parishesonline.com/bulletins/01/1625
@@ -92,13 +92,13 @@ DESCRIPTION:Sunday religious education.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-eve23f73f-20270117@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Children's Liturgy Training at Immaculate\, Parish of the Immacul
  ate
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 LOCATION:Classroom B\, Immaculate\, Parish of the Immaculate\, Immaculate
- \, Parish of the Immaculate\, Owensboro\, OH
+ \, Parish of the Immaculate\, Owensboro\, KY
 DESCRIPTION:After 10:00 a.m. Mass\; materials provided.\nNo time printed.
  \nSource: Parish of the Immaculate family bulletin\, Jan 3\, 2027\, page
   5. https://container.parishesonline.com/bulletins/01/1625/20270103B.pdf
@@ -106,13 +106,13 @@ DESCRIPTION:After 10:00 a.m. Mass\; materials provided.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-lit7bd760-20270120@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass for Parish Self-Study at Immaculate\, Parish of the Immacula
  te
-DTSTART;TZID=America/New_York:20270120T173000
-DTEND;TZID=America/New_York:20270120T183000
+DTSTART;TZID=America/Chicago:20270120T173000
+DTEND;TZID=America/Chicago:20270120T183000
 LOCATION:Immaculate\, Parish of the Immaculate\, Immaculate\, Parish of t
- he Immaculate\, Owensboro\, OH
+ he Immaculate\, Owensboro\, KY
 DESCRIPTION:Prayer for the evening's success.\nEnd time not printed\, so 
  it is set to 1 hour.\nSource: Parish of the Immaculate family bulletin\,
   Jan 3\, 2027\, page 1. https://container.parishesonline.com/bulletins/0
@@ -120,13 +120,13 @@ DESCRIPTION:Prayer for the evening's success.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-eve66163b-20270120@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Parish Council Open Meeting at Immaculate\, Parish of the Immacul
  ate
-DTSTART;TZID=America/New_York:20270120T180000
-DTEND;TZID=America/New_York:20270120T190000
+DTSTART;TZID=America/Chicago:20270120T180000
+DTEND;TZID=America/Chicago:20270120T190000
 LOCATION:Parish Family Center\, Immaculate\, Parish of the Immaculate\, I
- mmaculate\, Parish of the Immaculate\, Owensboro\, OH
+ mmaculate\, Parish of the Immaculate\, Owensboro\, KY
 DESCRIPTION:Parish Self-Study spiritual conversation.\nEnd time not print
  ed\, so it is set to 1 hour.\nSource: Parish of the Immaculate family bu
  lletin\, Jan 3\, 2027\, page 1. https://container.parishesonline.com/bul
@@ -135,13 +135,13 @@ DESCRIPTION:Parish Self-Study spiritual conversation.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-liteaff28-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Rosary at Immaculate\, Parish of the Immaculate
-DTSTART;TZID=America/New_York:20261229T150000
-DTEND;TZID=America/New_York:20261229T160000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20261229T150000
+DTEND;TZID=America/Chicago:20261229T160000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270328T055959Z
 LOCATION:Church\, Immaculate\, Parish of the Immaculate\, Immaculate\, Pa
- rish of the Immaculate\, Owensboro\, OH
+ rish of the Immaculate\, Owensboro\, KY
 DESCRIPTION:Said daily.\nEnd time not printed\, so it is set to 1 hour.\n
  Source: Parish of the Immaculate family bulletin\, Jan 3\, 2027\, page 4
  . https://container.parishesonline.com/bulletins/01/1625/20270103B.pdf\n

@@ -7,29 +7,29 @@ X-WR-CALNAME:St. Michael (Bulletin to Calendar)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-78-lit0dd30b-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Misa de Fin de Año en Inglés at St. Michael
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-LOCATION:St. Michael\, St. Michael\, Sebree\, OH
+DTSTART;TZID=America/Chicago:20261231T170000
+DTEND;TZID=America/Chicago:20261231T180000
+LOCATION:St. Michael\, St. Michael\, Sebree\, KY
 DESCRIPTION:Fin de Año: misa en inglés.\nEnd time not printed\, so it is 
  set to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, pa
  ge 4. http://smsebree.org/wp-content/uploads/2026/12/12-20-2026_S.pdf\nU
@@ -37,11 +37,11 @@ DESCRIPTION:Fin de Año: misa en inglés.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-78-litdcb52d-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Misa de Fin de Año en Español at St. Michael
-DTSTART;TZID=America/New_York:20261231T190000
-DTEND;TZID=America/New_York:20261231T200000
-LOCATION:St. Michael\, St. Michael\, Sebree\, OH
+DTSTART;TZID=America/Chicago:20261231T190000
+DTEND;TZID=America/Chicago:20261231T200000
+LOCATION:St. Michael\, St. Michael\, Sebree\, KY
 DESCRIPTION:Fin de Año: misa en español.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, p
  age 4. http://smsebree.org/wp-content/uploads/2026/12/12-20-2026_S.pdf\n
@@ -49,11 +49,11 @@ DESCRIPTION:Fin de Año: misa en español.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-78-lit6490ac-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Misa de Año Nuevo Bilingüe at St. Michael
-DTSTART;TZID=America/New_York:20270101T120000
-DTEND;TZID=America/New_York:20270101T130000
-LOCATION:St. Michael\, St. Michael\, Sebree\, OH
+DTSTART;TZID=America/Chicago:20270101T120000
+DTEND;TZID=America/Chicago:20270101T130000
+LOCATION:St. Michael\, St. Michael\, Sebree\, KY
 DESCRIPTION:Año Nuevo: misa bilingüe.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, page
   4. http://smsebree.org/wp-content/uploads/2026/12/12-20-2026_S.pdf\nUno

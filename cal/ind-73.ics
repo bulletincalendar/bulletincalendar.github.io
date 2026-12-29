@@ -25,12 +25,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-73-lit84ff15-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Eve Mass at SS. Peter and Paul Cathedral
 DTSTART;TZID=America/New_York:20261231T171500
 DTEND;TZID=America/New_York:20261231T181500
 LOCATION:Chapel\, SS. Peter and Paul Cathedral\, SS. Peter and Paul Cathe
- dral\, Indianapolis\, OH
+ dral\, Indianapolis\, IN
 DESCRIPTION:Vigil Mass\, Solemnity of St. Sylvester I.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: SS. Peter and Paul Cathedral fami
  ly bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.c
@@ -39,12 +39,12 @@ DESCRIPTION:Vigil Mass\, Solemnity of St. Sylvester I.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-73-con93903b-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at SS. Peter and Paul Cathedral
 DTSTART;TZID=America/New_York:20261231T174500
 DTEND;TZID=America/New_York:20261231T181500
 LOCATION:SS. Peter and Paul Cathedral\, SS. Peter and Paul Cathedral\, In
- dianapolis\, OH
+ dianapolis\, IN
 DESCRIPTION:New Year's Eve reconciliation after 5:15pm Mass.\nEnd time no
  t printed\, so it is set to 30 minutes.\nSource: SS. Peter and Paul Cath
  edral family bulletin\, Dec 27\, 2026\, page 2. https://container.parish
@@ -53,13 +53,13 @@ DESCRIPTION:New Year's Eve reconciliation after 5:15pm Mass.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-73-con19f418-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at SS. Peter and Paul Cathedral
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270327
 LOCATION:SS. Peter and Paul Cathedral\, SS. Peter and Paul Cathedral\, In
- dianapolis\, OH
+ dianapolis\, IN
 DESCRIPTION:05:45pm after daily Mass\; other times by appointment.\nNo ti
  me printed.\nSource: SS. Peter and Paul Cathedral family bulletin\, Dec 
  27\, 2026\, page 1. https://container.parishesonline.com/bulletins/01/07

@@ -7,29 +7,29 @@ X-WR-CALNAME:St. James the Less (Bulletin to Calendar)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-23-evee18cc1-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Flame of Love Rosary Devotion at St. James the Less
-DTSTART;TZID=America/New_York:20261230T183000
-DTEND;TZID=America/New_York:20261230T193000
-LOCATION:St. James the Less\, St. James the Less\, Highland\, OH
+DTSTART;TZID=America/Chicago:20261230T183000
+DTEND;TZID=America/Chicago:20261230T193000
+LOCATION:St. James the Less\, St. James the Less\, Highland\, IN
 DESCRIPTION:NO Adult Choir that week.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: St. James the Less family bulletin\, Dec 27\, 2026
  \, page 2. https://bulletins.discovermass.com/download.php?bulletin=KDTI
@@ -39,11 +39,11 @@ DESCRIPTION:NO Adult Choir that week.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-23-lit04ba90-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Vigil Mass at St. James the Less
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-LOCATION:St. James the Less\, St. James the Less\, Highland\, OH
+DTSTART;TZID=America/Chicago:20261231T170000
+DTEND;TZID=America/Chicago:20261231T180000
+LOCATION:St. James the Less\, St. James the Less\, Highland\, IN
 DESCRIPTION:New Year's Eve\; NO Bells.\nEnd time not printed\, so it is s
  et to 1 hour.\nSource: St. James the Less family bulletin\, Dec 27\, 202
  6\, page 2. https://bulletins.discovermass.com/download.php?bulletin=KDT
@@ -53,11 +53,11 @@ DESCRIPTION:New Year's Eve\; NO Bells.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-23-lit3ae2c2-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at St. James the Less
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. James the Less\, St. James the Less\, Highland\, OH
+DTSTART;TZID=America/Chicago:20270101T100000
+DTEND;TZID=America/Chicago:20270101T110000
+LOCATION:St. James the Less\, St. James the Less\, Highland\, IN
 DESCRIPTION:New Year's Day\; parish office closed.\nEnd time not printed\
  , so it is set to 1 hour.\nSource: St. James the Less family bulletin\, 
  Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?
@@ -67,11 +67,11 @@ DESCRIPTION:New Year's Day\; parish office closed.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-23-lit749cd8-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Women's Guild Corporate Communion at St. James the Less
-DTSTART;TZID=America/New_York:20270103T090000
-DTEND;TZID=America/New_York:20270103T100000
-LOCATION:St. James the Less\, St. James the Less\, Highland\, OH
+DTSTART;TZID=America/Chicago:20270103T090000
+DTEND;TZID=America/Chicago:20270103T100000
+LOCATION:St. James the Less\, St. James the Less\, Highland\, IN
 DESCRIPTION:Women's Guild corporate communion.\nEnd time not printed\, so
   it is set to 1 hour.\nSource: St. James the Less family bulletin\, Dec 
  27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
@@ -81,11 +81,11 @@ DESCRIPTION:Women's Guild corporate communion.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-23-youea83be-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Teen Adoration Night at St. James the Less
-DTSTART;TZID=America/New_York:20270103T170000
-DTEND;TZID=America/New_York:20270103T190000
-LOCATION:St. James the Less\, St. James the Less\, Highland\, OH
+DTSTART;TZID=America/Chicago:20270103T170000
+DTEND;TZID=America/Chicago:20270103T190000
+LOCATION:St. James the Less\, St. James the Less\, Highland\, IN
 DESCRIPTION:Teen adoration night.\nSource: St. James the Less family bull
  etin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downlo
  ad.php?bulletin=KDTIKnOyzrLtcDd30UthKmSbHcQfoq1zUEoDLK35qp3TbuNNB9grpNxG
@@ -94,11 +94,11 @@ DESCRIPTION:Teen adoration night.\nSource: St. James the Less family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-23-felb937f7-20270112@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Women's Guild Meeting at St. James the Less
-DTSTART;TZID=America/New_York:20270112T183000
-DTEND;TZID=America/New_York:20270112T193000
-LOCATION:St. James the Less\, St. James the Less\, Highland\, OH
+DTSTART;TZID=America/Chicago:20270112T183000
+DTEND;TZID=America/Chicago:20270112T193000
+LOCATION:St. James the Less\, St. James the Less\, Highland\, IN
 DESCRIPTION:All women of the parish welcome.\nEnd time not printed\, so i
  t is set to 1 hour.\nSource: St. James the Less family bulletin\, Dec 27
  \, 2026\, page 3. https://bulletins.discovermass.com/download.php?bullet
@@ -108,11 +108,11 @@ DESCRIPTION:All women of the parish welcome.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-23-eve262347-20270119@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:St. Vincent de Paul Society Meeting at St. James the Less
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-LOCATION:St. James the Less\, St. James the Less\, Highland\, OH
+LOCATION:St. James the Less\, St. James the Less\, Highland\, IN
 DESCRIPTION:No meeting Jan 5\; next meeting Jan 19.\nNo time printed.\nSo
  urce: St. James the Less family bulletin\, Dec 27\, 2026\, page 3. https
  ://bulletins.discovermass.com/download.php?bulletin=KDTIKnOyzrLtcDd30Uth
@@ -121,12 +121,12 @@ DESCRIPTION:No meeting Jan 5\; next meeting Jan 19.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-23-ado9ef6b1-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration and Confession at St. James the Less
-DTSTART;TZID=America/New_York:20270104T183000
-DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
-LOCATION:St. James the Less\, St. James the Less\, Highland\, OH
+DTSTART;TZID=America/Chicago:20270104T183000
+DTEND;TZID=America/Chicago:20270104T193000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T055959Z
+LOCATION:St. James the Less\, St. James the Less\, Highland\, IN
 DESCRIPTION:Confessions also offered.\nSource: St. James the Less family 
  bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/do
  wnload.php?bulletin=KDTIKnOyzrLtcDd30UthKmSbHcQfoq1zUEoDLK35qp3TbuNNB9gr
@@ -135,12 +135,12 @@ DESCRIPTION:Confessions also offered.\nSource: St. James the Less family
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-23-con9d4eb4-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. James the Less
-DTSTART;TZID=America/New_York:20270104T183000
-DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
-LOCATION:St. James the Less\, St. James the Less\, Highland\, OH
+DTSTART;TZID=America/Chicago:20270104T183000
+DTEND;TZID=America/Chicago:20270104T193000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T055959Z
+LOCATION:St. James the Less\, St. James the Less\, Highland\, IN
 DESCRIPTION:Also Monday adoration hour.\nSource: St. James the Less famil
  y bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.com/
  download.php?bulletin=KDTIKnOyzrLtcDd30UthKmSbHcQfoq1zUEoDLK35qp3TbuNNB9
@@ -149,12 +149,12 @@ DESCRIPTION:Also Monday adoration hour.\nSource: St. James the Less famil
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-23-eve6680bf-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:OCIA at St. James the Less
-DTSTART;TZID=America/New_York:20261229T190000
-DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
-LOCATION:St. James the Less\, St. James the Less\, Highland\, OH
+DTSTART;TZID=America/Chicago:20261229T190000
+DTEND;TZID=America/Chicago:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T055959Z
+LOCATION:St. James the Less\, St. James the Less\, Highland\, IN
 DESCRIPTION:For those becoming Catholic or learning about faith.\nEnd tim
  e not printed\, so it is set to 1 hour.\nSource: St. James the Less fami
  ly bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com
@@ -164,12 +164,12 @@ DESCRIPTION:For those becoming Catholic or learning about faith.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-23-conf1a29a-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. James the Less
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T083000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
-LOCATION:St. James the Less\, St. James the Less\, Highland\, OH
+DTSTART;TZID=America/Chicago:20270101T080000
+DTEND;TZID=America/Chicago:20270101T083000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T055959Z
+LOCATION:St. James the Less\, St. James the Less\, Highland\, IN
 DESCRIPTION:Regular Friday confessions.\nEnd time not printed\, so it is 
  set to 30 minutes.\nSource: St. James the Less family bulletin\, Dec 27\
  , 2026\, page 5. https://bulletins.discovermass.com/download.php?bulleti
@@ -179,12 +179,12 @@ DESCRIPTION:Regular Friday confessions.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-23-cond3750f-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. James the Less
-DTSTART;TZID=America/New_York:20270102T153000
-DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-LOCATION:St. James the Less\, St. James the Less\, Highland\, OH
+DTSTART;TZID=America/Chicago:20270102T153000
+DTEND;TZID=America/Chicago:20270102T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T055959Z
+LOCATION:St. James the Less\, St. James the Less\, Highland\, IN
 DESCRIPTION:Regular Saturday confessions.\nSource: St. James the Less fam
  ily bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.co
  m/download.php?bulletin=KDTIKnOyzrLtcDd30UthKmSbHcQfoq1zUEoDLK35qp3TbuNN

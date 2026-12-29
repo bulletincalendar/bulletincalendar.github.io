@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:C-2-litce9f4e-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T160000
@@ -37,7 +37,7 @@ DESCRIPTION:Vigil Mass\, Mary Mother of God.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-lit7f3a99-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -49,7 +49,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-you6d1618-20270117@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Pray N Play at Our Lady of Sorrows
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -60,8 +60,22 @@ DESCRIPTION:Next session.\nNo time printed.\nSource: Our Lady of Peace fa
  e you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:C-2-fel12ec00-20270120@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Leisure Group at Our Lady of Sorrows
+DTSTART;TZID=America/New_York:20270120T180000
+DTEND;TZID=America/New_York:20270120T190000
+LOCATION:Parish Hall\, Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH
+  45050
+DESCRIPTION:Cards and games\; bring drink and snack to share.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Our Lady of Peace family b
+ ulletin\, Dec 27\, 2026\, page 10. https://irp.cdn-website.com/24e52caa/
+ files/uploaded/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
 UID:C-2-eve60a772-20270124@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Early Enrollment for Parishioners
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -73,7 +87,7 @@ DESCRIPTION:St. John XXIII\; enroll one week before public opening.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-dea272db2-20270131@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:365 Lotto Final Turn-In Date
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -85,7 +99,7 @@ DESCRIPTION:$20 per ticket\; mail to St. John XXIII School.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-con36ff5c-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
@@ -99,7 +113,7 @@ DESCRIPTION:Saturdays before 4:00 PM Mass.\nSource: Our Lady of Peace fam
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-cond0bff2-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T190000
@@ -112,7 +126,7 @@ DESCRIPTION:Next dates Jan 6 and Jan 20.\nSource: Our Lady of Peace famil
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-eve680122-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Indoor Rosary at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
@@ -126,7 +140,7 @@ DESCRIPTION:Come join us.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-eveebf81e-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Bible and the Church Fathers at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T203000
@@ -140,7 +154,7 @@ DESCRIPTION:Starts Jan 7\; 11 Thursdays through Thursday before Palm Sund
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-fel1a2702-20270111@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Men's Welcome Group
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -153,7 +167,7 @@ DESCRIPTION:Meetings 2nd & 4th Mondays\; Men's Retreat planned 2027.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-eve175389-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Middletown Interfaith Clothes Closet Drop-Off
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T130000
@@ -164,34 +178,5 @@ DESCRIPTION:Closed Dec 29\; reopens Jan 5.\nSource: Our Lady of Peace fam
  ily bulletin\, Dec 27\, 2026\, page 6. https://irp.cdn-website.com/24e52
  caa/files/uploaded/20261227B.pdf\nUnofficial. Check the bulletin before 
  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-2-ado0c2732-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Adoration and Benediction at Our Lady of Sorrows
-DTSTART;TZID=America/New_York:20270104T090000
-DTEND;TZID=America/New_York:20270104T100000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
-LOCATION:Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH 45050
-DESCRIPTION:Monday only\; Rosary follows Tuesdays.\nListed on this weekda
- y in more than one week\, so shown weekly.\nSource: Our Lady of Peace fa
- mily bulletin\, Dec 27\, 2026\, page 11. https://irp.cdn-website.com/24e
- 52caa/files/uploaded/20261227B.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-2-fel6f6258-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Leisure Group at Our Lady of Sorrows
-DTSTART;TZID=America/New_York:20261230T180000
-DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270121T045959Z
-LOCATION:Parish Hall\, Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH
-  45050
-DESCRIPTION:Cards and games\; bring drink and snack to share.\nListed on 
- this weekday in more than one week\, so shown weekly.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: Our Lady of Peace family bulletin
- \, Dec 27\, 2026\, page 10. https://irp.cdn-website.com/24e52caa/files/u
- ploaded/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

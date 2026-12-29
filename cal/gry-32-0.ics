@@ -8,31 +8,31 @@ X-WR-CALNAME:Our Lady Queen of Martyrs\, South Campus\, Merrillville (Bul
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-32-litcf1d40-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Our Lady Queen of Martyrs\, So
  uth Campus
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
+DTSTART;TZID=America/Chicago:20261231T160000
+DTEND;TZID=America/Chicago:20261231T170000
 LOCATION:South Campus\, Our Lady Queen of Martyrs\, South Campus\, Our La
- dy Queen of Martyrs\, South Campus\, Merrillville\, OH
+ dy Queen of Martyrs\, South Campus\, Merrillville\, IN
 DESCRIPTION:Mass times for the solemnity.\nEnd time not printed\, so it i
  s set to 1 hour.\nSource: Our Lady Queen of Martyrs family bulletin\, De
  c 27\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bu
@@ -42,13 +42,13 @@ DESCRIPTION:Mass times for the solemnity.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-32-litc9268f-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at Our Lady Queen of Martyrs\, South Ca
  mpus
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
+DTSTART;TZID=America/Chicago:20270101T100000
+DTEND;TZID=America/Chicago:20270101T110000
 LOCATION:South Campus\, Our Lady Queen of Martyrs\, South Campus\, Our La
- dy Queen of Martyrs\, South Campus\, Merrillville\, OH
+ dy Queen of Martyrs\, South Campus\, Merrillville\, IN
 DESCRIPTION:Mass times for the solemnity.\nEnd time not printed\, so it i
  s set to 1 hour.\nSource: Our Lady Queen of Martyrs family bulletin\, De
  c 27\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bu
@@ -58,7 +58,7 @@ DESCRIPTION:Mass times for the solemnity.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-32-dea6bbf72-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Bible Study Registration Deadline
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -72,7 +72,7 @@ DESCRIPTION:Register by noon\; books need time to arrive.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-32-evecd7e27-20270114@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Food Pantry Distribution
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
@@ -86,13 +86,13 @@ DESCRIPTION:Food assistance\; call 219-769-2177.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-32-con901f78-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Our Lady Queen of Martyrs\, South Campus
-DTSTART;TZID=America/New_York:20270102T143000
-DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20270102T143000
+DTEND;TZID=America/Chicago:20270102T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T055959Z
 LOCATION:South Campus\, Our Lady Queen of Martyrs\, South Campus\, Our La
- dy Queen of Martyrs\, South Campus\, Merrillville\, OH
+ dy Queen of Martyrs\, South Campus\, Merrillville\, IN
 DESCRIPTION:Also by appointment.\nSource: Our Lady Queen of Martyrs famil
  y bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/
  download.php?bulletin=5RqZx2WcG0uMZBZRKFpeViL93BnOrJhAK4BZ2K%2BOdg%2FSWx
@@ -101,13 +101,13 @@ DESCRIPTION:Also by appointment.\nSource: Our Lady Queen of Martyrs famil
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-32-ado9cf10b-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at Our Lady Queen of Martyrs\, South Campus
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20261231T180000
+DTEND;TZID=America/Chicago:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T055959Z
 LOCATION:South Campus Chapel\, Our Lady Queen of Martyrs\, South Campus\,
-  Our Lady Queen of Martyrs\, South Campus\, Merrillville\, OH
+  Our Lady Queen of Martyrs\, South Campus\, Merrillville\, IN
 DESCRIPTION:All welcome to pray.\nSource: Our Lady Queen of Martyrs famil
  y bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/
  download.php?bulletin=5RqZx2WcG0uMZBZRKFpeViL93BnOrJhAK4BZ2K%2BOdg%2FSWx

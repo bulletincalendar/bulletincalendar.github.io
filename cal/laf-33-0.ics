@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Joseph\, Elwood (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LAF-28-eve5374d8-20261229@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Elwood K of C Meeting
+DTSTART;TZID=America/New_York:20261229T193000
+DTEND;TZID=America/New_York:20261229T203000
+LOCATION:St. John the Baptist\, Tipton Family of Parishes
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn the Baptist\, Tipton family bulletin\, Dec 27\, 2026\, page 3. https
+ ://files.ecatholic.com/20389/bulletins/20261227.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-28-evea7bf3d-20261230@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:SJ Choir Practice at St. Joseph
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T160000
+LOCATION:St. Joseph\, St. Joseph\, Elwood\, IN
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn the Baptist\, Tipton family bulletin\, Dec 27\, 2026\, page 3. https
+ ://files.ecatholic.com/20389/bulletins/20261227.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-28-litbd63c9-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Joseph\, St. Joseph\, Elwood\, IN
+DESCRIPTION:Vigil of Solemnity of Mary.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. John the Baptist\, Tipton family bulletin\, 
+ Dec 27\, 2026\, page 4. https://files.ecatholic.com/20389/bulletins/2026
+ 1227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-28-you837696-20270117@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Family Catechesis Relaunch at St. Joseph
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:St. Joseph\, St. Joseph\, Elwood\, IN
+DESCRIPTION:Spring semester relaunch.\nNo time printed.\nSource: St. John
+  the Baptist\, Tipton family bulletin\, Dec 27\, 2026\, page 4. https://
+ files.ecatholic.com/20389/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-28-eve0ba03b-20270211@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Lenten Bible Study (Consecration to Joseph) at St. Joseph
+DTSTART;TZID=America/New_York:20270211T183000
+DTEND;TZID=America/New_York:20270211T200000
+LOCATION:St. Joseph's Parish Center\, St. Joseph\, St. Joseph\, Elwood\, 
+ IN
+DESCRIPTION:Begins Thursday Feb 11.\nSource: St. John the Baptist\, Tipto
+ n family bulletin\, Dec 27\, 2026\, page 6. https://files.ecatholic.com/
+ 20389/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-28-coneacebb-20261229@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261229T071500
+DTEND;TZID=America/New_York:20261229T074500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Elwood\, IN
+DESCRIPTION:Source: St. John the Baptist\, Tipton family bulletin\, Dec 2
+ 7\, 2026\, page 1. https://files.ecatholic.com/20389/bulletins/20261227.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-28-con8848f0-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20270102T153000
+DTEND;TZID=America/New_York:20270102T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+LOCATION:St. John the Baptist\, Tipton Family of Parishes
+DESCRIPTION:Where Mass is offered and by appt.\nSource: St. John the Bapt
+ ist\, Tipton family bulletin\, Dec 27\, 2026\, page 1. https://files.eca
+ tholic.com/20389/bulletins/20261227.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-28-eve0e598a-20270107@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Women of the Bible Bible Study at St. Joseph
+DTSTART;TZID=America/New_York:20270107T183000
+DTEND;TZID=America/New_York:20270107T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+LOCATION:St. Joseph's Parish Center\, St. Joseph\, St. Joseph\, Elwood\, 
+ IN
+DESCRIPTION:Starting Jan 7\; five Thursdays.\nSource: St. John the Baptis
+ t\, Tipton family bulletin\, Dec 27\, 2026\, page 6. https://files.ecath
+ olic.com/20389/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:STB-21-lit0138dd-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass of Mother of God & New Year's Eve at St. Joseph
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -37,7 +37,7 @@ DESCRIPTION:Holyday of obligation\, Solemnity of Mary.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-21-lit4d8f91-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass of Mother of God & New Year's Day at St. Joseph
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -48,8 +48,19 @@ DESCRIPTION:Holyday of obligation\, Solemnity of Mary.\nEnd time not prin
  tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:STB-21-eve0d3425-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:OCIA - Order of Christian Initiation of Adults at St. Joseph
+DTSTART;TZID=America/New_York:20270103T113000
+DTEND;TZID=America/New_York:20270103T133000
+LOCATION:Parish Hall\, St. Joseph\, St. Joseph\, Tiltonsville\, OH
+DESCRIPTION:Sunday OCIA session.\nSource: St. Joseph Tiltonsville family 
+ bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/30681/bul
+ letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:STB-21-dea1da4a8-20270131@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Bulletin Business Ad and Memorial Sponsorship Renewal at St. Jose
  ph
 DTSTART;VALUE=DATE:20270131
@@ -62,7 +73,7 @@ DESCRIPTION:Renew by Jan 31\; $75 or two $40 payments.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-21-lit412872-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:8:30 AM Mass Canceled
 DTSTART;TZID=America/New_York:20261231T083000
 DTEND;TZID=America/New_York:20261231T093000
@@ -75,7 +86,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-21-eve992300-20270121@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:The Chosen\, Season 6 Group Viewing at St. Joseph
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -85,18 +96,5 @@ DESCRIPTION:Starting Jan 21\; through Feb 25.\nNo time printed.\nSource:
  St. Joseph Tiltonsville family bulletin\, Dec 27\, 2026\, page 3. https:
  //files.ecatholic.com/30681/bulletins/20261227.pdf\nUnofficial. Check th
  e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-21-eve7c9172-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:OCIA - Order of Christian Initiation of Adults at St. Joseph
-DTSTART;TZID=America/New_York:20270103T113000
-DTEND;TZID=America/New_York:20270103T133000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
-LOCATION:Parish Hall\, St. Joseph\, St. Joseph\, Tiltonsville\, OH
-DESCRIPTION:Sunday OCIA session.\nListed on this weekday in more than one
-  week\, so shown weekly.\nSource: St. Joseph Tiltonsville family bulleti
- n\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/30681/bulletins/
- 20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

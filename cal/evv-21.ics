@@ -7,28 +7,28 @@ X-WR-CALNAME:St. Francis Xavier (Bulletin to Calendar)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:EVV-21-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Eve Mass
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
+DTSTART;TZID=America/Chicago:20261231T160000
+DTEND;TZID=America/Chicago:20261231T170000
 LOCATION:Saint Wendel Church
 DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. Francis Xavier family bulletin\, Dec 27\, 2026\, pa
@@ -39,12 +39,12 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-21-lit4db2f3-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Day Mass at St. Francis Xavier
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
+DTSTART;TZID=America/Chicago:20270101T090000
+DTEND;TZID=America/Chicago:20270101T100000
 LOCATION:Saint Francis Xavier Church\, St. Francis Xavier\, St. Francis X
- avier\, Poseyville\, OH
+ avier\, Poseyville\, IN
 DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. Francis Xavier family bulletin\, Dec 27\, 2026\, pa
  ge 2. https://bulletins.discovermass.com/download.php?bulletin=hcXeDw8YI
@@ -53,13 +53,27 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
  re you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:EVV-21-eve63de88-20261229@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Saint Francis Xavier Quilting at St. Francis Xavier
+DTSTART;TZID=America/Chicago:20261229T090000
+DTEND;TZID=America/Chicago:20261229T100000
+LOCATION:Saint Francis Xavier Rectory Basement\, St. Francis Xavier\, St.
+  Francis Xavier\, Poseyville\, IN
+DESCRIPTION:Quilting.\nEnd time not printed\, so it is set to 1 hour.\nSo
+ urce: St. Francis Xavier family bulletin\, Dec 27\, 2026\, page 2. https
+ ://bulletins.discovermass.com/download.php?bulletin=hcXeDw8YInTlnkc%2FYv
+ JF14LCfDbcPGIvaFn8YFNnoZdHuJ3xTvujlV4w1U7WyaVymFjjTJ%2FS19Fc6wzwQuzmkJZI
+ si%2FTmAzJHvuAHgCGW3o%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:EVV-21-eve0577d7-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Religious Ed Classes at St. Francis Xavier
-DTSTART;TZID=America/New_York:20270103T083000
-DTEND;TZID=America/New_York:20270103T093000
+DTSTART;TZID=America/Chicago:20270103T083000
+DTEND;TZID=America/Chicago:20270103T093000
 LOCATION:Saint Francis Xavier Campus\, St. Francis Xavier\, St. Francis X
- avier\, Poseyville\, OH
+ avier\, Poseyville\, IN
 DESCRIPTION:No classes Dec 27 (Christmas break).\nEnd time not printed\, 
  so it is set to 1 hour.\nSource: St. Francis Xavier family bulletin\, De
  c 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bu
@@ -69,10 +83,10 @@ DESCRIPTION:No classes Dec 27 (Christmas break).\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-21-eve94205b-20270129@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Trivia Night
-DTSTART;TZID=America/New_York:20270129T190000
-DTEND;TZID=America/New_York:20270129T200000
+DTSTART;TZID=America/Chicago:20270129T190000
+DTEND;TZID=America/Chicago:20270129T200000
 LOCATION:Saint Wendel Catholic School Cafetorium
 DESCRIPTION:Doors 6:30 pm\; $25/person\; must be 21.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Francis Xavier family bulletin\
@@ -83,7 +97,7 @@ DESCRIPTION:Doors 6:30 pm\; $25/person\; must be 21.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-21-dea876fae-20270122@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Trivia Night Entry Form Due
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -96,7 +110,7 @@ DESCRIPTION:Entry form and payment due.\nNo time printed.\nSource: St. Fr
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-21-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:End-of-Year Gift Check Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -109,11 +123,11 @@ DESCRIPTION:Check dated no later than Dec 31\, 2026.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-21-con7c3349-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession
-DTSTART;TZID=America/New_York:20270105T180000
-DTEND;TZID=America/New_York:20270105T190000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20270105T180000
+DTEND;TZID=America/Chicago:20270105T190000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270328T055959Z
 LOCATION:Saint Wendel Church
 DESCRIPTION:First Tuesday monthly\; or call Father Ed.\nSource: St. Franc
  is Xavier family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.di
@@ -123,11 +137,11 @@ DESCRIPTION:First Tuesday monthly\; or call Father Ed.\nSource: St. Franc
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-21-litc07858-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at New Harmony Health Care Center
-DTSTART;TZID=America/New_York:20270106T133000
-DTEND;TZID=America/New_York:20270106T143000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20270106T133000
+DTEND;TZID=America/Chicago:20270106T143000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270328T055959Z
 LOCATION:Main Dining Room\, New Harmony Health Care Center
 DESCRIPTION:Starting Jan 6\; all parishioners invited.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: St. Francis Xavier family bulleti
@@ -137,44 +151,12 @@ DESCRIPTION:Starting Jan 6\; all parishioners invited.\nEnd time not prin
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-21-eve7c901f-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Saint Wendel Quilters
-DTSTART;TZID=America/New_York:20270104T130000
-DTEND;TZID=America/New_York:20270104T140000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
-LOCATION:Rose of Lima Room
-DESCRIPTION:Saint Wendel campus.\nListed on this weekday in more than one
-  week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Francis Xavier family bulletin\, Dec 27\, 2026\, page 2. h
- ttps://bulletins.discovermass.com/download.php?bulletin=hcXeDw8YInTlnkc%
- 2FYvJF14LCfDbcPGIvaFn8YFNnoZdHuJ3xTvujlV4w1U7WyaVymFjjTJ%2FS19Fc6wzwQuzm
- kJZIsi%2FTmAzJHvuAHgCGW3o%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-21-eve3ef01f-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Saint Francis Xavier Quilting at St. Francis Xavier
-DTSTART;TZID=America/New_York:20261229T090000
-DTEND;TZID=America/New_York:20261229T100000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
-LOCATION:Saint Francis Xavier Rectory Basement\, St. Francis Xavier\, St.
-  Francis Xavier\, Poseyville\, OH
-DESCRIPTION:Quilting.\nListed on this weekday in more than one week\, so 
- shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource: S
- t. Francis Xavier family bulletin\, Dec 27\, 2026\, page 2. https://bull
- etins.discovermass.com/download.php?bulletin=hcXeDw8YInTlnkc%2FYvJF14LCf
- DbcPGIvaFn8YFNnoZdHuJ3xTvujlV4w1U7WyaVymFjjTJ%2FS19Fc6wzwQuzmkJZIsi%2FTm
- AzJHvuAHgCGW3o%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-21-ado6b7c9d-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration
-DTSTART;TZID=America/New_York:20261229T190000
-DTEND;TZID=America/New_York:20261229T220000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+DTSTART;TZID=America/Chicago:20261229T190000
+DTEND;TZID=America/Chicago:20261229T220000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T055959Z
 LOCATION:Saint Wendel Church
 DESCRIPTION:Evening adoration.\nListed on this weekday in more than one w
  eek\, so shown weekly.\nSource: St. Francis Xavier family bulletin\, Dec

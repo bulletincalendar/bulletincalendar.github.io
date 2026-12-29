@@ -24,8 +24,64 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:CLE-106-eve441c63-20270110@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Catholic Question and Answer at St. Jerome
+DTSTART;TZID=America/New_York:20270110T123000
+DTEND;TZID=America/New_York:20270110T133000
+LOCATION:St. Jerome\, St. Jerome\, Cleveland\, OH
+DESCRIPTION:Open gathering for questions about the Catholic faith.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Jerome family bul
+ letin\, Jan 3\, 2027\, page 2. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=Zv8xBSGe%2Bg%2FW0BmanGNdRN6NbTQ1p%2BJ9WmVAPG%2FYNUS0N%2B
+ TpMAZdzKN%2BiGm44ByBijPpYkV%2FD8tVL%2Ft2srq2RKdzClLq%2FRwdW74kgH%2FZeFE%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-evef45c2a-20270219@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Tetélestai: Musical Portrayal of Jesus' Trial\, Execution and Res
+ urrection at St. Jerome
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:St. Jerome Church\, St. Jerome\, St. Jerome\, Cleveland\, OH
+DESCRIPTION:Feb 19-21\; times not printed.\nNo time printed.\nSource: St.
+  Jerome family bulletin\, Jan 3\, 2027\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=Zv8xBSGe%2Bg%2FW0BmanGNdRN6NbTQ1p%2BJ9
+ WmVAPG%2FYNUS0N%2BTpMAZdzKN%2BiGm44ByBijPpYkV%2FD8tVL%2Ft2srq2RKdzClLq%2
+ FRwdW74kgH%2FZeFE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-eve1f1df9-20270220@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Tetélestai: Musical Portrayal of Jesus' Trial\, Execution and Res
+ urrection at St. Jerome
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:St. Jerome Church\, St. Jerome\, St. Jerome\, Cleveland\, OH
+DESCRIPTION:Feb 19-21\; times not printed.\nNo time printed.\nSource: St.
+  Jerome family bulletin\, Jan 3\, 2027\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=Zv8xBSGe%2Bg%2FW0BmanGNdRN6NbTQ1p%2BJ9
+ WmVAPG%2FYNUS0N%2BTpMAZdzKN%2BiGm44ByBijPpYkV%2FD8tVL%2Ft2srq2RKdzClLq%2
+ FRwdW74kgH%2FZeFE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-evefc5b38-20270221@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Tetélestai: Musical Portrayal of Jesus' Trial\, Execution and Res
+ urrection at St. Jerome
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:St. Jerome Church\, St. Jerome\, St. Jerome\, Cleveland\, OH
+DESCRIPTION:Feb 19-21\; times not printed.\nNo time printed.\nSource: St.
+  Jerome family bulletin\, Jan 3\, 2027\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=Zv8xBSGe%2Bg%2FW0BmanGNdRN6NbTQ1p%2BJ9
+ WmVAPG%2FYNUS0N%2BTpMAZdzKN%2BiGm44ByBijPpYkV%2FD8tVL%2Ft2srq2RKdzClLq%2
+ FRwdW74kgH%2FZeFE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:CLE-106-eve8f0a6b-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Rosary at St. Jerome
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
@@ -38,8 +94,8 @@ DESCRIPTION:No morning Mass that day.\nEnd time not printed\, so it is se
  u go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-106-cone813ce-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+UID:CLE-106-con851e52-20261230@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T190000
@@ -51,8 +107,8 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  Pw3A%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-106-ado431d32-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+UID:CLE-106-adoc5c7bd-20261230@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
 SUMMARY:Holy Hour
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
@@ -65,8 +121,8 @@ DESCRIPTION:Now weekly\, alternating between parishes.\nEnd time not prin
  ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-106-lit43b317-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+UID:CLE-106-lit85ad77-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
 SUMMARY:Vigil\, Solemnity of Mary
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -80,7 +136,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-106-lit7f5636-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Jerome
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -93,59 +149,64 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-106-fele513cb-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Holy Name Society Monthly Meeting at St. Jerome
-DTSTART;TZID=America/New_York:20270107T190000
-DTEND;TZID=America/New_York:20270107T200000
-LOCATION:Church Rectory\, St. Jerome\, St. Jerome\, Cleveland\, OH
-DESCRIPTION:All men welcome\; meets first Thursday monthly.\nEnd time not
-  printed\, so it is set to 1 hour.\nSource: St. Jerome family bulletin\,
-  Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php
- ?bulletin=c5ESwgOFtBO2hCssvK8nTEtlPCjpjvv2DmQBOHfaXgOshkb%2FPtsO1xTmUlUM
- nZbEEmDTIS57iLnxk63qHmfYX4roMuK4NeUxh%2BJc35KPw3A%3D\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-106-eve441c63-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Catholic Question and Answer at St. Jerome
-DTSTART;TZID=America/New_York:20270110T123000
-DTEND;TZID=America/New_York:20270110T133000
-LOCATION:St. Jerome\, St. Jerome\, Cleveland\, OH
-DESCRIPTION:Open gathering for questions about Catholic faith.\nEnd time 
- not printed\, so it is set to 1 hour.\nSource: St. Jerome family bulleti
- n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
- php?bulletin=c5ESwgOFtBO2hCssvK8nTEtlPCjpjvv2DmQBOHfaXgOshkb%2FPtsO1xTmU
- lUMnZbEEmDTIS57iLnxk63qHmfYX4roMuK4NeUxh%2BJc35KPw3A%3D\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-106-evef45c2a-20270219@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Tetélestai Musical at St. Jerome
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
-LOCATION:St. Jerome\, St. Jerome\, Cleveland\, OH
-DESCRIPTION:Runs Feb 19-21\; times not printed.\nNo time printed.\nSource
- : St. Jerome family bulletin\, Dec 27\, 2026\, page 3. https://bulletins
- .discovermass.com/download.php?bulletin=c5ESwgOFtBO2hCssvK8nTEtlPCjpjvv2
- DmQBOHfaXgOshkb%2FPtsO1xTmUlUMnZbEEmDTIS57iLnxk63qHmfYX4roMuK4NeUxh%2BJc
- 35KPw3A%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-106-con163f45-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Jerome
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
 LOCATION:St. Jerome\, St. Jerome\, Cleveland\, OH
-DESCRIPTION:Before Saturday Mass.\nStart time worked out from the Mass ti
- me printed.\nSource: St. Jerome family bulletin\, Dec 27\, 2026\, page 2
- . https://bulletins.discovermass.com/download.php?bulletin=c5ESwgOFtBO2h
- CssvK8nTEtlPCjpjvv2DmQBOHfaXgOshkb%2FPtsO1xTmUlUMnZbEEmDTIS57iLnxk63qHmf
- YX4roMuK4NeUxh%2BJc35KPw3A%3D\nUnofficial. Check the bulletin before you
-  go.
+DESCRIPTION:Saturday before Mass.\nSource: St. Jerome family bulletin\, J
+ an 3\, 2027\, page 2. https://bulletins.discovermass.com/download.php?bu
+ lletin=Zv8xBSGe%2Bg%2FW0BmanGNdRN6NbTQ1p%2BJ9WmVAPG%2FYNUS0N%2BTpMAZdzKN
+ %2BiGm44ByBijPpYkV%2FD8tVL%2Ft2srq2RKdzClLq%2FRwdW74kgH%2FZeFE%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-fel872fbf-20270107@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Holy Name Society Monthly Meeting at St. Jerome
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270328T045959Z
+LOCATION:Church Rectory\, St. Jerome\, St. Jerome\, Cleveland\, OH
+DESCRIPTION:All men welcome\; contact Jim Nugent.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Jerome family bulletin\, Jan 3\, 2
+ 027\, page 2. https://bulletins.discovermass.com/download.php?bulletin=Z
+ v8xBSGe%2Bg%2FW0BmanGNdRN6NbTQ1p%2BJ9WmVAPG%2FYNUS0N%2BTpMAZdzKN%2BiGm44
+ ByBijPpYkV%2FD8tVL%2Ft2srq2RKdzClLq%2FRwdW74kgH%2FZeFE%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-con027569-20261230@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270117T045959Z
+LOCATION:Holy Redeemer
+DESCRIPTION:Holy Redeemer\; Holy Hour alternates weekly between parishes.
+ \nListed on this weekday in more than one week\, so shown weekly.\nEnd t
+ ime not printed\, so it is set to 30 minutes.\nSource: St. Jerome family
+  bulletin\, Jan 3\, 2027\, page 2. https://bulletins.discovermass.com/do
+ wnload.php?bulletin=Zv8xBSGe%2Bg%2FW0BmanGNdRN6NbTQ1p%2BJ9WmVAPG%2FYNUS0
+ N%2BTpMAZdzKN%2BiGm44ByBijPpYkV%2FD8tVL%2Ft2srq2RKdzClLq%2FRwdW74kgH%2FZ
+ eFE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-ado466119-20261230@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Holy Hour
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270117T045959Z
+LOCATION:Holy Redeemer
+DESCRIPTION:Holy Hour now weekly\, alternating between the two parishes.\
+ nListed on this weekday in more than one week\, so shown weekly.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Jerome family bull
+ etin\, Jan 3\, 2027\, page 2. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=Zv8xBSGe%2Bg%2FW0BmanGNdRN6NbTQ1p%2BJ9WmVAPG%2FYNUS0N%2BT
+ pMAZdzKN%2BiGm44ByBijPpYkV%2FD8tVL%2Ft2srq2RKdzClLq%2FRwdW74kgH%2FZeFE%3
+ D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

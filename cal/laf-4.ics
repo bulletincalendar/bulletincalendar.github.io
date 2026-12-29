@@ -25,24 +25,36 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LAF-4-eve4f13ed-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Sharing Christmas Cheer at Holy Family
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T200000
 LOCATION:Gas City Park Christmas Light Display\, Holy Family\, Holy Famil
- y\, Gas City\, OH
+ y\, Gas City\, IN
 DESCRIPTION:Passing out treats and taking donations.\nSource: Holy Family
   family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/1
  7806/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you g
  o.
 END:VEVENT
 BEGIN:VEVENT
+UID:LAF-4-eve66fa63-20261230@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Rosary at Holy Family
+DTSTART;TZID=America/New_York:20261230T160000
+DTEND;TZID=America/New_York:20261230T170000
+LOCATION:Holy Family\, Holy Family\, Gas City\, IN
+DESCRIPTION:Rosary.\nEnd time not printed\, so it is set to 1 hour.\nSour
+ ce: Holy Family family bulletin\, Dec 27\, 2026\, page 1. https://files.
+ ecatholic.com/17806/bulletins/20261227.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:LAF-4-litc9d97e-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
-LOCATION:St. Mary\, St. Mary\, Dunkirk\, OH
+LOCATION:St. Mary\, St. Mary\, Dunkirk\, IN
 DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
  et to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, pag
  e 1. https://files.ecatholic.com/17806/bulletins/20261227.pdf\nUnofficia
@@ -50,12 +62,12 @@ DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-4-lit2dfeb8-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. John the Evangelist\, St. John the Evangelist\, Hartford Cit
- y\, OH
+ y\, IN
 DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
  et to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, pag
  e 1. https://files.ecatholic.com/17806/bulletins/20261227.pdf\nUnofficia
@@ -63,11 +75,11 @@ DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-4-lit299386-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at Holy Family
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Holy Family\, Holy Family\, Gas City\, OH
+LOCATION:Holy Family\, Holy Family\, Gas City\, IN
 DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
  s set to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, 
  page 1. https://files.ecatholic.com/17806/bulletins/20261227.pdf\nUnoffi
@@ -75,53 +87,37 @@ DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-4-con16d106-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T163000
-LOCATION:St. Mary\, St. Mary\, Dunkirk\, OH
+LOCATION:St. Mary\, St. Mary\, Dunkirk\, IN
 DESCRIPTION:Penance before Epiphany weekend.\nSource: Holy Family family 
  bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/17806/bul
  letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-4-con93093c-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T084500
 LOCATION:St. John the Evangelist\, St. John the Evangelist\, Hartford Cit
- y\, OH
+ y\, IN
 DESCRIPTION:Epiphany of the Lord.\nSource: Holy Family family bulletin\, 
  Dec 27\, 2026\, page 1. https://files.ecatholic.com/17806/bulletins/2026
  1227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-4-eve06780e-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Rosary at Holy Family
-DTSTART;TZID=America/New_York:20261230T160000
-DTEND;TZID=America/New_York:20261230T170000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
-LOCATION:Holy Family\, Holy Family\, Gas City\, OH
-DESCRIPTION:Rosary.\nListed on this weekday in more than one week\, so sh
- own weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource: Hol
- y Family family bulletin\, Dec 27\, 2026\, page 1. https://files.ecathol
- ic.com/17806/bulletins/20261227.pdf\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-4-eve145d0e-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+UID:LAF-4-eve3ba26f-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
 SUMMARY:Rosary at Holy Family
 DTSTART;TZID=America/New_York:20270103T160000
 DTEND;TZID=America/New_York:20270103T170000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
-LOCATION:Holy Family\, Holy Family\, Gas City\, OH
-DESCRIPTION:Epiphany of the Lord.\nListed on this weekday in more than on
- e week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 1. https:/
- /files.ecatholic.com/17806/bulletins/20261227.pdf\nUnofficial. Check the
-  bulletin before you go.
+LOCATION:Holy Family\, Holy Family\, Gas City\, IN
+DESCRIPTION:Epiphany of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 1. 
+ https://files.ecatholic.com/17806/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

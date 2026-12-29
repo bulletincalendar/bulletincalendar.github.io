@@ -25,14 +25,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:IND-76-felb0992e-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Coffee and Donuts at St. Therese of the Infant Jesus\, Little Flo
+ wer
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:Duffey Hall (School Café)\, St. Therese of the Infant Jesus\, Li
+ ttle Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indianap
+ olis\, IN
+DESCRIPTION:NO Coffee & Donuts this Sunday.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Therese of the Infant Jesus\, Little Flo
+ wer family bulletin\, Jan 3\, 2027\, page 2. https://bulletins.discoverm
+ ass.com/download.php?bulletin=%2Fd3Rz80RgWAWdINirzlPumPp1IkIrjQ1VRl06Go2
+ cA3yasqELI%2FRQQ%2F2hrl%2FmxKJ9jwXDUl%2BopxTM5T4SUEBxWo3qut0qungpVKup2oI
+ bHs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:IND-76-evea30f56-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Parish Office Re-Opens at St. Therese of the Infant Jesus\, Littl
  e Flower
 DTSTART;TZID=America/New_York:20270104T090000
 DTEND;TZID=America/New_York:20270104T100000
 LOCATION:Parish Center\, St. Therese of the Infant Jesus\, Little Flower\
- , St. Therese of the Infant Jesus\, Little Flower\, Indianapolis\, OH
+ , St. Therese of the Infant Jesus\, Little Flower\, Indianapolis\, IN
 DESCRIPTION:Office reopens after holiday closure.\nEnd time not printed\,
   so it is set to 1 hour.\nSource: St. Therese of the Infant Jesus\, Litt
  le Flower family bulletin\, Jan 3\, 2027\, page 2. https://bulletins.dis
@@ -42,12 +59,12 @@ DESCRIPTION:Office reopens after holiday closure.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-lit5b8066-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:School Mass at St. Therese of the Infant Jesus\, Little Flower
 DTSTART;TZID=America/New_York:20270105T083000
 DTEND;TZID=America/New_York:20270105T093000
 LOCATION:Church\, St. Therese of the Infant Jesus\, Little Flower\, St. T
- herese of the Infant Jesus\, Little Flower\, Indianapolis\, OH
+ herese of the Infant Jesus\, Little Flower\, Indianapolis\, IN
 DESCRIPTION:School Mass.\nEnd time not printed\, so it is set to 1 hour.\
  nSource: St. Therese of the Infant Jesus\, Little Flower family bulletin
  \, Jan 3\, 2027\, page 2. https://bulletins.discovermass.com/download.ph
@@ -57,13 +74,13 @@ DESCRIPTION:School Mass.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-evecaf384-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:OCIA Class at St. Therese of the Infant Jesus\, Little Flower
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
 LOCATION:St. Therese (Parish Center)\, St. Therese of the Infant Jesus\, 
  Little Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indian
- apolis\, OH
+ apolis\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
  herese of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 202
  7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
@@ -73,14 +90,14 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-felb61f2e-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adventursome Group at St. Therese of the Infant Jesus\, Little Fl
  ower
 DTSTART;TZID=America/New_York:20270106T113000
 DTEND;TZID=America/New_York:20270106T123000
 LOCATION:St. Patrick (Parish Center)\, St. Therese of the Infant Jesus\, 
  Little Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indian
- apolis\, OH
+ apolis\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
  herese of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 202
  7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
@@ -90,13 +107,13 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-evebac4ea-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:SVdP Meeting at St. Therese of the Infant Jesus\, Little Flower
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T180000
 LOCATION:St. Therese (Parish Center)\, St. Therese of the Infant Jesus\, 
  Little Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indian
- apolis\, OH
+ apolis\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
  herese of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 202
  7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
@@ -106,13 +123,13 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-fele2a9fc-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Euchre at St. Therese of the Infant Jesus\, Little Flower
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
 LOCATION:Duffey Hall (School Café)\, St. Therese of the Infant Jesus\, Li
  ttle Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indianap
- olis\, OH
+ olis\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
  herese of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 202
  7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
@@ -122,14 +139,14 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-eve1336de-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:School Commission at St. Therese of the Infant Jesus\, Little Flo
  wer
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
 LOCATION:St. Patrick (Parish Center)\, St. Therese of the Infant Jesus\, 
  Little Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indian
- apolis\, OH
+ apolis\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
  herese of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 202
  7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
@@ -139,13 +156,13 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-eveee07cc-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Bible Class at St. Therese of the Infant Jesus\, Little Flower
 DTSTART;TZID=America/New_York:20270107T130000
 DTEND;TZID=America/New_York:20270107T140000
 LOCATION:St. Therese (Parish Center)\, St. Therese of the Infant Jesus\, 
  Little Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indian
- apolis\, OH
+ apolis\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
  herese of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 202
  7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
@@ -155,13 +172,29 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-evee69acd-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Legion of Mary at St. Therese of the Infant Jesus\, Little Flower
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T170000
 LOCATION:St. Therese (Parish Center)\, St. Therese of the Infant Jesus\, 
  Little Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indian
- apolis\, OH
+ apolis\, IN
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
+ herese of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 202
+ 7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
+ d3Rz80RgWAWdINirzlPumPp1IkIrjQ1VRl06Go2cA3yasqELI%2FRQQ%2F2hrl%2FmxKJ9jw
+ XDUl%2BopxTM5T4SUEBxWo3qut0qungpVKup2oIbHs%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-76-felf3e5c0-20270107@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:AA Meeting at St. Therese of the Infant Jesus\, Little Flower
+DTSTART;TZID=America/New_York:20270107T200000
+DTEND;TZID=America/New_York:20270107T210000
+LOCATION:St. Therese (Parish Center)\, St. Therese of the Infant Jesus\, 
+ Little Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indian
+ apolis\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
  herese of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 202
  7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
@@ -171,14 +204,31 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-eve7e8482-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Men's Prayer Group at St. Therese of the Infant Jesus\, Little Fl
  ower
 DTSTART;TZID=America/New_York:20270109T070000
 DTEND;TZID=America/New_York:20270109T080000
 LOCATION:St. Patrick (Parish Center)\, St. Therese of the Infant Jesus\, 
  Little Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indian
- apolis\, OH
+ apolis\, IN
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
+ herese of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 202
+ 7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
+ d3Rz80RgWAWdINirzlPumPp1IkIrjQ1VRl06Go2cA3yasqELI%2FRQQ%2F2hrl%2FmxKJ9jw
+ XDUl%2BopxTM5T4SUEBxWo3qut0qungpVKup2oIbHs%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-76-fel4f8894-20270110@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Coffee and Donuts at St. Therese of the Infant Jesus\, Little Flo
+ wer
+DTSTART;TZID=America/New_York:20270110T100000
+DTEND;TZID=America/New_York:20270110T110000
+LOCATION:Duffey Hall (School Café)\, St. Therese of the Infant Jesus\, Li
+ ttle Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indianap
+ olis\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
  herese of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 202
  7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
@@ -188,12 +238,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-you1e82a5-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Children OCIA at St. Therese of the Infant Jesus\, Little Flower
 DTSTART;TZID=America/New_York:20270110T100000
 DTEND;TZID=America/New_York:20270110T110000
 LOCATION:School\, St. Therese of the Infant Jesus\, Little Flower\, St. T
- herese of the Infant Jesus\, Little Flower\, Indianapolis\, OH
+ herese of the Infant Jesus\, Little Flower\, Indianapolis\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
  herese of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 202
  7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
@@ -203,12 +253,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-you93dd06-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Religious Ed. at St. Therese of the Infant Jesus\, Little Flower
 DTSTART;TZID=America/New_York:20270110T100000
 DTEND;TZID=America/New_York:20270110T110000
 LOCATION:School\, St. Therese of the Infant Jesus\, Little Flower\, St. T
- herese of the Infant Jesus\, Little Flower\, Indianapolis\, OH
+ herese of the Infant Jesus\, Little Flower\, Indianapolis\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
  herese of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 202
  7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
@@ -218,13 +268,13 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. T
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-lita78605-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Therese of the Infant Jesu
  s\, Little Flower
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
 LOCATION:St. Therese of the Infant Jesus\, Little Flower\, St. Therese of
-  the Infant Jesus\, Little Flower\, Indianapolis\, OH
+  the Infant Jesus\, Little Flower\, Indianapolis\, IN
 DESCRIPTION:From the Dec 20 bulletin.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: St. Therese of the Infant Jesus\, Little Flower fa
  mily bulletin\, Jan 3\, 2027. https://bulletins.discovermass.com/downloa
@@ -234,7 +284,7 @@ DESCRIPTION:From the Dec 20 bulletin.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -248,7 +298,7 @@ DESCRIPTION:From the Dec 20 bulletin.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-76-dea8f79e5-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Bulletin Deadline at St. Therese of the Infant Jesus\, Little Flo
  wer
 DTSTART;TZID=America/New_York:20270104T100000
@@ -256,49 +306,12 @@ DTEND;TZID=America/New_York:20270104T101500
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
 LOCATION:Parish Center or OfficeManager@littleflowerparish.org\, St. Ther
  ese of the Infant Jesus\, Little Flower\, St. Therese of the Infant Jesu
- s\, Little Flower\, Indianapolis\, OH
+ s\, Little Flower\, Indianapolis\, IN
 DESCRIPTION:Articles due in writing or by email.\nSource: St. Therese of 
  the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 2027\, page 1
  . https://bulletins.discovermass.com/download.php?bulletin=%2Fd3Rz80RgWA
  WdINirzlPumPp1IkIrjQ1VRl06Go2cA3yasqELI%2FRQQ%2F2hrl%2FmxKJ9jwXDUl%2Bopx
  TM5T4SUEBxWo3qut0qungpVKup2oIbHs%3D\nUnofficial. Check the bulletin befo
  re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-76-fel957560-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Coffee and Donuts at St. Therese of the Infant Jesus\, Little Flo
- wer
-DTSTART;TZID=America/New_York:20270103T100000
-DTEND;TZID=America/New_York:20270103T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270117T045959Z
-LOCATION:Duffey Hall (School Café)\, St. Therese of the Infant Jesus\, Li
- ttle Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indianap
- olis\, OH
-DESCRIPTION:NO Coffee & Donuts this Sunday.\nListed on this weekday in mo
- re than one week\, so shown weekly.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Therese of the Infant Jesus\, Little Flower fam
- ily bulletin\, Jan 3\, 2027\, page 2. https://bulletins.discovermass.com
- /download.php?bulletin=%2Fd3Rz80RgWAWdINirzlPumPp1IkIrjQ1VRl06Go2cA3yasq
- ELI%2FRQQ%2F2hrl%2FmxKJ9jwXDUl%2BopxTM5T4SUEBxWo3qut0qungpVKup2oIbHs%3D\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-76-fel75a52a-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:AA Meeting at St. Therese of the Infant Jesus\, Little Flower
-DTSTART;TZID=America/New_York:20261231T200000
-DTEND;TZID=America/New_York:20261231T210000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270117T045959Z
-LOCATION:St. Therese (Parish Center)\, St. Therese of the Infant Jesus\, 
- Little Flower\, St. Therese of the Infant Jesus\, Little Flower\, Indian
- apolis\, OH
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Therese 
- of the Infant Jesus\, Little Flower family bulletin\, Jan 3\, 2027\, pag
- e 2. https://bulletins.discovermass.com/download.php?bulletin=%2Fd3Rz80R
- gWAWdINirzlPumPp1IkIrjQ1VRl06Go2cA3yasqELI%2FRQQ%2F2hrl%2FmxKJ9jwXDUl%2B
- opxTM5T4SUEBxWo3qut0qungpVKup2oIbHs%3D\nUnofficial. Check the bulletin b
- efore you go.
 END:VEVENT
 END:VCALENDAR

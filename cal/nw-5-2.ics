@@ -24,15 +24,41 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-5-con494206-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Confession at Holy Family
-DTSTART;TZID=America/New_York:20270103T153000
-DTEND;TZID=America/New_York:20270103T161500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20261228T045959Z
+UID:NW-5-lit0aaa35-20270106@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Rosary at Holy Family
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
 LOCATION:Holy Family\, 11239 OH-185\, Versailles\, OH 45380
-DESCRIPTION:Through Dec 27.\nSource: NWV family bulletin\, Dec 20\, 2026\
- , page 5. https://files.cdn-files-a.com/uploads/10753125/normal_6b294a39
- 70a94.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Wednesday rosary.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: NWV family bulletin\, Jan 3\, 2027\, page 5. https://files
+ .cdn-files-a.com/uploads/10753125/normal_6b32628a4eb00.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-5-conf736a2-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession at Holy Family
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T084500
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270328T045959Z
+LOCATION:Holy Family\, 11239 OH-185\, Versailles\, OH 45380
+DESCRIPTION:Before 1st Saturday Mass\; benediction 8:45.\nStart time work
+ ed out from the Mass time printed.\nSource: NWV family bulletin\, Jan 3\
+ , 2027\, page 5. https://files.cdn-files-a.com/uploads/10753125/normal_6
+ b32628a4eb00.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-5-lit8337d2-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mass at Holy Family
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270328T045959Z
+LOCATION:Holy Family\, 11239 OH-185\, Versailles\, OH 45380
+DESCRIPTION:1st Sat only.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: NWV family bulletin\, Jan 3\, 2027. https://files.cdn-files-a.
+ com/uploads/10753125/normal_6b32628a4eb00.pdf\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 END:VCALENDAR

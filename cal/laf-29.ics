@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. John the Evangelist\, Hartford City (Bulletin to Calenda
+ r)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LAF-4-lit2dfeb8-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Hartford Cit
+ y\, IN
+DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, pag
+ e 1. https://files.ecatholic.com/17806/bulletins/20261227.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-4-con93093c-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T084500
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Hartford Cit
+ y\, IN
+DESCRIPTION:Epiphany of the Lord.\nSource: Holy Family family bulletin\, 
+ Dec 27\, 2026\, page 1. https://files.ecatholic.com/17806/bulletins/2026
+ 1227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

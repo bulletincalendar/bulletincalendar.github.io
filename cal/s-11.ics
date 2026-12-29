@@ -24,8 +24,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:S-11-youafc085-20270104@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:HighSchoolers of the Well at All Saints
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T203000
+LOCATION:AS Youth Room\, All Saints\, 8939 Montgomery Rd\, Cincinnati\, O
+ H 45236
+DESCRIPTION:Help plan the Celebrate Life Event.\nSource: St. Paul the Apo
+ stle family bulletin\, Jan 3\, 2027\, page 10. https://bulletins.discove
+ rmass.com/download.php?bulletin=fPCbrDsywaGGXzUQfrFhHQsjp9Mx8N5TpcMXdWQx
+ f7HERFRBq0ZvAug6bqy0Y1JT6b8K24htIFpPoP7TyP6jA%2B5FTYT3ew5NksYwGRE3Mao%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:S-11-eve16d607-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Men's Basketball at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
@@ -39,7 +53,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-eve81e70b-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Worship Commission at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -52,8 +66,22 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
  GRE3Mao%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:S-11-evecbf979-20270106@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Scouts Meeting at All Saints
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+LOCATION:AS PC 6\, All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 4523
+ 6
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul the Apostle family bulletin\, Jan 3\, 2027\, page 5. https://bulleti
+ ns.discovermass.com/download.php?bulletin=fPCbrDsywaGGXzUQfrFhHQsjp9Mx8N
+ 5TpcMXdWQxf7HERFRBq0ZvAug6bqy0Y1JT6b8K24htIFpPoP7TyP6jA%2B5FTYT3ew5NksYw
+ GRE3Mao%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:S-11-eved79319-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Booster Meeting at All Saints
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
@@ -66,8 +94,22 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
  GRE3Mao%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:S-11-feld5366c-20270109@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Father's Team at St. Vincent Ferrer
+DTSTART;TZID=America/New_York:20270109T080000
+DTEND;TZID=America/New_York:20270109T090000
+LOCATION:SVF Jaspers Room\, St. Vincent Ferrer\, 7754 Montgomery Rd\, Cin
+ cinnati\, OH 45236
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul the Apostle family bulletin\, Jan 3\, 2027\, page 5. https://bulleti
+ ns.discovermass.com/download.php?bulletin=fPCbrDsywaGGXzUQfrFhHQsjp9Mx8N
+ 5TpcMXdWQxf7HERFRBq0ZvAug6bqy0Y1JT6b8K24htIFpPoP7TyP6jA%2B5FTYT3ew5NksYw
+ GRE3Mao%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:S-11-evec54a2a-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:MFC Meeting at All Saints
 DTSTART;TZID=America/New_York:20270110T130000
 DTEND;TZID=America/New_York:20270110T140000
@@ -81,7 +123,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-eve6fd477-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Women's Volleyball at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270110T190000
 DTEND;TZID=America/New_York:20270110T200000
@@ -95,7 +137,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-eveb91b4c-20270124@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Celebrate Life Event at All Saints
 DTSTART;TZID=America/New_York:20270124T120000
 DTEND;TZID=America/New_York:20270124T150000
@@ -110,7 +152,7 @@ DESCRIPTION:Family-friendly\; Rosary for Life\, Adoration\, rain or shine
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-fel817c6c-20270129@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:SVF PTO Spaghetti Dinner at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270129T170000
 DTEND;TZID=America/New_York:20270129T200000
@@ -125,7 +167,7 @@ DESCRIPTION:Tickets include dinner\; raffle\; email svfspaghettidinner@gm
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-eve14fdea-20270131@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Catholic Schools Week
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -138,7 +180,7 @@ DESCRIPTION:Runs through Feb 6\; details to follow.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit1a11c7-20270125@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Patronal Feast Day Mass and Light Reception at All Saints
 DTSTART;TZID=America/New_York:20270125T180000
 DTEND;TZID=America/New_York:20270125T190000
@@ -153,7 +195,7 @@ DESCRIPTION:Family patronal feast of St. Paul\; special Mass.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit17917b-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at All Saints
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -167,7 +209,7 @@ DESCRIPTION:Thursday evening Mass\, December 31.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit3d04b5-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -181,7 +223,7 @@ DESCRIPTION:Thursday evening Mass\, December 31.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit65baf2-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at All Saints
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -195,7 +237,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit21f0ae-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -209,7 +251,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Donation Deadline for 2026 Tax Year
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -223,7 +265,7 @@ DESCRIPTION:Gifts received by December 31 count for 2026.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-dea6d1ce9-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:End-of-Year School Donations Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -237,7 +279,7 @@ DESCRIPTION:Donate by December 31 to count for 2026 taxes.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-cone37495-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at All Saints
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
@@ -251,7 +293,7 @@ DESCRIPTION:Source: St. Paul the Apostle family bulletin\, Jan 3\, 2027\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-conb2a462-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T163000
@@ -265,7 +307,7 @@ DESCRIPTION:Or by appointment.\nSource: St. Paul the Apostle family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-adod2568a-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at All Saints
 DTSTART;TZID=America/New_York:20261229T071500
 DTEND;TZID=America/New_York:20261229T170000
@@ -279,7 +321,7 @@ DESCRIPTION:Source: St. Paul the Apostle family bulletin\, Jan 3\, 2027\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-ado1dd34a-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T120000
@@ -290,53 +332,5 @@ DESCRIPTION:Source: St. Paul the Apostle family bulletin\, Jan 3\, 2027\,
  sywaGGXzUQfrFhHQsjp9Mx8N5TpcMXdWQxf7HERFRBq0ZvAug6bqy0Y1JT6b8K24htIFpPoP
  7TyP6jA%2B5FTYT3ew5NksYwGRE3Mao%3D\nUnofficial. Check the bulletin befor
  e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-11-you13bfdc-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:HighSchoolers of the Well at All Saints
-DTSTART;TZID=America/New_York:20270104T190000
-DTEND;TZID=America/New_York:20270104T203000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270117T045959Z
-LOCATION:AS Youth Room\, All Saints\, 8939 Montgomery Rd\, Cincinnati\, O
- H 45236
-DESCRIPTION:Help plan the Celebrate Life Event.\nListed on this weekday i
- n more than one week\, so shown weekly.\nSource: St. Paul the Apostle fa
- mily bulletin\, Jan 3\, 2027\, page 10. https://bulletins.discovermass.c
- om/download.php?bulletin=fPCbrDsywaGGXzUQfrFhHQsjp9Mx8N5TpcMXdWQxf7HERFR
- Bq0ZvAug6bqy0Y1JT6b8K24htIFpPoP7TyP6jA%2B5FTYT3ew5NksYwGRE3Mao%3D\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-11-evebec6b8-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Scouts Meeting at All Saints
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270117T045959Z
-LOCATION:AS PC 6\, All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 4523
- 6
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Paul the
-  Apostle family bulletin\, Jan 3\, 2027\, page 5. https://bulletins.disc
- overmass.com/download.php?bulletin=fPCbrDsywaGGXzUQfrFhHQsjp9Mx8N5TpcMXd
- WQxf7HERFRBq0ZvAug6bqy0Y1JT6b8K24htIFpPoP7TyP6jA%2B5FTYT3ew5NksYwGRE3Mao
- %3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-11-felfa3534-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Father's Team at St. Vincent Ferrer
-DTSTART;TZID=America/New_York:20270102T080000
-DTEND;TZID=America/New_York:20270102T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270117T045959Z
-LOCATION:SVF Jaspers Room\, St. Vincent Ferrer\, 7754 Montgomery Rd\, Cin
- cinnati\, OH 45236
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Paul the
-  Apostle family bulletin\, Jan 3\, 2027\, page 5. https://bulletins.disc
- overmass.com/download.php?bulletin=fPCbrDsywaGGXzUQfrFhHQsjp9Mx8N5TpcMXd
- WQxf7HERFRBq0ZvAug6bqy0Y1JT6b8K24htIFpPoP7TyP6jA%2B5FTYT3ew5NksYwGRE3Mao
- %3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

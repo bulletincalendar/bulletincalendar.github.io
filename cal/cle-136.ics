@@ -24,8 +24,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:CLE-136-evef7c45f-20270213@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Men's One-Day Retreat: Come Holy Spirit!
+DTSTART;TZID=America/New_York:20270213T080000
+DTEND;TZID=America/New_York:20270213T143000
+LOCATION:St. Mary\, Chardon
+DESCRIPTION:Free-will offering $15\; register by email garyWburling@gmail
+ .com.\nSource: St. Mary\, Painesville family bulletin\, Jan 3\, 2027\, p
+ age 3. https://bulletins.discovermass.com/download.php?bulletin=lyB87fU4
+ Jj9YVA0gyoGVqcZuBuAen3cRrk8e9xVcpyH5Sz281gEnwcUxtaMhdIt1iKqCAM8QLAluK%2B
+ Gd91Jb%2FQN7R2R5zYvrUbjUvWBqk5Y%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:CLE-136-lit87fdec-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -39,7 +53,7 @@ DESCRIPTION:Holiday office closed Dec 31 and Jan 1.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-136-lita16166-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass (Spanish) at St. Mary
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T210000
@@ -53,7 +67,7 @@ DESCRIPTION:New Year's Eve Spanish Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-136-lit40f6df-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:6:45 AM Mass Canceled at St. Mary
 DTSTART;TZID=America/New_York:20261231T064500
 DTEND;TZID=America/New_York:20261231T074500
@@ -67,7 +81,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-136-lit54f46a-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -78,76 +92,5 @@ DESCRIPTION:Holy day Mass\; office closed Jan 1.\nEnd time not printed\,
  p?bulletin=4id8oVaZKXw5GoTw7NwsFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNc
  jJTPOcj8HBSIcsOAWZRxa6BlIedjFOHg8GCyp1X2igimOo%3D\nUnofficial. Check the
   bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-litd01693-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Epiphany Mass at St. Mary
-DTSTART;TZID=America/New_York:20270103T080000
-DTEND;TZID=America/New_York:20270103T090000
-LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Mary\, Painesville family bulletin\, Dec 27\, 2026\, page
-  3. https://bulletins.discovermass.com/download.php?bulletin=4id8oVaZKXw
- 5GoTw7NwsFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNcjJTPOcj8HBSIcsOAWZRxa6
- BlIedjFOHg8GCyp1X2igimOo%3D\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-lit9810e8-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Epiphany Mass at St. Mary
-DTSTART;TZID=America/New_York:20270103T100000
-DTEND;TZID=America/New_York:20270103T110000
-LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Mary\, Painesville family bulletin\, Dec 27\, 2026\, page
-  3. https://bulletins.discovermass.com/download.php?bulletin=4id8oVaZKXw
- 5GoTw7NwsFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNcjJTPOcj8HBSIcsOAWZRxa6
- BlIedjFOHg8GCyp1X2igimOo%3D\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-litbf0e12-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Epiphany Mass at St. Mary
-DTSTART;TZID=America/New_York:20270103T120000
-DTEND;TZID=America/New_York:20270103T130000
-LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Mary\, Painesville family bulletin\, Dec 27\, 2026\, page
-  3. https://bulletins.discovermass.com/download.php?bulletin=4id8oVaZKXw
- 5GoTw7NwsFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNcjJTPOcj8HBSIcsOAWZRxa6
- BlIedjFOHg8GCyp1X2igimOo%3D\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-lita652e7-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Epiphany Mass at St. Mary
-DTSTART;TZID=America/New_York:20270103T180000
-DTEND;TZID=America/New_York:20270103T190000
-LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Mary\, Painesville family bulletin\, Dec 27\, 2026\, page
-  3. https://bulletins.discovermass.com/download.php?bulletin=4id8oVaZKXw
- 5GoTw7NwsFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNcjJTPOcj8HBSIcsOAWZRxa6
- BlIedjFOHg8GCyp1X2igimOo%3D\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-eveb8b90f-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Clothing Room Volunteers at St. Mary
-DTSTART;TZID=America/New_York:20270102T090000
-DTEND;TZID=America/New_York:20270102T120000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-LOCATION:St. Mother Teresa Clothing Room\, St. Mary\, St. Mary\, Painesvi
- lle\, OH
-DESCRIPTION:Volunteers needed\; clothing room full\, no donations.\nSourc
- e: St. Mary\, Painesville family bulletin\, Dec 27\, 2026\, page 3. http
- s://bulletins.discovermass.com/download.php?bulletin=4id8oVaZKXw5GoTw7Nw
- sFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNcjJTPOcj8HBSIcsOAWZRxa6BlIedjFO
- Hg8GCyp1X2igimOo%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

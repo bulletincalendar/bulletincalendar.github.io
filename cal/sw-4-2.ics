@@ -24,8 +24,34 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:SW-4-eve7c6c5b-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Bingo at St. Lawrence
+DTSTART;TZID=America/New_York:20270103T133000
+DTEND;TZID=America/New_York:20270103T143000
+LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn Bosco family bulletin\, Jan 3\, 2027\, page 6. https://bulletins.dis
+ covermass.com/download.php?bulletin=0JthQyKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2
+ BWkl6BaUTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuISxppK%2FdeuZulC2a6
+ BJsEKJSjo%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-4-evec32ab2-20270104@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Bingo at St. Lawrence
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn Bosco family bulletin\, Jan 3\, 2027\, page 6. https://bulletins.dis
+ covermass.com/download.php?bulletin=0JthQyKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2
+ BWkl6BaUTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuISxppK%2FdeuZulC2a6
+ BJsEKJSjo%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SW-4-you690c12-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:SJB Youth Group Meeting
 DTSTART;TZID=America/New_York:20270110T100000
 DTEND;TZID=America/New_York:20270110T120000
@@ -37,8 +63,21 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Jan 3\, 2027\, page
  ore you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:SW-4-eve0dd0d4-20270110@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Bingo at St. Lawrence
+DTSTART;TZID=America/New_York:20270110T133000
+DTEND;TZID=America/New_York:20270110T143000
+LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn Bosco family bulletin\, Jan 3\, 2027\, page 6. https://bulletins.dis
+ covermass.com/download.php?bulletin=0JthQyKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2
+ BWkl6BaUTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuISxppK%2FdeuZulC2a6
+ BJsEKJSjo%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SW-4-evea3aaa0-20270115@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:8Th-Grade Confirmandi Retreat
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -52,7 +91,7 @@ DESCRIPTION:Pray for Confirmandi retreat at the Cathedral.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-dea0ff3aa-20270118@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:RSVP Deadline for Date Night
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -66,7 +105,7 @@ DESCRIPTION:Call 513-921-9200 ext 151 or email gyuellig@wscatholic.org.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-eve433aeb-20270131@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Open House for New Families
 DTSTART;TZID=America/New_York:20270131T100000
 DTEND;TZID=America/New_York:20270131T120000
@@ -79,7 +118,7 @@ DESCRIPTION:Grades PreK-8 families welcome.\nSource: St. John Bosco famil
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-lit80f91b-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Candlelight Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
@@ -93,7 +132,7 @@ DESCRIPTION:Christmas season Mass\, new time.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-litbf5b90-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -107,7 +146,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-con3ac6ea-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20261229T123000
 DTEND;TZID=America/New_York:20261229T130000
@@ -121,7 +160,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-con212692-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T160000
@@ -135,7 +174,7 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Jan 3\, 2027\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-conf17de7-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20270101T123000
 DTEND;TZID=America/New_York:20270101T130000
@@ -150,7 +189,7 @@ DESCRIPTION:First Friday of the month.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-cone63bbc-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
@@ -164,7 +203,7 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Jan 3\, 2027\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-adoe3b7ea-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Lawrence
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T170000
@@ -175,35 +214,5 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Jan 3\, 2027\, page
  m%2FTVMa%2FXd9GiFCAPvTx%2BWkl6BaUTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd
  %2B5cuISxppK%2FdeuZulC2a6BJsEKJSjo%3D\nUnofficial. Check the bulletin be
  fore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-4-eve4747df-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Bingo at St. Lawrence
-DTSTART;TZID=America/New_York:20270103T133000
-DTEND;TZID=America/New_York:20270103T143000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270117T045959Z
-LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. John Bos
- co family bulletin\, Jan 3\, 2027\, page 6. https://bulletins.discoverma
- ss.com/download.php?bulletin=0JthQyKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2BWkl6Ba
- UTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuISxppK%2FdeuZulC2a6BJsEKJS
- jo%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-4-eve94087b-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Bingo at St. Lawrence
-DTSTART;TZID=America/New_York:20270104T190000
-DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270117T045959Z
-LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. John Bos
- co family bulletin\, Jan 3\, 2027\, page 6. https://bulletins.discoverma
- ss.com/download.php?bulletin=0JthQyKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2BWkl6Ba
- UTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuISxppK%2FdeuZulC2a6BJsEKJS
- jo%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

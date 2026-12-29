@@ -8,31 +8,31 @@ X-WR-CALNAME:St. Teresa of Avila Catholic Student Center (Bulletin to Cal
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-45-dea7fe7fe-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:2026 Donations Deadline at St. Teresa of Avila Catholic Student C
  enter
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 LOCATION:St. Teresa of Avila Catholic Student Center\, St. Teresa of Avil
- a Catholic Student Center\, Valparaiso\, OH
+ a Catholic Student Center\, Valparaiso\, IN
 DESCRIPTION:All 2026 donations must be received.\nNo time printed.\nSourc
  e: St. Teresa of Avila Catholic Student Center family bulletin\, Dec 27\
  , 2026\, page 3. https://bulletins.discovermass.com/download.php?bulleti
@@ -42,13 +42,13 @@ DESCRIPTION:All 2026 donations must be received.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-45-lit6b075a-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Teresa of Avila Catholic S
  tudent Center
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 LOCATION:St. Teresa of Avila Catholic Student Center\, St. Teresa of Avil
- a Catholic Student Center\, Valparaiso\, OH
+ a Catholic Student Center\, Valparaiso\, IN
 DESCRIPTION:From the Dec 20 bulletin.\nNo time printed.\nSource: St. Tere
  sa of Avila Catholic Student Center family bulletin\, Dec 27\, 2026. htt
  ps://bulletins.discovermass.com/download.php?bulletin=ZVjjFQjhYUzCs4YL%2
@@ -58,13 +58,13 @@ DESCRIPTION:From the Dec 20 bulletin.\nNo time printed.\nSource: St. Tere
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-45-litcf7568-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Teresa of Avila Catholic Student
   Center
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
+DTSTART;TZID=America/Chicago:20270101T090000
+DTEND;TZID=America/Chicago:20270101T100000
 LOCATION:St. Teresa of Avila Catholic Student Center\, St. Teresa of Avil
- a Catholic Student Center\, Valparaiso\, OH
+ a Catholic Student Center\, Valparaiso\, IN
 DESCRIPTION:From the Dec 20 bulletin.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: St. Teresa of Avila Catholic Student Center family
   bulletin\, Dec 27\, 2026. https://bulletins.discovermass.com/download.p
@@ -74,13 +74,13 @@ DESCRIPTION:From the Dec 20 bulletin.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-45-con9d28d2-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Teresa of Avila Catholic Student Center
-DTSTART;TZID=America/New_York:20261229T183000
-DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20261229T183000
+DTEND;TZID=America/Chicago:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T055959Z
 LOCATION:St. Teresa of Avila Catholic Student Center\, St. Teresa of Avil
- a Catholic Student Center\, Valparaiso\, OH
+ a Catholic Student Center\, Valparaiso\, IN
 DESCRIPTION:Source: St. Teresa of Avila Catholic Student Center family bu
  lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
  load.php?bulletin=ZVjjFQjhYUzCs4YL%2Fuh09%2BcRbDaDRBkdB2ouqY%2B25qtlPyiE
@@ -89,13 +89,13 @@ DESCRIPTION:Source: St. Teresa of Avila Catholic Student Center family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-45-conf9923d-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Teresa of Avila Catholic Student Center
-DTSTART;TZID=America/New_York:20261230T163000
-DTEND;TZID=America/New_York:20261230T170000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20261230T163000
+DTEND;TZID=America/Chicago:20261230T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T055959Z
 LOCATION:St. Teresa of Avila Catholic Student Center\, St. Teresa of Avil
- a Catholic Student Center\, Valparaiso\, OH
+ a Catholic Student Center\, Valparaiso\, IN
 DESCRIPTION:Source: St. Teresa of Avila Catholic Student Center family bu
  lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
  load.php?bulletin=ZVjjFQjhYUzCs4YL%2Fuh09%2BcRbDaDRBkdB2ouqY%2B25qtlPyiE
@@ -104,13 +104,13 @@ DESCRIPTION:Source: St. Teresa of Avila Catholic Student Center family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-45-con30ab44-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Teresa of Avila Catholic Student Center
-DTSTART;TZID=America/New_York:20270102T143000
-DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20270102T143000
+DTEND;TZID=America/Chicago:20270102T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T055959Z
 LOCATION:St. Teresa of Avila Catholic Student Center\, St. Teresa of Avil
- a Catholic Student Center\, Valparaiso\, OH
+ a Catholic Student Center\, Valparaiso\, IN
 DESCRIPTION:Source: St. Teresa of Avila Catholic Student Center family bu
  lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
  load.php?bulletin=ZVjjFQjhYUzCs4YL%2Fuh09%2BcRbDaDRBkdB2ouqY%2B25qtlPyiE
@@ -119,14 +119,14 @@ DESCRIPTION:Source: St. Teresa of Avila Catholic Student Center family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-45-adob2e807-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Teresa of Avila Catholic Student Center
-DTSTART;TZID=America/New_York:20261229T060000
-DTEND;TZID=America/New_York:20261229T220000
-RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20261229T060000
+DTEND;TZID=America/Chicago:20261229T220000
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH;UNTIL=20270328T055959Z
 LOCATION:Adoration Chapel (Second Floor)\, St. Teresa of Avila Catholic S
  tudent Center\, St. Teresa of Avila Catholic Student Center\, Valparaiso
- \, OH
+ \, IN
 DESCRIPTION:Source: St. Teresa of Avila Catholic Student Center family bu
  lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
  load.php?bulletin=ZVjjFQjhYUzCs4YL%2Fuh09%2BcRbDaDRBkdB2ouqY%2B25qtlPyiE
@@ -135,14 +135,14 @@ DESCRIPTION:Source: St. Teresa of Avila Catholic Student Center family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-45-ado3ab578-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Teresa of Avila Catholic Student Center
-DTSTART;TZID=America/New_York:20270101T060000
-DTEND;TZID=America/New_York:20270101T230000
-RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20270101T060000
+DTEND;TZID=America/Chicago:20270101T230000
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270328T055959Z
 LOCATION:Adoration Chapel (Second Floor)\, St. Teresa of Avila Catholic S
  tudent Center\, St. Teresa of Avila Catholic Student Center\, Valparaiso
- \, OH
+ \, IN
 DESCRIPTION:Source: St. Teresa of Avila Catholic Student Center family bu
  lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
  load.php?bulletin=ZVjjFQjhYUzCs4YL%2Fuh09%2BcRbDaDRBkdB2ouqY%2B25qtlPyiE
@@ -151,13 +151,13 @@ DESCRIPTION:Source: St. Teresa of Avila Catholic Student Center family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-45-litb2e07d-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Daily Rosary at St. Teresa of Avila Catholic Student Center
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 RRULE:FREQ=WEEKLY;BYDAY=MO,WE,TH;UNTIL=20270327
 LOCATION:Church\, St. Teresa of Avila Catholic Student Center\, St. Teres
- a of Avila Catholic Student Center\, Valparaiso\, OH
+ a of Avila Catholic Student Center\, Valparaiso\, IN
 DESCRIPTION:Said after weekday Masses\; all invited.\nNo time printed.\nS
  ource: St. Teresa of Avila Catholic Student Center family bulletin\, Dec
   27\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bul
@@ -167,13 +167,13 @@ DESCRIPTION:Said after weekday Masses\; all invited.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-45-lit0e7098-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Men's Rosary at St. Teresa of Avila Catholic Student Center
-DTSTART;TZID=America/New_York:20261231T193000
-DTEND;TZID=America/New_York:20261231T203000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20261231T193000
+DTEND;TZID=America/Chicago:20261231T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T055959Z
 LOCATION:Avila Hall\, St. Teresa of Avila Catholic Student Center\, St. T
- eresa of Avila Catholic Student Center\, Valparaiso\, OH
+ eresa of Avila Catholic Student Center\, Valparaiso\, IN
 DESCRIPTION:In person or via Zoom.\nEnd time not printed\, so it is set t
  o 1 hour.\nSource: St. Teresa of Avila Catholic Student Center family bu
  lletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/down

@@ -24,8 +24,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:SW-7-eve2e6405-20261230@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Bingo at St. Martin of Tours
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T220000
+LOCATION:St. Martin of Tours\, 3720 St Martins Pl\, Cincinnati\, OH 45211
+DESCRIPTION:Fr. Mick Hall.\nSource: Most Holy Eucharist family bulletin\,
+  Dec 27\, 2026\, page 10. https://files.ecatholic.com/34200/bulletins/20
+ 261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SW-7-litc8ef32-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Martin of Tours
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -37,7 +48,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-fel20f2b9-20270118@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Tender Mercies Dinner
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -49,7 +60,7 @@ DESCRIPTION:Captained by Lou and JoAnn Schapker family.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-eve80e4d0-20270211@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Reboot with Chris Stefanick
 DTSTART;TZID=America/New_York:20270211T190000
 DTEND;TZID=America/New_York:20270211T200000
@@ -61,7 +72,7 @@ DESCRIPTION:Two-hour event\; tickets on sale now.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-you01b12b-20270212@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Westside Catholic Youth Retreat
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -73,7 +84,7 @@ DESCRIPTION:Registration open\; Feb 12-14 high school retreat.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Year-End Giving Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -85,7 +96,7 @@ DESCRIPTION:Donations must be received by Dec 31 for 2026.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-eve61b19c-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Rosary at St. Martin of Tours
 DTSTART;TZID=America/New_York:20270104T073000
 DTEND;TZID=America/New_York:20270104T083000
@@ -99,7 +110,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-eve0c8a20-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Divine Mercy Chaplet at St. Martin of Tours
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -113,7 +124,7 @@ DESCRIPTION:After 8:00 a.m. Mass.\nNo time printed.\nSource: Most Holy Eu
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-eve6df32c-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Rosary at St. Martin of Tours
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -124,18 +135,5 @@ DESCRIPTION:After 9:00 a.m. Mass.\nNo time printed.\nSource: Most Holy Eu
  charist family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholi
  c.com/34200/bulletins/20261227.pdf\nUnofficial. Check the bulletin befor
  e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-eve3517a9-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Bingo at St. Martin of Tours
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T220000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
-LOCATION:St. Martin of Tours\, 3720 St Martins Pl\, Cincinnati\, OH 45211
-DESCRIPTION:Fr. Mick Hall.\nListed on this weekday in more than one week\
- , so shown weekly.\nSource: Most Holy Eucharist family bulletin\, Dec 27
- \, 2026\, page 10. https://files.ecatholic.com/34200/bulletins/20261227.
- pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

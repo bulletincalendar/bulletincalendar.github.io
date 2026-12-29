@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-15-lit207d88-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Eve Mass at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261231T060000
 DTEND;TZID=America/New_York:20261231T070000
@@ -37,7 +37,7 @@ DESCRIPTION:Parish office closed.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-lit80e16a-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Eve Mass at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261231T113000
 DTEND;TZID=America/New_York:20261231T123000
@@ -49,7 +49,7 @@ DESCRIPTION:Parish office closed.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-lit49b636-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Day Mass at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T080000
@@ -61,7 +61,7 @@ DESCRIPTION:Holy day Mass\; parish office closed.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-litcc37d5-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Day Mass at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -74,7 +74,7 @@ DESCRIPTION:Holy day Mass with music\; parish office closed.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-eveacc6ec-20270108@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Men's Spirituality Group at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270108T120000
 DTEND;TZID=America/New_York:20270108T130000
@@ -87,7 +87,7 @@ DESCRIPTION:Meets every other Friday.\nSource: Jesuit Parish Family famil
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-deadec561-20270111@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Winter Retreat Registration Deadline at St. Francis Xavier
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -99,7 +99,7 @@ DESCRIPTION:Scan QR code to register.\nNo time printed.\nSource: Jesuit P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-eve139487-20270119@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Love in Action: Catholic Social Teaching 101 at St. Francis Xavie
  r
 DTSTART;TZID=America/New_York:20270119T190000
@@ -113,7 +113,7 @@ DESCRIPTION:Part 1 of 3-part series\; Zoom link by email.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-eve5803d8-20270122@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Parish Family Winter Retreat at St. Robert Bellarmine
 DTSTART;TZID=America/New_York:20270122T190000
 DTEND;TZID=America/New_York:20270122T203000
@@ -126,7 +126,7 @@ DESCRIPTION:Welcomes Church of the Resurrection members.\nSource: Jesuit
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-evedc6198-20270123@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Parish Family Winter Retreat at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270123T083000
 DTEND;TZID=America/New_York:20270123T150000
@@ -138,8 +138,21 @@ DESCRIPTION:Saturday retreat day\; register by Jan 11.\nSource: Jesuit Pa
  letin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:S-15-felc45aed-20270202@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Book Club at St. Francis Xavier
+DTSTART;TZID=America/New_York:20270202T143000
+DTEND;TZID=America/New_York:20270202T153000
+LOCATION:Parish Center\, St. Francis Xavier\, 611 Sycamore St\, Cincinnat
+ i\, OH 45202
+DESCRIPTION:Discussing The Ghosts of Eden Park.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Jesuit Parish Family family bulletin\, D
+ ec 27\, 2026\, page 3. https://stxchurch.org/wp-content/uploads/2026/12/
+ 2026-12-27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:S-15-lit78835a-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:World Day of Peace Mass
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -151,7 +164,7 @@ DESCRIPTION:With Fr. Damian\; reception follows.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-ado37f9ed-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T130000
@@ -163,7 +176,7 @@ DESCRIPTION:Monday through Friday.\nSource: Jesuit Parish Family family b
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-con9b303f-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270102T110000
 DTEND;TZID=America/New_York:20270102T120000
@@ -176,7 +189,7 @@ DESCRIPTION:Saturday confession only.\nSource: Jesuit Parish Family famil
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-adof7f48d-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:First Tuesday Adoration and Benediction at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270105T173000
 DTEND;TZID=America/New_York:20270105T183000
@@ -190,7 +203,7 @@ DESCRIPTION:Confession available throughout the hour\; Jan 5 first.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-con6dec14-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T130000
@@ -199,20 +212,5 @@ LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
 DESCRIPTION:During noon Adoration.\nSource: Jesuit Parish Family family b
  ulletin\, Dec 27\, 2026\, page 1. https://stxchurch.org/wp-content/uploa
  ds/2026/12/2026-12-27.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-15-fel29fd8a-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Book Club at St. Francis Xavier
-DTSTART;TZID=America/New_York:20261229T143000
-DTEND;TZID=America/New_York:20261229T153000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
-LOCATION:Parish Center\, St. Francis Xavier\, 611 Sycamore St\, Cincinnat
- i\, OH 45202
-DESCRIPTION:Discussing The Ghosts of Eden Park.\nListed on this weekday i
- n more than one week\, so shown weekly.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Jesuit Parish Family family bulletin\, Dec 27\,
-  2026\, page 3. https://stxchurch.org/wp-content/uploads/2026/12/2026-12
- -27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

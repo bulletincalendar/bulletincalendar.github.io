@@ -24,20 +24,76 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:COL-38-evedf1415-20270113@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Women's Evening Bible Study at St. Dominic
+DTSTART;TZID=America/New_York:20270113T180000
+DTEND;TZID=America/New_York:20270113T193000
+LOCATION:Zoom\, St. Dominic\, St. Dominic\, Columbus\, OH
+DESCRIPTION:Zoom only in January and February.\nSource: St. Dominic famil
+ y bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/33738/bu
+ lletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-38-eve9b3778-20270127@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Women's Evening Bible Study at St. Dominic
+DTSTART;TZID=America/New_York:20270127T180000
+DTEND;TZID=America/New_York:20270127T193000
+LOCATION:Zoom\, St. Dominic\, St. Dominic\, Columbus\, OH
+DESCRIPTION:Zoom only in January and February.\nSource: St. Dominic famil
+ y bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/33738/bu
+ lletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-38-eved75bca-20270210@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Women's Evening Bible Study at St. Dominic
+DTSTART;TZID=America/New_York:20270210T180000
+DTEND;TZID=America/New_York:20270210T193000
+LOCATION:Zoom\, St. Dominic\, St. Dominic\, Columbus\, OH
+DESCRIPTION:Zoom only in January and February.\nSource: St. Dominic famil
+ y bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/33738/bu
+ lletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-38-eve164e8a-20270224@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Women's Evening Bible Study at St. Dominic
+DTSTART;TZID=America/New_York:20270224T180000
+DTEND;TZID=America/New_York:20270224T193000
+LOCATION:Zoom\, St. Dominic\, St. Dominic\, Columbus\, OH
+DESCRIPTION:Zoom only in January and February.\nSource: St. Dominic famil
+ y bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/33738/bu
+ lletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-38-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Catholic Man of the Year Nominations Due
+DTSTAMP:20261229T134453Z
+SUMMARY:Catholic Man of the Year Nominations Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-LOCATION:Online Nomination Form
-DESCRIPTION:Nominations accepted through December 31\, 2026.\nNo time pri
- nted.\nSource: St. Dominic family bulletin\, Dec 27\, 2026\, page 2. htt
- ps://files.ecatholic.com/33738/bulletins/20261227.pdf\nUnofficial. Check
-  the bulletin before you go.
+LOCATION:Online
+DESCRIPTION:Nominations at catholicmensministry.com/cmlc.\nNo time printe
+ d.\nSource: St. Dominic family bulletin\, Jan 3\, 2027\, page 2. https:/
+ /files.ecatholic.com/33738/bulletins/20270103.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-38-eve5c0d50-20270205@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Catholic Man of the Year Luncheon
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+LOCATION:Columbus St. Patrick Church\, 280 N. Grant Avenue
+DESCRIPTION:Bishop Earl Fernandes awards 2027 Catholic Man of the Year.\n
+ No time printed.\nSource: St. Dominic family bulletin\, Jan 3\, 2027\, p
+ age 2. https://files.ecatholic.com/33738/bulletins/20270103.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-38-lit5f80d7-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Eve Mass at St. Dominic
 DTSTART;TZID=America/New_York:20261231T220000
 DTEND;TZID=America/New_York:20261231T230000
@@ -49,7 +105,7 @@ DESCRIPTION:Thursday Mass\, December 31.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-38-lit2e4782-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Day Mass at St. Dominic
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -60,41 +116,56 @@ DESCRIPTION:Friday Mass\, January 1.\nEnd time not printed\, so it is set
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-38-fel38c0a7-20270205@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Catholic Man of the Year Luncheon
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-LOCATION:St. Patrick Church\, 280 N. Grant Avenue\, Columbus
-DESCRIPTION:Bishop Fernandes awards 2027 Catholic Man of the Year.\nNo ti
- me printed.\nSource: St. Dominic family bulletin\, Dec 27\, 2026\, page 
- 2. https://files.ecatholic.com/33738/bulletins/20261227.pdf\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-38-adoe8b26d-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Adoration and Confession at St. Dominic
+DTSTAMP:20261229T134453Z
+SUMMARY:Adoration at St. Dominic
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327
 LOCATION:St. Dominic\, St. Dominic\, Columbus\, OH
-DESCRIPTION:After 10am Mass until noon.\nNo time printed.\nSource: St. Do
- minic family bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.
- com/33738/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
- you go.
+DESCRIPTION:After 10am Mass until 12 noon.\nNo time printed.\nSource: St.
+  Dominic family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholi
+ c.com/33738/bulletins/20270103.pdf\nUnofficial. Check the bulletin befor
+ e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-38-eve7a3de9-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Women's Evening Bible Study
-DTSTART;TZID=America/New_York:20261230T180000
-DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270225T045959Z
-LOCATION:Zoom
-DESCRIPTION:The Bible in 52 Weeks\, via Zoom.\nListed on this weekday in 
- more than one week\, so shown weekly.\nSource: St. Dominic family bullet
- in\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/33738/bulletins
- /20261227.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-38-con4db7ca-20270205@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession at St. Dominic
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327
+EXDATE;VALUE=DATE:20270101
+LOCATION:St. Dominic\, St. Dominic\, Columbus\, OH
+DESCRIPTION:After 10am Mass until 12 noon.\nNo time printed.\nSource: St.
+  Dominic family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholi
+ c.com/33738/bulletins/20270103.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-38-lita2692c-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mass at St. Dominic
+DTSTART;TZID=America/New_York:20270103T130000
+DTEND;TZID=America/New_York:20270103T140000
+RRULE:FREQ=MONTHLY;BYDAY=1SU,3SU;UNTIL=20270328T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Columbus\, OH
+DESCRIPTION:Cameroon\, 1st & 3rd Sun only.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Dominic family bulletin\, Jan 3\, 2027. h
+ ttps://files.ecatholic.com/33738/bulletins/20270103.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-38-lit799c9a-20270110@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mass at St. Dominic
+DTSTART;TZID=America/New_York:20270110T130000
+DTEND;TZID=America/New_York:20270110T140000
+RRULE:FREQ=MONTHLY;BYDAY=2SU,4SU;UNTIL=20270328T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Columbus\, OH
+DESCRIPTION:French\, 2nd & 4th Sun only.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Dominic family bulletin\, Jan 3\, 2027. htt
+ ps://files.ecatholic.com/33738/bulletins/20270103.pdf\nUnofficial. Check
+  the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

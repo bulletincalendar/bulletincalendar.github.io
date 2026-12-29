@@ -7,29 +7,29 @@ X-WR-CALNAME:St. Mark (Bulletin to Calendar)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-23-litf06246-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Michael
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Michael\, St. Michael\, Cannelton\, OH
+DTSTART;TZID=America/Chicago:20261231T160000
+DTEND;TZID=America/Chicago:20261231T170000
+LOCATION:St. Michael\, St. Michael\, Cannelton\, IN
 DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. Mark family bulletin\, Dec 20\, 2026\, page 1. http
  s://irp.cdn-website.com/a29c7199/files/uploaded/Decermber+20-+2026+bulle
@@ -37,11 +37,11 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-lit7ea901-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Mark
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Mark\, St. Mark\, Tell City\, OH
+DTSTART;TZID=America/Chicago:20261231T160000
+DTEND;TZID=America/Chicago:20261231T170000
+LOCATION:St. Mark\, St. Mark\, Tell City\, IN
 DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. Mark family bulletin\, Dec 20\, 2026\, page 1. http
  s://irp.cdn-website.com/a29c7199/files/uploaded/Decermber+20-+2026+bulle
@@ -49,11 +49,11 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-lit970ef3-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Pius V
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T090000
-LOCATION:St. Pius V\, St. Pius V\, Troy\, OH
+DTSTART;TZID=America/Chicago:20270101T080000
+DTEND;TZID=America/Chicago:20270101T090000
+LOCATION:St. Pius V\, St. Pius V\, Troy\, IN
 DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. Mark family bulletin\, Dec 20\, 2026\, page 1. http
  s://irp.cdn-website.com/a29c7199/files/uploaded/Decermber+20-+2026+bulle
@@ -61,12 +61,12 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-23-con257c69-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Mark
-DTSTART;TZID=America/New_York:20270102T154500
-DTEND;TZID=America/New_York:20270102T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-LOCATION:St. Mark\, St. Mark\, Tell City\, OH
+DTSTART;TZID=America/Chicago:20270102T154500
+DTEND;TZID=America/Chicago:20270102T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T055959Z
+LOCATION:St. Mark\, St. Mark\, Tell City\, IN
 DESCRIPTION:Saturday confession.\nSource: St. Mark family bulletin\, Dec 
  20\, 2026\, page 2. https://irp.cdn-website.com/a29c7199/files/uploaded/
  Decermber+20-+2026+bulletin+pdf+for+website.pdf\nUnofficial. Check the b

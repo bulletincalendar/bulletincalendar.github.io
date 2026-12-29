@@ -25,15 +25,72 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-49-lit839225-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Day Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
-LOCATION:Franklin\, St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, F
- ranklin\, OH
-DESCRIPTION:New Year's Day Mass at noon.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page
-  3. https://www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_20
- 26_12_20.pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
+ V
+DESCRIPTION:Friday January 1 Mass.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 1. ht
+ tps://www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_2026_12_
+ 27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-con61da38-20261229@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession at St. Elizabeth Ann Seton
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270327
+LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
+ V
+DESCRIPTION:After weekday Mass or call to schedule.\nNo time printed.\nSo
+ urce: St. Mary family bulletin\, Dec 27\, 2026\, page 3. https://www.pot
+ omachighlandwvcatholic.org/docs/bulletins/Bulletin_2026_12_27.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-lit380e69-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Blessing of Wedding Anniversary Couples at St. Elizabeth Ann Seto
+ n
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270327
+LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
+ V
+DESCRIPTION:Special blessing for couples celebrating anniversaries.\nNo t
+ ime printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3.
+  https://www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_2026_
+ 12_27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-felbd65b5-20270117@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Birthday Sunday at St. Elizabeth Ann Seton
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270327
+LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
+ V
+DESCRIPTION:Stay after service for dessert and conversation.\nNo time pri
+ nted.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3. https:
+ //www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_2026_12_27.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-lit277c80-20270105@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mass at St. Elizabeth Ann Seton
+DTSTART;TZID=America/New_York:20270105T120000
+DTEND;TZID=America/New_York:20270105T130000
+RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270328T045959Z
+LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
+ V
+DESCRIPTION:1st & 3rd Tue only.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026. https://www.po
+ tomachighlandwvcatholic.org/docs/bulletins/Bulletin_2026_12_27.pdf\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

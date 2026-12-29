@@ -7,30 +7,30 @@ X-WR-CALNAME:St. Stanislaus Kostka (Bulletin to Calendar)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-34-lit832d79-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Eve Mass at St. Stanislaus Kostka
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
+DTSTART;TZID=America/Chicago:20261231T160000
+DTEND;TZID=America/Chicago:20261231T170000
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
- OH
+ IN
 DESCRIPTION:Seventh Day within Octave of Nativity\; Father Rakoczy.\nEnd 
  time not printed\, so it is set to 1 hour.\nSource: St. Stanislaus Kostk
  a family bulletin\, Dec 27\, 2026\, page 2. https://ststanschurch.com/wp
@@ -39,12 +39,12 @@ DESCRIPTION:Seventh Day within Octave of Nativity\; Father Rakoczy.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-lit519e17-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Stanislaus Kostka
-DTSTART;TZID=America/New_York:20270101T070000
-DTEND;TZID=America/New_York:20270101T080000
+DTSTART;TZID=America/Chicago:20270101T070000
+DTEND;TZID=America/Chicago:20270101T080000
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
- OH
+ IN
 DESCRIPTION:Int. Health & Blessings for Karen Reeves.\nEnd time not print
  ed\, so it is set to 1 hour.\nSource: St. Stanislaus Kostka family bulle
  tin\, Dec 27\, 2026\, page 2. https://ststanschurch.com/wp-content/uploa
@@ -52,12 +52,12 @@ DESCRIPTION:Int. Health & Blessings for Karen Reeves.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-lit74d498-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Stanislaus Kostka
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
+DTSTART;TZID=America/Chicago:20270101T100000
+DTEND;TZID=America/Chicago:20270101T110000
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
- OH
+ IN
 DESCRIPTION:Intention: For our Parish.\nEnd time not printed\, so it is s
  et to 1 hour.\nSource: St. Stanislaus Kostka family bulletin\, Dec 27\, 
  2026\, page 2. https://ststanschurch.com/wp-content/uploads/2026/12/1227
@@ -65,12 +65,12 @@ DESCRIPTION:Intention: For our Parish.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-eve7383d6-20270115@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Annual Cabin Fever Raffle Night at St. Stanislaus Kostka
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
- OH
+ IN
 DESCRIPTION:Annual raffle night.\nNo time printed.\nSource: St. Stanislau
  s Kostka family bulletin\, Dec 27\, 2026\, page 3. https://ststanschurch
  .com/wp-content/uploads/2026/12/1227059.pdf\nUnofficial. Check the bulle
@@ -78,12 +78,12 @@ DESCRIPTION:Annual raffle night.\nNo time printed.\nSource: St. Stanislau
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-dea175f53-20270115@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:School Enrollment Deadline at St. Stanislaus Kostka
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 LOCATION:School Office\, St. Stanislaus Kostka\, St. Stanislaus Kostka\, 
- Michigan City\, OH
+ Michigan City\, IN
 DESCRIPTION:Second-half enrollment\; Choice Funding if qualified.\nNo tim
  e printed.\nSource: St. Stanislaus Kostka family bulletin\, Dec 27\, 202
  6\, page 5. https://ststanschurch.com/wp-content/uploads/2026/12/1227059
@@ -91,12 +91,12 @@ DESCRIPTION:Second-half enrollment\; Choice Funding if qualified.\nNo tim
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-evef998e7-20270125@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Catholic Schools Week at St. Stanislaus Kostka
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
- OH
+ IN
 DESCRIPTION:Through Jan 29.\nNo time printed.\nSource: St. Stanislaus Kos
  tka family bulletin\, Dec 27\, 2026\, page 5. https://ststanschurch.com/
  wp-content/uploads/2026/12/1227059.pdf\nUnofficial. Check the bulletin b
@@ -104,12 +104,12 @@ DESCRIPTION:Through Jan 29.\nNo time printed.\nSource: St. Stanislaus Kos
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-litf88500-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:9:00 AM Mass Canceled at St. Stanislaus Kostka
-DTSTART;TZID=America/New_York:20261231T090000
-DTEND;TZID=America/New_York:20261231T100000
+DTSTART;TZID=America/Chicago:20261231T090000
+DTEND;TZID=America/Chicago:20261231T100000
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
- OH
+ IN
 DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
  \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Stanislaus
   Kostka family bulletin\, Dec 27\, 2026. https://ststanschurch.com/wp-co
@@ -118,13 +118,13 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-eved3bc4b-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Bingo at St. Stanislaus Kostka
-DTSTART;TZID=America/New_York:20261229T180000
-DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20261229T180000
+DTEND;TZID=America/Chicago:20261229T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T055959Z
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
- OH
+ IN
 DESCRIPTION:Doors open 4:00pm.\nEnd time not printed\, so it is set to 1 
  hour.\nSource: St. Stanislaus Kostka family bulletin\, Dec 27\, 2026\, p
  age 3. https://ststanschurch.com/wp-content/uploads/2026/12/1227059.pdf\
@@ -132,13 +132,13 @@ DESCRIPTION:Doors open 4:00pm.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-eve6c9638-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Bible Study at St. Stanislaus Kostka
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20261231T170000
+DTEND;TZID=America/Chicago:20261231T180000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T055959Z
 LOCATION:Instructional Room\, School Building\, St. Stanislaus Kostka\, S
- t. Stanislaus Kostka\, Michigan City\, OH
+ t. Stanislaus Kostka\, Michigan City\, IN
 DESCRIPTION:With Father Rakoczy.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. Stanislaus Kostka family bulletin\, Dec 27\, 2026\,
   page 3. https://ststanschurch.com/wp-content/uploads/2026/12/1227059.pd
@@ -146,13 +146,13 @@ DESCRIPTION:With Father Rakoczy.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-evefae30c-20270113@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Polish Class at St. Stanislaus Kostka
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270327
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
- OH
+ IN
 DESCRIPTION:No time printed.\nNo time printed.\nSource: St. Stanislaus Ko
  stka family bulletin\, Dec 27\, 2026\, page 3. https://ststanschurch.com
  /wp-content/uploads/2026/12/1227059.pdf\nUnofficial. Check the bulletin 
@@ -160,13 +160,13 @@ DESCRIPTION:No time printed.\nNo time printed.\nSource: St. Stanislaus Ko
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-felf21972-20270121@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Knights Meeting at St. Stanislaus Kostka
-DTSTART;TZID=America/New_York:20270121T180000
-DTEND;TZID=America/New_York:20270121T190000
-RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20270121T180000
+DTEND;TZID=America/Chicago:20270121T190000
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270328T055959Z
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
- OH
+ IN
 DESCRIPTION:Every 3rd Thursday.\nEnd time not printed\, so it is set to 1
   hour.\nSource: St. Stanislaus Kostka family bulletin\, Dec 27\, 2026\, 
  page 3. https://ststanschurch.com/wp-content/uploads/2026/12/1227059.pdf

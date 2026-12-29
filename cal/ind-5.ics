@@ -24,115 +24,100 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-5-you67abcb-20270120@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Youth Rally for Life
-DTSTART;TZID=America/New_York:20270120T090000
-DTEND;TZID=America/New_York:20270120T100000
+UID:IND-5-eve756e65-20261230@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:No CCD
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
 LOCATION:St. Catherine of Siena Family of Parishes
-DESCRIPTION:Indiana Convention Center\, Hall J\; grades 8-12.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: St. Catherine of Siena fam
- ily bulletin\, Dec 20\, 2026\, page 3. https://stcatherinegreensburg.com
- /wp-content/uploads/2026/12/20261220B.pdf\nUnofficial. Check the bulleti
- n before you go.
+DESCRIPTION:No CCD Wed Dec 30\; Christmas break.\nNo time printed.\nSourc
+ e: St. Catherine of Siena family bulletin\, Dec 27\, 2026\, page 3. http
+ s://stcatherinegreensburg.com/wp-content/uploads/2026/12/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-5-lit568110-20270120@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Mass for Life
-DTSTART;TZID=America/New_York:20270120T113000
-DTEND;TZID=America/New_York:20270120T123000
-LOCATION:St. Catherine of Siena Family of Parishes
-DESCRIPTION:Indiana Convention Center\, Hall J.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Catherine of Siena family bulletin\,
-  Dec 20\, 2026\, page 3. https://stcatherinegreensburg.com/wp-content/up
- loads/2026/12/20261220B.pdf\nUnofficial. Check the bulletin before you g
- o.
+UID:IND-5-lit3a2951-20270101@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mary\, Mother of God Mass at St. Catherine of Siena (St. John the
+  Evangelist\, Enochsburg)
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Enochsburg\, St. Catherine of Siena (St. John the Evangelist\, E
+ nochsburg)\, St. Catherine of Siena (St. John the Evangelist\, Enochsbur
+ g)\, Greensburg\, IN
+DESCRIPTION:Holy day Mass\; intention: World Peace.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Catherine of Siena family bullet
+ in\, Dec 27\, 2026\, page 3. https://stcatherinegreensburg.com/wp-conten
+ t/uploads/2026/12/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-5-evef6e58e-20270213@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:12Th Annual Catholic Men's Conference at St. Catherine of Siena (
- St. John the Evangelist\, Enochsburg)
-DTSTART;TZID=America/New_York:20270213T080000
-DTEND;TZID=America/New_York:20270213T150000
-LOCATION:Church and Hall\, St. Catherine of Siena (St. John the Evangelis
- t\, Enochsburg)\, St. Catherine of Siena (St. John the Evangelist\, Enoc
- hsburg)\, Greensburg\, OH
+UID:IND-5-eve1de917-20270108@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Retrouvaille Weekend
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:St. Catherine of Siena Family of Parishes
+DESCRIPTION:Marriage weekend Jan 8-10\; HelpOurMarriage.org.\nNo time pri
+ nted.\nSource: St. Catherine of Siena family bulletin\, Dec 27\, 2026\, 
+ page 4. https://stcatherinegreensburg.com/wp-content/uploads/2026/12/202
+ 61227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-5-eve354cbd-20270110@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Preschool Classes
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Catherine of Siena Family of Parishes
+DESCRIPTION:Classes during 8 a.m. and 10 a.m. Masses.\nNo time printed.\n
+ Source: St. Catherine of Siena family bulletin\, Dec 27\, 2026\, page 3.
+  https://stcatherinegreensburg.com/wp-content/uploads/2026/12/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-5-eveb09aee-20270219@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Women's Lenten Retreat
+DTSTART;TZID=America/New_York:20270219T080000
+DTEND;TZID=America/New_York:20270219T150000
+LOCATION:St. Catherine of Siena Family of Parishes
 DESCRIPTION:Save the date\; more details to come.\nSource: St. Catherine 
- of Siena family bulletin\, Dec 20\, 2026\, page 3. https://stcatherinegr
- eensburg.com/wp-content/uploads/2026/12/20261220B.pdf\nUnofficial. Check
+ of Siena family bulletin\, Dec 27\, 2026\, page 3. https://stcatherinegr
+ eensburg.com/wp-content/uploads/2026/12/20261227B.pdf\nUnofficial. Check
   the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-5-eve3bdf70-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Bright Lights Drive-Thru
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T220000
-RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270104T045959Z
-LOCATION:St. Teresa\, Bright\, IN
-DESCRIPTION:Runs through Jan 3\; Sunday hours listed separately.\nSource:
-  St. Catherine of Siena family bulletin\, Dec 20\, 2026\, page 5. https:
- //stcatherinegreensburg.com/wp-content/uploads/2026/12/20261220B.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-5-eve32de68-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Bright Lights Drive-Thru
-DTSTART;TZID=America/New_York:20270103T180000
-DTEND;TZID=America/New_York:20270103T210000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270104T045959Z
-LOCATION:St. Teresa\, Bright\, IN
-DESCRIPTION:Sunday hours\; runs through Jan 3.\nSource: St. Catherine of 
- Siena family bulletin\, Dec 20\, 2026\, page 5. https://stcatherinegreen
- sburg.com/wp-content/uploads/2026/12/20261220B.pdf\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-5-eve3f8a7d-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Journey Through Sacred Art & Bethlehem
-DTSTART;TZID=America/New_York:20261229T100000
-DTEND;TZID=America/New_York:20261229T110000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270328T045959Z
-LOCATION:Our Lady of the Holy Spirit Center\, Norwood\, OH
-DESCRIPTION:Also 11:30 a.m. and 2 p.m.\; December only\; registration req
- uired.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Cath
- erine of Siena family bulletin\, Dec 20\, 2026\, page 5. https://stcathe
- rinegreensburg.com/wp-content/uploads/2026/12/20261220B.pdf\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-5-evec0e637-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Natural Family Planning Classes
-DTSTART;TZID=America/New_York:20270103T090000
-DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270328T045959Z
-LOCATION:St. Catherine of Siena Family of Parishes
-DESCRIPTION:St. Louis\, Batesville\; $40 materials fee\; reservations req
- uired.\nSource: St. Catherine of Siena family bulletin\, Dec 20\, 2026\,
-  page 5. https://stcatherinegreensburg.com/wp-content/uploads/2026/12/20
- 261220B.pdf\nUnofficial. Check the bulletin before you go.
+UID:IND-5-lit59daac-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:10:00 AM Mass Canceled at St. Catherine of Siena (St. John the Ev
+ angelist\, Enochsburg)
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T110000
+LOCATION:St. Catherine of Siena (St. John the Evangelist\, Enochsburg)\, 
+ St. Catherine of Siena (St. John the Evangelist\, Enochsburg)\, Greensbu
+ rg\, IN
+DESCRIPTION:The bulletin says no Mass at this time.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Catherine of Siena family bullet
+ in\, Dec 27\, 2026. https://stcatherinegreensburg.com/wp-content/uploads
+ /2026/12/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-cone91228-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Maurice
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270327
-LOCATION:St. Maurice\, St. Maurice\, St. Maurice\, Greensburg\, OH
-DESCRIPTION:Following weekend Masses\; available by appointment.\nNo time
-  printed.\nSource: St. Catherine of Siena family bulletin\, Dec 20\, 202
- 6\, page 1. https://stcatherinegreensburg.com/wp-content/uploads/2026/12
- /20261220B.pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Maurice\, St. Maurice\, St. Maurice\, Greensburg\, IN
+DESCRIPTION:After 5 p.m. Sat and 10 a.m. Sun Masses\; also by appointment
+ .\nNo time printed.\nSource: St. Catherine of Siena family bulletin\, De
+ c 27\, 2026\, page 1. https://stcatherinegreensburg.com/wp-content/uploa
+ ds/2026/12/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-adob3b860-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Catherine of Siena (St. John the Evangelist\, En
  ochsburg)
 DTSTART;TZID=America/New_York:20270101T083000
@@ -140,10 +125,62 @@ DTEND;TZID=America/New_York:20270101T120000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
 LOCATION:Enochsburg\, St. Catherine of Siena (St. John the Evangelist\, E
  nochsburg)\, St. Catherine of Siena (St. John the Evangelist\, Enochsbur
- g)\, Greensburg\, OH
-DESCRIPTION:Sign-up sheets in back of church.\nSource: St. Catherine of S
- iena family bulletin\, Dec 20\, 2026\, page 2. https://stcatherinegreens
- burg.com/wp-content/uploads/2026/12/20261220B.pdf\nUnofficial. Check the
-  bulletin before you go.
+ g)\, Greensburg\, IN
+DESCRIPTION:Follows 8 a.m. Mass\; sign-up sheets in back of church.\nSour
+ ce: St. Catherine of Siena family bulletin\, Dec 27\, 2026\, page 1. htt
+ ps://stcatherinegreensburg.com/wp-content/uploads/2026/12/20261227B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-5-evec0e637-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Natural Family Planning Classes
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T120000
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270328T045959Z
+LOCATION:St. Louis\, Batesville
+DESCRIPTION:$40 fee\; reserve by calling or texting Aly or Michael.\nSour
+ ce: St. Catherine of Siena family bulletin\, Dec 27\, 2026\, page 4. htt
+ ps://stcatherinegreensburg.com/wp-content/uploads/2026/12/20261227B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-5-eve3bdf70-20270101@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Bright Lights
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T220000
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270104T045959Z
+LOCATION:St. Teresa\, Bright\, IN
+DESCRIPTION:Through Jan 3.\nSource: St. Catherine of Siena family bulleti
+ n\, Dec 27\, 2026\, page 4. https://stcatherinegreensburg.com/wp-content
+ /uploads/2026/12/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-5-eve32de68-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Bright Lights
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T210000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270104T045959Z
+LOCATION:St. Teresa\, Bright\, IN
+DESCRIPTION:Through Jan 3.\nSource: St. Catherine of Siena family bulleti
+ n\, Dec 27\, 2026\, page 4. https://stcatherinegreensburg.com/wp-content
+ /uploads/2026/12/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-5-dead804c2-20261229@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Bulletin Deadline
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T121500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+LOCATION:St. Catherine of Siena Family of Parishes
+DESCRIPTION:Call or text 812-934-2880 or email the parish office.\nSource
+ : St. Catherine of Siena family bulletin\, Dec 27\, 2026\, page 4. https
+ ://stcatherinegreensburg.com/wp-content/uploads/2026/12/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

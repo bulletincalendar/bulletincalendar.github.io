@@ -7,29 +7,29 @@ X-WR-CALNAME:St. Leo (Bulletin to Calendar)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-10-lit971b60-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Leo
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. Leo\, St. Leo\, Murray\, OH
+DTSTART;TZID=America/Chicago:20261231T180000
+DTEND;TZID=America/Chicago:20261231T190000
+LOCATION:St. Leo\, St. Leo\, Murray\, KY
 DESCRIPTION:Vigil Mass for Mary\, Mother of God.\nEnd time not printed\, 
  so it is set to 1 hour.\nSource: St. Leo family bulletin\, Dec 27\, 2026
  \, page 1. https://stleoky.org/bulletins/current/exports/2026-12-27-stle
@@ -37,11 +37,11 @@ DESCRIPTION:Vigil Mass for Mary\, Mother of God.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-litae623d-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Leo
-DTSTART;TZID=America/New_York:20270101T120000
-DTEND;TZID=America/New_York:20270101T130000
-LOCATION:St. Leo\, St. Leo\, Murray\, OH
+DTSTART;TZID=America/Chicago:20270101T120000
+DTEND;TZID=America/Chicago:20270101T130000
+LOCATION:St. Leo\, St. Leo\, Murray\, KY
 DESCRIPTION:Mary\, Mother of God.\nEnd time not printed\, so it is set to
   1 hour.\nSource: St. Leo family bulletin\, Dec 27\, 2026\, page 6. http
  s://stleoky.org/bulletins/current/exports/2026-12-27-stleo-bulletin-webs
@@ -49,11 +49,11 @@ DESCRIPTION:Mary\, Mother of God.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-eve73847b-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:PSR Teacher's Meeting at St. Leo
-DTSTART;TZID=America/New_York:20270103T091500
-DTEND;TZID=America/New_York:20270103T101500
-LOCATION:St. Leo\, St. Leo\, Murray\, OH
+DTSTART;TZID=America/Chicago:20270103T091500
+DTEND;TZID=America/Chicago:20270103T101500
+LOCATION:St. Leo\, St. Leo\, Murray\, KY
 DESCRIPTION:Parish School of Religion.\nEnd time not printed\, so it is s
  et to 1 hour.\nSource: St. Leo family bulletin\, Dec 27\, 2026\, page 6.
   https://stleoky.org/bulletins/current/exports/2026-12-27-stleo-bulletin
@@ -61,11 +61,11 @@ DESCRIPTION:Parish School of Religion.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-eve843a82-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Electronics Collection Day at St. Leo
-DTSTART;TZID=America/New_York:20270109T110000
-DTEND;TZID=America/New_York:20270109T130000
-LOCATION:Church Parking Lot\, St. Leo\, St. Leo\, Murray\, OH
+DTSTART;TZID=America/Chicago:20270109T110000
+DTEND;TZID=America/Chicago:20270109T130000
+LOCATION:Church Parking Lot\, St. Leo\, St. Leo\, Murray\, KY
 DESCRIPTION:Tentative\; no TVs or desktop computers.\nSource: St. Leo fam
  ily bulletin\, Dec 27\, 2026\, page 5. https://stleoky.org/bulletins/cur
  rent/exports/2026-12-27-stleo-bulletin-website.pdf\nUnofficial. Check th
@@ -73,13 +73,13 @@ DESCRIPTION:Tentative\; no TVs or desktop computers.\nSource: St. Leo fam
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-con89ba55-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Leo
-DTSTART;TZID=America/New_York:20270106T170000
-DTEND;TZID=America/New_York:20270106T174500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
-EXDATE;TZID=America/New_York:20261230T170000
-LOCATION:St. Leo\, St. Leo\, Murray\, OH
+DTSTART;TZID=America/Chicago:20270106T170000
+DTEND;TZID=America/Chicago:20270106T174500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T055959Z
+EXDATE;TZID=America/Chicago:20261230T170000
+LOCATION:St. Leo\, St. Leo\, Murray\, KY
 DESCRIPTION:No reconciliation Dec 30\; or by appointment.\nSource: St. Le
  o family bulletin\, Dec 27\, 2026\, page 1. https://stleoky.org/bulletin
  s/current/exports/2026-12-27-stleo-bulletin-website.pdf\nUnofficial. Che
@@ -87,12 +87,12 @@ DESCRIPTION:No reconciliation Dec 30\; or by appointment.\nSource: St. Le
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-con1bc51f-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Leo
-DTSTART;TZID=America/New_York:20270102T140000
-DTEND;TZID=America/New_York:20270102T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-LOCATION:St. Leo\, St. Leo\, Murray\, OH
+DTSTART;TZID=America/Chicago:20270102T140000
+DTEND;TZID=America/Chicago:20270102T150000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T055959Z
+LOCATION:St. Leo\, St. Leo\, Murray\, KY
 DESCRIPTION:Or by appointment.\nSource: St. Leo family bulletin\, Dec 27\
  , 2026\, page 1. https://stleoky.org/bulletins/current/exports/2026-12-2
  7-stleo-bulletin-website.pdf\nUnofficial. Check the bulletin before you 
@@ -100,12 +100,12 @@ DESCRIPTION:Or by appointment.\nSource: St. Leo family bulletin\, Dec 27\
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-felfa6afd-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Tuesday Night Games (Knights of Columbus) at St. Leo
-DTSTART;TZID=America/New_York:20261229T183000
-DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
-LOCATION:St. Leo\, St. Leo\, Murray\, OH
+DTSTART;TZID=America/Chicago:20261229T183000
+DTEND;TZID=America/Chicago:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T055959Z
+LOCATION:St. Leo\, St. Leo\, Murray\, KY
 DESCRIPTION:Hosted by KofC\, Fr. Saffer Council\; first game 6:30 pm.\nEn
  d time not printed\, so it is set to 1 hour.\nSource: St. Leo family bul
  letin\, Dec 27\, 2026\, page 3. https://stleoky.org/bulletins/current/ex
@@ -114,12 +114,12 @@ DESCRIPTION:Hosted by KofC\, Fr. Saffer Council\; first game 6:30 pm.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-evefbef78-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Choir Rehearsal (Lift Your Voice) at St. Leo
-DTSTART;TZID=America/New_York:20261231T183000
-DTEND;TZID=America/New_York:20261231T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
-LOCATION:Church\, St. Leo\, St. Leo\, Murray\, OH
+DTSTART;TZID=America/Chicago:20261231T183000
+DTEND;TZID=America/Chicago:20261231T193000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T055959Z
+LOCATION:Church\, St. Leo\, St. Leo\, Murray\, KY
 DESCRIPTION:No formal training required.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: St. Leo family bulletin\, Dec 27\, 2026\, page 
  3. https://stleoky.org/bulletins/current/exports/2026-12-27-stleo-bullet
@@ -127,11 +127,11 @@ DESCRIPTION:No formal training required.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-felb8e358-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:On Tap
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20261230T190000
+DTEND;TZID=America/Chicago:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T055959Z
 LOCATION:Tap216\, Murray\, KY
 DESCRIPTION:Starting Dec 30\; Christians of every tradition.\nEnd time no
  t printed\, so it is set to 1 hour.\nSource: St. Leo family bulletin\, D
@@ -141,12 +141,12 @@ DESCRIPTION:Starting Dec 30\; Christians of every tradition.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-deac6dcf8-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Bulletin Submissions Due at St. Leo
-DTSTART;TZID=America/New_York:20261229T120000
-DTEND;TZID=America/New_York:20261229T121500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
-LOCATION:Email Info@stleoky.org\, St. Leo\, St. Leo\, Murray\, OH
+DTSTART;TZID=America/Chicago:20261229T120000
+DTEND;TZID=America/Chicago:20261229T121500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T055959Z
+LOCATION:Email Info@stleoky.org\, St. Leo\, St. Leo\, Murray\, KY
 DESCRIPTION:Send articles and photos by email.\nSource: St. Leo family bu
  lletin\, Dec 27\, 2026\, page 3. https://stleoky.org/bulletins/current/e
  xports/2026-12-27-stleo-bulletin-website.pdf\nUnofficial. Check the bull

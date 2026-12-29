@@ -25,127 +25,154 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-8-litc85329-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:New Year's Eve Mass at St. Anthony
+DTSTAMP:20261229T134453Z
+SUMMARY:Vigil Mass at St. Anthony
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Anthony\, St. Anthony\, Follansbee\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- nthony family bulletin\, Dec 20\, 2026\, page 2. https://st-anthonyfwv.o
- rg/download/december-20-2026/?wpdmdl=1117&refresh=6b2302d736a5f179745659
- 9\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
+DESCRIPTION:New Year's Day vigil Mass.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Anthony family bulletin\, Dec 27\, 2026\, pag
+ e 2. https://st-anthonyfwv.org/download/december-27-2026/?wpdmdl=1118&re
+ fresh=6b334a5b0aa4a1798523483\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-lit3a25be-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Day Mass at St. Anthony
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Anthony\, St. Anthony\, Follansbee\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- nthony family bulletin\, Dec 20\, 2026\, page 2. https://st-anthonyfwv.o
- rg/download/december-20-2026/?wpdmdl=1117&refresh=6b2302d736a5f179745659
- 9\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Anthony family bulletin\, Dec 27\, 2026\, page 2. https:/
+ /st-anthonyfwv.org/download/december-27-2026/?wpdmdl=1118&refresh=6b334a
+ 5b0aa4a1798523483\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-eve9a8656-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:OCIA Meeting at St. Anthony
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-LOCATION:St. Anthony\, St. Anthony\, Follansbee\, OH
+LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
 DESCRIPTION:Next OCIA meeting for 2027.\nNo time printed.\nSource: St. An
- thony family bulletin\, Dec 20\, 2026\, page 2. https://st-anthonyfwv.or
- g/download/december-20-2026/?wpdmdl=1117&refresh=6b2302d736a5f1797456599
+ thony family bulletin\, Dec 27\, 2026\, page 2. https://st-anthonyfwv.or
+ g/download/december-27-2026/?wpdmdl=1118&refresh=6b334a5b0aa4a1798523483
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:WHC-8-felbc1062-20270206@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mardi Gras Festival at St. Anthony
+DTSTART;TZID=America/New_York:20270206T173000
+DTEND;TZID=America/New_York:20270206T200000
+LOCATION:Saint Anthony Church Hall\, St. Anthony\, St. Anthony\, Follansb
+ ee\, WV
+DESCRIPTION:Tickets $35 adult\, $10 children\; available Jan 3.\nSource: 
+ St. Anthony family bulletin\, Dec 27\, 2026\, page 3. https://st-anthony
+ fwv.org/download/december-27-2026/?wpdmdl=1118&refresh=6b334a5b0aa4a1798
+ 523483\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-8-con995227-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Anthony
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-LOCATION:St. Anthony\, St. Anthony\, Follansbee\, OH
+LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
 DESCRIPTION:Or by appointment.\nSource: St. Anthony family bulletin\, Dec
-  20\, 2026\, page 1. https://st-anthonyfwv.org/download/december-20-2026
- /?wpdmdl=1117&refresh=6b2302d736a5f1797456599\nUnofficial. Check the bul
+  27\, 2026\, page 2. https://st-anthonyfwv.org/download/december-27-2026
+ /?wpdmdl=1118&refresh=6b334a5b0aa4a1798523483\nUnofficial. Check the bul
  letin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-coneef12b-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Anthony
 DTSTART;TZID=America/New_York:20261230T080000
 DTEND;TZID=America/New_York:20261230T083000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
-LOCATION:St. Anthony\, St. Anthony\, Follansbee\, OH
-DESCRIPTION:Source: St. Anthony family bulletin\, Dec 20\, 2026\, page 1.
-  https://st-anthonyfwv.org/download/december-20-2026/?wpdmdl=1117&refres
- h=6b2302d736a5f1797456599\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-8-adof109ff-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Adoration at St. Anthony
-DTSTART;TZID=America/New_York:20261230T080000
-DTEND;TZID=America/New_York:20261230T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
-LOCATION:St. Anthony\, St. Anthony\, Follansbee\, OH
-DESCRIPTION:Sign-up sheets in church entry.\nSource: St. Anthony family b
- ulletin\, Dec 20\, 2026\, page 2. https://st-anthonyfwv.org/download/dec
- ember-20-2026/?wpdmdl=1117&refresh=6b2302d736a5f1797456599\nUnofficial. 
- Check the bulletin before you go.
+LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
+DESCRIPTION:Source: St. Anthony family bulletin\, Dec 27\, 2026\, page 2.
+  https://st-anthonyfwv.org/download/december-27-2026/?wpdmdl=1118&refres
+ h=6b334a5b0aa4a1798523483\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-ado7ceb96-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Anthony
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T180000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
-LOCATION:St. Anthony\, St. Anthony\, Follansbee\, OH
-DESCRIPTION:Source: St. Anthony family bulletin\, Dec 20\, 2026\, page 2.
-  https://st-anthonyfwv.org/download/december-20-2026/?wpdmdl=1117&refres
- h=6b2302d736a5f1797456599\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
+DESCRIPTION:Source: St. Anthony family bulletin\, Dec 27\, 2026\, page 2.
+  https://st-anthonyfwv.org/download/december-27-2026/?wpdmdl=1118&refres
+ h=6b334a5b0aa4a1798523483\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-8-adof109ff-20261230@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Adoration at St. Anthony
+DTSTART;TZID=America/New_York:20261230T080000
+DTEND;TZID=America/New_York:20261230T120000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
+LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
+DESCRIPTION:Sign-up sheets in church entry.\nSource: St. Anthony family b
+ ulletin\, Dec 27\, 2026\, page 2. https://st-anthonyfwv.org/download/dec
+ ember-27-2026/?wpdmdl=1118&refresh=6b334a5b0aa4a1798523483\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-lit47036d-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Divine Mercy Devotion at St. Anthony
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270327
-LOCATION:St. Anthony\, St. Anthony\, Follansbee\, OH
+LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
 DESCRIPTION:After 7:30am Mass.\nNo time printed.\nSource: St. Anthony fam
- ily bulletin\, Dec 20\, 2026\, page 2. https://st-anthonyfwv.org/downloa
- d/december-20-2026/?wpdmdl=1117&refresh=6b2302d736a5f1797456599\nUnoffic
+ ily bulletin\, Dec 27\, 2026\, page 2. https://st-anthonyfwv.org/downloa
+ d/december-27-2026/?wpdmdl=1118&refresh=6b334a5b0aa4a1798523483\nUnoffic
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-litd41aa2-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Anointing of the Sick Service at St. Anthony
+DTSTAMP:20261229T134453Z
+SUMMARY:Anointing Service at St. Anthony
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327
-LOCATION:St. Anthony\, St. Anthony\, Follansbee\, OH
-DESCRIPTION:Following 7:30am Mass.\nNo time printed.\nSource: St. Anthony
-  family bulletin\, Dec 20\, 2026\, page 2. https://st-anthonyfwv.org/dow
- nload/december-20-2026/?wpdmdl=1117&refresh=6b2302d736a5f1797456599\nUno
- fficial. Check the bulletin before you go.
+LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
+DESCRIPTION:First Friday\, after 7:30am Mass.\nNo time printed.\nSource: 
+ St. Anthony family bulletin\, Dec 27\, 2026\, page 2. https://st-anthony
+ fwv.org/download/december-27-2026/?wpdmdl=1118&refresh=6b334a5b0aa4a1798
+ 523483\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-felb40cdc-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Holy Name Society Meeting at St. Anthony
+DTSTAMP:20261229T134453Z
+SUMMARY:Holy Name Meeting at St. Anthony
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270327
-LOCATION:St. Anthony\, St. Anthony\, Follansbee\, OH
-DESCRIPTION:Following 8am Mass.\nNo time printed.\nSource: St. Anthony fa
- mily bulletin\, Dec 20\, 2026\, page 2. https://st-anthonyfwv.org/downlo
- ad/december-20-2026/?wpdmdl=1117&refresh=6b2302d736a5f1797456599\nUnoffi
- cial. Check the bulletin before you go.
+LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
+DESCRIPTION:After 8am Mass.\nNo time printed.\nSource: St. Anthony family
+  bulletin\, Dec 27\, 2026\, page 2. https://st-anthonyfwv.org/download/d
+ ecember-27-2026/?wpdmdl=1118&refresh=6b334a5b0aa4a1798523483\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-8-fel2f7219-20270117@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Altar & Rosary Society Meeting at St. Anthony
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270327
+LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
+DESCRIPTION:After 8am Mass\; all women welcome.\nNo time printed.\nSource
+ : St. Anthony family bulletin\, Dec 27\, 2026\, page 2. https://st-antho
+ nyfwv.org/download/december-27-2026/?wpdmdl=1118&refresh=6b334a5b0aa4a17
+ 98523483\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

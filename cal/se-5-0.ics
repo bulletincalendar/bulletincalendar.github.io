@@ -24,8 +24,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:SE-5-eve409ec6-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Scripture Study with Mr. Marlar at St. Philomena
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:St. Philomena\, 1880 Balzhiser Rd\, Batavia\, OH 45103
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discov
+ ermass.com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRS
+ mXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-5-fel1fb53a-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Sisterhood of Faith at St. Philomena
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
@@ -39,7 +52,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve0f6b47-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Baby Bottle Campaign
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -52,7 +65,7 @@ DESCRIPTION:Sat Jan 9 through Sun Jan 10.\nNo time printed.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-felc540ff-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Carry in Breakfast at St. Philomena
 DTSTART;TZID=America/New_York:20270110T090000
 DTEND;TZID=America/New_York:20270110T100000
@@ -65,7 +78,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve5d3384-20270112@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Stella Maris Adult Faith Formation Talk
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
@@ -78,8 +91,21 @@ DESCRIPTION:World Youth Day 1993 talk\; no registration.\nEnd time not pr
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:SE-5-evebc9251-20270124@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Scripture Study with Mr. Marlar at St. Philomena
+DTSTART;TZID=America/New_York:20270124T090000
+DTEND;TZID=America/New_York:20270124T100000
+LOCATION:St. Philomena\, 1880 Balzhiser Rd\, Batavia\, OH 45103
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discov
+ ermass.com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRS
+ mXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-5-eve39c186-20270206@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Boots\, Bison & Black Tie St. Louis Gala 2027
 DTSTART;TZID=America/New_York:20270206T180000
 DTEND;TZID=America/New_York:20270206T190000
@@ -92,8 +118,21 @@ DESCRIPTION:Benefits St. Louis Catholic School.\nEnd time not printed\, s
   before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:SE-5-eve6d6cf1-20270207@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Scripture Study with Mr. Marlar at St. Philomena
+DTSTART;TZID=America/New_York:20270207T090000
+DTEND;TZID=America/New_York:20270207T100000
+LOCATION:St. Philomena\, 1880 Balzhiser Rd\, Batavia\, OH 45103
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discov
+ ermass.com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRS
+ mXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-5-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Columbus Catholic Women's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T170000
@@ -103,20 +142,5 @@ DESCRIPTION:Theme: Abide in Me\; register online.\nSource: Holy Family fa
  m/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y02z
  4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE%3D\nUnof
  ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-5-evee9011c-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Scripture Study with Mr. Marlar at St. Philomena
-DTSTART;TZID=America/New_York:20270103T090000
-DTEND;TZID=America/New_York:20270103T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270208T045959Z
-LOCATION:St. Philomena\, 1880 Balzhiser Rd\, Batavia\, OH 45103
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Family 
- family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discovermass.
- com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y0
- 2z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE%3D\nUn
- official. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

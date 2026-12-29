@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-13-lit872b94-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -39,8 +39,64 @@ DESCRIPTION:Solemnity of Mary\, for all parishioners.\nEnd time not print
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:YNG-13-evef6e146-20270106@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Divine Mercy Bible Study at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270106T093000
+DTEND;TZID=America/New_York:20270106T110000
+LOCATION:IHM Rectory\, Immaculate Heart of Mary\, Immaculate Heart of Mar
+ y\, Austintown\, OH
+DESCRIPTION:Wednesday morning Bible study.\nSource: St. Blaise Parish fam
+ ily bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.co
+ m/download.php?bulletin=zlg6dhfzPTfLd%2FaUqdxS%2Fu2KQ%2BA1YT8shvP7SFF4Wq
+ YB3HdNNqPntZpfgU%2FgFIUVp%2F8z9NQGJ0UJvS9MJc1bXsnTu1YzN4%2FcID5Q%2BOIQR9
+ U%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-13-eveb9f62c-20270113@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Divine Mercy Bible Study at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270113T093000
+DTEND;TZID=America/New_York:20270113T110000
+LOCATION:IHM Rectory\, Immaculate Heart of Mary\, Immaculate Heart of Mar
+ y\, Austintown\, OH
+DESCRIPTION:Wednesday morning Bible study.\nSource: St. Blaise Parish fam
+ ily bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.co
+ m/download.php?bulletin=zlg6dhfzPTfLd%2FaUqdxS%2Fu2KQ%2BA1YT8shvP7SFF4Wq
+ YB3HdNNqPntZpfgU%2FgFIUVp%2F8z9NQGJ0UJvS9MJc1bXsnTu1YzN4%2FcID5Q%2BOIQR9
+ U%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-13-eveb76858-20270120@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Divine Mercy Bible Study at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270120T093000
+DTEND;TZID=America/New_York:20270120T110000
+LOCATION:IHM Rectory\, Immaculate Heart of Mary\, Immaculate Heart of Mar
+ y\, Austintown\, OH
+DESCRIPTION:Wednesday morning Bible study.\nSource: St. Blaise Parish fam
+ ily bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.co
+ m/download.php?bulletin=zlg6dhfzPTfLd%2FaUqdxS%2Fu2KQ%2BA1YT8shvP7SFF4Wq
+ YB3HdNNqPntZpfgU%2FgFIUVp%2F8z9NQGJ0UJvS9MJc1bXsnTu1YzN4%2FcID5Q%2BOIQR9
+ U%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-13-evea58506-20270127@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Divine Mercy Bible Study at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270127T093000
+DTEND;TZID=America/New_York:20270127T110000
+LOCATION:IHM Rectory\, Immaculate Heart of Mary\, Immaculate Heart of Mar
+ y\, Austintown\, OH
+DESCRIPTION:Wednesday morning Bible study.\nSource: St. Blaise Parish fam
+ ily bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.co
+ m/download.php?bulletin=zlg6dhfzPTfLd%2FaUqdxS%2Fu2KQ%2BA1YT8shvP7SFF4Wq
+ YB3HdNNqPntZpfgU%2FgFIUVp%2F8z9NQGJ0UJvS9MJc1bXsnTu1YzN4%2FcID5Q%2BOIQR9
+ U%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:YNG-13-adoc5f5be-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Rosary & Adoration at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -53,21 +109,5 @@ DESCRIPTION:Adoration begins with the Rosary.\nEnd time not printed\, so
  in=zlg6dhfzPTfLd%2FaUqdxS%2Fu2KQ%2BA1YT8shvP7SFF4WqYB3HdNNqPntZpfgU%2FgF
  IUVp%2F8z9NQGJ0UJvS9MJc1bXsnTu1YzN4%2FcID5Q%2BOIQR9U%3D\nUnofficial. Che
  ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-13-eve45b4de-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Divine Mercy Bible Study at Immaculate Heart of Mary
-DTSTART;TZID=America/New_York:20261230T093000
-DTEND;TZID=America/New_York:20261230T110000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270128T045959Z
-LOCATION:IHM Rectory\, Immaculate Heart of Mary\, Immaculate Heart of Mar
- y\, Austintown\, OH
-DESCRIPTION:Wednesday morning Bible study.\nListed on this weekday in mor
- e than one week\, so shown weekly.\nSource: St. Blaise Parish family bul
- letin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.com/downl
- oad.php?bulletin=zlg6dhfzPTfLd%2FaUqdxS%2Fu2KQ%2BA1YT8shvP7SFF4WqYB3HdNN
- qPntZpfgU%2FgFIUVp%2F8z9NQGJ0UJvS9MJc1bXsnTu1YzN4%2FcID5Q%2BOIQR9U%3D\nU
- nofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

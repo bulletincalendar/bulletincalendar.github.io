@@ -25,31 +25,29 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-7-con9c7878-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration and Confession at St. Anthony
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
 LOCATION:St. Anthony\, 830 Bowen St\, Dayton\, OH 45410
-DESCRIPTION:With Fr. Patrick Combs.\nListed on this weekday in more than 
- one week\, so shown weekly.\nEnd time not printed\, so it is set to 30 m
- inutes.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 20\, 
- 2026\, page 2. https://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf
- \nUnofficial. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: B
+ read of Life / Pan de Vida family bulletin\, Jan 3\, 2027\, page 2. http
+ s://stmarydayton.org/bulletins/2027/2027-01-03-EN.pdf\nUnofficial. Check
+  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve19bc6f-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Liturgy of the Hours\, Scripture Discussion & Faith Sharing at St
  . Anthony
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
 LOCATION:St. Anthony\, 830 Bowen St\, Dayton\, OH 45410
-DESCRIPTION:Evening scripture and faith sharing.\nListed on this weekday 
- in more than one week\, so shown weekly.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: Bread of Life / Pan de Vida family bulletin\, 
- Dec 20\, 2026\, page 2. https://stmarydayton.org/bulletins/2026/2026-12-
- 20-EN.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bread
+  of Life / Pan de Vida family bulletin\, Jan 3\, 2027\, page 2. https://
+ stmarydayton.org/bulletins/2027/2027-01-03-EN.pdf\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 END:VCALENDAR

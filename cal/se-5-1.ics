@@ -24,8 +24,48 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:SE-5-fel7905b5-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Donut Sunday at St. Louis
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
+LOCATION:Church\, St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discov
+ ermass.com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRS
+ mXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-evee8bd3f-20270104@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:OCIA at St. Louis
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+LOCATION:Meeting Room\, St. Louis\, 210 N Broadway St\, Owensville\, OH 4
+ 5160
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discov
+ ermass.com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRS
+ mXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-youf0c45f-20270105@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Troop 741 Meeting at St. Louis
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:Basement\, St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discov
+ ermass.com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRS
+ mXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-5-eveac79a1-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Parents Club at St. Louis
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
@@ -39,7 +79,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve0f6b47-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Baby Bottle Campaign
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -51,8 +91,35 @@ DESCRIPTION:Sat Jan 9 through Sun Jan 10.\nNo time printed.\nSource: Holy
  E%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:SE-5-evef48b8a-20270111@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:OCIA at St. Louis
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+LOCATION:Meeting Room\, St. Louis\, 210 N Broadway St\, Owensville\, OH 4
+ 5160
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discov
+ ermass.com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRS
+ mXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-you2b5c08-20270112@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Troop 741 Meeting at St. Louis
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T200000
+LOCATION:Basement\, St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discov
+ ermass.com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRS
+ mXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-5-eve5ae613-20270112@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Homelessness Ministry Meeting at St. Louis
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
@@ -65,7 +132,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve5d3384-20270112@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Stella Maris Adult Faith Formation Talk
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
@@ -79,7 +146,7 @@ DESCRIPTION:World Youth Day 1993 talk\; no registration.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-youd29ebc-20270116@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Basketball Games at St. Louis
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T130000
@@ -91,8 +158,23 @@ DESCRIPTION:Source: Holy Family family bulletin\, Jan 3\, 2027\, page 7.
  o.
 END:VEVENT
 BEGIN:VEVENT
+UID:SE-5-you8f19ed-20270117@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Sunday School of Religion at St. Louis
+DTSTART;TZID=America/New_York:20270117T110000
+DTEND;TZID=America/New_York:20270117T120000
+LOCATION:Meeting Room\, St. Louis\, 210 N Broadway St\, Owensville\, OH 4
+ 5160
+DESCRIPTION:Resumes Jan 17 per bulletin.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Holy Family family bulletin\, Jan 3\, 2027\, pa
+ ge 7. https://bulletins.discovermass.com/download.php?bulletin=06GmhOzwt
+ WpiK9WRtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Lj
+ g0j2WAGOxHGxD5vuS%2F5RsNTz5yzE%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-5-eveaa9686-20270117@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:St. Louis School Open House at St. Louis
 DTSTART;TZID=America/New_York:20270117T113000
 DTEND;TZID=America/New_York:20270117T133000
@@ -104,8 +186,21 @@ DESCRIPTION:Prospective families welcome\; no registration.\nSource: Holy
  E%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:SE-5-youfab392-20270117@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Basketball Games at St. Louis
+DTSTART;TZID=America/New_York:20270117T150000
+DTEND;TZID=America/New_York:20270117T180000
+LOCATION:Gym\, St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
+DESCRIPTION:Source: Holy Family family bulletin\, Jan 3\, 2027\, page 7. 
+ https://bulletins.discovermass.com/download.php?bulletin=06GmhOzwtWpiK9W
+ RtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WA
+ GOxHGxD5vuS%2F5RsNTz5yzE%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-5-eve39c186-20270206@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Boots\, Bison & Black Tie St. Louis Gala 2027
 DTSTART;TZID=America/New_York:20270206T180000
 DTEND;TZID=America/New_York:20270206T190000
@@ -119,7 +214,7 @@ DESCRIPTION:Benefits St. Louis Catholic School.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve765642-20270212@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Fish Fry at St. Louis
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -132,7 +227,7 @@ DESCRIPTION:More information coming in January.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve7cd30d-20270219@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Fish Fry at St. Louis
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -145,7 +240,7 @@ DESCRIPTION:More information coming in January.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Columbus Catholic Women's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T170000
@@ -158,7 +253,7 @@ DESCRIPTION:Theme: Abide in Me\; register online.\nSource: Holy Family fa
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-eve061913-20270226@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Fish Fry at St. Louis
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
@@ -171,7 +266,7 @@ DESCRIPTION:More information coming in January.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-lit6f1b97-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Louis
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -186,7 +281,7 @@ DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-lit3d86d6-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Louis
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -201,7 +296,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-litffded9-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Louis
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -216,7 +311,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-deaa2367e-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Parents Club RSVP Deadline at St. Louis
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -230,7 +325,7 @@ DESCRIPTION:RSVP for Parents Club event.\nNo time printed.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-con237f5b-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Louis
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -244,7 +339,7 @@ DESCRIPTION:Source: Holy Family family bulletin\, Jan 3\, 2027\, page 1.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-ado862984-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Louis
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T180000
@@ -258,7 +353,7 @@ DESCRIPTION:Thursday exposition\, printed without frequency.\nSource: Hol
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-evef2cee9-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Rosary at St. Louis
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T190000
@@ -272,7 +367,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-5-ado70e582-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Louis
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T180000
@@ -284,65 +379,5 @@ DESCRIPTION:Resumes Jan 7 after holiday pause.\nSource: Holy Family famil
  ownload.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y02z4%2
  F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE%3D\nUnoffic
  ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-5-fel989fc4-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Donut Sunday at St. Louis
-DTSTART;TZID=America/New_York:20270103T110000
-DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270118T045959Z
-LOCATION:Church\, St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Family 
- family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discovermass.
- com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y0
- 2z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE%3D\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-5-evea86647-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:OCIA at St. Louis
-DTSTART;TZID=America/New_York:20270104T190000
-DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270117T045959Z
-LOCATION:Meeting Room\, St. Louis\, 210 N Broadway St\, Owensville\, OH 4
- 5160
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Family 
- family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discovermass.
- com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y0
- 2z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE%3D\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-5-you9a58f1-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Troop 741 Meeting at St. Louis
-DTSTART;TZID=America/New_York:20261229T190000
-DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270117T045959Z
-LOCATION:Basement\, St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Family 
- family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discovermass.
- com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y0
- 2z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE%3D\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-5-you6e4478-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Basketball Games at St. Louis
-DTSTART;TZID=America/New_York:20270103T150000
-DTEND;TZID=America/New_York:20270103T180000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270118T045959Z
-LOCATION:Gym\, St. Louis\, 210 N Broadway St\, Owensville\, OH 45160
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nSource: Holy Family family bulletin\, Jan 3\, 2027\, page 7. https:/
- /bulletins.discovermass.com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4I
- BxcfPBXl4G2yD9fRSmXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD
- 5vuS%2F5RsNTz5yzE%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-70-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Catholic Man of the Year Nominations Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -37,7 +37,7 @@ DESCRIPTION:Nominations accepted through December 31\, 2026.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-litab7117-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T100000
@@ -49,7 +49,7 @@ DESCRIPTION:Printed in the week's Mass list.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-lite6d701-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -60,8 +60,20 @@ DESCRIPTION:Holy Day of Obligation\; parish office closed.\nEnd time not
  61227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:COL-70-eve3be53b-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:SVDP Food Pantry at Holy Spirit
+DTSTART;TZID=America/New_York:20270102T100000
+DTEND;TZID=America/New_York:20270102T120000
+LOCATION:Holy Spirit\, Holy Spirit\, Whitehall\, OH
+DESCRIPTION:Saint Vincent de Paul food pantry hours.\nSource: Holy Spirit
+  family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/3
+ 8329/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-70-dea886de2-20270117@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:RSVP Deadline: 50+ Fellowship Lunch at Holy Spirit
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -74,7 +86,7 @@ DESCRIPTION:RSVP by Sunday\, January 17.\nNo time printed.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-fel5fcf1d-20270121@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:50+ Fellowship Lunch
 DTSTART;TZID=America/New_York:20270121T113000
 DTEND;TZID=America/New_York:20270121T123000
@@ -86,7 +98,7 @@ DESCRIPTION:Everyone purchases own meal\; RSVP required.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:2027 Catholic Man of the Year Luncheon
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -98,7 +110,7 @@ DESCRIPTION:Bishop Earl Fernandes presents award.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-con80a134-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Holy Spirit
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T154500
@@ -110,7 +122,7 @@ DESCRIPTION:Source: Holy Spirit family bulletin\, Dec 27\, 2026\, page 2.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-eve216708-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Serra Club Meeting
 DTSTART;TZID=America/New_York:20270105T113000
 DTEND;TZID=America/New_York:20270105T123000
@@ -120,18 +132,5 @@ DESCRIPTION:Rosary\, catered lunch\, Catholic speakers.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: Holy Spirit family bulletin\, De
  c 27\, 2026\, page 5. https://files.ecatholic.com/38329/bulletins/202612
  27.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-70-eve290ee7-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:SVDP Food Pantry at Holy Spirit
-DTSTART;TZID=America/New_York:20270102T100000
-DTEND;TZID=America/New_York:20270102T120000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
-LOCATION:Holy Spirit\, Holy Spirit\, Whitehall\, OH
-DESCRIPTION:Saint Vincent de Paul food pantry hours.\nListed on this week
- day in more than one week\, so shown weekly.\nSource: Holy Spirit family
-  bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/38329/bu
- lletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

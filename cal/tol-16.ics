@@ -24,8 +24,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:TOL-16-eveb1b536-20261229@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Grief Support at Immaculate Conception
+DTSTART;TZID=America/New_York:20261229T150000
+DTEND;TZID=America/New_York:20261229T160000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Port Clinton\, O
+ H
+DESCRIPTION:Grief support group.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\,
+  page 2. https://bulletins.discovermass.com/download.php?bulletin=TA%2Fc
+ JnzjSkzmpKDLX3Faqk2rAS2MYhmXVaed36b5%2B%2FEPQmPWWn89yQDldBtaDNRnrCH7jSvv
+ qSjWa54tVRx7K5fQ28hxXsdPc0ercTyEgdk%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:TOL-16-lit0d8ec3-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Eve Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -40,7 +55,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-16-litb77250-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:8:30 AM Mass Canceled at Immaculate Conception
 DTSTART;TZID=America/New_York:20261231T083000
 DTEND;TZID=America/New_York:20261231T093000
@@ -55,7 +70,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-16-lit423f74-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Day Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -70,7 +85,7 @@ DESCRIPTION:Mary\, Mother of God\; holy day Mass.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-16-fel52a779-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Coffee and Donuts at Immaculate Conception
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -85,7 +100,7 @@ DESCRIPTION:Hospitality Sunday\, hosted by lectors after Masses.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-16-eve8bdc91-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:PRE Classes at Immaculate Conception
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T203000
@@ -99,7 +114,7 @@ DESCRIPTION:Classes resume after holiday break.\nSource: Immaculate Conce
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-16-eve9b9701-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:St. Vincent de Paul Food Pantry at Immaculate Conception
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T173000
@@ -113,7 +128,7 @@ DESCRIPTION:Open every other Thursday.\nSource: Immaculate Conception fam
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-16-eveeb612c-20270112@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:CAFEE Meeting at Immaculate Conception
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T183000
@@ -127,7 +142,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Immac
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-16-eve542b71-20270113@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Prayer Hour at Immaculate Conception
 DTSTART;TZID=America/New_York:20270113T091500
 DTEND;TZID=America/New_York:20270113T101500
@@ -141,7 +156,7 @@ DESCRIPTION:Praying for our children\; printed year 2927.\nSource: Immacu
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-16-eveb78b3e-20270120@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Respect Life Meeting
 DTSTART;TZID=America/New_York:20270120T160000
 DTEND;TZID=America/New_York:20270120T170000
@@ -155,7 +170,7 @@ DESCRIPTION:Respect Life Ministry of Ottawa County.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-16-eve8de63e-20270121@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Respect Life Day of Prayer
 DTSTART;TZID=America/New_York:20270121T090000
 DTEND;TZID=America/New_York:20270121T160000
@@ -168,7 +183,7 @@ DESCRIPTION:Respect Life Ministry of Ottawa County.\nSource: Immaculate C
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-16-eve24071f-20270121@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Ottawa County Community Blood Drive
 DTSTART;TZID=America/New_York:20270121T103000
 DTEND;TZID=America/New_York:20270121T163000
@@ -180,8 +195,50 @@ DESCRIPTION:Call 1-800-RED CROSS.\nSource: Immaculate Conception family b
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:TOL-16-eve89dd24-20270125@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Prayer Shawl Ministry at Immaculate Conception
+DTSTART;TZID=America/New_York:20270125T133000
+DTEND;TZID=America/New_York:20270125T143000
+LOCATION:Our Lady of Lake Room\, Immaculate Conception\, Immaculate Conce
+ ption\, Port Clinton\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Immac
+ ulate Conception family bulletin\, Dec 27\, 2026\, page 5. https://bulle
+ tins.discovermass.com/download.php?bulletin=TA%2FcJnzjSkzmpKDLX3Faqk2rAS
+ 2MYhmXVaed36b5%2B%2FEPQmPWWn89yQDldBtaDNRnrCH7jSvvqSjWa54tVRx7K5fQ28hxXs
+ dPc0ercTyEgdk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-16-evee765ba-20270126@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Free Community Dinner
+DTSTART;TZID=America/New_York:20270126T180000
+DTEND;TZID=America/New_York:20270126T193000
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Knights of Columbus #1750\; Family Advocacy Center.\nSource: 
+ Immaculate Conception family bulletin\, Dec 27\, 2026\, page 5. https://
+ bulletins.discovermass.com/download.php?bulletin=TA%2FcJnzjSkzmpKDLX3Faq
+ k2rAS2MYhmXVaed36b5%2B%2FEPQmPWWn89yQDldBtaDNRnrCH7jSvvqSjWa54tVRx7K5fQ2
+ 8hxXsdPc0ercTyEgdk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-16-eve741dad-20270105@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Grief Support at Immaculate Conception
+DTSTART;TZID=America/New_York:20270105T150000
+DTEND;TZID=America/New_York:20270105T160000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Port Clinton\, O
+ H
+DESCRIPTION:Grief support group.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\,
+  page 2. https://bulletins.discovermass.com/download.php?bulletin=TA%2Fc
+ JnzjSkzmpKDLX3Faqk2rAS2MYhmXVaed36b5%2B%2FEPQmPWWn89yQDldBtaDNRnrCH7jSvv
+ qSjWa54tVRx7K5fQ28hxXsdPc0ercTyEgdk%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:TOL-16-adoc41ae3-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at Immaculate Conception
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T164500
@@ -196,7 +253,7 @@ DESCRIPTION:5 PM Mass follows.\nSource: Immaculate Conception family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-16-conbf1ce0-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Immaculate Conception
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
@@ -208,53 +265,5 @@ DESCRIPTION:Or by appointment.\nSource: Immaculate Conception family bull
  ad.php?bulletin=TA%2FcJnzjSkzmpKDLX3Faqk2rAS2MYhmXVaed36b5%2B%2FEPQmPWWn
  89yQDldBtaDNRnrCH7jSvvqSjWa54tVRx7K5fQ28hxXsdPc0ercTyEgdk%3D\nUnofficial
  . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-16-eve60635e-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Grief Support at Immaculate Conception
-DTSTART;TZID=America/New_York:20261229T150000
-DTEND;TZID=America/New_York:20261229T160000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
-LOCATION:Immaculate Conception\, Immaculate Conception\, Port Clinton\, O
- H
-DESCRIPTION:Grief support group.\nListed on this weekday in more than one
-  week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\, page 2
- . https://bulletins.discovermass.com/download.php?bulletin=TA%2FcJnzjSkz
- mpKDLX3Faqk2rAS2MYhmXVaed36b5%2B%2FEPQmPWWn89yQDldBtaDNRnrCH7jSvvqSjWa54
- tVRx7K5fQ28hxXsdPc0ercTyEgdk%3D\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-16-eve6fbeb6-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Prayer Shawl Ministry at Immaculate Conception
-DTSTART;TZID=America/New_York:20270104T133000
-DTEND;TZID=America/New_York:20270104T143000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270126T045959Z
-LOCATION:Our Lady of Lake Room\, Immaculate Conception\, Immaculate Conce
- ption\, Port Clinton\, OH
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Immaculate C
- onception family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.di
- scovermass.com/download.php?bulletin=TA%2FcJnzjSkzmpKDLX3Faqk2rAS2MYhmXV
- aed36b5%2B%2FEPQmPWWn89yQDldBtaDNRnrCH7jSvvqSjWa54tVRx7K5fQ28hxXsdPc0erc
- TyEgdk%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-16-eve130b54-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Free Community Dinner
-DTSTART;TZID=America/New_York:20261229T180000
-DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270127T045959Z
-LOCATION:Immaculate Conception Family of Parishes
-DESCRIPTION:Knights of Columbus #1750\; Family Advocacy Center.\nListed o
- n this weekday in more than one week\, so shown weekly.\nSource: Immacul
- ate Conception family bulletin\, Dec 27\, 2026\, page 5. https://bulleti
- ns.discovermass.com/download.php?bulletin=TA%2FcJnzjSkzmpKDLX3Faqk2rAS2M
- YhmXVaed36b5%2B%2FEPQmPWWn89yQDldBtaDNRnrCH7jSvvqSjWa54tVRx7K5fQ28hxXsdP
- c0ercTyEgdk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

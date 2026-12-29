@@ -24,17 +24,42 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:NE-7-deaf2c01f-20270108@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Chuck Wagon Donation Drop-Off at Holy Angels
+DTSTART;TZID=America/New_York:20270108T071500
+DTEND;TZID=America/New_York:20270108T103000
+LOCATION:Sacristy Entrance\, Door by Parking Lot\, Holy Angels\, 1322 Bro
+ wn St\, Dayton\, OH 45409
+DESCRIPTION:Donations for St. Vincent de Paul Shelter.\nSource: Bread of 
+ Life / Pan de Vida family bulletin\, Jan 3\, 2027\, page 5. https://stma
+ rydayton.org/bulletins/2027/2027-01-03-EN.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-7-conac8afa-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Holy Angels
 DTSTART;TZID=America/New_York:20270102T160000
-DTEND;TZID=America/New_York:20270102T163000
+DTEND;TZID=America/New_York:20270102T170000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
 LOCATION:Holy Angels\, 1322 Brown St\, Dayton\, OH 45409
 DESCRIPTION:Before 5:00 pm Mass.\nStart time worked out from the Mass tim
- e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
- Bread of Life / Pan de Vida family bulletin\, Dec 20\, 2026\, page 2. ht
- tps://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\nUnofficial. Che
- ck the bulletin before you go.
+ e printed.\nSource: Bread of Life / Pan de Vida family bulletin\, Jan 3\
+ , 2027\, page 2. https://stmarydayton.org/bulletins/2027/2027-01-03-EN.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-eveebb4e6-20270110@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Rosary Before Mass at Holy Angels
+DTSTART;TZID=America/New_York:20270110T101500
+DTEND;TZID=America/New_York:20270110T111500
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270328T045959Z
+LOCATION:Holy Angels\, 1322 Brown St\, Dayton\, OH 45409
+DESCRIPTION:Knights of Columbus\; before 10:45 am Mass.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida fami
+ ly bulletin\, Jan 3\, 2027\, page 3. https://stmarydayton.org/bulletins/
+ 2027/2027-01-03-EN.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

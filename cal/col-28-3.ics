@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-28-cona75356-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261230T123000
 DTEND;TZID=America/New_York:20261230T130000
@@ -39,7 +39,7 @@ DESCRIPTION:Listed in This Week formation schedule.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-28-eve772cb5-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Business Office Closed
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T130000
@@ -53,7 +53,7 @@ DESCRIPTION:Listed in This Week formation schedule.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-28-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Year-End Giving Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -67,7 +67,7 @@ DESCRIPTION:Contribute before December 31 for 2026 taxes.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-28-evea5c15c-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Business Office Closed
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -79,8 +79,36 @@ DESCRIPTION:All day.\nNo time printed.\nSource: St. John Paul II Scioto C
  ZzJNDAN1c%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:COL-28-evec316a1-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Men's Bible Study
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T090000
+LOCATION:St. John Paul II Scioto Catholic Parish Family of Parishes
+DESCRIPTION:Bible study.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. John Paul II Scioto Catholic Parish family bulletin\, Dec 2
+ 7\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=AaOSjsL%2B1UDLhcY6GtqqzuisunMk8aDJhGZJTEtptD3oBu9SyDBNWUE9ERPWIXwKLP
+ Ddi0ejfyGLUwzzQHuQ3pjJXhGvcf%2FT7PZzJNDAN1c%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-28-evebae9b5-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:OCIA Small Group
+DTSTART;TZID=America/New_York:20270102T100000
+DTEND;TZID=America/New_York:20270102T110000
+LOCATION:St. John Paul II Scioto Catholic Parish Family of Parishes
+DESCRIPTION:Listed in This Week formation schedule.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. John Paul II Scioto Catholic Par
+ ish family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discover
+ mass.com/download.php?bulletin=AaOSjsL%2B1UDLhcY6GtqqzuisunMk8aDJhGZJTEt
+ ptD3oBu9SyDBNWUE9ERPWIXwKLPDdi0ejfyGLUwzzQHuQ3pjJXhGvcf%2FT7PZzJNDAN1c%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-28-litb96c75-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:New Year's Eve Mass at St. Peter in Chains
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -94,7 +122,7 @@ DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-28-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Columbus Catholic Women's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T170000
@@ -107,7 +135,7 @@ DESCRIPTION:Register at columbuscatholicwomen.com.\nSource: St. John Paul
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-28-concf40b2-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Rosary & Confessions at St. Peter in Chains
 DTSTART;TZID=America/New_York:20270102T170000
 DTEND;TZID=America/New_York:20270102T174500
@@ -118,53 +146,5 @@ DESCRIPTION:One hour before the 6:00 pm Mass.\nSource: St. John Paul II S
  bulletins.discovermass.com/download.php?bulletin=AaOSjsL%2B1UDLhcY6Gtqqz
  uisunMk8aDJhGZJTEtptD3oBu9SyDBNWUE9ERPWIXwKLPDdi0ejfyGLUwzzQHuQ3pjJXhGvc
  f%2FT7PZzJNDAN1c%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-28-eve898664-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Card Night
-DTSTART;TZID=America/New_York:20270104T173000
-DTEND;TZID=America/New_York:20270104T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
-LOCATION:St. John Paul II Scioto Catholic Parish Family of Parishes
-DESCRIPTION:Listed in This Week formation schedule.\nListed on this weekd
- ay in more than one week\, so shown weekly.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. John Paul II Scioto Catholic Parish fam
- ily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.co
- m/download.php?bulletin=AaOSjsL%2B1UDLhcY6GtqqzuisunMk8aDJhGZJTEtptD3oBu
- 9SyDBNWUE9ERPWIXwKLPDdi0ejfyGLUwzzQHuQ3pjJXhGvcf%2FT7PZzJNDAN1c%3D\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-28-eve63cdba-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Men's Bible Study
-DTSTART;TZID=America/New_York:20270102T080000
-DTEND;TZID=America/New_York:20270102T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
-LOCATION:St. John Paul II Scioto Catholic Parish Family of Parishes
-DESCRIPTION:Bible study.\nListed on this weekday in more than one week\, 
- so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource
- : St. John Paul II Scioto Catholic Parish family bulletin\, Dec 27\, 202
- 6\, page 2. https://bulletins.discovermass.com/download.php?bulletin=AaO
- SjsL%2B1UDLhcY6GtqqzuisunMk8aDJhGZJTEtptD3oBu9SyDBNWUE9ERPWIXwKLPDdi0ejf
- yGLUwzzQHuQ3pjJXhGvcf%2FT7PZzJNDAN1c%3D\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-28-eveff6126-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:OCIA Small Group
-DTSTART;TZID=America/New_York:20270102T100000
-DTEND;TZID=America/New_York:20270102T110000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
-LOCATION:St. John Paul II Scioto Catholic Parish Family of Parishes
-DESCRIPTION:Listed in This Week formation schedule.\nListed on this weekd
- ay in more than one week\, so shown weekly.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. John Paul II Scioto Catholic Parish fam
- ily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.co
- m/download.php?bulletin=AaOSjsL%2B1UDLhcY6GtqqzuisunMk8aDJhGZJTEtptD3oBu
- 9SyDBNWUE9ERPWIXwKLPDdi0ejfyGLUwzzQHuQ3pjJXhGvcf%2FT7PZzJNDAN1c%3D\nUnof
- ficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

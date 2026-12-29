@@ -24,8 +24,49 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:SW-4-eve92bf2b-20270105@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Bingo at St. Teresa of Avila
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnati\, OH 45238
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn Bosco family bulletin\, Jan 3\, 2027\, page 6. https://bulletins.dis
+ covermass.com/download.php?bulletin=0JthQyKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2
+ BWkl6BaUTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuISxppK%2FdeuZulC2a6
+ BJsEKJSjo%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-4-fel3fa567-20270106@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:AA Meeting at St. Teresa of Avila
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+LOCATION:Undercroft\, St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnat
+ i\, OH 45238
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ohn Bosco family bulletin\, Jan 3\, 2027\, page 6. https://bulletins.dis
+ covermass.com/download.php?bulletin=0JthQyKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2
+ BWkl6BaUTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuISxppK%2FdeuZulC2a6
+ BJsEKJSjo%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-4-eveee837f-20270108@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Men's Friday Prayer Group at St. Teresa of Avila
+DTSTART;TZID=America/New_York:20270108T060000
+DTEND;TZID=America/New_York:20270108T070000
+LOCATION:Undercroft\, St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnat
+ i\, OH 45238
+DESCRIPTION:Source: St. John Bosco family bulletin\, Jan 3\, 2027\, page 
+ 6. https://bulletins.discovermass.com/download.php?bulletin=0JthQyKKHIcm
+ %2FTVMa%2FXd9GiFCAPvTx%2BWkl6BaUTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%
+ 2B5cuISxppK%2FdeuZulC2a6BJsEKJSjo%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SW-4-felb5b45f-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mom's Group at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270109T083000
 DTEND;TZID=America/New_York:20270109T093000
@@ -38,7 +79,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-you42e277-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Youth Group Mass at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270110T090000
 DTEND;TZID=America/New_York:20270110T100000
@@ -51,7 +92,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-you690c12-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:SJB Youth Group Meeting
 DTSTART;TZID=America/New_York:20270110T100000
 DTEND;TZID=America/New_York:20270110T120000
@@ -64,7 +105,7 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Jan 3\, 2027\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-youb80207-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:WSCYG Meeting at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270110T170000
 DTEND;TZID=America/New_York:20270110T200000
@@ -78,7 +119,7 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Jan 3\, 2027\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-evea3aaa0-20270115@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:8Th-Grade Confirmandi Retreat
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -92,7 +133,7 @@ DESCRIPTION:Pray for Confirmandi retreat at the Cathedral.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-dea0ff3aa-20270118@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:RSVP Deadline for Date Night
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -106,7 +147,7 @@ DESCRIPTION:Call 513-921-9200 ext 151 or email gyuellig@wscatholic.org.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-eve433aeb-20270131@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Open House for New Families
 DTSTART;TZID=America/New_York:20270131T100000
 DTEND;TZID=America/New_York:20270131T120000
@@ -119,7 +160,7 @@ DESCRIPTION:Grades PreK-8 families welcome.\nSource: St. John Bosco famil
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-ado777d89-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Holy Hour of the Dying at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261229T073000
 DTEND;TZID=America/New_York:20261229T083000
@@ -134,7 +175,7 @@ DESCRIPTION:Follows 7 AM Mass on Tuesday.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-fel96c3a7-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:St. Teresa Bingo at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
@@ -147,7 +188,7 @@ DESCRIPTION:Bingo.\nEnd time not printed\, so it is set to 1 hour.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-fele98b53-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:AA Meeting at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
@@ -162,7 +203,7 @@ DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-lite8c50d-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T080000
@@ -176,7 +217,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-eve0fa3d7-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Men's Friday Prayer Group at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270101T060000
 DTEND;TZID=America/New_York:20270101T070000
@@ -190,7 +231,7 @@ DESCRIPTION:Men's prayer group.\nSource: St. John Bosco family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-con9f8e11-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270104T073000
 DTEND;TZID=America/New_York:20270104T080000
@@ -204,7 +245,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-conf96d14-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -218,7 +259,7 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Jan 3\, 2027\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-con863419-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270102T141500
 DTEND;TZID=America/New_York:20270102T151500
@@ -232,7 +273,7 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Jan 3\, 2027\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-ado106b6d-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -246,7 +287,7 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Jan 3\, 2027\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-ado71030c-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Holy Hour of the Dying at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261229T073000
 DTEND;TZID=America/New_York:20261229T083000
@@ -259,52 +300,5 @@ DESCRIPTION:Follows 7 AM Mass.\nEnd time not printed\, so it is set to 1
  VMa%2FXd9GiFCAPvTx%2BWkl6BaUTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5c
  uISxppK%2FdeuZulC2a6BJsEKJSjo%3D\nUnofficial. Check the bulletin before 
  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-4-eve689c47-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Bingo at St. Teresa of Avila
-DTSTART;TZID=America/New_York:20261229T190000
-DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270117T045959Z
-LOCATION:St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnati\, OH 45238
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. John Bos
- co family bulletin\, Jan 3\, 2027\, page 6. https://bulletins.discoverma
- ss.com/download.php?bulletin=0JthQyKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2BWkl6Ba
- UTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuISxppK%2FdeuZulC2a6BJsEKJS
- jo%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-4-fela7fde1-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:AA Meeting at St. Teresa of Avila
-DTSTART;TZID=America/New_York:20261230T180000
-DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270117T045959Z
-LOCATION:Undercroft\, St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnat
- i\, OH 45238
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. John Bos
- co family bulletin\, Jan 3\, 2027\, page 6. https://bulletins.discoverma
- ss.com/download.php?bulletin=0JthQyKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2BWkl6Ba
- UTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuISxppK%2FdeuZulC2a6BJsEKJS
- jo%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-4-eve5812d0-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Men's Friday Prayer Group at St. Teresa of Avila
-DTSTART;TZID=America/New_York:20270101T060000
-DTEND;TZID=America/New_York:20270101T070000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270117T045959Z
-LOCATION:Undercroft\, St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnat
- i\, OH 45238
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nSource: St. John Bosco family bulletin\, Jan 3\, 2027\, page 6. http
- s://bulletins.discovermass.com/download.php?bulletin=0JthQyKKHIcm%2FTVMa
- %2FXd9GiFCAPvTx%2BWkl6BaUTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuIS
- xppK%2FdeuZulC2a6BJsEKJSjo%3D\nUnofficial. Check the bulletin before you
-  go.
 END:VEVENT
 END:VCALENDAR

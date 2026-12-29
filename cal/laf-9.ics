@@ -24,13 +24,39 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:LAF-9-dea55ef35-20270107@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Bible Study Fee and Workbook Pickup Deadline at Our Lady of Mount
+  Carmel
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:Parish Office\, Our Lady of Mount Carmel\, Our Lady of Mount Car
+ mel\, Carmel\, IN
+DESCRIPTION:$28 fee\; pick up workbook before Jan 7.\nNo time printed.\nS
+ ource: Our Lady of Mount Carmel family bulletin\, Jan 3\, 2027\, page 6.
+  https://files.ecatholic.com/17624/bulletins/20270103.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-9-you56ca8d-20270213@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Destination Jesus
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+LOCATION:Guerin Catholic High School
+DESCRIPTION:Feb 13–14 (Sat–Sun)\; contact MarinJ@olmc1.org.\nNo time prin
+ ted.\nSource: Our Lady of Mount Carmel family bulletin\, Jan 3\, 2027\, 
+ page 7. https://files.ecatholic.com/17624/bulletins/20270103.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:LAF-9-litb18976-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20261231T080000
 DTEND;TZID=America/New_York:20261231T090000
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
+ N
 DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: Our Lady of Mount Carmel family bulletin\, Dec 27\, 202
  6\, page 15. https://files.ecatholic.com/17624/bulletins/20261227.pdf\nU
@@ -38,12 +64,12 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-lit15be66-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
+ N
 DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: Our Lady of Mount Carmel family bulletin\, Dec 27\, 202
  6\, page 15. https://files.ecatholic.com/17624/bulletins/20261227.pdf\nU
@@ -51,12 +77,12 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-lit0186e1-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
+ N
 DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: Our Lady of Mount Carmel family bulletin\, Dec 27\, 202
  6\, page 15. https://files.ecatholic.com/17624/bulletins/20261227.pdf\nU
@@ -64,12 +90,12 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-litc6e04b-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
+ N
 DESCRIPTION:New Year's Eve Mass in Español.\nEnd time not printed\, so it
   is set to 1 hour.\nSource: Our Lady of Mount Carmel family bulletin\, D
  ec 27\, 2026\, page 4. https://files.ecatholic.com/17624/bulletins/20261
@@ -77,12 +103,12 @@ DESCRIPTION:New Year's Eve Mass in Español.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-litd59195-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
+ N
 DESCRIPTION:Holy Day of Obligation\, Solemnity of Mary.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: Our Lady of Mount Carmel family 
  bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/17624/bul
@@ -90,12 +116,12 @@ DESCRIPTION:Holy Day of Obligation\, Solemnity of Mary.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-litfa9685-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270101T173000
 DTEND;TZID=America/New_York:20270101T183000
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
+ N
 DESCRIPTION:Holy Day of Obligation\, Solemnity of Mary.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: Our Lady of Mount Carmel family 
  bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/17624/bul
@@ -103,12 +129,12 @@ DESCRIPTION:Holy Day of Obligation\, Solemnity of Mary.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-adof8b04d-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20261229T040000
 DTEND;TZID=America/New_York:20261229T050000
 LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
- Carmel\, Carmel\, OH
+ Carmel\, Carmel\, IN
 DESCRIPTION:No adorer scheduled this week.\nEnd time not printed\, so it 
  is set to 1 hour.\nSource: Our Lady of Mount Carmel family bulletin\, De
  c 27\, 2026\, page 3. https://files.ecatholic.com/17624/bulletins/202612
@@ -116,12 +142,12 @@ DESCRIPTION:No adorer scheduled this week.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-ado6d85ca-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20261229T100000
 DTEND;TZID=America/New_York:20261229T110000
 LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
- Carmel\, Carmel\, OH
+ Carmel\, Carmel\, IN
 DESCRIPTION:No adorer scheduled this week.\nEnd time not printed\, so it 
  is set to 1 hour.\nSource: Our Lady of Mount Carmel family bulletin\, De
  c 27\, 2026\, page 3. https://files.ecatholic.com/17624/bulletins/202612
@@ -129,12 +155,12 @@ DESCRIPTION:No adorer scheduled this week.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-lit2069cf-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:6:30 AM Mass Canceled at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20261231T063000
 DTEND;TZID=America/New_York:20261231T073000
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
+ N
 DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
  \nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of Mo
  unt Carmel family bulletin\, Dec 27\, 2026\, page 15. https://files.ecat
@@ -143,12 +169,12 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-ado9065da-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
- Carmel\, Carmel\, OH
+ Carmel\, Carmel\, IN
 DESCRIPTION:No adorer scheduled this week.\nEnd time not printed\, so it 
  is set to 1 hour.\nSource: Our Lady of Mount Carmel family bulletin\, De
  c 27\, 2026\, page 3. https://files.ecatholic.com/17624/bulletins/202612
@@ -156,223 +182,172 @@ DESCRIPTION:No adorer scheduled this week.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-adoafa5ab-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
 LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
- Carmel\, Carmel\, OH
+ Carmel\, Carmel\, IN
 DESCRIPTION:No adorer scheduled this week.\nEnd time not printed\, so it 
  is set to 1 hour.\nSource: Our Lady of Mount Carmel family bulletin\, De
  c 27\, 2026\, page 3. https://files.ecatholic.com/17624/bulletins/202612
  27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-9-dea55ef35-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Bible Study Registration and Workbook Pickup at Our Lady of Mount
-  Carmel
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-LOCATION:Parish Office\, Our Lady of Mount Carmel\, Our Lady of Mount Car
- mel\, Carmel\, OH
-DESCRIPTION:$28 fee\; pick up before Jan 7.\nNo time printed.\nSource: Ou
- r Lady of Mount Carmel family bulletin\, Dec 27\, 2026\, page 7. https:/
- /files.ecatholic.com/17624/bulletins/20261227.pdf\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-9-ado17a8cd-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Eucharistic Adoration Chapel at Our Lady of Mount Carmel
-DTSTART;TZID=America/New_York:20261229T000000
-DTEND;TZID=America/New_York:20261229T235900
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270328T045959Z
-LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
- Carmel\, Carmel\, OH
-DESCRIPTION:Open 24 hours\, 365 days a year.\nSource: Our Lady of Mount C
- armel family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
- com/17624/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-9-conb9db01-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T100000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
-DESCRIPTION:Also 12:30-2:30 p.m. and after Mass.\nSource: Our Lady of Mou
- nt Carmel family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatho
- lic.com/17624/bulletins/20261227.pdf\nUnofficial. Check the bulletin bef
- ore you go.
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
+ N
+DESCRIPTION:Regular Saturday confession.\nSource: Our Lady of Mount Carme
+ l family bulletin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/1
+ 7624/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-conf04e84-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270102T123000
 DTEND;TZID=America/New_York:20270102T143000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
-DESCRIPTION:Until all are heard.\nSource: Our Lady of Mount Carmel family
-  bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/17624/bu
- lletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
+ N
+DESCRIPTION:Regular Saturday confession.\nSource: Our Lady of Mount Carme
+ l family bulletin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/1
+ 7624/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-con0b4278-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270102T183000
 DTEND;TZID=America/New_York:20270102T190000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
-DESCRIPTION:After the 5:30 p.m. Mass until all are heard.\nStart time wor
- ked out from the Mass time printed.\nEnd time not printed\, so it is set
-  to 30 minutes.\nSource: Our Lady of Mount Carmel family bulletin\, Dec 
- 27\, 2026\, page 2. https://files.ecatholic.com/17624/bulletins/20261227
- .pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
+ N
+DESCRIPTION:After Saturday 5:30 p.m. Mass until all are heard.\nStart tim
+ e worked out from the Mass time printed.\nEnd time not printed\, so it i
+ s set to 30 minutes.\nSource: Our Lady of Mount Carmel family bulletin\,
+  Jan 3\, 2027\, page 2. https://files.ecatholic.com/17624/bulletins/2027
+ 0103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-con0ea5a0-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confesiones en Español at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270103T140000
 DTEND;TZID=America/New_York:20270103T144500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
-DESCRIPTION:Spanish confessions.\nSource: Our Lady of Mount Carmel family
-  bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/17624/bu
- lletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
+ N
+DESCRIPTION:Spanish confessions\; or call Fr. Zak 317.846.3475.\nSource: 
+ Our Lady of Mount Carmel family bulletin\, Jan 3\, 2027\, page 2. https:
+ //files.ecatholic.com/17624/bulletins/20270103.pdf\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-9-you3b576e-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Catecismo (Spanish) at Our Lady of Mount Carmel
-DTSTART;TZID=America/New_York:20270103T123000
-DTEND;TZID=America/New_York:20270103T143000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
-DESCRIPTION:Aug-May\; registration in August.\nSource: Our Lady of Mount 
- Carmel family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic
- .com/17624/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
-  you go.
+UID:LAF-9-ado17a8cd-20261229@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Perpetual Adoration at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261229T000000
+DTEND;TZID=America/New_York:20261229T010000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270328T045959Z
+LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
+ Carmel\, Carmel\, IN
+DESCRIPTION:Open 24 hours a day\, 365 days a year.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Our Lady of Mount Carmel family bulle
+ tin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/17624/bulletins
+ /20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-9-lit9c6f7d-20270124@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Bautismo (Spanish) at Our Lady of Mount Carmel
-DTSTART;TZID=America/New_York:20270124T160000
-DTEND;TZID=America/New_York:20270124T170000
-RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270328T045959Z
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
-DESCRIPTION:Fourth Sunday monthly\; none during Lent.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: Our Lady of Mount Carmel family bu
- lletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/17624/bulle
- tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-9-eve9011ee-20270126@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Pre-Baptism Class (Spanish) at Our Lady of Mount Carmel
-DTSTART;TZID=America/New_York:20270126T180000
-DTEND;TZID=America/New_York:20270126T200000
-RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270328T045959Z
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
-DESCRIPTION:Fourth Tuesday monthly.\nSource: Our Lady of Mount Carmel fam
- ily bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/17624
- /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-9-felea79b0-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Maria Siempre Virgen at Our Lady of Mount Carmel
-DTSTART;TZID=America/New_York:20261229T120000
-DTEND;TZID=America/New_York:20261229T140000
+UID:LAF-9-adob2b38c-20261229@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Adoration at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T110000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
-LOCATION:Church Ground Floor (Planta Baja)\, Our Lady of Mount Carmel\, O
- ur Lady of Mount Carmel\, Carmel\, OH
-DESCRIPTION:Women's rosary prayer group\; Spanish.\nSource: Our Lady of M
- ount Carmel family bulletin\, Dec 27\, 2026\, page 13. https://files.eca
- tholic.com/17624/bulletins/20261227.pdf\nUnofficial. Check the bulletin 
- before you go.
+LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
+ Carmel\, Carmel\, IN
+DESCRIPTION:No adorers scheduled this week.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Our Lady of Mount Carmel family bulletin\, J
+ an 3\, 2027\, page 3. https://files.ecatholic.com/17624/bulletins/202701
+ 03.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-9-felc92523-20270125@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Kingdom Builders at Our Lady of Mount Carmel
-DTSTART;TZID=America/New_York:20270125T190000
-DTEND;TZID=America/New_York:20270125T203000
-RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270328T045959Z
-LOCATION:Church\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, C
- armel\, OH
-DESCRIPTION:Women's gathering: Scripture and adoration.\nSource: Our Lady
-  of Mount Carmel family bulletin\, Dec 27\, 2026\, page 13. https://file
- s.ecatholic.com/17624/bulletins/20261227.pdf\nUnofficial. Check the bull
- etin before you go.
+UID:LAF-9-ado1fc370-20270101@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Adoration at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
+LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
+ Carmel\, Carmel\, IN
+DESCRIPTION:No adorers scheduled this week.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Our Lady of Mount Carmel family bulletin\, J
+ an 3\, 2027\, page 3. https://files.ecatholic.com/17624/bulletins/202701
+ 03.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-evea80578-20270112@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Financial Peace University at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T210000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270310T045959Z
 LOCATION:St. Dominic Room\, Our Lady of Mount Carmel\, Our Lady of Mount 
- Carmel\, Carmel\, OH
-DESCRIPTION:Jan 12-Mar 9\; $99 materials\; register.\nSource: Our Lady of
-  Mount Carmel family bulletin\, Dec 27\, 2026\, page 4. https://files.ec
- atholic.com/17624/bulletins/20261227.pdf\nUnofficial. Check the bulletin
-  before you go.
+ Carmel\, Carmel\, IN
+DESCRIPTION:Jan 12–Mar 9\; $99 incl. workbook\; Jan 26 & Feb 23 in St. Ka
+ teri Room.\nSource: Our Lady of Mount Carmel family bulletin\, Jan 3\, 2
+ 027\, page 4. https://files.ecatholic.com/17624/bulletins/20270103.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-eve90a8ed-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Winter Bible Study: Galatians at Our Lady of Mount Carmel
+DTSTAMP:20261229T134453Z
+SUMMARY:Winter Bible Study: Galatians with Jeff Cavins at Our Lady of Mou
+ nt Carmel
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T103000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
-DESCRIPTION:Jan 7-Feb 15\; Jeff Cavins\; $28 fee.\nSource: Our Lady of Mo
- unt Carmel family bulletin\, Dec 27\, 2026\, page 7. https://files.ecath
- olic.com/17624/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
- fore you go.
+LOCATION:St. Joseph Room\, Our Lady of Mount Carmel\, Our Lady of Mount C
+ armel\, Carmel\, IN
+DESCRIPTION:Runs Jan 7–Feb 15\; $28 fee\; bit.ly/OLMCBibleStudy.\nSource:
+  Our Lady of Mount Carmel family bulletin\, Jan 3\, 2027\, page 6. https
+ ://files.ecatholic.com/17624/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-evef166d2-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Winter Bible Study: Galatians at Our Lady of Mount Carmel
+DTSTAMP:20261229T134453Z
+SUMMARY:Winter Bible Study: Galatians with Jeff Cavins at Our Lady of Mou
+ nt Carmel
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T210000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270216T045959Z
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, O
- H
-DESCRIPTION:Jan 7-Feb 15\; Jeff Cavins\; $28 fee.\nSource: Our Lady of Mo
- unt Carmel family bulletin\, Dec 27\, 2026\, page 7. https://files.ecath
- olic.com/17624/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
- fore you go.
+LOCATION:St. Joseph Room\, Our Lady of Mount Carmel\, Our Lady of Mount C
+ armel\, Carmel\, IN
+DESCRIPTION:Runs Jan 7–Feb 15\; $28 fee\; bit.ly/OLMCBibleStudy.\nSource:
+  Our Lady of Mount Carmel family bulletin\, Jan 3\, 2027\, page 6. https
+ ://files.ecatholic.com/17624/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-eved593c9-20270303@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:GriefShare at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270303T183000
 DTEND;TZID=America/New_York:20270303T203000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
 LOCATION:St. Dominic Room\, Our Lady of Mount Carmel\, Our Lady of Mount 
- Carmel\, Carmel\, OH
-DESCRIPTION:Starts Mar 3\, 2027\; join anytime\; no pre-registration.\nSo
- urce: Our Lady of Mount Carmel family bulletin\, Dec 27\, 2026\, page 8.
-  https://files.ecatholic.com/17624/bulletins/20261227.pdf\nUnofficial. C
- heck the bulletin before you go.
+ Carmel\, Carmel\, IN
+DESCRIPTION:Starting Mar 3\; join anytime\; no pre-registration.\nSource:
+  Our Lady of Mount Carmel family bulletin\, Jan 3\, 2027\, page 8. https
+ ://files.ecatholic.com/17624/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 END:VCALENDAR

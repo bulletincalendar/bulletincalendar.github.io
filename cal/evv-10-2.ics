@@ -7,29 +7,29 @@ X-WR-CALNAME:St. Agnes\, Evansville (Bulletin to Calendar)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:EVV-10-felc22bbd-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Quilters at St. Agnes
-DTSTART;TZID=America/New_York:20261229T083000
-DTEND;TZID=America/New_York:20261229T093000
-LOCATION:Parish Office\, St. Agnes\, St. Agnes\, Evansville\, OH
+DTSTART;TZID=America/Chicago:20261229T083000
+DTEND;TZID=America/Chicago:20261229T093000
+LOCATION:Parish Office\, St. Agnes\, St. Agnes\, Evansville\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
  oniface family bulletin\, Dec 27\, 2026\, page 3. https://container.pari
  shesonline.com/bulletins/01/0408/20261227B.pdf\nUnofficial. Check the bu
@@ -37,10 +37,10 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-eved61786-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:CASH
-DTSTART;TZID=America/New_York:20261230T083000
-DTEND;TZID=America/New_York:20261230T093000
+DTSTART;TZID=America/Chicago:20261230T083000
+DTEND;TZID=America/Chicago:20261230T093000
 LOCATION:Howell Baptist Church
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
  oniface family bulletin\, Dec 27\, 2026\, page 3. https://container.pari
@@ -49,22 +49,22 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-ado842fd6-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Agnes
-DTSTART;TZID=America/New_York:20261231T083000
-DTEND;TZID=America/New_York:20261231T120000
-LOCATION:St. Agnes\, St. Agnes\, St. Agnes\, Evansville\, OH
+DTSTART;TZID=America/Chicago:20261231T083000
+DTEND;TZID=America/Chicago:20261231T120000
+LOCATION:St. Agnes\, St. Agnes\, St. Agnes\, Evansville\, IN
 DESCRIPTION:Feast of St. Sylvester I.\nSource: St. Boniface family bullet
  in\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/bullet
  ins/01/0408/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-adof6bf76-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Agnes
-DTSTART;TZID=America/New_York:20270102T160000
-DTEND;TZID=America/New_York:20270102T170000
-LOCATION:St. Agnes\, St. Agnes\, St. Agnes\, Evansville\, OH
+DTSTART;TZID=America/Chicago:20270102T160000
+DTEND;TZID=America/Chicago:20270102T170000
+LOCATION:St. Agnes\, St. Agnes\, St. Agnes\, Evansville\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
  oniface family bulletin\, Dec 27\, 2026\, page 3. https://container.pari
  shesonline.com/bulletins/01/0408/20261227B.pdf\nUnofficial. Check the bu
@@ -72,7 +72,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-ado0db3c3-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -84,7 +84,7 @@ DESCRIPTION:30 minutes before all weekend Masses.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-adodf33ef-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -96,7 +96,7 @@ DESCRIPTION:30 minutes before all weekend Masses.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-eve0f6b47-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Saint Meinrad Seminary Presentation
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -108,11 +108,11 @@ DESCRIPTION:Fr. Ray Brenner speaks\; weekend of Jan 9 & 10.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-evebdb1d3-20270206@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Men's Christ Renews His Parish Retreat at St. Agnes
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-LOCATION:Ryves Hall\, St. Agnes\, St. Agnes\, Evansville\, OH
+LOCATION:Ryves Hall\, St. Agnes\, St. Agnes\, Evansville\, IN
 DESCRIPTION:Feb 6 & 7\; men 18 and over.\nNo time printed.\nSource: St. B
  oniface family bulletin\, Dec 27\, 2026\, page 4. https://container.pari
  shesonline.com/bulletins/01/0408/20261227B.pdf\nUnofficial. Check the bu
@@ -120,19 +120,19 @@ DESCRIPTION:Feb 6 & 7\; men 18 and over.\nNo time printed.\nSource: St. B
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-adod2cf6c-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Agnes
-DTSTART;TZID=America/New_York:20261231T140000
-DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
-LOCATION:St. Agnes\, St. Agnes\, St. Agnes\, Evansville\, OH
+DTSTART;TZID=America/Chicago:20261231T140000
+DTEND;TZID=America/Chicago:20261231T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T055959Z
+LOCATION:St. Agnes\, St. Agnes\, St. Agnes\, Evansville\, IN
 DESCRIPTION:Source: St. Boniface family bulletin\, Dec 27\, 2026\, page 1
  . https://container.parishesonline.com/bulletins/01/0408/20261227B.pdf\n
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-conbf69c7-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230

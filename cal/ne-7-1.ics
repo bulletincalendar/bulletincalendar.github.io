@@ -24,42 +24,84 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-7-eve8ce4b8-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Casserole Collection for St. Vincent de Paul at Immaculate Concep
- tion
-DTSTART;TZID=America/New_York:20270105T170000
-DTEND;TZID=America/New_York:20270105T173000
-LOCATION:IC Lower Level Kitchen\, Immaculate Conception\, 2300 S Smithvil
- le Rd\, Dayton\, OH 45420
-DESCRIPTION:Monthly casseroles for St. Vincent DePaul guests.\nSource: Br
- ead of Life / Pan de Vida family bulletin\, Dec 20\, 2026\, page 5. http
- s://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\nUnofficial. Check
-  the bulletin before you go.
+UID:NE-7-dea90ca88-20270124@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confirmation Donation Station Return Deadline at Immaculate Conce
+ ption
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Church Vestibule\, Immaculate Conception\, 2300 S Smithville Rd\
+ , Dayton\, OH 45420
+DESCRIPTION:Return donations by 5:00 pm Mass.\nNo time printed.\nSource: 
+ Bread of Life / Pan de Vida family bulletin\, Jan 3\, 2027\, page 5. htt
+ ps://stmarydayton.org/bulletins/2027/2027-01-03-EN.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-7-dea3366d7-20270115@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Address Change Deadline for Tax Letters at Immaculate Conception
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
-DESCRIPTION:Send address changes to Martha before tax letters mailed.\nNo
-  time printed.\nSource: Bread of Life / Pan de Vida family bulletin\, De
- c 20\, 2026\, page 6. https://stmarydayton.org/bulletins/2026/2026-12-20
- -EN.pdf\nUnofficial. Check the bulletin before you go.
+UID:NE-7-eve3486bf-20270212@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:The Eucharist Throughout the Ages at Immaculate Conception
+DTSTART;TZID=America/New_York:20270212T180000
+DTEND;TZID=America/New_York:20270212T200000
+LOCATION:Monsignor Sherman Hall\, Lower Level\, Immaculate Conception\, 2
+ 300 S Smithville Rd\, Dayton\, OH 45420
+DESCRIPTION:Lenten series\; $10\, registration required.\nSource: Bread o
+ f Life / Pan de Vida family bulletin\, Jan 3\, 2027\, page 3. https://st
+ marydayton.org/bulletins/2027/2027-01-03-EN.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-7-eve2c7e47-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Baptism Workshop at Immaculate Conception
-DTSTART;TZID=America/New_York:20270110T093000
-DTEND;TZID=America/New_York:20270110T103000
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270328T045959Z
+UID:NE-7-evee31a48-20270219@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:The Eucharist Throughout the Ages at Immaculate Conception
+DTSTART;TZID=America/New_York:20270219T180000
+DTEND;TZID=America/New_York:20270219T200000
+LOCATION:Monsignor Sherman Hall\, Lower Level\, Immaculate Conception\, 2
+ 300 S Smithville Rd\, Dayton\, OH 45420
+DESCRIPTION:Lenten series\; $10\, registration required.\nSource: Bread o
+ f Life / Pan de Vida family bulletin\, Jan 3\, 2027\, page 3. https://st
+ marydayton.org/bulletins/2027/2027-01-03-EN.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-eveb0c112-20270226@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:The Eucharist Throughout the Ages at Immaculate Conception
+DTSTART;TZID=America/New_York:20270226T180000
+DTEND;TZID=America/New_York:20270226T200000
+LOCATION:Monsignor Sherman Hall\, Lower Level\, Immaculate Conception\, 2
+ 300 S Smithville Rd\, Dayton\, OH 45420
+DESCRIPTION:Lenten series\; $10\, registration required.\nSource: Bread o
+ f Life / Pan de Vida family bulletin\, Jan 3\, 2027\, page 3. https://st
+ marydayton.org/bulletins/2027/2027-01-03-EN.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-con42f84d-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Reconciliation\, Adoration & Anointing of the Sick at Immaculate 
+ Conception
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
 LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
-DESCRIPTION:Required for baptism\; register online.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family b
- ulletin\, Dec 20\, 2026\, page 3. https://stmarydayton.org/bulletins/202
- 6/2026-12-20-EN.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Anointing of the Sick printed for Jan 7.\nEnd time not printe
+ d\, so it is set to 30 minutes.\nSource: Bread of Life / Pan de Vida fam
+ ily bulletin\, Jan 3\, 2027\, page 2. https://stmarydayton.org/bulletins
+ /2027/2027-01-03-EN.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-7-eve49ef7f-20270120@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:IC Food Pantry Mobile Meal at Immaculate Conception
+DTSTART;TZID=America/New_York:20270120T180000
+DTEND;TZID=America/New_York:20270120T190000
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270328T045959Z
+LOCATION:IC School Parking Lot\, Immaculate Conception\, 2300 S Smithvill
+ e Rd\, Dayton\, OH 45420
+DESCRIPTION:Groceries for neighbors\; Jan 20 listed.\nSource: Bread of Li
+ fe / Pan de Vida family bulletin\, Jan 3\, 2027\, page 4. https://stmary
+ dayton.org/bulletins/2027/2027-01-03-EN.pdf\nUnofficial. Check the bulle
+ tin before you go.
 END:VEVENT
 END:VCALENDAR

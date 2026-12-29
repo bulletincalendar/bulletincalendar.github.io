@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-28-lit649537-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -39,8 +39,22 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; Holy Day of Obligation.\n
  u go.
 END:VEVENT
 BEGIN:VEVENT
+UID:YNG-28-con346b61-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession at Immaculate Conception
+DTSTART;TZID=America/New_York:20270102T144500
+DTEND;TZID=America/New_York:20270102T151500
+LOCATION:Immaculate Conception\, Immaculate Conception\, Ravenna\, OH
+DESCRIPTION:First Saturday confession before 4:00 PM Mass.\nEnd time not 
+ printed\, so it is set to 30 minutes.\nSource: St. Katharine Drexel Pari
+ sh (Kent and Ravenna) family bulletin\, Dec 27\, 2026\, page 2. https://
+ bulletins.discovermass.com/download.php?bulletin=01fYk%2FQVsJjy7F8cbW9BR
+ FrfAVcSTAVZ2AUK1GYtiKoC97LRu1CosymXknYrZkVP%2BzkZ8Em%2FbYk6Wm4JaRCGm18j0
+ 0ozSugU1QTjX5ZQ4ZU%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:YNG-28-eveae6dcb-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:2Nd Annual Epiphany Party
 DTSTART;TZID=America/New_York:20270109T180000
 DTEND;TZID=America/New_York:20270109T220000
@@ -54,7 +68,7 @@ DESCRIPTION:$50 per person\, semi-formal\, 21+\, live band Backbeat.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-28-eve110ebd-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Christmas Take-Down Volunteers at Immaculate Conception
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -68,7 +82,7 @@ DESCRIPTION:Volunteers needed after 8:30 AM Mass.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-28-adoac23ae-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at Immaculate Conception
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T183000
@@ -79,21 +93,5 @@ DESCRIPTION:Wednesday adoration.\nSource: St. Katharine Drexel Parish (Ke
  ins.discovermass.com/download.php?bulletin=01fYk%2FQVsJjy7F8cbW9BRFrfAVc
  STAVZ2AUK1GYtiKoC97LRu1CosymXknYrZkVP%2BzkZ8Em%2FbYk6Wm4JaRCGm18j00ozSug
  U1QTjX5ZQ4ZU%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-28-conca652c-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Confession at Immaculate Conception
-DTSTART;TZID=America/New_York:20270102T144500
-DTEND;TZID=America/New_York:20270102T151500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
-LOCATION:Immaculate Conception\, Immaculate Conception\, Ravenna\, OH
-DESCRIPTION:Saturday vigil confession before 4:00 PM Mass.\nListed on thi
- s weekday in more than one week\, so shown weekly.\nEnd time not printed
- \, so it is set to 30 minutes.\nSource: St. Katharine Drexel Parish (Ken
- t and Ravenna) family bulletin\, Dec 27\, 2026\, page 2. https://bulleti
- ns.discovermass.com/download.php?bulletin=01fYk%2FQVsJjy7F8cbW9BRFrfAVcS
- TAVZ2AUK1GYtiKoC97LRu1CosymXknYrZkVP%2BzkZ8Em%2FbYk6Wm4JaRCGm18j00ozSugU
- 1QTjX5ZQ4ZU%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

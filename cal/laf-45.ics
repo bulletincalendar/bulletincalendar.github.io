@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Mary\, Anderson\, Anderson (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LAF-44-lit8dbc3f-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mary\, Mother of God Vigil Mass (Spanish) at St. Mary\, Anderson
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, IN
+DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Mary\, Alexandria family bulletin\, Dec 27\, 2026\, page 3
+ . https://files.ecatholic.com/17092/bulletins/20261227.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-44-lit382054-20270101@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary\, Anderson
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, IN
+DESCRIPTION:Intention: All Souls' Day intentions.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Mary\, Alexandria family bulletin\
+ , Dec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20
+ 261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-44-lit9de68c-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Epiphany Mass at St. Mary\, Anderson
+DTSTART;TZID=America/New_York:20270103T073000
+DTEND;TZID=America/New_York:20270103T083000
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, IN
+DESCRIPTION:Intention: +Dennis Williamson.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Mary\, Alexandria family bulletin\, Dec 2
+ 7\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261227.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-44-dea5f7498-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Deadline for 2026 Contributions
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Mary\, Alexandria Family of Parishes
+DESCRIPTION:Must reach the parish office to count for 2026.\nNo time prin
+ ted.\nSource: St. Mary\, Alexandria family bulletin\, Dec 27\, 2026\, pa
+ ge 8. https://files.ecatholic.com/17092/bulletins/20261227.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-44-evebc3e17-20270118@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Knights of Columbus Council Meeting
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T200000
+LOCATION:Ambrosion Hall
+DESCRIPTION:Important council and assembly business.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Mary\, Alexandria family bullet
+ in\, Dec 27\, 2026\, page 8. https://files.ecatholic.com/17092/bulletins
+ /20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-44-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:E6 Catholic Men's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:Lawrenceburg Event Center\, Lawrenceburg\, IN
+DESCRIPTION:Registration open.\nNo time printed.\nSource: St. Mary\, Alex
+ andria family bulletin\, Dec 27\, 2026\, page 8. https://files.ecatholic
+ .com/17092/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-44-con79f529-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession at St. Mary\, Anderson
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T184500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, IN
+DESCRIPTION:Thursdays.\nSource: St. Mary\, Alexandria family bulletin\, D
+ ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-44-conae69dd-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession at St. Mary\, Anderson
+DTSTART;TZID=America/New_York:20270102T143000
+DTEND;TZID=America/New_York:20270102T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, IN
+DESCRIPTION:Saturdays.\nSource: St. Mary\, Alexandria family bulletin\, D
+ ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-44-adob4a944-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Adoration at St. Mary\, Anderson
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T184500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, IN
+DESCRIPTION:Thursdays.\nSource: St. Mary\, Alexandria family bulletin\, D
+ ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

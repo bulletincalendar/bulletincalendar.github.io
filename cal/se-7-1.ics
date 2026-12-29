@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-7-litedbce1-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261231T171500
 DTEND;TZID=America/New_York:20261231T181500
@@ -37,7 +37,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-litf10f87-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:8:30 AM Mass Canceled at St. Andrew
 DTSTART;TZID=America/New_York:20261231T083000
 DTEND;TZID=America/New_York:20261231T093000
@@ -50,7 +50,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-lit98b715-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Andrew
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -61,8 +61,44 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:SE-7-eve2b5d34-20270202@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Forgiven: The Transforming Power of Reconciliation at St. Andrew
+DTSTART;TZID=America/New_York:20270202T190000
+DTEND;TZID=America/New_York:20270202T203000
+LOCATION:Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:3-part series\; video and group discussion.\nSource: St. Mary
+  Magdalene family bulletin\, Dec 27\, 2026\, page 5. https://files.ecath
+ olic.com/22409/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-evef381fc-20270209@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Forgiven: The Transforming Power of Reconciliation at St. Andrew
+DTSTART;TZID=America/New_York:20270209T190000
+DTEND;TZID=America/New_York:20270209T203000
+LOCATION:Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:3-part series\; video and group discussion.\nSource: St. Mary
+  Magdalene family bulletin\, Dec 27\, 2026\, page 5. https://files.ecath
+ olic.com/22409/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-eve8e540a-20270216@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Forgiven: The Transforming Power of Reconciliation at St. Andrew
+DTSTART;TZID=America/New_York:20270216T190000
+DTEND;TZID=America/New_York:20270216T203000
+LOCATION:Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:3-part series\; video and group discussion.\nSource: St. Mary
+  Magdalene family bulletin\, Dec 27\, 2026\, page 5. https://files.ecath
+ olic.com/22409/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-7-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:E6 Catholic Men's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -74,7 +110,7 @@ DESCRIPTION:With Mary as our guide\; new location.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-con62f4d3-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Andrew
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T180000
@@ -87,7 +123,7 @@ DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-adoac00d9-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Andrew
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -100,7 +136,7 @@ DESCRIPTION:After 7:30 a.m. Mass until noon.\nNo time printed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-fel564806-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Grief Support Group at St. Andrew
 DTSTART;TZID=America/New_York:20270106T103000
 DTEND;TZID=America/New_York:20270106T120000
@@ -114,7 +150,7 @@ DESCRIPTION:Daytime group for grieving\; all welcome\; Carol Glaser 513-5
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-felcdd608-20270108@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:That Man Is You! Men's Program at St. Andrew
 DTSTART;TZID=America/New_York:20270108T060000
 DTEND;TZID=America/New_York:20270108T073000
@@ -124,19 +160,5 @@ DESCRIPTION:Begins Jan 8\; breakfast 6:00\, program 6:30.\nSource: St. Ma
  ry Magdalene family bulletin\, Dec 27\, 2026\, page 5. https://files.eca
  tholic.com/22409/bulletins/20261227.pdf\nUnofficial. Check the bulletin 
  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-7-eve7875e6-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Forgiven: The Transforming Power of Reconciliation at St. Andrew
-DTSTART;TZID=America/New_York:20261229T190000
-DTEND;TZID=America/New_York:20261229T203000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
-LOCATION:Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
-DESCRIPTION:3-part series\; video and group discussion.\nListed on this w
- eekday in more than one week\, so shown weekly.\nSource: St. Mary Magdal
- ene family bulletin\, Dec 27\, 2026\, page 5. https://files.ecatholic.co
- m/22409/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
- u go.
 END:VEVENT
 END:VCALENDAR

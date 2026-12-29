@@ -25,28 +25,53 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-36-lit5aa15d-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Ann
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Ann\, St. Ann\, Fremont\, OH
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Dec 13\, 2026\
- , page 8. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20J
- oseph%20Fremont%2012-13.pdf\nUnofficial. Check the bulletin before you g
- o.
+LOCATION:St. Ann Church\, St. Ann\, St. Ann\, Fremont\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Ann and St. Joseph family bulletin\, Dec 27\, 2026\, page
+  6. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%
+ 20Fremont%2012-27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-fel68c7cf-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Coffee and Donuts
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+LOCATION:Bishop Hoffman Hall
+DESCRIPTION:After 8:30 Mass.\nStart time worked out from the Mass time pr
+ inted.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Ann 
+ and St. Joseph family bulletin\, Dec 27\, 2026\, page 3. https://files.e
+ catholic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-27.p
+ df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-36-ado4f753b-20270120@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Holy Hour and Confession at St. Ann
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T193000
 RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270328T045959Z
 LOCATION:St. Ann\, St. Ann\, Fremont\, OH
-DESCRIPTION:Holy hour\, pray for priests.\nSource: St. Ann and St. Joseph
-  family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/2
- 4777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-13.pdf\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:Holy Hour and confessions.\nSource: St. Ann and St. Joseph fa
+ mily bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/2477
+ 7/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-27.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-litc17cfd-20270104@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Communion Service at St. Ann
+DTSTART;TZID=America/New_York:20270104T080000
+DTEND;TZID=America/New_York:20270104T090000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
+LOCATION:St. Ann\, St. Ann\, Fremont\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ nn and St. Joseph family bulletin\, Dec 27\, 2026. https://files.ecathol
+ ic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-27.pdf\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

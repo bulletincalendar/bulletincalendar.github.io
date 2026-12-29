@@ -7,29 +7,29 @@ X-WR-CALNAME:Sacred Heart\, Wanatah (Bulletin to Calendar)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-28-lit636088-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at Sacred Heart
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Sacred Heart\, Sacred Heart\, Wanatah\, OH
+DTSTART;TZID=America/Chicago:20270101T100000
+DTEND;TZID=America/Chicago:20270101T110000
+LOCATION:Sacred Heart\, Sacred Heart\, Wanatah\, IN
 DESCRIPTION:World Peace intention\; no 8:00am Mass this day.\nEnd time no
  t printed\, so it is set to 1 hour.\nSource: Sacred Heart family bulleti
  n\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.
@@ -39,7 +39,7 @@ DESCRIPTION:World Peace intention\; no 8:00am Mass this day.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Catholic Service Appeal Payment Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -52,12 +52,12 @@ DESCRIPTION:All CSA payments due before Dec 31\, 2026.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-con71c610-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Sacred Heart
-DTSTART;TZID=America/New_York:20270102T151500
-DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-LOCATION:Sacred Heart\, Sacred Heart\, Wanatah\, OH
+DTSTART;TZID=America/Chicago:20270102T151500
+DTEND;TZID=America/Chicago:20270102T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T055959Z
+LOCATION:Sacred Heart\, Sacred Heart\, Wanatah\, IN
 DESCRIPTION:When priest is available or by appointment.\nSource: Sacred H
  eart family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discove
  rmass.com/download.php?bulletin=b%2FEqS3AERFv8pZrrkdSXvnPutXZxON2ODeYNuU
@@ -66,12 +66,12 @@ DESCRIPTION:When priest is available or by appointment.\nSource: Sacred H
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-eve73bb87-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Sacred Heart Music Ministry Practice at Sacred Heart
-DTSTART;TZID=America/New_York:20270105T180000
-DTEND;TZID=America/New_York:20270105T190000
-RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270328T045959Z
-LOCATION:Sacred Heart Church\, Sacred Heart\, Sacred Heart\, Wanatah\, OH
+DTSTART;TZID=America/Chicago:20270105T180000
+DTEND;TZID=America/Chicago:20270105T190000
+RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270328T055959Z
+LOCATION:Sacred Heart Church\, Sacred Heart\, Sacred Heart\, Wanatah\, IN
 DESCRIPTION:Practices first and third Tuesdays of the month.\nEnd time no
  t printed\, so it is set to 1 hour.\nSource: Sacred Heart family bulleti
  n\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.com/download.
@@ -81,12 +81,12 @@ DESCRIPTION:Practices first and third Tuesdays of the month.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-fel6f2b26-20270112@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Ladies of Sacred Heart Meeting at Sacred Heart
-DTSTART;TZID=America/New_York:20270112T130000
-DTEND;TZID=America/New_York:20270112T140000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270328T045959Z
-LOCATION:Sacred Heart Hall\, Sacred Heart\, Sacred Heart\, Wanatah\, OH
+DTSTART;TZID=America/Chicago:20270112T130000
+DTEND;TZID=America/Chicago:20270112T140000
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270328T055959Z
+LOCATION:Sacred Heart Hall\, Sacred Heart\, Sacred Heart\, Wanatah\, IN
 DESCRIPTION:Meets second Tuesday\; no January meeting.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, De
  c 27\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bu
@@ -96,12 +96,12 @@ DESCRIPTION:Meets second Tuesday\; no January meeting.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-eve532e79-20270111@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Knights of Columbus #12671 Meeting at Sacred Heart
-DTSTART;TZID=America/New_York:20270111T190000
-DTEND;TZID=America/New_York:20270111T200000
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270328T045959Z
-LOCATION:Sacred Heart Hall\, Sacred Heart\, Sacred Heart\, Wanatah\, OH
+DTSTART;TZID=America/Chicago:20270111T190000
+DTEND;TZID=America/Chicago:20270111T200000
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270328T055959Z
+LOCATION:Sacred Heart Hall\, Sacred Heart\, Sacred Heart\, Wanatah\, IN
 DESCRIPTION:Meets second Monday of the month.\nEnd time not printed\, so 
  it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 20
  26\, page 5. https://bulletins.discovermass.com/download.php?bulletin=b%
@@ -111,7 +111,7 @@ DESCRIPTION:Meets second Monday of the month.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-eve4580cf-20270119@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Bowls of Plenty
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
@@ -125,11 +125,11 @@ DESCRIPTION:No meal January or February.\nNo time printed.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-dea1537c7-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Bulletin Deadline
-DTSTART;TZID=America/New_York:20270104T120000
-DTEND;TZID=America/New_York:20270104T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20270104T120000
+DTEND;TZID=America/Chicago:20270104T121500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T055959Z
 LOCATION:Sacred Heart Family of Parishes
 DESCRIPTION:Bulletin information due Monday noon.\nSource: Sacred Heart f
  amily bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.

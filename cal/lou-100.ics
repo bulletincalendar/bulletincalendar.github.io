@@ -24,12 +24,25 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:LOU-100-eved4af18-20261229@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Zumba Fitness at St. James
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T100000
+LOCATION:BH\, St. James\, St. James\, Elizabethtown\, KY
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ames family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discove
+ rmass.com/download.php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8J
+ agFH%2FttTus%2B8wUn%2FUcGMQpITZEgImactnlv%2FSMq804rZJw58q6vOP0p76mPis7n%
+ 2BP8ID0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:LOU-100-litb56f6c-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Vigil Mass at St. James
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
-LOCATION:Church\, St. James\, St. James\, Elizabethtown\, OH
+LOCATION:Church\, St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:New Year's Eve\; no daily Mass or adoration.\nEnd time not pr
  inted\, so it is set to 1 hour.\nSource: St. James family bulletin\, Dec
   27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bul
@@ -38,12 +51,26 @@ DESCRIPTION:New Year's Eve\; no daily Mass or adoration.\nEnd time not pr
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:LOU-100-eve3c64f0-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Men's Catholic in Recovery
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:Virtual Meeting
+DESCRIPTION:Virtual meeting\; contact cirstjames@disciples.com.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. James family bulleti
+ n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagFH%2FttTus%2B8wUn
+ %2FUcGMQpITZEgImactnlv%2FSMq804rZJw58q6vOP0p76mPis7n%2BP8ID0%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:LOU-100-lit03256a-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:8:00 AM Mass Canceled at St. James
 DTSTART;TZID=America/New_York:20261231T080000
 DTEND;TZID=America/New_York:20261231T090000
-LOCATION:St. James\, St. James\, Elizabethtown\, OH
+LOCATION:St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:The bulletin says no Mass at this time.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: St. James family bulletin\, Dec 27\,
   2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin
@@ -53,11 +80,11 @@ DESCRIPTION:The bulletin says no Mass at this time.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-litfce719-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. James
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Church\, St. James\, St. James\, Elizabethtown\, OH
+LOCATION:Church\, St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:New Year's Day Mass\; no adoration.\nEnd time not printed\, s
  o it is set to 1 hour.\nSource: St. James family bulletin\, Dec 27\, 202
  6\, page 2. https://bulletins.discovermass.com/download.php?bulletin=H60
@@ -67,11 +94,11 @@ DESCRIPTION:New Year's Day Mass\; no adoration.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-lit3305a6-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:8:00 AM Mass Canceled at St. James
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
-LOCATION:St. James\, St. James\, Elizabethtown\, OH
+LOCATION:St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
  \nEnd time not printed\, so it is set to 1 hour.\nSource: St. James fami
  ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
@@ -80,12 +107,38 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
  D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:LOU-100-eved1bf9b-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Men's Study Group at St. James
+DTSTART;TZID=America/New_York:20270102T084500
+DTEND;TZID=America/New_York:20270102T094500
+LOCATION:POB\, St. James\, St. James\, Elizabethtown\, KY
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ ames family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discove
+ rmass.com/download.php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8J
+ agFH%2FttTus%2B8wUn%2FUcGMQpITZEgImactnlv%2FSMq804rZJw58q6vOP0p76mPis7n%
+ 2BP8ID0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-100-conf51cd1-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession at St. James
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T160000
+LOCATION:Church\, St. James\, St. James\, Elizabethtown\, KY
+DESCRIPTION:Extra confession time before Saturday Mass.\nSource: St. Jame
+ s family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discoverma
+ ss.com/download.php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagF
+ H%2FttTus%2B8wUn%2FUcGMQpITZEgImactnlv%2FSMq804rZJw58q6vOP0p76mPis7n%2BP
+ 8ID0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:LOU-100-litbc6e95-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Multicultural Mass at St. James
 DTSTART;TZID=America/New_York:20270103T120000
 DTEND;TZID=America/New_York:20270103T130000
-LOCATION:Church\, St. James\, St. James\, Elizabethtown\, OH
+LOCATION:Church\, St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:Potluck with foods from around the world follows.\nEnd time n
  ot printed\, so it is set to 1 hour.\nSource: St. James family bulletin\
  , Dec 27\, 2026\, page 12. https://bulletins.discovermass.com/download.p
@@ -95,11 +148,11 @@ DESCRIPTION:Potluck with foods from around the world follows.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-fel43dd7c-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Multicultural Potluck at St. James
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-LOCATION:Batcheldor Hall\, St. James\, St. James\, Elizabethtown\, OH
+LOCATION:Batcheldor Hall\, St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:Follows the Multicultural Mass.\nNo time printed.\nSource: St
  . James family bulletin\, Dec 27\, 2026\, page 12. https://bulletins.dis
  covermass.com/download.php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlv
@@ -108,11 +161,11 @@ DESCRIPTION:Follows the Multicultural Mass.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-eve3754d3-20270206@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Grand Prize Raffle Drawing at St. James
 DTSTART;TZID=America/New_York:20270206T210000
 DTEND;TZID=America/New_York:20270206T220000
-LOCATION:St. James\, St. James\, Elizabethtown\, OH
+LOCATION:St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:$10\,000 cash prize\; proceeds benefit St. James School.\nEnd
   time not printed\, so it is set to 1 hour.\nSource: St. James family bu
  lletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/down
@@ -122,12 +175,12 @@ DESCRIPTION:$10\,000 cash prize\; proceeds benefit St. James School.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-ado2b438e-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. James
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T200000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
-LOCATION:Church\, St. James\, St. James\, Elizabethtown\, OH
+LOCATION:Church\, St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:After daily Mass\; not during holidays.\nStart time worked ou
  t from the Mass time printed.\nSource: St. James family bulletin\, Dec 2
  7\, 2026\, page 12. https://bulletins.discovermass.com/download.php?bull
@@ -137,12 +190,12 @@ DESCRIPTION:After daily Mass\; not during holidays.\nStart time worked ou
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-ado2df290-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. James
 DTSTART;TZID=America/New_York:20261229T083000
 DTEND;TZID=America/New_York:20261229T123000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
-LOCATION:Church\, St. James\, St. James\, Elizabethtown\, OH
+LOCATION:Church\, St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
  lletin\, Dec 27\, 2026\, page 12. https://bulletins.discovermass.com/dow
  nload.php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagFH%2FttTus%
@@ -151,12 +204,12 @@ DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-adof0c9c2-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. James
 DTSTART;TZID=America/New_York:20261230T083000
 DTEND;TZID=America/New_York:20261230T123000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
-LOCATION:Church\, St. James\, St. James\, Elizabethtown\, OH
+LOCATION:Church\, St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:9:30 am when Mass is at school.\nSource: St. James family bul
  letin\, Dec 27\, 2026\, page 12. https://bulletins.discovermass.com/down
  load.php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagFH%2FttTus%2
@@ -165,12 +218,12 @@ DESCRIPTION:9:30 am when Mass is at school.\nSource: St. James family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-ado75deda-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. James
 DTSTART;TZID=America/New_York:20261231T083000
 DTEND;TZID=America/New_York:20261231T123000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
-LOCATION:Church\, St. James\, St. James\, Elizabethtown\, OH
+LOCATION:Church\, St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
  lletin\, Dec 27\, 2026\, page 12. https://bulletins.discovermass.com/dow
  nload.php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagFH%2FttTus%
@@ -179,12 +232,12 @@ DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-adoeaeee8-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. James
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T173000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
-LOCATION:Church\, St. James\, St. James\, Elizabethtown\, OH
+LOCATION:Church\, St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
  lletin\, Dec 27\, 2026\, page 12. https://bulletins.discovermass.com/dow
  nload.php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagFH%2FttTus%
@@ -193,12 +246,12 @@ DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-adod023f7-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. James
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T090000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-LOCATION:Church\, St. James\, St. James\, Elizabethtown\, OH
+LOCATION:Church\, St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
  lletin\, Dec 27\, 2026\, page 12. https://bulletins.discovermass.com/dow
  nload.php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagFH%2FttTus%
@@ -207,7 +260,7 @@ DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-eve58f97c-20270112@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Feeding America Volunteer Service
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
@@ -219,81 +272,5 @@ DESCRIPTION:Adults\, friends\, children 7+\; register with parish office.
  AB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagFH%2FttTus%2B8wUn%2FUcGMQpITZEgImact
  nlv%2FSMq804rZJw58q6vOP0p76mPis7n%2BP8ID0%3D\nUnofficial. Check the bull
  etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-100-coneb04e1-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Confession at St. James
-DTSTART;TZID=America/New_York:20270104T184500
-DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
-LOCATION:Church\, St. James\, St. James\, Elizabethtown\, OH
-DESCRIPTION:Extra confession time this Monday.\nListed on this weekday in
-  more than one week\, so shown weekly.\nSource: St. James family bulleti
- n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
- php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagFH%2FttTus%2B8wUn
- %2FUcGMQpITZEgImactnlv%2FSMq804rZJw58q6vOP0p76mPis7n%2BP8ID0%3D\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-100-eve0778e6-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Zumba Fitness at St. James
-DTSTART;TZID=America/New_York:20261229T090000
-DTEND;TZID=America/New_York:20261229T100000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
-LOCATION:BH\, St. James\, St. James\, Elizabethtown\, OH
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. James fa
- mily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.c
- om/download.php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagFH%2F
- ttTus%2B8wUn%2FUcGMQpITZEgImactnlv%2FSMq804rZJw58q6vOP0p76mPis7n%2BP8ID0
- %3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-100-eve55a7c9-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Men's Catholic in Recovery
-DTSTART;TZID=America/New_York:20261231T190000
-DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
-LOCATION:Virtual Meeting
-DESCRIPTION:Virtual meeting\; contact cirstjames@disciples.com.\nListed o
- n this weekday in more than one week\, so shown weekly.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: St. James family bulletin\, Dec
-  27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bul
- letin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagFH%2FttTus%2B8wUn%2FUcGM
- QpITZEgImactnlv%2FSMq804rZJw58q6vOP0p76mPis7n%2BP8ID0%3D\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-100-eve8ec78e-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Men's Study Group at St. James
-DTSTART;TZID=America/New_York:20270102T084500
-DTEND;TZID=America/New_York:20270102T094500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
-LOCATION:POB\, St. James\, St. James\, Elizabethtown\, OH
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. James fa
- mily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.c
- om/download.php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagFH%2F
- ttTus%2B8wUn%2FUcGMQpITZEgImactnlv%2FSMq804rZJw58q6vOP0p76mPis7n%2BP8ID0
- %3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-100-con73148f-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Confession at St. James
-DTSTART;TZID=America/New_York:20270102T150000
-DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
-LOCATION:Church\, St. James\, St. James\, Elizabethtown\, OH
-DESCRIPTION:Extra confession time before Saturday Mass.\nListed on this w
- eekday in more than one week\, so shown weekly.\nSource: St. James famil
- y bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/
- download.php?bulletin=H60iHMAB4l10SsEU59aO4%2FS0XatL0FkBlvgS8JagFH%2FttT
- us%2B8wUn%2FUcGMQpITZEgImactnlv%2FSMq804rZJw58q6vOP0p76mPis7n%2BP8ID0%3D
- \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

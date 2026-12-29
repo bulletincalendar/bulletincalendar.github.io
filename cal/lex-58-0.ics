@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. William\, London (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LEX-27-ado56a9c9-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Adoration at St. William
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. William\, St. William\, London\, KY
+DESCRIPTION:Before New Year's Eve Mass.\nStart time worked out from the M
+ ass time printed.\nEnd time not printed\, so it is set to 1 hour.\nSourc
+ e: St. Ann family bulletin\, Dec 27\, 2026\, page 2. https://files.ecath
+ olic.com/24661/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-27-litb35995-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mass at St. William
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. William\, St. William\, London\, KY
+DESCRIPTION:New Year's Eve Mass\; intention: Parishioners.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Ann family bulletin\, Dec
+  27\, 2026\, page 2. https://files.ecatholic.com/24661/bulletins/2026122
+ 7.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-27-eve33b197-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Vigil Potluck at St. William
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. William\, St. William\, London\, KY
+DESCRIPTION:Roast beef and ham provided\; sign up on kiosk.\nNo time prin
+ ted.\nSource: St. Ann family bulletin\, Dec 27\, 2026\, page 3. https://
+ files.ecatholic.com/24661/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-27-adof2b944-20270101@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Adoration at St. William
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+LOCATION:St. William\, St. William\, London\, KY
+DESCRIPTION:First Friday adoration before 7:00 pm Mass.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Ann family bulletin\, Dec 27
+ \, 2026\, page 2. https://files.ecatholic.com/24661/bulletins/20261227.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-27-lit47484c-20270101@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mass at St. William
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+LOCATION:St. William\, St. William\, London\, KY
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Ann family bulletin\, Dec 27\, 2026\,
+  page 2. https://files.ecatholic.com/24661/bulletins/20261227.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-27-ado8a64a4-20270109@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Overnight Eucharistic Adoration at St. William
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:St. William\, St. William\, London\, KY
+DESCRIPTION:Ends after 10:45 am Mass Jan 10\; signup sheet on kiosk.\nNo 
+ time printed.\nSource: St. Ann family bulletin\, Dec 27\, 2026\, page 3.
+  https://files.ecatholic.com/24661/bulletins/20261227.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-27-ado96464b-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Adoration at St. William
+DTSTART;TZID=America/New_York:20270103T164500
+DTEND;TZID=America/New_York:20270103T174500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+LOCATION:St. William\, St. William\, London\, KY
+DESCRIPTION:Before 6:00 pm Spanish Mass.\nStart time worked out from the 
+ Mass time printed.\nSource: St. Ann family bulletin\, Dec 27\, 2026\, pa
+ ge 2. https://files.ecatholic.com/24661/bulletins/20261227.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-27-fel0b1586-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Fellowship at St. William
+DTSTART;TZID=America/New_York:20270103T091500
+DTEND;TZID=America/New_York:20270103T093000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+LOCATION:St. Cecilia Room\, St. William\, St. William\, London\, KY
+DESCRIPTION:Before Scripture Study.\nStart time worked out from the Mass 
+ time printed.\nSource: St. Ann family bulletin\, Dec 27\, 2026\, page 4.
+  https://files.ecatholic.com/24661/bulletins/20261227.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-27-eve0f6781-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Adult Bible Study at St. William
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+LOCATION:St. Cecilia Room\, St. William\, St. William\, London\, KY
+DESCRIPTION:Scripture study.\nSource: St. Ann family bulletin\, Dec 27\, 
+ 2026\, page 4. https://files.ecatholic.com/24661/bulletins/20261227.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-27-adoa929a0-20261230@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Adoration at St. William
+DTSTART;TZID=America/New_York:20261230T173000
+DTEND;TZID=America/New_York:20261230T183000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:St. William\, St. William\, London\, KY
+DESCRIPTION:Before 6:00 pm Mass.\nStart time worked out from the Mass tim
+ e printed. Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Ann fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/24661/
+ bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

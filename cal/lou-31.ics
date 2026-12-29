@@ -24,129 +24,149 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:LOU-31-eve7155d8-20261230@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Food Pantry at Holy Name
+DTSTART;TZID=America/New_York:20261230T100000
+DTEND;TZID=America/New_York:20261230T110000
+LOCATION:Holy Name\, Holy Name\, Louisville\, KY
+DESCRIPTION:Wednesday food pantry.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Holy Name family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://files.ecatholic.com/37049/bulletins/20261227.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-31-evecbb54d-20261230@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Food Pantry at Holy Name
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T180000
+LOCATION:Holy Name\, Holy Name\, Louisville\, KY
+DESCRIPTION:Wednesday food pantry.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Holy Name family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://files.ecatholic.com/37049/bulletins/20261227.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-31-eve284d11-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Food Pantry at Holy Name
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T110000
+LOCATION:Holy Name\, Holy Name\, Louisville\, KY
+DESCRIPTION:Thursday food pantry.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Holy Name family bulletin\, Dec 27\, 2026\, page 2. ht
+ tps://files.ecatholic.com/37049/bulletins/20261227.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:LOU-31-lit315af3-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:New Year's Eve Mass (Spanish) at Holy Name
+DTSTAMP:20261229T134453Z
+SUMMARY:Mass at Holy Name
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
-LOCATION:Holy Name\, Holy Name\, Louisville\, OH
-DESCRIPTION:Spanish Mass on New Year's Eve.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: Holy Name family bulletin\, Dec 13\, 2026\, 
- page 4. https://files.ecatholic.com/37049/bulletins/20261213.pdf\nUnoffi
- cial. Check the bulletin before you go.
+LOCATION:Church / Iglesia\, Holy Name\, Holy Name\, Louisville\, KY
+DESCRIPTION:New Year's Eve Mass\, intention Ted Carlisle.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: Holy Name family bulletin\, De
+ c 27\, 2026\, page 2. https://files.ecatholic.com/37049/bulletins/202612
+ 27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-31-lit14c0e7-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at Holy Name
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Holy Name\, Holy Name\, Louisville\, OH
-DESCRIPTION:English Mass on New Year's Day.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: Holy Name family bulletin\, Dec 13\, 2026\, 
- page 4. https://files.ecatholic.com/37049/bulletins/20261213.pdf\nUnoffi
- cial. Check the bulletin before you go.
+LOCATION:Church / Iglesia\, Holy Name\, Holy Name\, Louisville\, KY
+DESCRIPTION:Mass intentions include Hennessy family.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Holy Name family bulletin\, Dec 27\
+ , 2026\, page 2. https://files.ecatholic.com/37049/bulletins/20261227.pd
+ f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-31-evea0eed6-20270114@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Book Club: The Inner Castle at Holy Name
-DTSTART;TZID=America/New_York:20270114T190000
-DTEND;TZID=America/New_York:20270114T200000
-LOCATION:Holy Name\, Holy Name\, Louisville\, OH
-DESCRIPTION:Discussing St. Teresa of Avila's book.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: Holy Name family bulletin\, Dec 13\, 
- 2026\, page 3. https://files.ecatholic.com/37049/bulletins/20261213.pdf\
- nUnofficial. Check the bulletin before you go.
+UID:LOU-31-eve0cb6ce-20270101@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:AA Meeting at Holy Name
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+LOCATION:Sotano/Undercroft\, Holy Name\, Holy Name\, Louisville\, KY
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Name family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.c
+ om/37049/bulletins/20261227.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-31-lit44a600-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Epiphany Mass at Holy Name
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:Holy Name\, Holy Name\, Louisville\, KY
+DESCRIPTION:Intention Bill Hobbs.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Holy Name family bulletin\, Dec 27\, 2026\, page 2. ht
+ tps://files.ecatholic.com/37049/bulletins/20261227.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-31-lit4fa936-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Epiphany Mass at Holy Name
+DTSTART;TZID=America/New_York:20270103T163000
+DTEND;TZID=America/New_York:20270103T173000
+LOCATION:Holy Name\, Holy Name\, Louisville\, KY
+DESCRIPTION:Intention for the Parish.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Holy Name family bulletin\, Dec 27\, 2026\, page 2
+ . https://files.ecatholic.com/37049/bulletins/20261227.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-31-lit8b0c13-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Epiphany Mass at Holy Name
+DTSTART;TZID=America/New_York:20270103T213000
+DTEND;TZID=America/New_York:20270103T223000
+LOCATION:Holy Name\, Holy Name\, Louisville\, KY
+DESCRIPTION:Intention Bernie Bensing.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Holy Name family bulletin\, Dec 27\, 2026\, page 2
+ . https://files.ecatholic.com/37049/bulletins/20261227.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-31-lit9a4363-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:10:00 AM Mass Canceled at Holy Name
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T110000
+LOCATION:Holy Name\, Holy Name\, Louisville\, KY
+DESCRIPTION:The bulletin says no morning Mass.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Holy Name family bulletin\, Dec 27\, 2026
+ . https://files.ecatholic.com/37049/bulletins/20261227.pdf\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-31-conf35d68-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Holy Name
 DTSTART;TZID=America/New_York:20270103T160000
 DTEND;TZID=America/New_York:20270103T163000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
-LOCATION:Holy Name\, Holy Name\, Louisville\, OH
-DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
- 0 minutes.\nSource: Holy Name family bulletin\, Dec 13\, 2026\, page 1. 
- https://files.ecatholic.com/37049/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+LOCATION:Holy Name\, Holy Name\, Louisville\, KY
+DESCRIPTION:Regular Sunday confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Holy Name family bulletin\, Dec 27\, 2026\, p
+ age 2. https://files.ecatholic.com/37049/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-31-conf70b9d-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Holy Name
 DTSTART;TZID=America/New_York:20270103T210000
 DTEND;TZID=America/New_York:20270103T213000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
-LOCATION:Holy Name\, Holy Name\, Louisville\, OH
-DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
- 0 minutes.\nSource: Holy Name family bulletin\, Dec 13\, 2026\, page 1. 
- https://files.ecatholic.com/37049/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-31-evedf552d-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Bible Study at Holy Name
-DTSTART;TZID=America/New_York:20261231T190000
-DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
-LOCATION:Parish House\, Holy Name\, Holy Name\, Louisville\, OH
-DESCRIPTION:Thursday evenings with Deacon Jim.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: Holy Name family bulletin\, Dec 13\, 2026
- \, page 3. https://files.ecatholic.com/37049/bulletins/20261213.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-31-eve58207e-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:AA Meeting at Holy Name
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
-LOCATION:Undercroft\, Holy Name\, Holy Name\, Louisville\, OH
-DESCRIPTION:Weekly Alcoholics Anonymous meeting.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: Holy Name family bulletin\, Dec 13\, 20
- 26\, page 2. https://files.ecatholic.com/37049/bulletins/20261213.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-31-eveb38e39-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:OCIA Meetings After Mass at Holy Name
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327
-LOCATION:Rectory\, Holy Name\, Holy Name\, Louisville\, OH
-DESCRIPTION:Sundays after 4:30 p.m. Mass.\nNo time printed.\nSource: Holy
-  Name family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.
- com/37049/bulletins/20261213.pdf\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-31-eve128dc6-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Parents of Addicted Loved Ones (PAL)
-DTSTART;TZID=America/New_York:20270103T150000
-DTEND;TZID=America/New_York:20270103T163000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
-LOCATION:St. John Paul II Church\, 3525 Goldsmith Lane
-DESCRIPTION:Support group for families.\nSource: Holy Name family bulleti
- n\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/37049/bulletins/
- 20261213.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-31-eveaee913-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Bible Study with Father Joe Rankin
-DTSTART;TZID=America/New_York:20261229T183000
-DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
-LOCATION:Holy Name Family of Parishes
-DESCRIPTION:Weekly study at St. Rita Church.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Holy Name family bulletin\, Dec 13\, 2026\,
-  page 2. https://files.ecatholic.com/37049/bulletins/20261213.pdf\nUnoff
- icial. Check the bulletin before you go.
+LOCATION:Holy Name\, Holy Name\, Louisville\, KY
+DESCRIPTION:Regular Sunday confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Holy Name family bulletin\, Dec 27\, 2026\, p
+ age 2. https://files.ecatholic.com/37049/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

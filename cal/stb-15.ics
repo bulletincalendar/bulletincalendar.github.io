@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:STB-15-confeaf0f-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T200000
@@ -37,7 +37,7 @@ DESCRIPTION:Christmas-season confessions.\nSource: St. Peter Steubenville
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-lita488c2-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Peter
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -50,7 +50,7 @@ DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-lit8a1cf0-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -63,7 +63,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-lite3d6f1-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -76,7 +76,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-cona4573e-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20270102T140000
 DTEND;TZID=America/New_York:20270102T153000
@@ -88,7 +88,7 @@ DESCRIPTION:Confessions before Epiphany weekend.\nSource: St. Peter Steub
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-ado323326-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration Chapel Reopens at St. Peter
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -100,7 +100,7 @@ DESCRIPTION:Reopens after 8 am Mass.\nNo time printed.\nSource: St. Peter
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-felaad07c-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confraternity of Saint Peter
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
@@ -112,8 +112,56 @@ DESCRIPTION:Confraternity meeting.\nEnd time not printed\, so it is set t
  u go.
 END:VEVENT
 BEGIN:VEVENT
+UID:STB-15-eve2cbd32-20270105@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Steubenville Secular Carmelites Book Club
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T193000
+LOCATION:College of St. Joseph the Worker\, 200 N. 4Th St.
+DESCRIPTION:Soundings from St John of the Cross\; register today.\nSource
+ : St. Peter Steubenville family bulletin\, Dec 27\, 2026\, page 6. https
+ ://www.stpetersteub.com/wp-content/uploads/2026/12/December-27-2026-11-c
+ ompressed.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-eve9e5745-20270109@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Arise Small Group for Women Experiencing Infertility
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T110000
+LOCATION:Marian Room\, Triumph of the Cross (200 Rosemont Ave)
+DESCRIPTION:Through Mar 2027\; Twelve Stripes Deep book.\nSource: St. Pet
+ er Steubenville family bulletin\, Dec 27\, 2026\, page 3. https://www.st
+ petersteub.com/wp-content/uploads/2026/12/December-27-2026-11-compressed
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-eve50766c-20270119@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Steubenville Secular Carmelites Book Club
+DTSTART;TZID=America/New_York:20270119T180000
+DTEND;TZID=America/New_York:20270119T193000
+LOCATION:College of St. Joseph the Worker\, 200 N. 4Th St.
+DESCRIPTION:Soundings from St John of the Cross\; register today.\nSource
+ : St. Peter Steubenville family bulletin\, Dec 27\, 2026\, page 6. https
+ ://www.stpetersteub.com/wp-content/uploads/2026/12/December-27-2026-11-c
+ ompressed.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-eve381f28-20270123@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Arise Small Group for Women Experiencing Infertility
+DTSTART;TZID=America/New_York:20270123T090000
+DTEND;TZID=America/New_York:20270123T110000
+LOCATION:Marian Room\, Triumph of the Cross (200 Rosemont Ave)
+DESCRIPTION:Through Mar 2027\; Twelve Stripes Deep book.\nSource: St. Pet
+ er Steubenville family bulletin\, Dec 27\, 2026\, page 3. https://www.st
+ petersteub.com/wp-content/uploads/2026/12/December-27-2026-11-compressed
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:STB-15-evea6c340-20270127@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Chesterton Academy Information Night
 DTSTART;TZID=America/New_York:20270127T190000
 DTEND;TZID=America/New_York:20270127T210000
@@ -124,8 +172,20 @@ DESCRIPTION:Steubenville Catholic Schools information night.\nSource: St.
  ssed.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:STB-15-eve10ecb1-20270202@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Steubenville Secular Carmelites Book Club
+DTSTART;TZID=America/New_York:20270202T180000
+DTEND;TZID=America/New_York:20270202T193000
+LOCATION:College of St. Joseph the Worker\, 200 N. 4Th St.
+DESCRIPTION:Soundings from St John of the Cross\; register today.\nSource
+ : St. Peter Steubenville family bulletin\, Dec 27\, 2026\, page 6. https
+ ://www.stpetersteub.com/wp-content/uploads/2026/12/December-27-2026-11-c
+ ompressed.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:STB-15-fel8b49aa-20270207@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:First Sunday Family Potluck at St. Peter
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -137,8 +197,32 @@ DESCRIPTION:Super Bowl Snacks theme\; Jan 3 potluck canceled.\nNo time pr
  o.
 END:VEVENT
 BEGIN:VEVENT
+UID:STB-15-eve6c95e0-20270213@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Arise Small Group for Women Experiencing Infertility
+DTSTART;TZID=America/New_York:20270213T090000
+DTEND;TZID=America/New_York:20270213T110000
+LOCATION:Marian Room\, Triumph of the Cross (200 Rosemont Ave)
+DESCRIPTION:Through Mar 2027\; Twelve Stripes Deep book.\nSource: St. Pet
+ er Steubenville family bulletin\, Dec 27\, 2026\, page 3. https://www.st
+ petersteub.com/wp-content/uploads/2026/12/December-27-2026-11-compressed
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-eve9ad027-20270216@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Steubenville Secular Carmelites Book Club
+DTSTART;TZID=America/New_York:20270216T180000
+DTEND;TZID=America/New_York:20270216T193000
+LOCATION:College of St. Joseph the Worker\, 200 N. 4Th St.
+DESCRIPTION:Soundings from St John of the Cross\; register today.\nSource
+ : St. Peter Steubenville family bulletin\, Dec 27\, 2026\, page 6. https
+ ://www.stpetersteub.com/wp-content/uploads/2026/12/December-27-2026-11-c
+ ompressed.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:STB-15-fel6d737d-20270124@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Knights of Columbus Family Charity Breakfast
 DTSTART;TZID=America/New_York:20270124T090000
 DTEND;TZID=America/New_York:20270124T120000
@@ -151,7 +235,7 @@ DESCRIPTION:Seminarian John Paul Gan\; $8 adults\, $5 kids under 12\, $35
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-ado652096-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20270103T020000
 DTEND;TZID=America/New_York:20270103T030000
@@ -165,7 +249,7 @@ DESCRIPTION:Open hour\; adorer needed.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-adob36866-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20270103T030000
 DTEND;TZID=America/New_York:20270103T040000
@@ -179,7 +263,7 @@ DESCRIPTION:Open hour\; adorer needed.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-ado668308-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20270103T120000
 DTEND;TZID=America/New_York:20270103T130000
@@ -193,7 +277,7 @@ DESCRIPTION:Open hour\; adorer needed.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-adod7ded9-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20270103T190000
 DTEND;TZID=America/New_York:20270103T200000
@@ -207,7 +291,7 @@ DESCRIPTION:Open hour\; adorer needed.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-adoe2fb6d-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20270104T030000
 DTEND;TZID=America/New_York:20270104T040000
@@ -221,7 +305,7 @@ DESCRIPTION:Open hour\; adorer needed.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-ado5b2c7f-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T130000
@@ -235,7 +319,7 @@ DESCRIPTION:Open hour\; adorer needed.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-ado0849b5-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20270104T170000
 DTEND;TZID=America/New_York:20270104T180000
@@ -249,7 +333,7 @@ DESCRIPTION:Open hour\; adorer needed.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-adoecc556-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20261230T000000
 DTEND;TZID=America/New_York:20261230T010000
@@ -263,7 +347,7 @@ DESCRIPTION:Open hour\; adorer needed.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-ado40cb10-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20261230T150000
 DTEND;TZID=America/New_York:20261230T160000
@@ -277,7 +361,7 @@ DESCRIPTION:Open hour\; adorer needed.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-ado11d7ef-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20261231T050000
 DTEND;TZID=America/New_York:20261231T060000
@@ -291,7 +375,7 @@ DESCRIPTION:Open hour\; adorer needed.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-ado34c395-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20270102T110000
 DTEND;TZID=America/New_York:20270102T120000
@@ -305,7 +389,7 @@ DESCRIPTION:Open hour\; adorer needed.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-evefd2f72-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Arise Small Group for Women Experiencing Infertility
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T110000
@@ -318,7 +402,7 @@ DESCRIPTION:Through Mar 2027\; Twelve Stripes Deep book.\nSource: St. Pet
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-eveaee913-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Legion of Mary
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T200000
@@ -331,7 +415,7 @@ DESCRIPTION:Call/text Bob Turk (740) 317-8005.\nSource: St. Peter Steuben
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-15-eve5432d0-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:OCIA Meetings at St. Peter
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
@@ -342,33 +426,5 @@ DESCRIPTION:Adult faith formation\; contact Deacon Tom Maedke.\nEnd time
  mily bulletin\, Dec 27\, 2026\, page 4. https://www.stpetersteub.com/wp-
  content/uploads/2026/12/December-27-2026-11-compressed.pdf\nUnofficial. 
  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-15-evec4ea13-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Steubenville Secular Carmelites Book Club
-DTSTART;TZID=America/New_York:20261229T180000
-DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
-LOCATION:College of St. Joseph the Worker\, 200 N. 4Th St.
-DESCRIPTION:Soundings from St John of the Cross\; register today.\nListed
-  on this weekday in more than one week\, so shown weekly.\nSource: St. P
- eter Steubenville family bulletin\, Dec 27\, 2026\, page 6. https://www.
- stpetersteub.com/wp-content/uploads/2026/12/December-27-2026-11-compress
- ed.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-15-eve8b09d9-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Arise Small Group for Women Experiencing Infertility
-DTSTART;TZID=America/New_York:20270102T090000
-DTEND;TZID=America/New_York:20270102T110000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
-LOCATION:Marian Room\, Triumph of the Cross (200 Rosemont Ave)
-DESCRIPTION:Through Mar 2027\; Twelve Stripes Deep book.\nListed on this 
- weekday in more than one week\, so shown weekly.\nSource: St. Peter Steu
- benville family bulletin\, Dec 27\, 2026\, page 3. https://www.stpeterst
- eub.com/wp-content/uploads/2026/12/December-27-2026-11-compressed.pdf\nU
- nofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

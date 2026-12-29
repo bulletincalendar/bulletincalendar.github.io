@@ -24,66 +24,142 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-9-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Diocesan/Parish Share Campaign Ends
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+UID:STB-9-eved427d5-20261229@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Festival of Carols at St. John
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+LOCATION:St. John\, St. John\, Bellaire\, OH
+DESCRIPTION:Hymns and readings celebrating the birth of Jesus.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. John Bellaire and St.
+  Mary Shadyside family bulletin\, Dec 27\, 2026\, page 3. https://bnspca
+ tholic.org/wp-content/uploads/2026/12/12-27-2026.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-9-lit9d8c29-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. John
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. John\, St. John\, Bellaire\, OH
+DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. John Bellaire and St. Mary Shadyside famil
+ y bulletin\, Dec 27\, 2026\, page 3. https://bnspcatholic.org/wp-content
+ /uploads/2026/12/12-27-2026.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-9-litefeba0-20270101@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mary\, Mother of God Mass at St. John
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:St. John\, St. John\, Bellaire\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. John Bellaire and St. Mary Shadyside family bull
+ etin\, Dec 27\, 2026\, page 3. https://bnspcatholic.org/wp-content/uploa
+ ds/2026/12/12-27-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-9-evea5c15c-20270101@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:33 Day Consecration to Jesus in the Eucharist Begins
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 LOCATION:St. John Bellaire and St. Mary Shadyside Family of Parishes
-DESCRIPTION:St. John still needs $12\,500.\nNo time printed.\nSource: St.
-  John Bellaire and St. Mary Shadyside family bulletin\, Dec 20\, 2026\, 
- page 3. https://bnspcatholic.org/wp-content/uploads/2026/12/12-20-2026.p
- df\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Optional daily devotion\; books available in church.\nNo time
+  printed.\nSource: St. John Bellaire and St. Mary Shadyside family bulle
+ tin\, Dec 27\, 2026\, page 6. https://bnspcatholic.org/wp-content/upload
+ s/2026/12/12-27-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-9-eve6b9a7a-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Parish School of Religion
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T104500
+LOCATION:St. John Bellaire and St. Mary Shadyside Family of Parishes
+DESCRIPTION:Listed as SMRE\; church not stated.\nSource: St. John Bellair
+ e and St. Mary Shadyside family bulletin\, Dec 27\, 2026\, page 8. https
+ ://bnspcatholic.org/wp-content/uploads/2026/12/12-27-2026.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-9-dea6a0e19-20270113@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:March for Life Seat Reservation Deadline
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+LOCATION:St. John Bellaire and St. Mary Shadyside Family of Parishes
+DESCRIPTION:Call or text (740) 298-4158 to reserve.\nNo time printed.\nSo
+ urce: St. John Bellaire and St. Mary Shadyside family bulletin\, Dec 27\
+ , 2026\, page 3. https://bnspcatholic.org/wp-content/uploads/2026/12/12-
+ 27-2026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-eveaa7350-20270122@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:March for Life at St. John
+DTSTAMP:20261229T134453Z
+SUMMARY:March for Life Bus at St. John
 DTSTART;TZID=America/New_York:20270122T050000
 DTEND;TZID=America/New_York:20270122T220000
-LOCATION:Washington\, D.C.\, St. John\, St. John\, Bellaire\, OH
-DESCRIPTION:Charter bus from St. John's\; $75/person.\nSource: St. John B
- ellaire and St. Mary Shadyside family bulletin\, Dec 20\, 2026\, page 3.
-  https://bnspcatholic.org/wp-content/uploads/2026/12/12-20-2026.pdf\nUno
- fficial. Check the bulletin before you go.
+LOCATION:Bus Departs St. John Church\, St. John\, St. John\, Bellaire\, O
+ H
+DESCRIPTION:Charter bus\; $75 per person\; financial aid available.\nSour
+ ce: St. John Bellaire and St. Mary Shadyside family bulletin\, Dec 27\, 
+ 2026\, page 3. https://bnspcatholic.org/wp-content/uploads/2026/12/12-27
+ -2026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-con7358c5-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20270103T083000
 DTEND;TZID=America/New_York:20270103T090000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
 LOCATION:St. John\, St. John\, Bellaire\, OH
-DESCRIPTION:Regular weekly times.\nSource: St. John Bellaire and St. Mary
-  Shadyside family bulletin\, Dec 20\, 2026\, page 1. https://bnspcatholi
- c.org/wp-content/uploads/2026/12/12-20-2026.pdf\nUnofficial. Check the b
- ulletin before you go.
+DESCRIPTION:Listed before Mass\; not labeled in text.\nSource: St. John B
+ ellaire and St. Mary Shadyside family bulletin\, Dec 27\, 2026\, page 1.
+  https://bnspcatholic.org/wp-content/uploads/2026/12/12-27-2026.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-conc08932-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20270104T163000
 DTEND;TZID=America/New_York:20270104T170000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
 LOCATION:St. John\, St. John\, Bellaire\, OH
-DESCRIPTION:Regular weekly times.\nSource: St. John Bellaire and St. Mary
-  Shadyside family bulletin\, Dec 20\, 2026\, page 1. https://bnspcatholi
- c.org/wp-content/uploads/2026/12/12-20-2026.pdf\nUnofficial. Check the b
- ulletin before you go.
+DESCRIPTION:Listed before Mass\; not labeled in text.\nSource: St. John B
+ ellaire and St. Mary Shadyside family bulletin\, Dec 27\, 2026\, page 1.
+  https://bnspcatholic.org/wp-content/uploads/2026/12/12-27-2026.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-conb75d85-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20261230T073000
 DTEND;TZID=America/New_York:20261230T074500
 RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270328T045959Z
 LOCATION:St. John\, St. John\, Bellaire\, OH
-DESCRIPTION:Regular weekly times.\nSource: St. John Bellaire and St. Mary
-  Shadyside family bulletin\, Dec 20\, 2026\, page 1. https://bnspcatholi
- c.org/wp-content/uploads/2026/12/12-20-2026.pdf\nUnofficial. Check the b
- ulletin before you go.
+DESCRIPTION:Listed before Mass\; not labeled in text.\nSource: St. John B
+ ellaire and St. Mary Shadyside family bulletin\, Dec 27\, 2026\, page 1.
+  https://bnspcatholic.org/wp-content/uploads/2026/12/12-27-2026.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-9-fel955812-20270114@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:St. Vincent de Paul Group Meeting at St. John
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+RRULE:FREQ=MONTHLY;BYDAY=2TH,4TH;UNTIL=20270327
+LOCATION:St. John Hall\, St. John\, St. John\, Bellaire\, OH
+DESCRIPTION:Welcome to join.\nNo time printed.\nSource: St. John Bellaire
+  and St. Mary Shadyside family bulletin\, Dec 27\, 2026\, page 3. https:
+ //bnspcatholic.org/wp-content/uploads/2026/12/12-27-2026.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

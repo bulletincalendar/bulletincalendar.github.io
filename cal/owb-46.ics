@@ -7,29 +7,29 @@ X-WR-CALNAME:Holy Name of Jesus (Bulletin to Calendar)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
-TZID:America/New_York
+TZID:America/Chicago
 BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
 DTSTART:19700308T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-46-youc8bfe7-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Youth Open Gym at Holy Name of Jesus
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-LOCATION:Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, OH
+LOCATION:Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, KY
 DESCRIPTION:Open gym for youth.\nNo time printed.\nSource: Holy Name of J
  esus family bulletin\, Jan 3\, 2027\, page 8. https://container.parishes
  online.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check the bullet
@@ -37,12 +37,12 @@ DESCRIPTION:Open gym for youth.\nNo time printed.\nSource: Holy Name of J
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-eve5e733c-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Parish Council Meeting at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270104T183000
-DTEND;TZID=America/New_York:20270104T193000
+DTSTART;TZID=America/Chicago:20270104T183000
+DTEND;TZID=America/Chicago:20270104T193000
 LOCATION:Parish Hall\, Holy Name of Jesus\, Holy Name of Jesus\, Henderso
- n\, OH
+ n\, KY
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
  Name of Jesus family bulletin\, Jan 3\, 2027\, page 10. https://containe
  r.parishesonline.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check 
@@ -50,37 +50,50 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-eved833bf-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Rosary at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270105T180000
-DTEND;TZID=America/New_York:20270105T190000
-LOCATION:Chapel\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, O
- H
+DTSTART;TZID=America/Chicago:20270105T180000
+DTEND;TZID=America/Chicago:20270105T190000
+LOCATION:Chapel\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, K
+ Y
 DESCRIPTION:Source: Holy Name of Jesus family bulletin\, Jan 3\, 2027\, p
  age 10. https://container.parishesonline.com/bulletins/01/1358/20270103B
  .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-evefe9aba-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Hispanic Women's Bible Study at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270105T180000
-DTEND;TZID=America/New_York:20270105T190000
+DTSTART;TZID=America/Chicago:20270105T180000
+DTEND;TZID=America/Chicago:20270105T190000
 LOCATION:Classrooms\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson
- \, OH
+ \, KY
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
  Name of Jesus family bulletin\, Jan 3\, 2027\, page 10. https://containe
  r.parishesonline.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check 
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:OWB-46-conf3a135-20270106@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession at Holy Name of Jesus
+DTSTART;TZID=America/Chicago:20270106T161500
+DTEND;TZID=America/Chicago:20270106T173000
+LOCATION:Church\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, K
+ Y
+DESCRIPTION:Extended confession time this week.\nSource: Holy Name of Jes
+ us family bulletin\, Jan 3\, 2027\, page 10. https://container.parisheso
+ nline.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:OWB-46-eve855cfa-20270106@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Knights of Columbus Meeting at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270106T180000
-DTEND;TZID=America/New_York:20270106T190000
+DTSTART;TZID=America/Chicago:20270106T180000
+DTEND;TZID=America/Chicago:20270106T190000
 LOCATION:K of C Hall\, Holy Name of Jesus\, Holy Name of Jesus\, Henderso
- n\, OH
+ n\, KY
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
  Name of Jesus family bulletin\, Jan 3\, 2027\, page 10. https://containe
  r.parishesonline.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check 
@@ -88,37 +101,50 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-lit0f52d1-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:School Mass at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270107T080000
-DTEND;TZID=America/New_York:20270107T090000
-LOCATION:School\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, O
- H
+DTSTART;TZID=America/Chicago:20270107T080000
+DTEND;TZID=America/Chicago:20270107T090000
+LOCATION:School\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, K
+ Y
 DESCRIPTION:Source: Holy Name of Jesus family bulletin\, Jan 3\, 2027\, p
  age 10. https://container.parishesonline.com/bulletins/01/1358/20270103B
  .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-eve262ba9-20270107@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:OCIA at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270107T180000
-DTEND;TZID=America/New_York:20270107T190000
+DTSTART;TZID=America/Chicago:20270107T180000
+DTEND;TZID=America/Chicago:20270107T190000
 LOCATION:Parish Hall\, Holy Name of Jesus\, Holy Name of Jesus\, Henderso
- n\, OH
+ n\, KY
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
  Name of Jesus family bulletin\, Jan 3\, 2027\, page 10. https://containe
  r.parishesonline.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check 
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:OWB-46-con986e15-20270109@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Confession at Holy Name of Jesus
+DTSTART;TZID=America/Chicago:20270109T080000
+DTEND;TZID=America/Chicago:20270109T091500
+LOCATION:Church\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, K
+ Y
+DESCRIPTION:Extended confession time this week.\nSource: Holy Name of Jes
+ us family bulletin\, Jan 3\, 2027\, page 10. https://container.parisheso
+ nline.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:OWB-46-eve7fd116-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:First Reconciliation Retreat at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270109T090000
-DTEND;TZID=America/New_York:20270109T100000
+DTSTART;TZID=America/Chicago:20270109T090000
+DTEND;TZID=America/Chicago:20270109T100000
 LOCATION:Parish Hall\, Holy Name of Jesus\, Holy Name of Jesus\, Henderso
- n\, OH
+ n\, KY
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
  Name of Jesus family bulletin\, Jan 3\, 2027\, page 10. https://containe
  r.parishesonline.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check 
@@ -126,23 +152,23 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-youf2a46c-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:TikTok Challenge Games at Holy Name of Jesus
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-LOCATION:Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, OH
+LOCATION:Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, KY
 DESCRIPTION:No time printed.\nSource: Holy Name of Jesus family bulletin\
  , Jan 3\, 2027\, page 8. https://container.parishesonline.com/bulletins/
  01/1358/20270103B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-felb38c2a-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Hispanic Men's Group at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270110T090000
-DTEND;TZID=America/New_York:20270110T100000
+DTSTART;TZID=America/Chicago:20270110T090000
+DTEND;TZID=America/Chicago:20270110T100000
 LOCATION:St. Margaret Chapel\, Holy Name of Jesus\, Holy Name of Jesus\, 
- Henderson\, OH
+ Henderson\, KY
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
  Name of Jesus family bulletin\, Jan 3\, 2027\, page 10. https://containe
  r.parishesonline.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check 
@@ -150,12 +176,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-eve72054b-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Religious Education Class at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270110T093000
-DTEND;TZID=America/New_York:20270110T103000
+DTSTART;TZID=America/Chicago:20270110T093000
+DTEND;TZID=America/Chicago:20270110T103000
 LOCATION:Classrooms\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson
- \, OH
+ \, KY
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
  Name of Jesus family bulletin\, Jan 3\, 2027\, page 10. https://containe
  r.parishesonline.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check 
@@ -163,23 +189,23 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-adof20539-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Holy Hour at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270110T153000
-DTEND;TZID=America/New_York:20270110T163000
-LOCATION:Church\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, O
- H
+DTSTART;TZID=America/Chicago:20270110T153000
+DTEND;TZID=America/Chicago:20270110T163000
+LOCATION:Church\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, K
+ Y
 DESCRIPTION:Source: Holy Name of Jesus family bulletin\, Jan 3\, 2027\, p
  age 10. https://container.parishesonline.com/bulletins/01/1358/20270103B
  .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-you796a55-20270116@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:7Th/8th Grade Lock-In at Holy Name of Jesus
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-LOCATION:Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, OH
+LOCATION:Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, KY
 DESCRIPTION:Jan 16-17.\nNo time printed.\nSource: Holy Name of Jesus fami
  ly bulletin\, Jan 3\, 2027\, page 8. https://container.parishesonline.co
  m/bulletins/01/1358/20270103B.pdf\nUnofficial. Check the bulletin before
@@ -187,11 +213,11 @@ DESCRIPTION:Jan 16-17.\nNo time printed.\nSource: Holy Name of Jesus fami
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-fel849843-20270121@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Senior Lunch at Holy Name of Jesus
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-LOCATION:Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, OH
+LOCATION:Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, KY
 DESCRIPTION:All lunches after Mass.\nNo time printed.\nSource: Holy Name 
  of Jesus family bulletin\, Jan 3\, 2027\, page 6. https://container.pari
  shesonline.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check the bu
@@ -199,12 +225,12 @@ DESCRIPTION:All lunches after Mass.\nNo time printed.\nSource: Holy Name
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-eve15727b-20270122@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Retreat at Holy Name of Jesus
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 LOCATION:Sarto House\, Holy Name of Jesus\, Holy Name of Jesus\, Henderso
- n\, OH
+ n\, KY
 DESCRIPTION:Jan 22-24\; $125\; sign up at parish office.\nNo time printed
  .\nSource: Holy Name of Jesus family bulletin\, Jan 3\, 2027\, page 6. h
  ttps://container.parishesonline.com/bulletins/01/1358/20270103B.pdf\nUno
@@ -212,7 +238,7 @@ DESCRIPTION:Jan 22-24\; $125\; sign up at parish office.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-you23e479-20270123@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mission Missouri Food Giveaway
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -224,12 +250,12 @@ DESCRIPTION:Youth group gives away 55 free meals.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-eveb4f100-20270124@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Blood Drive at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270124T080000
-DTEND;TZID=America/New_York:20270124T130000
+DTSTART;TZID=America/Chicago:20270124T080000
+DTEND;TZID=America/Chicago:20270124T130000
 LOCATION:Parish Hall\, Holy Name of Jesus\, Holy Name of Jesus\, Henderso
- n\, OH
+ n\, KY
 DESCRIPTION:Red Cross\; book at RedCrossBlood.org.\nSource: Holy Name of 
  Jesus family bulletin\, Jan 3\, 2027\, page 9. https://container.parishe
  sonline.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check the bulle
@@ -237,7 +263,7 @@ DESCRIPTION:Red Cross\; book at RedCrossBlood.org.\nSource: Holy Name of
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-you031e52-20270129@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Thunderbolts Game: Mascot Night
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -248,12 +274,12 @@ DESCRIPTION:No time printed.\nSource: Holy Name of Jesus family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-eve96080a-20270129@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Retreat at Holy Name of Jesus
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 LOCATION:Sarto House\, Holy Name of Jesus\, Holy Name of Jesus\, Henderso
- n\, OH
+ n\, KY
 DESCRIPTION:Jan 29-31\; $125\; sign up at parish office.\nNo time printed
  .\nSource: Holy Name of Jesus family bulletin\, Jan 3\, 2027\, page 6. h
  ttps://container.parishesonline.com/bulletins/01/1358/20270103B.pdf\nUno
@@ -261,11 +287,11 @@ DESCRIPTION:Jan 29-31\; $125\; sign up at parish office.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-felc6afd3-20270218@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Senior Lunch at Holy Name of Jesus
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-LOCATION:Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, OH
+LOCATION:Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, KY
 DESCRIPTION:All lunches after Mass.\nNo time printed.\nSource: Holy Name 
  of Jesus family bulletin\, Jan 3\, 2027\, page 6. https://container.pari
  shesonline.com/bulletins/01/1358/20270103B.pdf\nUnofficial. Check the bu
@@ -273,65 +299,65 @@ DESCRIPTION:All lunches after Mass.\nNo time printed.\nSource: Holy Name
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-cone95cab-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20261230T161500
-DTEND;TZID=America/New_York:20261230T171500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
-LOCATION:Church\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, O
- H
+DTSTART;TZID=America/Chicago:20261230T161500
+DTEND;TZID=America/Chicago:20261230T171500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T055959Z
+LOCATION:Church\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, K
+ Y
 DESCRIPTION:Source: Holy Name of Jesus family bulletin\, Jan 3\, 2027\, p
  age 1. https://container.parishesonline.com/bulletins/01/1358/20270103B.
  pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-conf9096d-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270102T080000
-DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-LOCATION:Church\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, O
- H
+DTSTART;TZID=America/Chicago:20270102T080000
+DTEND;TZID=America/Chicago:20270102T100000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T055959Z
+LOCATION:Church\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, K
+ Y
 DESCRIPTION:Or by appointment.\nSource: Holy Name of Jesus family bulleti
  n\, Jan 3\, 2027\, page 1. https://container.parishesonline.com/bulletin
  s/01/1358/20270103B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-ado88a127-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20261229T080000
-DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270328T045959Z
-LOCATION:Chapel\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, O
- H
+DTSTART;TZID=America/Chicago:20261229T080000
+DTEND;TZID=America/Chicago:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270328T055959Z
+LOCATION:Chapel\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson\, K
+ Y
 DESCRIPTION:Source: Holy Name of Jesus family bulletin\, Jan 3\, 2027\, p
  age 10. https://container.parishesonline.com/bulletins/01/1358/20270103B
  .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-you3ae3b8-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Youth Group Meeting at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20270103T180000
-DTEND;TZID=America/New_York:20270103T200000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20270103T180000
+DTEND;TZID=America/Chicago:20270103T200000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T055959Z
 LOCATION:Youth Room\, Holy Name of Jesus\, Holy Name of Jesus\, Henderson
- \, OH
+ \, KY
 DESCRIPTION:All are welcome.\nSource: Holy Name of Jesus family bulletin\
  , Jan 3\, 2027\, page 8. https://container.parishesonline.com/bulletins/
  01/1358/20270103B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-46-eve094dda-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Parish Outreach at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20261230T090000
-DTEND;TZID=America/New_York:20261230T110000
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270328T045959Z
+DTSTART;TZID=America/Chicago:20261230T090000
+DTEND;TZID=America/Chicago:20261230T110000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270328T055959Z
 LOCATION:Outreach Room\, Holy Name of Jesus\, Holy Name of Jesus\, Hender
- son\, OH
+ son\, KY
 DESCRIPTION:Source: Holy Name of Jesus family bulletin\, Jan 3\, 2027\, p
  age 10. https://container.parishesonline.com/bulletins/01/1358/20270103B
  .pdf\nUnofficial. Check the bulletin before you go.

@@ -23,4 +23,31 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:SE-2-evecf30c2-20270116@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Reflect Synod at St. Mary
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T153000
+LOCATION:Hall\, St. Mary\, 212 S High St\, Hillsboro\, OH 45133
+DESCRIPTION:Parish finances\, buildings\, sacraments\, synodal discussion
+ \; lunch provided.\nSource: Our Lady of the Hills family bulletin\, Dec 
+ 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bull
+ etin=jtpcSLD8GglQS977r%2FMq9bCfxQhMZWYEliZ8D2RtNcAsVrA%2BDmE8azxkJpMPcmc
+ W4JFbyycyIi2Vcjo4BxEpgr00Bufel7rV24vpEpl9vxA%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-2-eve60d3c8-20270126@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Catholic Charities Food Distribution
+DTSTART;TZID=America/New_York:20270126T110000
+DTEND;TZID=America/New_York:20270126T130000
+LOCATION:Our Lady of the Hills Family of Parishes
+DESCRIPTION:Adams County Fairgrounds\; volunteers welcome.\nSource: Our L
+ ady of the Hills family bulletin\, Dec 27\, 2026\, page 7. https://bulle
+ tins.discovermass.com/download.php?bulletin=jtpcSLD8GglQS977r%2FMq9bCfxQ
+ hMZWYEliZ8D2RtNcAsVrA%2BDmE8azxkJpMPcmcW4JFbyycyIi2Vcjo4BxEpgr00Bufel7rV
+ 24vpEpl9vxA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

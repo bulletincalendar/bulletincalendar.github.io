@@ -23,4 +23,17 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-76-litbe007f-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Vigil Mass at Risen Lord Mission
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Risen Lord Mission\, Risen Lord Mission\, Maysel\, WV
+DESCRIPTION:Vigil of Solemnity of Mary\, Holy Mother of God.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. Thomas family bulletin\
+ , Dec 27\, 2026\, page 2. https://stthomasgassaway.org/download/12-27-20
+ 26/?wpdmdl=781&refresh=6b334aa76d3451798523559\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
 END:VCALENDAR

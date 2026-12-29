@@ -24,8 +24,125 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:CLE-105-fel737af5-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:NA Meeting at St. Ignatius of Antioch
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Cafeteria\, St. Ignatius of Antioch\, St. Ignatius of Antioch\, 
+ Cleveland\, OH
+DESCRIPTION:Sunday NA meeting.\nNo time printed.\nSource: St. Ignatius of
+  Antioch family bulletin\, Jan 3\, 2027\, page 2. https://files.ecatholi
+ c.com/35949/bulletins/20270103.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-105-eveb191fe-20270105@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Parish Council Meeting at St. Ignatius of Antioch
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:Parish House\, St. Ignatius of Antioch\, St. Ignatius of Antioch
+ \, Cleveland\, OH
+DESCRIPTION:Parish council meeting.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Ignatius of Antioch family bulletin\, Jan 3\, 20
+ 27\, page 2. https://files.ecatholic.com/35949/bulletins/20270103.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-105-evea0801c-20270106@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Share-A-Meal at St. Ignatius of Antioch
+DTSTART;TZID=America/New_York:20270106T173000
+DTEND;TZID=America/New_York:20270106T183000
+LOCATION:Cafeteria\, St. Ignatius of Antioch\, St. Ignatius of Antioch\, 
+ Cleveland\, OH
+DESCRIPTION:Wednesday meal.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Ignatius of Antioch family bulletin\, Jan 3\, 2027\, pag
+ e 2. https://files.ecatholic.com/35949/bulletins/20270103.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-105-felba2ef5-20270110@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:NA Meeting at St. Ignatius of Antioch
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Cafeteria\, St. Ignatius of Antioch\, St. Ignatius of Antioch\, 
+ Cleveland\, OH
+DESCRIPTION:Sunday NA meeting.\nNo time printed.\nSource: St. Ignatius of
+  Antioch family bulletin\, Jan 3\, 2027\, page 2. https://files.ecatholi
+ c.com/35949/bulletins/20270103.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-105-eve099ec6-20270110@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Baptism Class at St. Ignatius of Antioch
+DTSTART;TZID=America/New_York:20270110T110000
+DTEND;TZID=America/New_York:20270110T120000
+LOCATION:Parish House\, St. Ignatius of Antioch\, St. Ignatius of Antioch
+ \, Cleveland\, OH
+DESCRIPTION:Baptism class.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Ignatius of Antioch family bulletin\, Jan 3\, 2027\, page
+  2. https://files.ecatholic.com/35949/bulletins/20270103.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-105-evedfade3-20270111@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Theology on the Rocks West
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+LOCATION:West Side Irish American Club\, 8559 Jennings Rd\, Olmsted Twp
+DESCRIPTION:Vocations in our Diocese\; $15\, register in advance.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Ignatius of Antioc
+ h family bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/3
+ 5949/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-105-lit82cb25-20270117@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:125Th Anniversary Mass with Bishop Michael Woost at St. Ignatius 
+ of Antioch
+DTSTART;TZID=America/New_York:20270117T110000
+DTEND;TZID=America/New_York:20270117T120000
+LOCATION:Church\, St. Ignatius of Antioch\, St. Ignatius of Antioch\, Cle
+ veland\, OH
+DESCRIPTION:Only Mass that day\; no 9 am Mass\; brunch follows.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Ignatius of Antioch 
+ family bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/359
+ 49/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-105-eve13cd06-20270117@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Grief Support Group
+DTSTART;TZID=America/New_York:20270117T150000
+DTEND;TZID=America/New_York:20270117T160000
+LOCATION:In-Person Meeting\; Catholic Cemeteries Association
+DESCRIPTION:Virtual meeting at 5 PM\; free.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Ignatius of Antioch family bulletin\, Ja
+ n 3\, 2027\, page 3. https://files.ecatholic.com/35949/bulletins/2027010
+ 3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-105-eve9f591e-20270130@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:A Night at the Races at St. Ignatius of Antioch
+DTSTART;TZID=America/New_York:20270130T180000
+DTEND;TZID=America/New_York:20270130T190000
+LOCATION:McIntyre Center\, St. Ignatius of Antioch\, St. Ignatius of Anti
+ och\, Cleveland\, OH
+DESCRIPTION:Athletic Association fundraiser.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Ignatius of Antioch family bulletin\, J
+ an 3\, 2027\, page 3. https://files.ecatholic.com/35949/bulletins/202701
+ 03.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:CLE-105-lit1164c0-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass\, Seventh Day Within Octave of Nativity at St. Ignatius of A
  ntioch
 DTSTART;TZID=America/New_York:20261231T170000
@@ -39,7 +156,7 @@ DESCRIPTION:5 pm vigil\; Don & Ann Szymczak intention.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-105-deaf61629-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:IRA Charitable Rollover (QCD) Deadline at St. Ignatius of Antioch
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -52,7 +169,7 @@ DESCRIPTION:Age 73+ RMD gifts must be made by Dec 31.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-105-lit061116-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:No Mass on Mary\, Mother of God at St. Ignatius of Antioch
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -64,111 +181,22 @@ DESCRIPTION:Vigil Mass is Thursday Dec 31 at 5 PM.\nNo time printed.\nSou
  ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-105-lit17c8dc-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:The Epiphany of the Lord at St. Ignatius of Antioch
-DTSTART;TZID=America/New_York:20270103T090000
-DTEND;TZID=America/New_York:20270103T100000
+UID:CLE-105-ado1ea6a3-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Adoration at St. Ignatius of Antioch
+DTSTART;TZID=America/New_York:20270102T153000
+DTEND;TZID=America/New_York:20270102T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+EXDATE;TZID=America/New_York:20270109T153000
 LOCATION:Church\, St. Ignatius of Antioch\, St. Ignatius of Antioch\, Cle
  veland\, OH
-DESCRIPTION:Sunday Mass\; Brian Golba intention.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Ignatius of Antioch family bulletin
- \, Dec 27\, 2026\, page 2. https://files.ecatholic.com/35949/bulletins/2
- 0261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-105-lit366c73-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:The Epiphany of the Lord at St. Ignatius of Antioch
-DTSTART;TZID=America/New_York:20270103T110000
-DTEND;TZID=America/New_York:20270103T120000
-LOCATION:Church\, St. Ignatius of Antioch\, St. Ignatius of Antioch\, Cle
- veland\, OH
-DESCRIPTION:Sunday Mass\; Noble Lady Onwuneme intention.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: St. Ignatius of Antioch family 
- bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/35949/bul
- letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-105-evedfade3-20270111@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Theology on the Rocks West
-DTSTART;TZID=America/New_York:20270111T190000
-DTEND;TZID=America/New_York:20270111T200000
-LOCATION:St. Ignatius of Antioch Family of Parishes
-DESCRIPTION:Adults 40+\; $15\; register online\; doors 6:30.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: St. Ignatius of Antioch fam
- ily bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/35949
- /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-105-eve13cd06-20270117@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Sunday Grief Support Group (in Person)
-DTSTART;TZID=America/New_York:20270117T150000
-DTEND;TZID=America/New_York:20270117T160000
-LOCATION:St. Ignatius of Antioch Family of Parishes
-DESCRIPTION:Virtual option at 5 PM\; no charge.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Ignatius of Antioch family bulletin\
- , Dec 27\, 2026\, page 3. https://files.ecatholic.com/35949/bulletins/20
- 261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-105-lit82cb25-20270117@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:125Th Anniversary Mass with Bishop Michael Woost at St. Ignatius 
- of Antioch
-DTSTART;TZID=America/New_York:20270117T110000
-DTEND;TZID=America/New_York:20270117T120000
-LOCATION:Church\, St. Ignatius of Antioch\, St. Ignatius of Antioch\, Cle
- veland\, OH
-DESCRIPTION:Only Mass that day\; no 9 am.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Ignatius of Antioch family bulletin\, Dec 
- 27\, 2026\, page 3. https://files.ecatholic.com/35949/bulletins/20261227
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-105-eve48d2c7-20270117@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:125 Year Celebration Brunch at St. Ignatius of Antioch
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-LOCATION:Gymnasium\, St. Ignatius of Antioch\, St. Ignatius of Antioch\, 
- Cleveland\, OH
-DESCRIPTION:Follows 11 am Mass.\nNo time printed.\nSource: St. Ignatius o
- f Antioch family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatho
- lic.com/35949/bulletins/20261227.pdf\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-105-eved17d34-20270129@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Retrouvaille Program
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-LOCATION:St. Ignatius of Antioch Family of Parishes
-DESCRIPTION:Jan 29-31\, 2027\; marriage renewal program.\nNo time printed
- .\nSource: St. Ignatius of Antioch family bulletin\, Dec 27\, 2026\, pag
- e 3. https://files.ecatholic.com/35949/bulletins/20261227.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-105-eve9f591e-20270130@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:A Night at the Races at St. Ignatius of Antioch
-DTSTART;TZID=America/New_York:20270130T180000
-DTEND;TZID=America/New_York:20270130T190000
-LOCATION:McIntyre Center\, St. Ignatius of Antioch\, St. Ignatius of Anti
- och\, Cleveland\, OH
-DESCRIPTION:Athletic Association fundraiser\; food and raffles.\nEnd time
-  not printed\, so it is set to 1 hour.\nSource: St. Ignatius of Antioch 
- family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/35
- 949/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go
- .
+DESCRIPTION:No adoration Jan 9.\nSource: St. Ignatius of Antioch family b
+ ulletin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/35949/bulle
+ tins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-105-conb69b8d-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Ignatius of Antioch
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T164500
@@ -176,37 +204,7 @@ RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
 LOCATION:Church\, St. Ignatius of Antioch\, St. Ignatius of Antioch\, Cle
  veland\, OH
 DESCRIPTION:Regular weekly times.\nSource: St. Ignatius of Antioch family
-  bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/35949/bu
- lletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-105-ado1ea6a3-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Adoration at St. Ignatius of Antioch
-DTSTART;TZID=America/New_York:20270102T153000
-DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
-LOCATION:Church\, St. Ignatius of Antioch\, St. Ignatius of Antioch\, Cle
- veland\, OH
-DESCRIPTION:Saturday exposition before confession.\nListed on this weekda
- y in more than one week\, so shown weekly.\nSource: St. Ignatius of Anti
- och family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.co
- m/35949/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-105-fel516933-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:NA Meeting at St. Ignatius of Antioch
-DTSTART;TZID=America/New_York:20270103T143000
-DTEND;TZID=America/New_York:20270103T153000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
-LOCATION:Cafeteria\, St. Ignatius of Antioch\, St. Ignatius of Antioch\, 
- Cleveland\, OH
-DESCRIPTION:Sunday NA meeting.\nListed on this weekday in more than one w
- eek\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: St. Ignatius of Antioch family bulletin\, Dec 27\, 2026\, page 2
- . https://files.ecatholic.com/35949/bulletins/20261227.pdf\nUnofficial. 
- Check the bulletin before you go.
+  bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/35949/bul
+ letins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

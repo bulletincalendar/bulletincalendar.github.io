@@ -24,83 +24,129 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-24-lit4e2a6c-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Daily Mass at St. Michael Parish
-DTSTART;TZID=America/New_York:20261229T080000
-DTEND;TZID=America/New_York:20261229T090000
-LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
-DESCRIPTION:Facilities closed\; office reopens Jan 4 at 8:30am.\nEnd time
-  not printed\, so it is set to 1 hour.\nSource: St. Michael Parish famil
- y bulletin\, Dec 20\, 2026\, page 2. https://www.stmichaelcanfield.org/_
- files/ugd/d2aacf_c41bd3d9d1504109b7586555a2870b93.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-24-litc3a584-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Daily Mass at St. Michael Parish
-DTSTART;TZID=America/New_York:20261230T080000
-DTEND;TZID=America/New_York:20261230T090000
-LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
-DESCRIPTION:Facilities closed\; office reopens Jan 4 at 8:30am.\nEnd time
-  not printed\, so it is set to 1 hour.\nSource: St. Michael Parish famil
- y bulletin\, Dec 20\, 2026\, page 2. https://www.stmichaelcanfield.org/_
- files/ugd/d2aacf_c41bd3d9d1504109b7586555a2870b93.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-24-lit6b2762-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Michael Parish
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
-DESCRIPTION:No Mass Jan 1\, 2027.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Michael Parish family bulletin\, Dec 20\, 2026\, p
- age 2. https://www.stmichaelcanfield.org/_files/ugd/d2aacf_c41bd3d9d1504
- 109b7586555a2870b93.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: The People of the Parish.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Michael Parish family bulletin\, De
+ c 27\, 2026\, page 2. https://www.stmichaelcanfield.org/_files/ugd/d2aac
+ f_f105a3c76d684223a085cff901483420.pdf\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-24-litb2e62d-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Mass (Check the Bulletin) at St. Michael Parish
-DTSTART;TZID=America/New_York:20261231T080000
-DTEND;TZID=America/New_York:20261231T090000
+UID:YNG-24-lit6f8792-20270101@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:The Solemnity of Mary at St. Michael Parish
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
-DESCRIPTION:Not on the parish's New Year's list. Check the bulletin.\nEnd
-  time not printed\, so it is set to 1 hour.\nSource: St. Michael Parish 
- family bulletin\, Dec 20\, 2026\, page 2. https://www.stmichaelcanfield.
- org/_files/ugd/d2aacf_c41bd3d9d1504109b7586555a2870b93.pdf\nUnofficial. 
+DESCRIPTION:No Daily Mass.\nNo time printed.\nSource: St. Michael Parish 
+ family bulletin\, Dec 27\, 2026\, page 2. https://www.stmichaelcanfield.
+ org/_files/ugd/d2aacf_f105a3c76d684223a085cff901483420.pdf\nUnofficial. 
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:YNG-24-eveff6d15-20270101@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:AA Meeting at St. Michael Parish
+DTSTART;TZID=America/New_York:20270101T193000
+DTEND;TZID=America/New_York:20270101T203000
+LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ichael Parish family bulletin\, Dec 27\, 2026\, page 2. https://www.stmi
+ chaelcanfield.org/_files/ugd/d2aacf_f105a3c76d684223a085cff901483420.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-24-lit39e3a2-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Epiphany Vigil Mass at St. Michael Parish
+DTSTART;TZID=America/New_York:20270102T160000
+DTEND;TZID=America/New_York:20270102T170000
+LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
+DESCRIPTION:Intention: The Sacred Heart Society.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Michael Parish family bulletin\, De
+ c 27\, 2026\, page 2. https://www.stmichaelcanfield.org/_files/ugd/d2aac
+ f_f105a3c76d684223a085cff901483420.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-24-you932765-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Children's Liturgy of the Word at St. Michael Parish
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ichael Parish family bulletin\, Dec 27\, 2026\, page 2. https://www.stmi
+ chaelcanfield.org/_files/ugd/d2aacf_f105a3c76d684223a085cff901483420.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-24-you38cd2c-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Youth Faith Formation at St. Michael Parish
+DTSTART;TZID=America/New_York:20270103T100500
+DTEND;TZID=America/New_York:20270103T112000
+LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
+DESCRIPTION:Source: St. Michael Parish family bulletin\, Dec 27\, 2026\, 
+ page 2. https://www.stmichaelcanfield.org/_files/ugd/d2aacf_f105a3c76d68
+ 4223a085cff901483420.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-24-fel39a675-20270111@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Young at Heart Mass and Lunch at St. Michael Parish
+DTSTART;TZID=America/New_York:20270111T113000
+DTEND;TZID=America/New_York:20270111T123000
+LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
+DESCRIPTION:Mass 11:30\, lunch to follow.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Michael Parish family bulletin\, Dec 27\, 
+ 2026\, page 7. https://www.stmichaelcanfield.org/_files/ugd/d2aacf_f105a
+ 3c76d684223a085cff901483420.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
 UID:YNG-24-evef3e520-20270206@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Save the Date Event at St. Michael Parish
+DTSTAMP:20261229T134453Z
+SUMMARY:Family Life Center Event at St. Michael Parish
 DTSTART;TZID=America/New_York:20270206T170000
 DTEND;TZID=America/New_York:20270206T180000
 LOCATION:Family Life Center\, St. Michael Parish\, St. Michael Parish\, C
  anfield\, OH
-DESCRIPTION:Area restaurant stations\, open bar\, 50/50 raffle\, $6\,000 
- cash drawings.\nEnd time not printed\, so it is set to 1 hour.\nSource: 
- St. Michael Parish family bulletin\, Dec 20\, 2026\, page 4. https://www
- .stmichaelcanfield.org/_files/ugd/d2aacf_c41bd3d9d1504109b7586555a2870b9
- 3.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Food stations 6pm\; open bar\, raffle\, cash drawings.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Michael Parish fa
+ mily bulletin\, Dec 27\, 2026\, page 7. https://www.stmichaelcanfield.or
+ g/_files/ugd/d2aacf_f105a3c76d684223a085cff901483420.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-conb7c454-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Michael Parish
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
-EXDATE;TZID=America/New_York:20261226T150000
 LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
-DESCRIPTION:No Reconciliation Dec 26.\nEnd time not printed\, so it is se
- t to 30 minutes.\nSource: St. Michael Parish family bulletin\, Dec 20\, 
- 2026\, page 1. https://www.stmichaelcanfield.org/_files/ugd/d2aacf_c41bd
- 3d9d1504109b7586555a2870b93.pdf\nUnofficial. Check the bulletin before y
- ou go.
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Michael Parish family bulletin\, Dec 27\, 2026\, page 2. https://www.
+ stmichaelcanfield.org/_files/ugd/d2aacf_f105a3c76d684223a085cff901483420
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-24-eve39a2fe-20270102@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Rosary at St. Michael Parish
+DTSTART;TZID=America/New_York:20270102T151500
+DTEND;TZID=America/New_York:20270102T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ichael Parish family bulletin\, Dec 27\, 2026\, page 2. https://www.stmi
+ chaelcanfield.org/_files/ugd/d2aacf_f105a3c76d684223a085cff901483420.pdf
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

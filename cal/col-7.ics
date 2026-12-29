@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-7-lit012410-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God (Bilingual) at St.
   Mary
 DTSTART;TZID=America/New_York:20261231T180000
@@ -38,7 +38,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-7-lit8721c2-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -50,7 +50,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-7-ado42b915-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:First Friday Adoration with Confessions at St. Mary
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T180000
@@ -62,7 +62,7 @@ DESCRIPTION:First Friday adoration and confessions.\nSource: St. Mary fam
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-7-con97e3db-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T154500
 DTEND;TZID=America/New_York:20270102T161500
@@ -74,7 +74,7 @@ DESCRIPTION:Saturday confession.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-7-eved81edb-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Exodus 90 Interest Meeting at St. Mary
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T110000
@@ -86,7 +86,7 @@ DESCRIPTION:Between Masses\; breakfast provided\; all men welcome.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-7-ado68ab1b-20270108@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:All Day Adoration at St. Mary
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -97,8 +97,21 @@ DESCRIPTION:Back to regular schedule.\nNo time printed.\nSource: St. Mary
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:COL-7-you3cdd18-20270110@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Youth Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20270110T091500
+DTEND;TZID=America/New_York:20270110T104500
+LOCATION:Youth Room\, 2Nd Floor of the Commons\, St. Mary\, St. Mary\, Ma
+ rion\, OH
+DESCRIPTION:Open to all high school students.\nSource: St. Mary family bu
+ lletin\, Dec 27\, 2026\, page 4. https://www.marionstmary.org/_api/publi
+ c/file/download/bond_c5bc31980e174a8289bc641654299a59\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-7-youf490ee-20270121@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:March for Life
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -109,8 +122,34 @@ DESCRIPTION:Youth group trip\, Jan 21-22.\nNo time printed.\nSource: St.
  fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:COL-7-you8207ce-20270124@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Youth Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20270124T091500
+DTEND;TZID=America/New_York:20270124T104500
+LOCATION:Youth Room\, 2Nd Floor of the Commons\, St. Mary\, St. Mary\, Ma
+ rion\, OH
+DESCRIPTION:Open to all high school students.\nSource: St. Mary family bu
+ lletin\, Dec 27\, 2026\, page 4. https://www.marionstmary.org/_api/publi
+ c/file/download/bond_c5bc31980e174a8289bc641654299a59\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-youdc7daf-20270207@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Youth Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20270207T091500
+DTEND;TZID=America/New_York:20270207T104500
+LOCATION:Youth Room\, 2Nd Floor of the Commons\, St. Mary\, St. Mary\, Ma
+ rion\, OH
+DESCRIPTION:Open to all high school students.\nSource: St. Mary family bu
+ lletin\, Dec 27\, 2026\, page 4. https://www.marionstmary.org/_api/publi
+ c/file/download/bond_c5bc31980e174a8289bc641654299a59\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-7-eve3f2c75-20270214@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confirmation Retreat at St. Mary
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
@@ -122,7 +161,7 @@ DESCRIPTION:Confirmation calendar retreat.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-7-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Catholic Women's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -133,8 +172,21 @@ DESCRIPTION:Bus leaves from St. Mary parking lot\; call office.\nNo time
  289bc641654299a59\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:COL-7-you6aa0d2-20270221@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Youth Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20270221T091500
+DTEND;TZID=America/New_York:20270221T104500
+LOCATION:Youth Room\, 2Nd Floor of the Commons\, St. Mary\, St. Mary\, Ma
+ rion\, OH
+DESCRIPTION:Open to all high school students.\nSource: St. Mary family bu
+ lletin\, Dec 27\, 2026\, page 4. https://www.marionstmary.org/_api/publi
+ c/file/download/bond_c5bc31980e174a8289bc641654299a59\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-7-dead5d061-20270104@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Bulletin Deadline at St. Mary
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T121500
@@ -144,20 +196,5 @@ DESCRIPTION:Deadline for weekly bulletin submissions.\nSource: St. Mary f
  amily bulletin\, Dec 27\, 2026\, page 2. https://www.marionstmary.org/_a
  pi/public/file/download/bond_c5bc31980e174a8289bc641654299a59\nUnofficia
  l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-7-you99f92f-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Youth Bible Study at St. Mary
-DTSTART;TZID=America/New_York:20270103T091500
-DTEND;TZID=America/New_York:20270103T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270222T045959Z
-LOCATION:Youth Room\, 2Nd Floor of the Commons\, St. Mary\, St. Mary\, Ma
- rion\, OH
-DESCRIPTION:Open to all high school students.\nListed on this weekday in 
- more than one week\, so shown weekly.\nSource: St. Mary family bulletin\
- , Dec 27\, 2026\, page 4. https://www.marionstmary.org/_api/public/file/
- download/bond_c5bc31980e174a8289bc641654299a59\nUnofficial. Check the bu
- lletin before you go.
 END:VEVENT
 END:VCALENDAR

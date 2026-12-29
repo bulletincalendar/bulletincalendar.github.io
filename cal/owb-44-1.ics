@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Columba\, Lewisport (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:OWB-43-lit42c7b5-20261231@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Columba
+DTSTART;TZID=America/Chicago:20261231T180000
+DTEND;TZID=America/Chicago:20261231T190000
+LOCATION:St. Columba\, St. Columba\, Lewisport\, KY
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Columba family bulletin\, Dec 27\, 2026\, page 4. h
+ ttps://files.ecatholic.com/15043/bulletins/20261227.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-43-eved8c68d-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Adult Class at St. Columba
+DTSTART;TZID=America/Chicago:20270103T093000
+DTEND;TZID=America/Chicago:20270103T103000
+LOCATION:St. Columba\, St. Columba\, Lewisport\, KY
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ olumba family bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic
+ .com/15043/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-43-fel754021-20270103@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Donut Sunday at St. Columba
+DTSTART;TZID=America/Chicago:20270103T093000
+DTEND;TZID=America/Chicago:20270103T103000
+LOCATION:St. Columba\, St. Columba\, Lewisport\, KY
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ olumba family bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic
+ .com/15043/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+END:VCALENDAR

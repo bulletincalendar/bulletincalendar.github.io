@@ -25,11 +25,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-44-lit4a62cc-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Joseph the Worker
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, OH
+LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, WV
 DESCRIPTION:Vigil for Jan 1\; time unreadable in scan.\nNo time printed.\
  nSource: St. Joseph the Worker family bulletin\, Dec 27\, 2026\, page 3.
   https://stjoeweirton.org/download/december-27-2026/?wpdmdl=2947&refresh
@@ -37,11 +37,11 @@ DESCRIPTION:Vigil for Jan 1\; time unreadable in scan.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-lit64a9f8-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T080000
-LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, OH
+LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, WV
 DESCRIPTION:Holy day Mass\, Fr. Dennis.\nEnd time not printed\, so it is 
  set to 1 hour.\nSource: St. Joseph the Worker family bulletin\, Dec 27\,
   2026\, page 3. https://stjoeweirton.org/download/december-27-2026/?wpdm
@@ -50,11 +50,11 @@ DESCRIPTION:Holy day Mass\, Fr. Dennis.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-lit249050-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mary\, Mother of God Mass at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
-LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, OH
+LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, WV
 DESCRIPTION:Holy day Mass\, Fr. Tony.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: St. Joseph the Worker family bulletin\, Dec 27\, 2
  026\, page 3. https://stjoeweirton.org/download/december-27-2026/?wpdmdl
@@ -63,11 +63,11 @@ DESCRIPTION:Holy day Mass\, Fr. Tony.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-eved7643f-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Rosary at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
-LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, OH
+LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, WV
 DESCRIPTION:Evening rosary.\nEnd time not printed\, so it is set to 1 hou
  r.\nSource: St. Joseph the Worker family bulletin\, Dec 27\, 2026\, page
   5. https://stjoeweirton.org/download/december-27-2026/?wpdmdl=2947&refr
@@ -75,12 +75,24 @@ DESCRIPTION:Evening rosary.\nEnd time not printed\, so it is set to 1 hou
  o.
 END:VEVENT
 BEGIN:VEVENT
+UID:WHC-44-eve2cbd32-20270105@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Secular Carmelite Book Club
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T193000
+LOCATION:College of St. Joseph\, 200 N. 4Th St.\, Steubenville
+DESCRIPTION:Impact of God reading\; register with Marie Hosdil.\nSource: 
+ St. Joseph the Worker family bulletin\, Dec 27\, 2026\, page 6. https://
+ stjoeweirton.org/download/december-27-2026/?wpdmdl=2947&refresh=6b29ab92
+ c27491797893010\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-44-litd28dff-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Mass (Spanish) at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T100000
-LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, OH
+LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, WV
 DESCRIPTION:Confessions before and after Mass.\nEnd time not printed\, so
   it is set to 1 hour.\nSource: St. Joseph the Worker family bulletin\, D
  ec 27\, 2026\, page 5. https://stjoeweirton.org/download/december-27-202
@@ -89,12 +101,12 @@ DESCRIPTION:Confessions before and after Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-eve6cc91b-20270118@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Prayer Shawl Group at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20270118T160000
 DTEND;TZID=America/New_York:20270118T170000
 LOCATION:Hospitality Room\, Rectory\, St. Joseph the Worker\, St. Joseph 
- the Worker\, Weirton\, OH
+ the Worker\, Weirton\, WV
 DESCRIPTION:Crochet learning welcome\; contact Mary Velegol.\nEnd time no
  t printed\, so it is set to 1 hour.\nSource: St. Joseph the Worker famil
  y bulletin\, Dec 27\, 2026\, page 5. https://stjoeweirton.org/download/d
@@ -102,14 +114,50 @@ DESCRIPTION:Crochet learning welcome\; contact Mary Velegol.\nEnd time no
  . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:WHC-44-eve50766c-20270119@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Secular Carmelite Book Club
+DTSTART;TZID=America/New_York:20270119T180000
+DTEND;TZID=America/New_York:20270119T193000
+LOCATION:College of St. Joseph\, 200 N. 4Th St.\, Steubenville
+DESCRIPTION:Impact of God reading\; register with Marie Hosdil.\nSource: 
+ St. Joseph the Worker family bulletin\, Dec 27\, 2026\, page 6. https://
+ stjoeweirton.org/download/december-27-2026/?wpdmdl=2947&refresh=6b29ab92
+ c27491797893010\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-44-eve10ecb1-20270202@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Secular Carmelite Book Club
+DTSTART;TZID=America/New_York:20270202T180000
+DTEND;TZID=America/New_York:20270202T193000
+LOCATION:College of St. Joseph\, 200 N. 4Th St.\, Steubenville
+DESCRIPTION:Impact of God reading\; register with Marie Hosdil.\nSource: 
+ St. Joseph the Worker family bulletin\, Dec 27\, 2026\, page 6. https://
+ stjoeweirton.org/download/december-27-2026/?wpdmdl=2947&refresh=6b29ab92
+ c27491797893010\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-44-eve9ad027-20270216@bulletin-to-calendar
+DTSTAMP:20261229T134453Z
+SUMMARY:Secular Carmelite Book Club
+DTSTART;TZID=America/New_York:20270216T180000
+DTEND;TZID=America/New_York:20270216T193000
+LOCATION:College of St. Joseph\, 200 N. 4Th St.\, Steubenville
+DESCRIPTION:Impact of God reading\; register with Marie Hosdil.\nSource: 
+ St. Joseph the Worker family bulletin\, Dec 27\, 2026\, page 6. https://
+ stjoeweirton.org/download/december-27-2026/?wpdmdl=2947&refresh=6b29ab92
+ c27491797893010\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-44-ado1e66e8-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Adoration at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20261229T080000
 DTEND;TZID=America/New_York:20261229T200000
 RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270328T045959Z
 LOCATION:Adoration Chapel\, St. Joseph the Worker\, St. Joseph the Worker
- \, Weirton\, OH
+ \, Weirton\, WV
 DESCRIPTION:Open Monday through Saturday.\nSource: St. Joseph the Worker 
  family bulletin\, Dec 27\, 2026\, page 4. https://stjoeweirton.org/downl
  oad/december-27-2026/?wpdmdl=2947&refresh=6b29ab92c27491797893010\nUnoff
@@ -117,12 +165,12 @@ DESCRIPTION:Open Monday through Saturday.\nSource: St. Joseph the Worker
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-con456e96-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20270103T160000
 DTEND;TZID=America/New_York:20270103T164500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
-LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, OH
+LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, WV
 DESCRIPTION:Sunday reconciliation.\nSource: St. Joseph the Worker family 
  bulletin\, Dec 27\, 2026\, page 1. https://stjoeweirton.org/download/dec
  ember-27-2026/?wpdmdl=2947&refresh=6b29ab92c27491797893010\nUnofficial. 
@@ -130,12 +178,12 @@ DESCRIPTION:Sunday reconciliation.\nSource: St. Joseph the Worker family
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-con65c51c-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20261231T073000
 DTEND;TZID=America/New_York:20261231T080000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
-LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, OH
+LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, WV
 DESCRIPTION:Page 2 lists end time 8:30 am.\nSource: St. Joseph the Worker
   family bulletin\, Dec 27\, 2026\, page 1. https://stjoeweirton.org/down
  load/december-27-2026/?wpdmdl=2947&refresh=6b29ab92c27491797893010\nUnof
@@ -143,7 +191,7 @@ DESCRIPTION:Page 2 lists end time 8:30 am.\nSource: St. Joseph the Worker
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-con849ca6-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20270102T120000
 DTEND;TZID=America/New_York:20270102T130000
@@ -156,29 +204,15 @@ DESCRIPTION:Saturday reconciliation at Sacred Heart.\nSource: St. Joseph
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-44-you40e313-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261229T134453Z
 SUMMARY:CCD/PSR at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T104500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
-LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, OH
+LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Weirton\, WV
 DESCRIPTION:During school year.\nSource: St. Joseph the Worker family bul
  letin\, Dec 27\, 2026\, page 2. https://stjoeweirton.org/download/decemb
  er-27-2026/?wpdmdl=2947&refresh=6b29ab92c27491797893010\nUnofficial. Che
  ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-44-eve52599b-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Secular Carmelite Book Club
-DTSTART;TZID=America/New_York:20261229T180000
-DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
-LOCATION:College of St. Joseph\, 200 N. 4Th St.\, Steubenville
-DESCRIPTION:Impact of God reading\; register with Marie Hosdil.\nListed o
- n this weekday in more than one week\, so shown weekly.\nSource: St. Jos
- eph the Worker family bulletin\, Dec 27\, 2026\, page 6. https://stjoewe
- irton.org/download/december-27-2026/?wpdmdl=2947&refresh=6b29ab92c274917
- 97893010\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR
