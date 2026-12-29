@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-24-lit6b2762-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Michael Parish
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -38,7 +38,7 @@ DESCRIPTION:Intention: The People of the Parish.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-lit6f8792-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:The Solemnity of Mary at St. Michael Parish
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -50,7 +50,7 @@ DESCRIPTION:No Daily Mass.\nNo time printed.\nSource: St. Michael Parish
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-eveff6d15-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:AA Meeting at St. Michael Parish
 DTSTART;TZID=America/New_York:20270101T193000
 DTEND;TZID=America/New_York:20270101T203000
@@ -62,7 +62,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-lit39e3a2-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Epiphany Vigil Mass at St. Michael Parish
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
@@ -75,7 +75,7 @@ DESCRIPTION:Intention: The Sacred Heart Society.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-you932765-20270103@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Children's Liturgy of the Word at St. Michael Parish
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -87,7 +87,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-you38cd2c-20270103@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Youth Faith Formation at St. Michael Parish
 DTSTART;TZID=America/New_York:20270103T100500
 DTEND;TZID=America/New_York:20270103T112000
@@ -98,7 +98,7 @@ DESCRIPTION:Source: St. Michael Parish family bulletin\, Dec 27\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-fel39a675-20270111@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Young at Heart Mass and Lunch at St. Michael Parish
 DTSTART;TZID=America/New_York:20270111T113000
 DTEND;TZID=America/New_York:20270111T123000
@@ -111,7 +111,7 @@ DESCRIPTION:Mass 11:30\, lunch to follow.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-evef3e520-20270206@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Family Life Center Event at St. Michael Parish
 DTSTART;TZID=America/New_York:20270206T170000
 DTEND;TZID=America/New_York:20270206T180000
@@ -124,8 +124,21 @@ DESCRIPTION:Food stations 6pm\; open bar\, raffle\, cash drawings.\nEnd t
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:YNG-24-litb2e62d-20261231@bulletin-to-calendar
+DTSTAMP:20261229T143026Z
+SUMMARY:Mass (Check the Bulletin) at St. Michael Parish
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T090000
+LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
+DESCRIPTION:Not on the parish's New Year's list. Check the bulletin.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: St. Michael Parish 
+ family bulletin\, Dec 20\, 2026\, page 2. https://www.stmichaelcanfield.
+ org/_files/ugd/d2aacf_c41bd3d9d1504109b7586555a2870b93.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:YNG-24-conb7c454-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Confession at St. Michael Parish
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
@@ -138,7 +151,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-eve39a2fe-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Rosary at St. Michael Parish
 DTSTART;TZID=America/New_York:20270102T151500
 DTEND;TZID=America/New_York:20270102T161500

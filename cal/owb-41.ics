@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-41-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/Chicago:20270101T090000
 DTEND;TZID=America/Chicago:20270101T100000
@@ -37,7 +37,7 @@ DESCRIPTION:Holy Day of Obligation\; office closed.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-41-eveba828c-20270124@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Finance Committee Meeting
 DTSTART;TZID=America/Chicago:20270124T130000
 DTEND;TZID=America/Chicago:20270124T140000
@@ -49,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-41-eve44d89c-20270124@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Parish Council Meeting
 DTSTART;TZID=America/Chicago:20270124T140000
 DTEND;TZID=America/Chicago:20270124T150000
@@ -60,8 +60,21 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:OWB-41-lit4c5433-20270101@bulletin-to-calendar
+DTSTAMP:20261229T143026Z
+SUMMARY:Mass (Check the Bulletin) at St. Augustine
+DTSTART;TZID=America/Chicago:20270101T090000
+DTEND;TZID=America/Chicago:20270101T100000
+LOCATION:St. Augustine\, St. Augustine\, Clarkson\, KY
+DESCRIPTION:Not on the parish's New Year's list. Check the bulletin.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: St. Augustine famil
+ y bulletin\, Dec 20\, 2026\, page 3. https://triparishky.org/wp-content/
+ uploads/2026/12/Bulletin-December-20-2026-.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:OWB-41-con46580b-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Penance (Confession) at St. Augustine
 DTSTART;TZID=America/Chicago:20270102T153000
 DTEND;TZID=America/Chicago:20270102T160000
@@ -74,7 +87,7 @@ DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-41-adod1a18d-20270103@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Evening Prayer\, Divine Mercy\, Eucharistic Adoration and Benedic
  tion at St. Augustine
 DTSTART;TZID=America/Chicago:20270103T160000
@@ -88,7 +101,7 @@ DESCRIPTION:Liturgy of the Hours.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-41-ado4bd956-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Adoration
 DTSTART;TZID=America/Chicago:20270101T093000
 DTEND;TZID=America/Chicago:20270101T153000
@@ -101,7 +114,7 @@ DESCRIPTION:No adoration this month (January).\nSource: St. Augustine fam
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-41-lit984500-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Morning Prayer at St. Augustine
 DTSTART;TZID=America/Chicago:20261230T083000
 DTEND;TZID=America/Chicago:20261230T093000
@@ -114,7 +127,7 @@ DESCRIPTION:Liturgy of the Hours.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-41-evef9ada2-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Bible Study
 DTSTART;TZID=America/Chicago:20261230T170000
 DTEND;TZID=America/Chicago:20261230T180000
@@ -127,7 +140,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-41-eve4fa895-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:OCIA
 DTSTART;TZID=America/Chicago:20261231T180000
 DTEND;TZID=America/Chicago:20261231T190000

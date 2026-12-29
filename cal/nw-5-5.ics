@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-5-you44e629-20270104@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Little Handmaids (Grades 1-3) at St. Remy
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T200000
@@ -37,7 +37,7 @@ DESCRIPTION:Girls in grades 1-3.\nSource: NWV family bulletin\, Jan 3\, 2
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-you3d5617-20270104@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Knights of St. Michael (Grades 1-3) at St. Remy
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T200000
@@ -48,7 +48,7 @@ DESCRIPTION:Boys in grades 1-3.\nSource: NWV family bulletin\, Jan 3\, 20
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-you9f1840-20270106@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Leadership Team at St. Remy
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -61,7 +61,7 @@ DESCRIPTION:Juniors and seniors.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-felc47fb2-20270108@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Chicken Fry at St. Remy
 DTSTART;TZID=America/New_York:20270108T163000
 DTEND;TZID=America/New_York:20270108T173000
@@ -74,7 +74,7 @@ DESCRIPTION:First dinners at 5:00 p.m.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-you20ec29-20270115@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Rosary and Doughnuts at St. Remy
 DTSTART;TZID=America/New_York:20270115T071500
 DTEND;TZID=America/New_York:20270115T081500
@@ -85,8 +85,56 @@ DESCRIPTION:High school students.\nEnd time not printed\, so it is set to
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NW-5-lite2441b-20261231@bulletin-to-calendar
+DTSTAMP:20261229T143026Z
+SUMMARY:Candlelight Mass at St. Remy
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
+DESCRIPTION:Solemnity of Mary holy day Mass.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: NWV family bulletin\, Dec 20\, 2026\, page 
+ 10. https://files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-5-litc0e180-20270101@bulletin-to-calendar
+DTSTAMP:20261229T143026Z
+SUMMARY:Mary\, Mother of God Mass at St. Remy
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: NWV family bulletin\, Dec 20\, 2026\, page 10. https
+ ://files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-5-lit9527c2-20270101@bulletin-to-calendar
+DTSTAMP:20261229T143026Z
+SUMMARY:Mary\, Mother of God Mass at St. Remy
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: NWV family bulletin\, Dec 20\, 2026\, page 10. https
+ ://files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-5-litce2ac6-20261231@bulletin-to-calendar
+DTSTAMP:20261229T143026Z
+SUMMARY:Mass (Check the Bulletin) at St. Remy
+DTSTART;TZID=America/New_York:20261231T081500
+DTEND;TZID=America/New_York:20261231T091500
+LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
+DESCRIPTION:Not on the parish's New Year's list. Check the bulletin.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: NWV family bulletin
+ \, Jan 3\, 2027. https://files.cdn-files-a.com/uploads/10753125/normal_6
+ b32628a4eb00.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NW-5-ado0f5603-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Adoration at St. Remy
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T203000
@@ -98,7 +146,7 @@ DESCRIPTION:Benediction 8:30 p.m.\nSource: NWV family bulletin\, Jan 3\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con51c2c0-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Confession at St. Remy
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T160000
@@ -110,7 +158,7 @@ DESCRIPTION:Afternoon confessions.\nSource: NWV family bulletin\, Jan 3\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-conee583a-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Confession at St. Remy
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T202000
@@ -122,7 +170,7 @@ DESCRIPTION:Evening confessions.\nSource: NWV family bulletin\, Jan 3\, 2
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con67f621-20270103@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Confession at St. Remy
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T084500
@@ -135,7 +183,7 @@ DESCRIPTION:Before 9:00 a.m. Mass.\nStart time worked out from the Mass t
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con9795f9-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Confession at St. Remy
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T161500

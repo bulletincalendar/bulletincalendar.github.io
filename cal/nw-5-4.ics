@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-5-eve0ebf1c-20270109@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Men's Welcome Retreat at St. Nicholas
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T100000
@@ -38,7 +38,7 @@ DESCRIPTION:Through Jan 10\; register Titus Gehret 937-710-3662.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-evef00bb8-20270119@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Pastoral Council at St. Nicholas
 DTSTART;TZID=America/New_York:20270119T191500
 DTEND;TZID=America/New_York:20270119T201500
@@ -51,7 +51,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-felfba740-20270130@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Parish Appreciation Dinner and Dance at St. Nicholas
 DTSTART;TZID=America/New_York:20270130T170000
 DTEND;TZID=America/New_York:20270130T180000
@@ -64,7 +64,7 @@ DESCRIPTION:Social hour 5 p.m.\; dinner 6 p.m.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-evebddbb7-20270222@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Baby and Beyond Class at St. Nicholas
 DTSTART;TZID=America/New_York:20270222T190000
 DTEND;TZID=America/New_York:20270222T200000
@@ -76,8 +76,20 @@ DESCRIPTION:Couples before first child's Baptism.\nEnd time not printed\,
  b00.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NW-5-lit9b8c50-20270101@bulletin-to-calendar
+DTSTAMP:20261229T143026Z
+SUMMARY:Mary\, Mother of God Mass at St. Nicholas
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Nicholas\, 128 Church St\, Osgood\, OH 45351
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: NWV family bulletin\, Dec 20\, 2026\, page 6. https:
+ //files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NW-5-ado33b0ea-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Adoration at St. Nicholas
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T164500
@@ -89,7 +101,7 @@ DESCRIPTION:Benediction 4:45 p.m.\nSource: NWV family bulletin\, Jan 3\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-cone9c056-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Confession at St. Nicholas
 DTSTART;TZID=America/New_York:20261230T161500
 DTEND;TZID=America/New_York:20261230T164500
@@ -102,7 +114,7 @@ DESCRIPTION:Before Wednesday benediction.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-adoa76f67-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Adoration at St. Nicholas
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T210000
@@ -114,7 +126,7 @@ DESCRIPTION:Benediction 8:45 p.m.\nSource: NWV family bulletin\, Jan 3\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con58d185-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Confession at St. Nicholas
 DTSTART;TZID=America/New_York:20261231T193000
 DTEND;TZID=America/New_York:20261231T203000
@@ -127,7 +139,7 @@ DESCRIPTION:Before Thursday benediction.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con0ca415-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261229T143026Z
 SUMMARY:Confession at St. Nicholas
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T154500
