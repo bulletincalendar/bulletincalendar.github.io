@@ -25,59 +25,129 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-3-feldf43e6-20270103@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Waffle & Donut Sunday at St. Bernard
+DTSTAMP:20261229T002747Z
+SUMMARY:Waffle Sunday at St. Bernard
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-LOCATION:Church Basement\, St. Bernard\, 71 Main St\, Burkettsville\, OH 
- 45310
+LOCATION:St. Bernard Basement\, St. Bernard\, 71 Main St\, Burkettsville\
+ , OH 45310
 DESCRIPTION:After 9am Mass.\nNo time printed.\nSource: Saint Henry Parish
-  family bulletin\, Dec 27\, 2026\, page 8. https://container.parishesonl
- ine.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check the bulletin 
- before you go.
+  family bulletin\, Jan 3\, 2027\, page 5. https://container.parishesonli
+ ne.com/bulletins/14/1487/20270103B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-3-felbb1785-20270104@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:St. Bernard Ladies Guild Christmas Party at St. Bernard
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T190000
 LOCATION:St. Bernard\, 71 Main St\, Burkettsville\, OH 45310
-DESCRIPTION:Dinner 6:30pm\; $10/person\; 50/50\, door prizes\, live music
- .\nEnd time not printed\, so it is set to 1 hour.\nSource: Saint Henry P
- arish family bulletin\, Dec 27\, 2026\, page 5. https://container.parish
- esonline.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Doors 6pm\, dinner 6:30pm\, $10 per person.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Saint Henry Parish family bullet
+ in\, Jan 3\, 2027\, page 5. https://container.parishesonline.com/bulleti
+ ns/14/1487/20270103B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-lit07e34e-20270108@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Vigil of the Two Hearts
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T200000
+LOCATION:St. Joseph Church\, Ft. Recovery
+DESCRIPTION:Rosary and confessions 7pm\; Mass 8pm\; adoration overnight.\
+ nEnd time not printed\, so it is set to 1 hour.\nSource: Saint Henry Par
+ ish family bulletin\, Jan 3\, 2027\, page 5. https://container.parisheso
+ nline.com/bulletins/14/1487/20270103B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-lit18c5f0-20270109@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Vigil of the Two Hearts Mass
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T100000
+LOCATION:St. Joseph Church\, Ft. Recovery
+DESCRIPTION:Mass following the vigil.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Saint Henry Parish family bulletin\, Jan 3\, 2027\
+ , page 5. https://container.parishesonline.com/bulletins/14/1487/2027010
+ 3B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-eve00fc24-20270114@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Information Meeting: St. Paul Pilgrimage
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T203000
+LOCATION:To Be Determined
+DESCRIPTION:Trip Aug 2-13\, 2027\; sign up online.\nSource: Saint Henry P
+ arish family bulletin\, Jan 3\, 2027\, page 6. https://container.parishe
+ sonline.com/bulletins/14/1487/20270103B.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-ado437f8c-20270122@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Night of Prayer with Exposition at St. Bernard
+DTSTART;TZID=America/New_York:20270122T190000
+DTEND;TZID=America/New_York:20270122T234500
+LOCATION:St. Bernard\, 71 Main St\, Burkettsville\, OH 45310
+DESCRIPTION:Free\; rosary 8-11pm\; Benediction 11:45pm.\nSource: Saint He
+ nry Parish family bulletin\, Jan 3\, 2027\, page 7. https://container.pa
+ rishesonline.com/bulletins/14/1487/20270103B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-dea876fae-20270122@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Italian Drive-Thru Dinner Pre-Sale Ends
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Saint Henry Parish Family of Parishes
+DESCRIPTION:Order online at mariasteinshrine.org.\nNo time printed.\nSour
+ ce: Saint Henry Parish family bulletin\, Jan 3\, 2027\, page 10. https:/
+ /container.parishesonline.com/bulletins/14/1487/20270103B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-eve0f7530-20270123@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Embracing Scripture from the Heart of the Church
+DTSTART;TZID=America/New_York:20270123T080000
+DTEND;TZID=America/New_York:20270123T124500
+LOCATION:Holy Trinity Catholic Church\, 120 E. Main St.\, Coldwater
+DESCRIPTION:$20 per person\; register at stpaulcenter.com/events.\nSource
+ : Saint Henry Parish family bulletin\, Jan 3\, 2027\, page 6. https://co
+ ntainer.parishesonline.com/bulletins/14/1487/20270103B.pdf\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-3-you71604a-20270124@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Schola Cantorum Sings at Mass
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 LOCATION:Saint Henry Parish Family of Parishes
 DESCRIPTION:Youth choir sings at Mass.\nNo time printed.\nSource: Saint H
- enry Parish family bulletin\, Dec 27\, 2026\, page 5. https://container.
- parishesonline.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check th
- e bulletin before you go.
+ enry Parish family bulletin\, Jan 3\, 2027\, page 5. https://container.p
+ arishesonline.com/bulletins/14/1487/20270103B.pdf\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-3-ado437f8c-20270122@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Evening Prayer for Unborn Children at St. Bernard
-DTSTART;TZID=America/New_York:20270122T190000
-DTEND;TZID=America/New_York:20270122T200000
-LOCATION:St. Bernard Catholic Church\, St. Bernard\, 71 Main St\, Burkett
- sville\, OH 45310
-DESCRIPTION:Exposition 7pm\; rosary hourly\; Benediction 11:45pm.\; Runs 
- past midnight\, until 00:00 the next day.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: Saint Henry Parish family bulletin\, Dec 27\,
-  2026\, page 7. https://container.parishesonline.com/bulletins/14/1487/2
- 0261227B.pdf\nUnofficial. Check the bulletin before you go.
+UID:NW-3-fela71994-20270129@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Italian Drive-Thru Dinner Pickup
+DTSTART;TZID=America/New_York:20270129T160000
+DTEND;TZID=America/New_York:20270129T183000
+LOCATION:Maria Stein Shrine
+DESCRIPTION:Pre-sale only\; Bosco Bake and Chicken Alfredo $10.\nSource: 
+ Saint Henry Parish family bulletin\, Jan 3\, 2027\, page 10. https://con
+ tainer.parishesonline.com/bulletins/14/1487/20270103B.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-3-lit85325f-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:New Year's Day Mass at St. Bernard
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -88,16 +158,29 @@ DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-3-con1f9403-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Confession at St. Bernard
+UID:NW-3-con9ba3e7-20261229@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Regular Confession
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270326
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270327
+LOCATION:Saint Henry Parish Family of Parishes
+DESCRIPTION:After morning Mass.\nNo time printed.\nSource: Saint Henry Pa
+ rish family bulletin\, Jan 3\, 2027\, page 2. https://container.parishes
+ online.com/bulletins/14/1487/20270103B.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-litb8d7ff-20270110@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Baptism at St. Bernard
+DTSTART;TZID=America/New_York:20270110T123000
+DTEND;TZID=America/New_York:20270110T133000
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270328T045959Z
 LOCATION:St. Bernard\, 71 Main St\, Burkettsville\, OH 45310
-DESCRIPTION:After 7:15am morning Mass.\nNo time printed.\nSource: Saint H
- enry Parish family bulletin\, Dec 27\, 2026\, page 2. https://container.
- parishesonline.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check th
- e bulletin before you go.
+DESCRIPTION:Call office to schedule.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Saint Henry Parish family bulletin\, Jan 3\, 2027\,
+  page 3. https://container.parishesonline.com/bulletins/14/1487/20270103
+ B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

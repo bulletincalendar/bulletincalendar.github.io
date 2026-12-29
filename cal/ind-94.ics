@@ -23,4 +23,142 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-94-lit1e984e-20261229@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Communion Service at St. Anthony
+DTSTART;TZID=America/New_York:20261229T174500
+DTEND;TZID=America/New_York:20261229T184500
+LOCATION:St. Anthony\, St. Anthony\, Indianapolis\, OH
+DESCRIPTION:Communion service only\, no Mass.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Anthony family bulletin\, Dec 27\, 202
+ 6\, page 2. https://container.parishesonline.com/bulletins/01/1753/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-94-lit93b535-20261230@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Communion Service at St. Anthony
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T100000
+LOCATION:St. Anthony\, St. Anthony\, Indianapolis\, OH
+DESCRIPTION:Communion only\; intention for Joshua Salinas's priestly voca
+ tion.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Antho
+ ny family bulletin\, Dec 27\, 2026\, page 2. https://container.parisheso
+ nline.com/bulletins/01/1753/20261227B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-94-lit2ec7a4-20261231@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Bilingual Mass at St. Anthony
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Anthony\, St. Anthony\, Indianapolis\, OH
+DESCRIPTION:Intention: Maria de Jesus and Jose Guadalupe Maldonado.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: St. Anthony family b
+ ulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/b
+ ulletins/01/1753/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-94-lita482ca-20270101@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Mass (English) at St. Anthony
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Anthony\, St. Anthony\, Indianapolis\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Anthony family bulletin\, Dec 27\, 20
+ 26\, page 2. https://container.parishesonline.com/bulletins/01/1753/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-94-lit90fa5d-20270101@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Misa en Español at St. Anthony
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. Anthony\, St. Anthony\, Indianapolis\, OH
+DESCRIPTION:Intention: Jason Cardoza Manzano (17th birthday).\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Anthony family bulleti
+ n\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bulleti
+ ns/01/1753/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-94-evebbbdd4-20270102@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Baptism Preparation Class
+DTSTART;TZID=America/New_York:20270102T084500
+DTEND;TZID=America/New_York:20270102T094500
+LOCATION:Providence Center
+DESCRIPTION:Required for parents and godparents of baptism candidates.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: St. Anthony famil
+ y bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.co
+ m/bulletins/01/1753/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-94-eve63fee6-20270102@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Epiphany Day: ProLife Wooden Toys and Candy at St. Anthony
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:St. Anthony\, St. Anthony\, Indianapolis\, OH
+DESCRIPTION:Come to Mass to meet the Three Wise Men.\nNo time printed.\nS
+ ource: St. Anthony family bulletin\, Dec 27\, 2026\, page 5. https://con
+ tainer.parishesonline.com/bulletins/01/1753/20261227B.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-94-eve8dab1c-20270103@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Epiphany Day: ProLife Wooden Toys and Candy at St. Anthony
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Anthony\, St. Anthony\, Indianapolis\, OH
+DESCRIPTION:Come to Mass to meet the Three Wise Men.\nNo time printed.\nS
+ ource: St. Anthony family bulletin\, Dec 27\, 2026\, page 5. https://con
+ tainer.parishesonline.com/bulletins/01/1753/20261227B.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-94-con159fd3-20261229@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at St. Anthony
+DTSTART;TZID=America/New_York:20261229T171500
+DTEND;TZID=America/New_York:20261229T174500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+LOCATION:St. Anthony\, St. Anthony\, Indianapolis\, OH
+DESCRIPTION:No appointments for confession.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Anthony family bulletin\, Dec 27\, 2
+ 026\, page 1. https://container.parishesonline.com/bulletins/01/1753/202
+ 61227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-94-con7819f6-20261230@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at St. Anthony
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T090000
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR;UNTIL=20270328T045959Z
+LOCATION:St. Anthony\, St. Anthony\, Indianapolis\, OH
+DESCRIPTION:No appointments for confession.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Anthony family bulletin\, Dec 27\, 2
+ 026\, page 1. https://container.parishesonline.com/bulletins/01/1753/202
+ 61227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-94-conaa160e-20270101@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at St. Anthony
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T183000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328T045959Z
+LOCATION:St. Anthony\, St. Anthony\, Indianapolis\, OH
+DESCRIPTION:First Friday confessions\; no appointments.\nEnd time not pri
+ nted\, so it is set to 30 minutes.\nSource: St. Anthony family bulletin\
+ , Dec 27\, 2026\, page 1. https://container.parishesonline.com/bulletins
+ /01/1753/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -24,8 +24,48 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:NE-3-dea03112f-20270105@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Bulletin Deadline for January 17 Issue
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T171500
+LOCATION:St. Michael the Archangel Family of Parishes
+DESCRIPTION:Submit to parish office.\nSource: St. Michael the Archangel f
+ amily bulletin\, Jan 3\, 2027\, page 5. https://bulletins.discovermass.c
+ om/download.php?bulletin=PxukEnkf%2BfFKBTmQEf9gCdQUqEb9cAS8cC5eZtgNUvdGG
+ %2BQ0KbdBYew0AfEtcg0STACCzO7eycDxffn3iYD41Au6jnEWxNRq2IJm06kXgcw%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-dea938700-20270112@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Bulletin Deadline for January 24 Issue
+DTSTART;TZID=America/New_York:20270112T170000
+DTEND;TZID=America/New_York:20270112T171500
+LOCATION:St. Michael the Archangel Family of Parishes
+DESCRIPTION:Submit to parish office.\nSource: St. Michael the Archangel f
+ amily bulletin\, Jan 3\, 2027\, page 5. https://bulletins.discovermass.c
+ om/download.php?bulletin=PxukEnkf%2BfFKBTmQEf9gCdQUqEb9cAS8cC5eZtgNUvdGG
+ %2BQ0KbdBYew0AfEtcg0STACCzO7eycDxffn3iYD41Au6jnEWxNRq2IJm06kXgcw%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-eveb7c670-20261229@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Scripture Study at St. Brigid
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+LOCATION:Library\, St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
+DESCRIPTION:Calendar listing\, Tuesday Dec 29.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Michael the Archangel family bulletin
+ \, Dec 27\, 2026\, page 16. https://bulletins.discovermass.com/download.
+ php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2
+ BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-3-lit1e15bf-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mass at St. Brigid
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -39,7 +79,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-lit2e618b-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mass at St. Brigid
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -52,109 +92,89 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
  nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-fel74d397-20270110@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Coffee and Donuts at St. Brigid
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-LOCATION:Lunchroom\, St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:Coffee\, donuts\, and cookies after Mass.\nNo time printed.\n
- Source: St. Michael the Archangel family bulletin\, Dec 27\, 2026\, page
-  11. https://bulletins.discovermass.com/download.php?bulletin=i9PmyUid4Q
- %2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMO
- H9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-3-adoc7d16e-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Adoration at St. Brigid
+DTSTAMP:20261229T002747Z
+SUMMARY:Perpetual Adoration at St. Brigid
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:Benediction at 9:30 a.m.\nSource: St. Michael the Archangel f
- amily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.
- com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ
- 2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%
- 3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Benediction 9:30 a.m.\; 4 p.m. First Fridays.\nSource: St. Mi
+ chael the Archangel family bulletin\, Jan 3\, 2027\, page 2. https://bul
+ letins.discovermass.com/download.php?bulletin=PxukEnkf%2BfFKBTmQEf9gCdQU
+ qEb9cAS8cC5eZtgNUvdGG%2BQ0KbdBYew0AfEtcg0STACCzO7eycDxffn3iYD41Au6jnEWxN
+ Rq2IJm06kXgcw%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con945cd6-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Brigid
 DTSTART;TZID=America/New_York:20261229T073000
 DTEND;TZID=America/New_York:20261229T080000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: St. Michael the Archangel family bulletin\, D
- ec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
- ulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZX
- tX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Michael the Archangel family bulletin\, Jan 3\, 2027\, page 2. https:
+ //bulletins.discovermass.com/download.php?bulletin=PxukEnkf%2BfFKBTmQEf9
+ gCdQUqEb9cAS8cC5eZtgNUvdGG%2BQ0KbdBYew0AfEtcg0STACCzO7eycDxffn3iYD41Au6j
+ nEWxNRq2IJm06kXgcw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-con6a2609-20270101@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at St. Brigid
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T090000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
+LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Michael the Archangel family bulletin\, Jan 3\, 2027\, page 2. https:
+ //bulletins.discovermass.com/download.php?bulletin=PxukEnkf%2BfFKBTmQEf9
+ gCdQUqEb9cAS8cC5eZtgNUvdGG%2BQ0KbdBYew0AfEtcg0STACCzO7eycDxffn3iYD41Au6j
+ nEWxNRq2IJm06kXgcw%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con6300cc-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Brigid
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:Saturday confession as printed.\nEnd time not printed\, so it
-  is set to 30 minutes.\nSource: St. Michael the Archangel family bulleti
- n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
- php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2
- BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Michael the Archangel family bulletin\, Jan 3\, 2027\, page 2. https:
+ //bulletins.discovermass.com/download.php?bulletin=PxukEnkf%2BfFKBTmQEf9
+ gCdQUqEb9cAS8cC5eZtgNUvdGG%2BQ0KbdBYew0AfEtcg0STACCzO7eycDxffn3iYD41Au6j
+ nEWxNRq2IJm06kXgcw%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-con6a2609-20270108@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Confession at St. Brigid
-DTSTART;TZID=America/New_York:20270108T083000
-DTEND;TZID=America/New_York:20270108T090000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270327T045959Z
-EXDATE;TZID=America/New_York:20270101T083000
-LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:Regular weekly confession\; none Jan 1.\nEnd time not printed
- \, so it is set to 30 minutes.\nSource: St. Michael the Archangel family
-  bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/d
- ownload.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op
- 5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nU
- nofficial. Check the bulletin before you go.
+UID:NE-3-eve84a73d-20261230@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:WWP Bible Study at St. Brigid
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
+LOCATION:Lunchroom\, St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ichael the Archangel family bulletin\, Jan 3\, 2027\, page 12. https://b
+ ulletins.discovermass.com/download.php?bulletin=PxukEnkf%2BfFKBTmQEf9gCd
+ QUqEb9cAS8cC5eZtgNUvdGG%2BQ0KbdBYew0AfEtcg0STACCzO7eycDxffn3iYD41Au6jnEW
+ xNRq2IJm06kXgcw%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-ado48323b-20270205@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at St. Brigid
 DTSTART;TZID=America/New_York:20270205T160000
 DTEND;TZID=America/New_York:20270205T170000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328T045959Z
 EXDATE;TZID=America/New_York:20270101T160000
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
 DESCRIPTION:First Fridays\; none Jan 1.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 
- 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
- etin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1
- %2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-3-evee9b94c-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Scripture Study at St. Brigid
-DTSTART;TZID=America/New_York:20261229T183000
-DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
-LOCATION:Library\, St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
-DESCRIPTION:Calendar listing\, Tuesday Dec 29.\nListed on this weekday in
-  more than one week\, so shown weekly.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 
- 27\, 2026\, page 16. https://bulletins.discovermass.com/download.php?bul
- letin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX
- 1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Chec
- k the bulletin before you go.
+ set to 1 hour.\nSource: St. Michael the Archangel family bulletin\, Jan 
+ 3\, 2027\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=PxukEnkf%2BfFKBTmQEf9gCdQUqEb9cAS8cC5eZtgNUvdGG%2BQ0KbdBYew0AfEtcg0S
+ TACCzO7eycDxffn3iYD41Au6jnEWxNRq2IJm06kXgcw%3D\nUnofficial. Check the bu
+ lletin before you go.
 END:VEVENT
 END:VCALENDAR

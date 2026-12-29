@@ -24,8 +24,56 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:FWSB-76-adobe9973-20261229@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Pray with the Sisters and Adoration at St. Therese
+DTSTART;TZID=America/New_York:20261229T160000
+DTEND;TZID=America/New_York:20261229T170000
+LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
+DESCRIPTION:Prayer with the Sisters followed by adoration.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Therese family bulletin\,
+  Dec 20\, 2026\, page 3. https://irp.cdn-website.com/6db1f331/files/uplo
+ aded/122026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-76-eve8d1937-20261229@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:OCIA at St. Therese
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
+DESCRIPTION:OCIA session.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Therese family bulletin\, Dec 20\, 2026\, page 3. https://
+ irp.cdn-website.com/6db1f331/files/uploaded/122026.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-76-eveb21fd6-20261230@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Men's Group at St. Therese
+DTSTART;TZID=America/New_York:20261230T060000
+DTEND;TZID=America/New_York:20261230T070000
+LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
+DESCRIPTION:Men's group meeting.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Therese family bulletin\, Dec 20\, 2026\, page 3. h
+ ttps://irp.cdn-website.com/6db1f331/files/uploaded/122026.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-76-eve3ed133-20261230@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Bible Study at St. Therese
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T100000
+LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
+DESCRIPTION:Bible study.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Therese family bulletin\, Dec 20\, 2026\, page 3. https://i
+ rp.cdn-website.com/6db1f331/files/uploaded/122026.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:FWSB-76-eve28f546-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Dress Rehearsal for Epiphany Concert at St. Therese
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
@@ -37,7 +85,7 @@ DESCRIPTION:Rehearsal for Epiphany Concert.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-76-lit32235a-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:New Year's Eve Mass at St. Therese
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -49,7 +97,7 @@ DESCRIPTION:Vigil Mass\; no adoration or confession.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-76-lit93424e-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:New Year's Day Mass at St. Therese
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -61,7 +109,7 @@ DESCRIPTION:Mass\; no evening Mass or potluck.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-76-eve6d6c30-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:2Nd of the Month Rosary at St. Therese
 DTSTART;TZID=America/New_York:20270102T180000
 DTEND;TZID=America/New_York:20270102T190000
@@ -73,7 +121,7 @@ DESCRIPTION:Monthly rosary.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-76-evea6bde8-20270103@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Epiphany Concert at St. Therese
 DTSTART;TZID=America/New_York:20270103T190000
 DTEND;TZID=America/New_York:20270103T200000
@@ -85,7 +133,7 @@ DESCRIPTION:Epiphany Concert.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-76-dea357645-20270115@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Bishop Luers Early Application Deadline
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -96,24 +144,12 @@ DESCRIPTION:Fee waived if application received by Jan 15.\nNo time printe
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-76-evea00b83-20270107@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Knights of Columbus Meeting at St. Therese
-DTSTART;TZID=America/New_York:20270107T190000
-DTEND;TZID=America/New_York:20270107T200000
-LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
-DESCRIPTION:Knights of Columbus meeting.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Therese family bulletin\, Dec 20\, 2026\, p
- age 3. https://irp.cdn-website.com/6db1f331/files/uploaded/122026.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-76-conac30a0-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Therese
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
 LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
 DESCRIPTION:Thursday confession.\nSource: St. Therese family bulletin\, D
  ec 20\, 2026\, page 3. https://irp.cdn-website.com/6db1f331/files/upload
@@ -121,11 +157,11 @@ DESCRIPTION:Thursday confession.\nSource: St. Therese family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-76-con124b86-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Therese
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
 LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
 DESCRIPTION:Saturday confession.\nSource: St. Therese family bulletin\, D
  ec 20\, 2026\, page 3. https://irp.cdn-website.com/6db1f331/files/upload
@@ -133,11 +169,11 @@ DESCRIPTION:Saturday confession.\nSource: St. Therese family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-76-adoa89753-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at St. Therese
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T210000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
 LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
 DESCRIPTION:Thursday adoration.\nSource: St. Therese family bulletin\, De
  c 20\, 2026\, page 3. https://irp.cdn-website.com/6db1f331/files/uploade
@@ -145,11 +181,11 @@ DESCRIPTION:Thursday adoration.\nSource: St. Therese family bulletin\, De
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-76-adod3c5b7-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at St. Therese
 DTSTART;TZID=America/New_York:20270102T093000
 DTEND;TZID=America/New_York:20270102T120000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270327T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270328T045959Z
 LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
 DESCRIPTION:Printed 9:30 p.m. on p3\; p1 shows 930 am\, using am.\nSource
  : St. Therese family bulletin\, Dec 20\, 2026\, page 3. https://irp.cdn-
@@ -158,11 +194,11 @@ DESCRIPTION:Printed 9:30 p.m. on p3\; p1 shows 930 am\, using am.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-76-conc6aa56-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Therese
 DTSTART;TZID=America/New_York:20270102T110000
 DTEND;TZID=America/New_York:20270102T115000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270327T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270328T045959Z
 LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
 DESCRIPTION:First Saturday confession.\nSource: St. Therese family bullet
  in\, Dec 20\, 2026\, page 3. https://irp.cdn-website.com/6db1f331/files/
@@ -170,71 +206,15 @@ DESCRIPTION:First Saturday confession.\nSource: St. Therese family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-76-eve011382-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:OCIA Classes at St. Therese
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
 LOCATION:Gathering Space\, St. Therese\, St. Therese\, Fort Wayne\, OH
 DESCRIPTION:Interested in becoming Catholic.\nEnd time not printed\, so i
  t is set to 1 hour.\nSource: St. Therese family bulletin\, Dec 20\, 2026
  \, page 6. https://irp.cdn-website.com/6db1f331/files/uploaded/122026.pd
  f\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-76-eve18744a-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Flame of Love Rosary at St. Therese
-DTSTART;TZID=America/New_York:20261228T083000
-DTEND;TZID=America/New_York:20261228T093000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270105T045959Z
-LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
-DESCRIPTION:Monday rosary.\nListed on this weekday in more than one week\
- , so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSour
- ce: St. Therese family bulletin\, Dec 20\, 2026\, page 3. https://irp.cd
- n-website.com/6db1f331/files/uploaded/122026.pdf\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-76-adofc8493-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Pray with the Sisters and Adoration at St. Therese
-DTSTART;TZID=America/New_York:20261229T160000
-DTEND;TZID=America/New_York:20261229T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270106T045959Z
-LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
-DESCRIPTION:Prayer with the Sisters followed by adoration.\nListed on thi
- s weekday in more than one week\, so shown weekly.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Therese family bulletin\, Dec 20
- \, 2026\, page 3. https://irp.cdn-website.com/6db1f331/files/uploaded/12
- 2026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-76-eve77efcd-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Men's Group at St. Therese
-DTSTART;TZID=America/New_York:20261230T060000
-DTEND;TZID=America/New_York:20261230T070000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270107T045959Z
-LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
-DESCRIPTION:Men's group meeting.\nListed on this weekday in more than one
-  week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Therese family bulletin\, Dec 20\, 2026\, page 3. https://
- irp.cdn-website.com/6db1f331/files/uploaded/122026.pdf\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-76-evee3e61f-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Bible Study at St. Therese
-DTSTART;TZID=America/New_York:20261230T090000
-DTEND;TZID=America/New_York:20261230T100000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270107T045959Z
-LOCATION:St. Therese\, St. Therese\, Fort Wayne\, OH
-DESCRIPTION:Bible study.\nListed on this weekday in more than one week\, 
- so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource
- : St. Therese family bulletin\, Dec 20\, 2026\, page 3. https://irp.cdn-
- website.com/6db1f331/files/uploaded/122026.pdf\nUnofficial. Check the bu
- lletin before you go.
 END:VEVENT
 END:VCALENDAR

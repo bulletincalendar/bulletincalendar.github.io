@@ -25,59 +25,111 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-5-eve0d3f8f-20270105@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Evangelization Ministry at Holy Trinity
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T193000
-LOCATION:Holy Trinity Connelly Hall\, Holy Trinity\, 140 N 6th St\, Batav
- ia\, OH 45103
-DESCRIPTION:Ministry meeting.\nEnd time not printed\, so it is set to 1 h
- our.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 7. http
- s://bulletins.discovermass.com/download.php?bulletin=y%2BNNCM5RZp4svnCLn
- ihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj
- 3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. Check the bulletin before you g
- o.
+LOCATION:Connelly Hall\, Holy Trinity\, 140 N 6th St\, Batavia\, OH 45103
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discov
+ ermass.com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRS
+ mXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE
+ %3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-5-fel2d2907-20270206@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:St. Louis School Gala
+UID:SE-5-eve0f6b47-20270109@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Baby Bottle Campaign
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:All Masses
+DESCRIPTION:Sat Jan 9 through Sun Jan 10.\nNo time printed.\nSource: Holy
+  Family family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.disco
+ vermass.com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fR
+ SmXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yz
+ E%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-eve5d3384-20270112@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Stella Maris Adult Faith Formation Talk
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T200000
+LOCATION:Stievenard Hall\, St. Bernadette
+DESCRIPTION:World Youth Day 1993 talk\; no registration.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: Holy Family family bulletin\, J
+ an 3\, 2027\, page 3. https://bulletins.discovermass.com/download.php?bu
+ lletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y02z4%2F2vvKOX1x85dZI
+ KfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-eve39c186-20270206@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Boots\, Bison & Black Tie St. Louis Gala 2027
 DTSTART;TZID=America/New_York:20270206T180000
 DTEND;TZID=America/New_York:20270206T190000
-LOCATION:Stonelick Hills Golf Club\, Batavia
-DESCRIPTION:Dinner\, auction\, live entertainment\, dancing.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: Holy Family family bulletin
+LOCATION:The Golf Club at Stonelick Hills
+DESCRIPTION:Benefits St. Louis Catholic School.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Holy Family family bulletin\, Jan 3\, 20
+ 27\, page 5. https://bulletins.discovermass.com/download.php?bulletin=06
+ GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2
+ sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-evec30b83-20270220@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Columbus Catholic Women's Conference
+DTSTART;TZID=America/New_York:20270220T080000
+DTEND;TZID=America/New_York:20270220T170000
+LOCATION:Ohio Expo Center
+DESCRIPTION:Theme: Abide in Me\; register online.\nSource: Holy Family fa
+ mily bulletin\, Jan 3\, 2027\, page 6. https://bulletins.discovermass.co
+ m/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y02z
+ 4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-eve8e422e-20261230@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:St. Vincent de Paul Food Pantry at Holy Trinity
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T200000
+LOCATION:Connelly Hall\, Holy Trinity\, 140 N 6th St\, Batavia\, OH 45103
+DESCRIPTION:Food pantry open to all.\nSource: Holy Family family bulletin
  \, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.p
  hp?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%
  2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. 
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-5-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Columbus Catholic Women's Conference
-DTSTART;TZID=America/New_York:20270220T080000
-DTEND;TZID=America/New_York:20270220T170000
-LOCATION:Ohio Expo Center\, Columbus
-DESCRIPTION:Theme: Abide in Me\; register online.\nSource: Holy Family fa
- mily bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discovermass.c
- om/download.php?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJ
- piZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\
- nUnofficial. Check the bulletin before you go.
+UID:SE-5-con8f9b86-20270103@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at Holy Trinity
+DTSTART;TZID=America/New_York:20270103T103000
+DTEND;TZID=America/New_York:20270103T111500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+LOCATION:Holy Trinity\, 140 N 6th St\, Batavia\, OH 45103
+DESCRIPTION:Source: Holy Family family bulletin\, Jan 3\, 2027\, page 1. 
+ https://bulletins.discovermass.com/download.php?bulletin=06GmhOzwtWpiK9W
+ RtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y02z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WA
+ GOxHGxD5vuS%2F5RsNTz5yzE%3D\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-5-eve11db27-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:St. Vincent de Paul Food Pantry at Holy Trinity
-DTSTART;TZID=America/New_York:20261230T183000
-DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
-LOCATION:Connelly Hall\, Holy Trinity\, 140 N 6th St\, Batavia\, OH 45103
-DESCRIPTION:Food pantry open to all.\nListed on this weekday in more than
-  one week\, so shown weekly.\nSource: Holy Family family bulletin\, Dec 
- 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
- etin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%2BZX5pg
- Qcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. Check t
- he bulletin before you go.
+UID:SE-5-fel50a5cb-20270103@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Donut Sunday at Holy Trinity
+DTSTART;TZID=America/New_York:20270103T123000
+DTEND;TZID=America/New_York:20270103T133000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270118T045959Z
+LOCATION:Holy Trinity\, 140 N 6th St\, Batavia\, OH 45103
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Family 
+ family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.discovermass.
+ com/download.php?bulletin=06GmhOzwtWpiK9WRtMcJ4IBxcfPBXl4G2yD9fRSmXbe0Y0
+ 2z4%2F2vvKOX1x85dZIKfzmQkLO2sAB59Ljg0j2WAGOxHGxD5vuS%2F5RsNTz5yzE%3D\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -25,60 +25,29 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-54-litca7fd3-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Bridget
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. Bridget\, St. Bridget\, St. Bridget\, Liberty\, OH
-DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Bridget family bulletin\, Dec 20\, 2026\, page 4. h
- ttps://bulletins.discovermass.com/download.php?bulletin=GB%2BfZuYFreLFaQ
- 5EXdOjdvhOYWrdZactWcvLiooNZDSZWmrHo%2BI1GaNezkm9%2B4EdPTiTSkTsQ9S9bS7FY%
- 2Fv3vRtL6gN0Dx63q%2Btk%2B6hrJyE%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-54-eve88a0c7-20270205@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Legacy Gala
-DTSTART;TZID=America/New_York:20270205T173000
-DTEND;TZID=America/New_York:20270205T183000
-LOCATION:JW Marriott Indianapolis\, White River Ballroom
-DESCRIPTION:Archdiocesan fundraiser\; register online.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: St. Bridget family bulletin\, Dec
-  20\, 2026\, page 8. https://bulletins.discovermass.com/download.php?bul
- letin=GB%2BfZuYFreLFaQ5EXdOjdvhOYWrdZactWcvLiooNZDSZWmrHo%2BI1GaNezkm9%2
- B4EdPTiTSkTsQ9S9bS7FY%2Fv3vRtL6gN0Dx63q%2Btk%2B6hrJyE%3D\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-54-eved86113-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Prayer Group at St. Bridget
-DTSTART;TZID=America/New_York:20261231T070000
-DTEND;TZID=America/New_York:20261231T080000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327T045959Z
-LOCATION:St. Bridget\, St. Bridget\, St. Bridget\, Liberty\, OH
-DESCRIPTION:Weekly prayer group.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Bridget family bulletin\, Dec 20\, 2026\, page 7. h
- ttps://bulletins.discovermass.com/download.php?bulletin=GB%2BfZuYFreLFaQ
- 5EXdOjdvhOYWrdZactWcvLiooNZDSZWmrHo%2BI1GaNezkm9%2B4EdPTiTSkTsQ9S9bS7FY%
- 2Fv3vRtL6gN0Dx63q%2Btk%2B6hrJyE%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-54-ado9f2015-20270205@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:First Friday Adoration at St. Bridget
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270326
-EXDATE;VALUE=DATE:20270101
 LOCATION:St. Bridget\, St. Bridget\, Liberty\, OH
-DESCRIPTION:Canceled Jan 1.\nNo time printed.\nSource: St. Bridget family
-  bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/d
- ownload.php?bulletin=GB%2BfZuYFreLFaQ5EXdOjdvhOYWrdZactWcvLiooNZDSZWmrHo
- %2BI1GaNezkm9%2B4EdPTiTSkTsQ9S9bS7FY%2Fv3vRtL6gN0Dx63q%2Btk%2B6hrJyE%3D\
- nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day vigil\; St. Gabriel 8:30am Mass canceled.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Bridget family bullet
+ in\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download
+ .php?bulletin=saZMk%2FTZkGAfCTXETY4LnR33HPw729wrmFFnAvfUFZisJ9kdy%2F%2BS
+ n833lcmuGAMMmz0YDL9EP3QImRXfiUSIhqnUNcbDJWuafMaNK%2ByOqyA%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-54-ado68df0a-20270101@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:First Friday Adoration at St. Bridget
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:St. Bridget\, St. Bridget\, Liberty\, OH
+DESCRIPTION:Canceled.\nNo time printed.\nSource: St. Bridget family bulle
+ tin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=saZMk%2FTZkGAfCTXETY4LnR33HPw729wrmFFnAvfUFZisJ9kdy%2F%2B
+ Sn833lcmuGAMMmz0YDL9EP3QImRXfiUSIhqnUNcbDJWuafMaNK%2ByOqyA%3D\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

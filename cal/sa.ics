@@ -24,8 +24,48 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:NE-3-dea03112f-20270105@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Bulletin Deadline for January 17 Issue
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T171500
+LOCATION:St. Michael the Archangel Family of Parishes
+DESCRIPTION:Submit to parish office.\nSource: St. Michael the Archangel f
+ amily bulletin\, Jan 3\, 2027\, page 5. https://bulletins.discovermass.c
+ om/download.php?bulletin=PxukEnkf%2BfFKBTmQEf9gCdQUqEb9cAS8cC5eZtgNUvdGG
+ %2BQ0KbdBYew0AfEtcg0STACCzO7eycDxffn3iYD41Au6jnEWxNRq2IJm06kXgcw%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-dea938700-20270112@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Bulletin Deadline for January 24 Issue
+DTSTART;TZID=America/New_York:20270112T170000
+DTEND;TZID=America/New_York:20270112T171500
+LOCATION:St. Michael the Archangel Family of Parishes
+DESCRIPTION:Submit to parish office.\nSource: St. Michael the Archangel f
+ amily bulletin\, Jan 3\, 2027\, page 5. https://bulletins.discovermass.c
+ om/download.php?bulletin=PxukEnkf%2BfFKBTmQEf9gCdQUqEb9cAS8cC5eZtgNUvdGG
+ %2BQ0KbdBYew0AfEtcg0STACCzO7eycDxffn3iYD41Au6jnEWxNRq2IJm06kXgcw%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-fel4a3c8d-20270117@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Knights of Columbus Pancake Breakfast at St. Augustine
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:St. Augustine\, 44 E Washington St\, Jamestown\, OH 45335
+DESCRIPTION:Benefits Jamestown Food Pantry\; all invited.\nNo time printe
+ d.\nSource: St. Michael the Archangel family bulletin\, Jan 3\, 2027\, p
+ age 7. https://bulletins.discovermass.com/download.php?bulletin=PxukEnkf
+ %2BfFKBTmQEf9gCdQUqEb9cAS8cC5eZtgNUvdGG%2BQ0KbdBYew0AfEtcg0STACCzO7eycDx
+ ffn3iYD41Au6jnEWxNRq2IJm06kXgcw%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-3-litfd76e4-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mass at St. Augustine
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -39,31 +79,30 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-ado7b3217-20270107@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Adoration at St. Augustine
+DTSTAMP:20261229T002747Z
+SUMMARY:Perpetual Adoration at St. Augustine
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270327T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270328T045959Z
 LOCATION:St. Augustine\, 44 E Washington St\, Jamestown\, OH 45335
-DESCRIPTION:Benediction at 7:30 p.m.\nSource: St. Michael the Archangel f
- amily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.
- com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ
- 2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%
- 3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Benediction 7:30 p.m.\nSource: St. Michael the Archangel fami
+ ly bulletin\, Jan 3\, 2027\, page 2. https://bulletins.discovermass.com/
+ download.php?bulletin=PxukEnkf%2BfFKBTmQEf9gCdQUqEb9cAS8cC5eZtgNUvdGG%2B
+ Q0KbdBYew0AfEtcg0STACCzO7eycDxffn3iYD41Au6jnEWxNRq2IJm06kXgcw%3D\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con4306f9-20270103@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Augustine
 DTSTART;TZID=America/New_York:20270103T073000
 DTEND;TZID=America/New_York:20270103T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
 LOCATION:St. Augustine\, 44 E Washington St\, Jamestown\, OH 45335
-DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: St. Michael the Archangel family bulletin\, D
- ec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
- ulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZX
- tX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Michael the Archangel family bulletin\, Jan 3\, 2027\, page 2. https:
+ //bulletins.discovermass.com/download.php?bulletin=PxukEnkf%2BfFKBTmQEf9
+ gCdQUqEb9cAS8cC5eZtgNUvdGG%2BQ0KbdBYew0AfEtcg0STACCzO7eycDxffn3iYD41Au6j
+ nEWxNRq2IJm06kXgcw%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

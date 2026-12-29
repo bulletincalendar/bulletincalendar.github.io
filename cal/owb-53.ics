@@ -23,4 +23,79 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:OWB-53-adof347c4-20270108@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:First Friday Adoration at Sacred Heart
+DTSTART;TZID=America/New_York:20270108T113000
+DTEND;TZID=America/New_York:20270108T180000
+LOCATION:Sacred Heart\, Sacred Heart\, Russellville\, OH
+DESCRIPTION:Sign-up in back of church.\nSource: Sacred Heart family bulle
+ tin\, Jan 3\, 2027\, page 3. https://container.parishesonline.com/bullet
+ ins/01/1345/20270103B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-53-felccf09a-20270113@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Lunch Bunch Potluck at Sacred Heart
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+LOCATION:Church\, Sacred Heart\, Sacred Heart\, Russellville\, OH
+DESCRIPTION:Potluck\, share a dish.\nNo time printed.\nSource: Sacred Hea
+ rt family bulletin\, Jan 3\, 2027\, page 3. https://container.parisheson
+ line.com/bulletins/01/1345/20270103B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-53-con98fd4e-20270102@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at Sacred Heart
+DTSTART;TZID=America/New_York:20270102T154500
+DTEND;TZID=America/New_York:20270102T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+LOCATION:Sacred Heart\, Sacred Heart\, Russellville\, OH
+DESCRIPTION:Confessions also heard anytime by request.\nSource: Sacred He
+ art family bulletin\, Jan 3\, 2027\, page 1. https://container.parisheso
+ nline.com/bulletins/01/1345/20270103B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-53-conb765d5-20270103@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at Sacred Heart
+DTSTART;TZID=America/New_York:20270103T091500
+DTEND;TZID=America/New_York:20270103T094000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+LOCATION:Sacred Heart\, Sacred Heart\, Russellville\, OH
+DESCRIPTION:Confessions also heard anytime by request.\nSource: Sacred He
+ art family bulletin\, Jan 3\, 2027\, page 1. https://container.parisheso
+ nline.com/bulletins/01/1345/20270103B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-53-adod11ead-20270101@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Adoration at Sacred Heart
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270327
+LOCATION:Sacred Heart\, Sacred Heart\, Russellville\, OH
+DESCRIPTION:After Mass until 12:30pm.\nNo time printed.\nSource: Sacred H
+ eart family bulletin\, Jan 3\, 2027\, page 1. https://container.parishes
+ online.com/bulletins/01/1345/20270103B.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-53-ado687bc2-20270101@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Adoration at Sacred Heart
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327
+LOCATION:Sacred Heart\, Sacred Heart\, Russellville\, OH
+DESCRIPTION:First Friday: after Mass until 6pm.\nNo time printed.\nSource
+ : Sacred Heart family bulletin\, Jan 3\, 2027\, page 1. https://containe
+ r.parishesonline.com/bulletins/01/1345/20270103B.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

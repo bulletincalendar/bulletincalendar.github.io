@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:EVV-10-eve4aa42d-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:CASH
-DTSTART;TZID=America/New_York:20261228T083000
-DTEND;TZID=America/New_York:20261228T093000
-LOCATION:Howell Baptist Church
-DESCRIPTION:Feast of the Holy Innocents.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Boniface family bulletin\, Dec 27\, 2026\, 
- page 3. https://container.parishesonline.com/bulletins/01/0408/20261227B
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-10-felc22bbd-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Quilters at St. Agnes
 DTSTART;TZID=America/New_York:20261229T083000
 DTEND;TZID=America/New_York:20261229T093000
@@ -49,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-eved61786-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:CASH
 DTSTART;TZID=America/New_York:20261230T083000
 DTEND;TZID=America/New_York:20261230T093000
@@ -61,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-ado842fd6-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at St. Agnes
 DTSTART;TZID=America/New_York:20261231T083000
 DTEND;TZID=America/New_York:20261231T120000
@@ -72,7 +60,7 @@ DESCRIPTION:Feast of St. Sylvester I.\nSource: St. Boniface family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-adof6bf76-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at St. Agnes
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
@@ -84,7 +72,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-ado0db3c3-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -96,7 +84,7 @@ DESCRIPTION:30 minutes before all weekend Masses.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-adodf33ef-20270103@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -108,7 +96,7 @@ DESCRIPTION:30 minutes before all weekend Masses.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-eve0f6b47-20270109@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Saint Meinrad Seminary Presentation
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -120,7 +108,7 @@ DESCRIPTION:Fr. Ray Brenner speaks\; weekend of Jan 9 & 10.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-evebdb1d3-20270206@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Men's Christ Renews His Parish Retreat at St. Agnes
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -132,23 +120,23 @@ DESCRIPTION:Feb 6 & 7\; men 18 and over.\nNo time printed.\nSource: St. B
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-adod2cf6c-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at St. Agnes
 DTSTART;TZID=America/New_York:20261231T140000
 DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
 LOCATION:St. Agnes\, St. Agnes\, St. Agnes\, Evansville\, OH
 DESCRIPTION:Source: St. Boniface family bulletin\, Dec 27\, 2026\, page 1
  . https://container.parishesonline.com/bulletins/01/0408/20261227B.pdf\n
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-10-conbf69c7-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+UID:EVV-10-conbf69c7-20261229@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-RRULE:FREQ=WEEKLY;BYDAY=SA,SU,MO,TU,WE,TH,FR;UNTIL=20270326
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU,MO,TU,WE,TH,FR;UNTIL=20270327
 LOCATION:St. Boniface Family of Parishes
 DESCRIPTION:30 minutes before each Mass.\nNo time printed.\nSource: St. B
  oniface family bulletin\, Dec 27\, 2026\, page 1. https://container.pari

@@ -24,8 +24,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:SE-4-youcefa7e-20270110@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Youth Group at St. Columban
+DTSTART;TZID=America/New_York:20270110T183000
+DTEND;TZID=America/New_York:20270110T203000
+LOCATION:St. Patrick Room\, St. Columban\, 894 Oakland Rd\, Loveland\, OH
+  45140
+DESCRIPTION:Teens grades 7-12 invited.\nSource: Family SE-4 (name not lis
+ ted) family bulletin\, Jan 3\, 2027\, page 4. https://container.parishes
+ online.com/bulletins/14/1420/20270103B.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-4-deabc0c80-20270103@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Knights of Columbus Poster Contest Due at St. Columban
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -38,7 +51,7 @@ DESCRIPTION:Return posters to box in Gathering Space.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-4-evea0b8e5-20270206@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Women's CRHP Weekend at St. Columban
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -49,8 +62,21 @@ DESCRIPTION:Women's Christ Renews His Parish weekend\; email to register.
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:SE-4-evea0a629-20270113@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:New Day Grief Support
+DTSTART;TZID=America/New_York:20270113T130000
+DTEND;TZID=America/New_York:20270113T150000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270311T045959Z
+LOCATION:Family SE-4 (name not listed) Family of Parishes
+DESCRIPTION:Starting Jan 13\, through Mar 10\, 2027\; register online.\nS
+ ource: Family SE-4 (name not listed) family bulletin\, Jan 3\, 2027\, pa
+ ge 4. https://container.parishesonline.com/bulletins/14/1420/20270103B.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-4-conefd037-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Columban
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000

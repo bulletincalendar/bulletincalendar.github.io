@@ -24,23 +24,153 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-8-lit9f60b3-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Holy Innocents Mass at St. Ignatius of Loyola
-DTSTART;TZID=America/New_York:20261228T190000
-DTEND;TZID=America/New_York:20261228T200000
-LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
- OH 45247
-DESCRIPTION:Feast of the Holy Innocents\; Fr. Dorn.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Ignatius Loyola family bulletin\
- , Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/download.ph
- p?bulletin=63nPPQBF549eHrKaeZFlXwLsUZz%2FvEaFyTb%2ByY1QqRxIVAIUNR2ORj34u
- NdehbYOYe6N3xtRN2R8b%2BDQDu8L0JYxBkO4Pe1%2BEqFHEJj0Tnk%3D\nUnofficial. C
- heck the bulletin before you go.
+UID:SW-8-litdd527d-20270106@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Mass with Healing Service at St. Ignatius of Loyola
+DTSTART;TZID=America/New_York:20270106T193000
+DTEND;TZID=America/New_York:20270106T203000
+LOCATION:St. Ignatius Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, 
+ Cincinnati\, OH 45247
+DESCRIPTION:Praise music 7:15\; Eucharistic Exposition\; prayer ministry.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Ignatius L
+ oyola family bulletin\, Jan 3\, 2027\, page 5. https://bulletins.discove
+ rmass.com/download.php?bulletin=UZqtsGZOVT%2FHvAbPFZIItNUaMNBGcer7mrs6m1
+ QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZa2FTaNqZXM1B7N%2FDf9cbHqPXRs0p0UaY
+ o%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-fel3c2502-20270110@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Donut Sunday at St. Ignatius of Loyola
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Loyola Hall\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinna
+ ti\, OH 45247
+DESCRIPTION:After 8:30\, 10:15\, and 12 p.m. Masses\; hosted by La Salle 
+ Knights.\nNo time printed.\nSource: St. Ignatius Loyola family bulletin\
+ , Jan 3\, 2027\, page 5. https://bulletins.discovermass.com/download.php
+ ?bulletin=UZqtsGZOVT%2FHvAbPFZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmR
+ uCgiOTgkp%2BwUCZa2FTaNqZXM1B7N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-evecd7e27-20270114@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Gate of Heaven Pre-Planning Seminar
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+LOCATION:Gate of Heaven Cemetery Main Office
+DESCRIPTION:Coffee and pastries\; RSVP 513-927-6971.\nNo time printed.\nS
+ ource: St. Ignatius Loyola family bulletin\, Jan 3\, 2027\, page 9. http
+ s://bulletins.discovermass.com/download.php?bulletin=UZqtsGZOVT%2FHvAbPF
+ ZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZa2FTaNqZXM1B7
+ N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-dea2334fc-20270117@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Women's Retreat Registration Deadline at St. Ignatius of Loyola
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Parish Office\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincin
+ nati\, OH 45247
+DESCRIPTION:Register by January 17 for women's retreat.\nNo time printed.
+ \nSource: St. Ignatius Loyola family bulletin\, Jan 3\, 2027\, page 6. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=UZqtsGZOVT%2FHvA
+ bPFZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZa2FTaNqZXM
+ 1B7N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-evefebf99-20270123@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Land of Peace Collectibles Sale at St. Ignatius of Loyola
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+LOCATION:Loyola Hall\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinna
+ ti\, OH 45247
+DESCRIPTION:After each weekend Mass\; olive wood collectibles.\nNo time p
+ rinted.\nSource: St. Ignatius Loyola family bulletin\, Jan 3\, 2027\, pa
+ ge 6. https://bulletins.discovermass.com/download.php?bulletin=UZqtsGZOV
+ T%2FHvAbPFZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZa2F
+ TaNqZXM1B7N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-eve3b651f-20270124@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Land of Peace Collectibles Sale at St. Ignatius of Loyola
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Loyola Hall\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinna
+ ti\, OH 45247
+DESCRIPTION:After each weekend Mass\; olive wood collectibles.\nNo time p
+ rinted.\nSource: St. Ignatius Loyola family bulletin\, Jan 3\, 2027\, pa
+ ge 6. https://bulletins.discovermass.com/download.php?bulletin=UZqtsGZOV
+ T%2FHvAbPFZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZa2F
+ TaNqZXM1B7N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-eved17d34-20270129@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:2027 Women's Retreat
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:Holy Spirit Center
+DESCRIPTION:Fr. Bob Farrell\; ends Jan 31 around noon\; $190 fee.\nNo tim
+ e printed.\nSource: St. Ignatius Loyola family bulletin\, Jan 3\, 2027\,
+  page 6. https://bulletins.discovermass.com/download.php?bulletin=UZqtsG
+ ZOVT%2FHvAbPFZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZ
+ a2FTaNqZXM1B7N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-felf44489-20270206@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Volunteer Appreciation Party at St. Ignatius of Loyola
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:Loyola Hall\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinna
+ ti\, OH 45247
+DESCRIPTION:After 4:30 p.m. Mass\; families welcome\; prizes\, tailgate f
+ ood.\nNo time printed.\nSource: St. Ignatius Loyola family bulletin\, Ja
+ n 3\, 2027\, page 6. https://bulletins.discovermass.com/download.php?bul
+ letin=UZqtsGZOVT%2FHvAbPFZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgi
+ OTgkp%2BwUCZa2FTaNqZXM1B7N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-evecf58b1-20270211@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:REBOOT with Chris Stefanick
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+LOCATION:St. Ignatius Loyola Family of Parishes
+DESCRIPTION:2-hour event\; no cost\; register at bit.ly/REBOOT27.\nNo tim
+ e printed.\nSource: St. Ignatius Loyola family bulletin\, Jan 3\, 2027\,
+  page 5. https://bulletins.discovermass.com/download.php?bulletin=UZqtsG
+ ZOVT%2FHvAbPFZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZ
+ a2FTaNqZXM1B7N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Men's Welcome/Christ Renews Weekend
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:St. Ignatius Loyola Family of Parishes
+DESCRIPTION:Retreat through Feb 21\; contact Mike Essen or Jim Walro.\nNo
+  time printed.\nSource: St. Ignatius Loyola family bulletin\, Jan 3\, 20
+ 27\, page 6. https://bulletins.discovermass.com/download.php?bulletin=UZ
+ qtsGZOVT%2FHvAbPFZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2B
+ wUCZa2FTaNqZXM1B7N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-lit732f14-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:New Year's Eve Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20261231T070000
 DTEND;TZID=America/New_York:20261231T080000
@@ -55,7 +185,7 @@ DESCRIPTION:Fr. Dorn.\nEnd time not printed\, so it is set to 1 hour.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-lit3929e7-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:New Year's Eve Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20261231T091500
 DTEND;TZID=America/New_York:20261231T101500
@@ -70,7 +200,7 @@ DESCRIPTION:Fr. Umberg.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-lit947346-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:New Year's Eve Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -85,7 +215,7 @@ DESCRIPTION:Fr. Bolte.\nEnd time not printed\, so it is set to 1 hour.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-deaba815b-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Double Your Impact Matching Ends at St. Ignatius of Loyola
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -99,7 +229,7 @@ DESCRIPTION:Donor matches gifts up to $15\,000.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-litd198e4-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mary\, Mother of God Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -114,7 +244,7 @@ DESCRIPTION:Fr. Dorn.\nEnd time not printed\, so it is set to 1 hour.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-lit148dac-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mary\, Mother of God Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -129,7 +259,7 @@ DESCRIPTION:Fr. Umberg.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-lit29071f-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mary\, Mother of God Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -143,240 +273,94 @@ DESCRIPTION:Fr. Umberg.\nEnd time not printed\, so it is set to 1 hour.\n
   go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-8-lit861329-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:First Saturday Devotion at St. Ignatius of Loyola
-DTSTART;TZID=America/New_York:20270102T083000
-DTEND;TZID=America/New_York:20270102T093000
-LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
- OH 45247
-DESCRIPTION:Prayed before Holy Mass.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Ignatius Loyola family bulletin\, Dec 27\, 2026
- \, page 8. https://bulletins.discovermass.com/download.php?bulletin=63nP
- PQBF549eHrKaeZFlXwLsUZz%2FvEaFyTb%2ByY1QqRxIVAIUNR2ORj34uNdehbYOYe6N3xtR
- N2R8b%2BDQDu8L0JYxBkO4Pe1%2BEqFHEJj0Tnk%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-eve863542-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Epiphany Blessing Bags Pickup at St. Ignatius of Loyola
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-LOCATION:Back of Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cinci
- nnati\, OH 45247
-DESCRIPTION:Pick up after Mass.\nNo time printed.\nSource: St. Ignatius L
- oyola family bulletin\, Dec 27\, 2026\, page 8. https://bulletins.discov
- ermass.com/download.php?bulletin=63nPPQBF549eHrKaeZFlXwLsUZz%2FvEaFyTb%2
- ByY1QqRxIVAIUNR2ORj34uNdehbYOYe6N3xtRN2R8b%2BDQDu8L0JYxBkO4Pe1%2BEqFHEJj
- 0Tnk%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-eve2161f3-20270103@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Epiphany Blessing Bags Pickup at St. Ignatius of Loyola
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-LOCATION:Back of Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cinci
- nnati\, OH 45247
-DESCRIPTION:Pick up after Mass.\nNo time printed.\nSource: St. Ignatius L
- oyola family bulletin\, Dec 27\, 2026\, page 8. https://bulletins.discov
- ermass.com/download.php?bulletin=63nPPQBF549eHrKaeZFlXwLsUZz%2FvEaFyTb%2
- ByY1QqRxIVAIUNR2ORj34uNdehbYOYe6N3xtRN2R8b%2BDQDu8L0JYxBkO4Pe1%2BEqFHEJj
- 0Tnk%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-litdd527d-20270106@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Mass with Healing Service at St. Ignatius of Loyola
-DTSTART;TZID=America/New_York:20270106T193000
-DTEND;TZID=America/New_York:20270106T203000
-LOCATION:St. Ignatius Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, 
- Cincinnati\, OH 45247
-DESCRIPTION:Praise at 7:15\; Eucharistic Exposition\; prayer ministry.\nE
- nd time not printed\, so it is set to 1 hour.\nSource: St. Ignatius Loyo
- la family bulletin\, Dec 27\, 2026\, page 8. https://bulletins.discoverm
- ass.com/download.php?bulletin=63nPPQBF549eHrKaeZFlXwLsUZz%2FvEaFyTb%2ByY
- 1QqRxIVAIUNR2ORj34uNdehbYOYe6N3xtRN2R8b%2BDQDu8L0JYxBkO4Pe1%2BEqFHEJj0Tn
- k%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Holy Mass and Relic Veneration of St. Andre Bessette
-DTSTART;TZID=America/New_York:20270106T183000
-DTEND;TZID=America/New_York:20270106T193000
-LOCATION:Maria Stein Shrine
-DESCRIPTION:Relic veneration of St. Andre Bessette.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Ignatius Loyola family bulletin\
- , Dec 27\, 2026\, page 13. https://bulletins.discovermass.com/download.p
- hp?bulletin=63nPPQBF549eHrKaeZFlXwLsUZz%2FvEaFyTb%2ByY1QqRxIVAIUNR2ORj34
- uNdehbYOYe6N3xtRN2R8b%2BDQDu8L0JYxBkO4Pe1%2BEqFHEJj0Tnk%3D\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-fel3c2502-20270110@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Donut Sunday at St. Ignatius of Loyola
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-LOCATION:Loyola Hall\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinna
- ti\, OH 45247
-DESCRIPTION:After 8:30\, 10:15\, 12:00 Masses\; La Salle Knights.\nNo tim
- e printed.\nSource: St. Ignatius Loyola family bulletin\, Dec 27\, 2026\
- , page 5. https://bulletins.discovermass.com/download.php?bulletin=63nPP
- QBF549eHrKaeZFlXwLsUZz%2FvEaFyTb%2ByY1QqRxIVAIUNR2ORj34uNdehbYOYe6N3xtRN
- 2R8b%2BDQDu8L0JYxBkO4Pe1%2BEqFHEJj0Tnk%3D\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-dea2334fc-20270117@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Women's Retreat Registration Deadline at St. Ignatius of Loyola
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-LOCATION:Parish Office\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincin
- nati\, OH 45247
-DESCRIPTION:Register by January 17\; $190 fee.\nNo time printed.\nSource:
-  St. Ignatius Loyola family bulletin\, Dec 27\, 2026\, page 9. https://b
- ulletins.discovermass.com/download.php?bulletin=63nPPQBF549eHrKaeZFlXwLs
- UZz%2FvEaFyTb%2ByY1QqRxIVAIUNR2ORj34uNdehbYOYe6N3xtRN2R8b%2BDQDu8L0JYxBk
- O4Pe1%2BEqFHEJj0Tnk%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-eve75f075-20270129@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Women's Retreat at St. Ignatius of Loyola
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-LOCATION:Holy Spirit Center\, St. Ignatius of Loyola\, 5222 N Bend Rd\, C
- incinnati\, OH 45247
-DESCRIPTION:Fr. Bob Farrell\; ends Jan 31 around noon.\nNo time printed.\
- nSource: St. Ignatius Loyola family bulletin\, Dec 27\, 2026\, page 9. h
- ttps://bulletins.discovermass.com/download.php?bulletin=63nPPQBF549eHrKa
- eZFlXwLsUZz%2FvEaFyTb%2ByY1QqRxIVAIUNR2ORj34uNdehbYOYe6N3xtRN2R8b%2BDQDu
- 8L0JYxBkO4Pe1%2BEqFHEJj0Tnk%3D\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-felf44489-20270206@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Volunteer Appreciation Party at St. Ignatius of Loyola
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-LOCATION:Loyola Hall\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinna
- ti\, OH 45247
-DESCRIPTION:After 4:30 p.m. Mass\; sign up online.\nNo time printed.\nSou
- rce: St. Ignatius Loyola family bulletin\, Dec 27\, 2026\, page 8. https
- ://bulletins.discovermass.com/download.php?bulletin=63nPPQBF549eHrKaeZFl
- XwLsUZz%2FvEaFyTb%2ByY1QqRxIVAIUNR2ORj34uNdehbYOYe6N3xtRN2R8b%2BDQDu8L0J
- YxBkO4Pe1%2BEqFHEJj0Tnk%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-eve5118c8-20270211@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:REBOOT with Chris Stefanick at St. Ignatius of Loyola
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-LOCATION:St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, OH 45247
-DESCRIPTION:Tickets available now\; time not printed.\nNo time printed.\n
- Source: St. Ignatius Loyola family bulletin\, Dec 27\, 2026\, page 5. ht
- tps://bulletins.discovermass.com/download.php?bulletin=63nPPQBF549eHrKae
- ZFlXwLsUZz%2FvEaFyTb%2ByY1QqRxIVAIUNR2ORj34uNdehbYOYe6N3xtRN2R8b%2BDQDu8
- L0JYxBkO4Pe1%2BEqFHEJj0Tnk%3D\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-evee3fcd6-20270220@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Men's Welcome/Christ Renews Weekend at St. Ignatius of Loyola
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-LOCATION:St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, OH 45247
-DESCRIPTION:Printed "February 2021\, 2027"\; verify date.\nNo time printe
- d.\nSource: St. Ignatius Loyola family bulletin\, Dec 27\, 2026\, page 9
- . https://bulletins.discovermass.com/download.php?bulletin=63nPPQBF549eH
- rKaeZFlXwLsUZz%2FvEaFyTb%2ByY1QqRxIVAIUNR2ORj34uNdehbYOYe6N3xtRN2R8b%2BD
- QDu8L0JYxBkO4Pe1%2BEqFHEJj0Tnk%3D\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-conf4829c-20270107@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Confession at St. Ignatius of Loyola
-DTSTART;TZID=America/New_York:20270107T170000
-DTEND;TZID=America/New_York:20270107T185000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327T045959Z
-EXDATE;TZID=America/New_York:20261231T170000
-LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
- OH 45247
-DESCRIPTION:Not held Dec 31.\nSource: St. Ignatius Loyola family bulletin
- \, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.p
- hp?bulletin=63nPPQBF549eHrKaeZFlXwLsUZz%2FvEaFyTb%2ByY1QqRxIVAIUNR2ORj34
- uNdehbYOYe6N3xtRN2R8b%2BDQDu8L0JYxBkO4Pe1%2BEqFHEJj0Tnk%3D\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-ado4da198-20270107@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Adoration at St. Ignatius of Loyola
-DTSTART;TZID=America/New_York:20270107T100000
-DTEND;TZID=America/New_York:20270107T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327T045959Z
-EXDATE;TZID=America/New_York:20261231T100000
-LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
- OH 45247
-DESCRIPTION:Not held Dec 31.\nSource: St. Ignatius Loyola family bulletin
- \, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.p
- hp?bulletin=63nPPQBF549eHrKaeZFlXwLsUZz%2FvEaFyTb%2ByY1QqRxIVAIUNR2ORj34
- uNdehbYOYe6N3xtRN2R8b%2BDQDu8L0JYxBkO4Pe1%2BEqFHEJj0Tnk%3D\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-adod14790-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Adoration at St. Ignatius of Loyola
-DTSTART;TZID=America/New_York:20270102T070000
-DTEND;TZID=America/New_York:20270102T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
-LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
- OH 45247
-DESCRIPTION:Saturday adoration.\nSource: St. Ignatius Loyola family bulle
- tin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downloa
- d.php?bulletin=63nPPQBF549eHrKaeZFlXwLsUZz%2FvEaFyTb%2ByY1QqRxIVAIUNR2OR
- j34uNdehbYOYe6N3xtRN2R8b%2BDQDu8L0JYxBkO4Pe1%2BEqFHEJj0Tnk%3D\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-8-cona5a9ae-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Confession at St. Ignatius of Loyola
-DTSTART;TZID=America/New_York:20270102T150000
-DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
-LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
- OH 45247
-DESCRIPTION:Saturday afternoon confession.\nSource: St. Ignatius Loyola f
- amily bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.
- com/download.php?bulletin=63nPPQBF549eHrKaeZFlXwLsUZz%2FvEaFyTb%2ByY1QqR
- xIVAIUNR2ORj34uNdehbYOYe6N3xtRN2R8b%2BDQDu8L0JYxBkO4Pe1%2BEqFHEJj0Tnk%3D
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SW-8-cona8efc4-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Ignatius of Loyola
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270326
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270327
 EXDATE;VALUE=DATE:20270101
 LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
  OH 45247
 DESCRIPTION:Following 7 a.m. weekday Mass.\nNo time printed.\nSource: St.
-  Ignatius Loyola family bulletin\, Dec 27\, 2026\, page 3. https://bulle
- tins.discovermass.com/download.php?bulletin=63nPPQBF549eHrKaeZFlXwLsUZz%
- 2FvEaFyTb%2ByY1QqRxIVAIUNR2ORj34uNdehbYOYe6N3xtRN2R8b%2BDQDu8L0JYxBkO4Pe
- 1%2BEqFHEJj0Tnk%3D\nUnofficial. Check the bulletin before you go.
+  Ignatius Loyola family bulletin\, Jan 3\, 2027\, page 3. https://bullet
+ ins.discovermass.com/download.php?bulletin=UZqtsGZOVT%2FHvAbPFZIItNUaMNB
+ Gcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZa2FTaNqZXM1B7N%2FDf9cbH
+ qPXRs0p0UaYo%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-conf4829c-20261231@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at St. Ignatius of Loyola
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T185000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
+ OH 45247
+DESCRIPTION:Source: St. Ignatius Loyola family bulletin\, Jan 3\, 2027\, 
+ page 3. https://bulletins.discovermass.com/download.php?bulletin=UZqtsGZ
+ OVT%2FHvAbPFZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZa
+ 2FTaNqZXM1B7N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-cona5a9ae-20270102@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at St. Ignatius of Loyola
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
+ OH 45247
+DESCRIPTION:Source: St. Ignatius Loyola family bulletin\, Jan 3\, 2027\, 
+ page 3. https://bulletins.discovermass.com/download.php?bulletin=UZqtsGZ
+ OVT%2FHvAbPFZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZa
+ 2FTaNqZXM1B7N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-ado4da198-20261231@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Adoration at St. Ignatius of Loyola
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
+ OH 45247
+DESCRIPTION:Source: St. Ignatius Loyola family bulletin\, Jan 3\, 2027\, 
+ page 3. https://bulletins.discovermass.com/download.php?bulletin=UZqtsGZ
+ OVT%2FHvAbPFZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZa
+ 2FTaNqZXM1B7N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-adod14790-20270102@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Adoration at St. Ignatius of Loyola
+DTSTART;TZID=America/New_York:20270102T070000
+DTEND;TZID=America/New_York:20270102T090000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
+ OH 45247
+DESCRIPTION:Source: St. Ignatius Loyola family bulletin\, Jan 3\, 2027\, 
+ page 3. https://bulletins.discovermass.com/download.php?bulletin=UZqtsGZ
+ OVT%2FHvAbPFZIItNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZa
+ 2FTaNqZXM1B7N%2FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-8-eve78e0f9-20261231@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Our Lady's Prayer Group at St. Ignatius of Loyola
+DTSTART;TZID=America/New_York:20261231T114500
+DTEND;TZID=America/New_York:20261231T131500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
+ OH 45247
+DESCRIPTION:Private prayer during Adoration\; prayer set available.\nSour
+ ce: St. Ignatius Loyola family bulletin\, Jan 3\, 2027\, page 8. https:/
+ /bulletins.discovermass.com/download.php?bulletin=UZqtsGZOVT%2FHvAbPFZII
+ tNUaMNBGcer7mrs6m1QLttGk5RrMwB3aZT5F9VmRuCgiOTgkp%2BwUCZa2FTaNqZXM1B7N%2
+ FDf9cbHqPXRs0p0UaYo%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

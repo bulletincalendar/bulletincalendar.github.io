@@ -23,4 +23,102 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:OWB-18-litf07c04-20270101@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Mass at St. William
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. William\, St. William\, Knottsville\, OH
+DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. William family bulletin\, Dec 27\, 2026\, 
+ page 3. https://container.parishesonline.com/bulletins/01/2052/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-18-eveb1b7e4-20270106@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Class: How Do We Know God Loves Us?
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:St. William Family of Parishes
+DESCRIPTION:Dec 23 was Christmas break\, no class.\nNo time printed.\nSou
+ rce: St. William family bulletin\, Dec 27\, 2026\, page 7. https://conta
+ iner.parishesonline.com/bulletins/01/2052/20261227B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-18-lit0525c3-20270206@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Mass with Bishop Medley
+DTSTART;TZID=America/New_York:20270206T163000
+DTEND;TZID=America/New_York:20270206T173000
+LOCATION:St. Stephen Cathedral
+DESCRIPTION:Men's conference Mass.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. William family bulletin\, Dec 27\, 2026\, page 5.
+  https://container.parishesonline.com/bulletins/01/2052/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-18-eve41367e-20270206@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Catholic Men's Conference: Called to Witness - Men on Mission
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:Riverpark Center\, Owensboro
+DESCRIPTION:Men's conference\; Mass with Bishop Medley.\nNo time printed.
+ \nSource: St. William family bulletin\, Dec 27\, 2026\, page 5. https://
+ container.parishesonline.com/bulletins/01/2052/20261227B.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-18-eve14ac95-20270213@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:PTO Steak Dinner
+DTSTART;TZID=America/New_York:20270213T170000
+DTEND;TZID=America/New_York:20270213T180000
+LOCATION:Mary Carrico Catholic School
+DESCRIPTION:Serving 5:30 PM\; $50/person\, $2\,500 grand prize.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. William family bulle
+ tin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/bulle
+ tins/01/2052/20261227B.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-18-con3925ed-20270102@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at St. William
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+LOCATION:St. William\, St. William\, Knottsville\, OH
+DESCRIPTION:Source: St. William family bulletin\, Dec 27\, 2026\, page 3.
+  https://container.parishesonline.com/bulletins/01/2052/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-18-con5f7948-20261231@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T173000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+LOCATION:St. Lawrence
+DESCRIPTION:Source: St. William family bulletin\, Dec 27\, 2026\, page 3.
+  https://container.parishesonline.com/bulletins/01/2052/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-18-eveda75b9-20270106@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Rosary (Knights of Columbus) at St. William
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+RRULE:FREQ=MONTHLY;BYDAY=1WE,3WE;UNTIL=20270328T045959Z
+LOCATION:St. William\, St. William\, Knottsville\, OH
+DESCRIPTION:All are welcome.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. William family bulletin\, Dec 27\, 2026\, page 5. https
+ ://container.parishesonline.com/bulletins/01/2052/20261227B.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

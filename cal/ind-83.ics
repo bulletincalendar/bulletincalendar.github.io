@@ -23,4 +23,60 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-83-eve2533dd-20270109@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Church Cleaning at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T100000
+LOCATION:Sacred Heart of Jesus\, Sacred Heart of Jesus\, Indianapolis\, O
+ H
+DESCRIPTION:Parish church cleaning.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Sacred Heart of Jesus family bulletin\, Dec 27\, 202
+ 6\, page 3. https://container.parishesonline.com/bulletins/01/0422/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-83-confd8d0e-20270103@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T090000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+LOCATION:Sacred Heart of Jesus\, Sacred Heart of Jesus\, Indianapolis\, O
+ H
+DESCRIPTION:Sunday confession\, 8:00-8:30 AM.\nEnd time not printed\, so 
+ it is set to 30 minutes.\nSource: Sacred Heart of Jesus family bulletin\
+ , Dec 27\, 2026\, page 1. https://container.parishesonline.com/bulletins
+ /01/0422/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-83-adod0ab4f-20270103@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Adoration at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T083000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+LOCATION:Sacred Heart of Jesus\, Sacred Heart of Jesus\, Indianapolis\, O
+ H
+DESCRIPTION:Sunday adoration\, 8:00-8:30 AM.\nSource: Sacred Heart of Jes
+ us family bulletin\, Dec 27\, 2026\, page 1. https://container.parisheso
+ nline.com/bulletins/01/0422/20261227B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-83-lit2fae6d-20270102@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Mass + Devotion to Sacred Heart at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20270102T083000
+DTEND;TZID=America/New_York:20270102T093000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270328T045959Z
+LOCATION:Sacred Heart of Jesus\, Sacred Heart of Jesus\, Indianapolis\, O
+ H
+DESCRIPTION:First Saturday devotion after 8:30 AM Mass.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Sacred Heart of Jesus family bul
+ letin\, Dec 27\, 2026\, page 1. https://container.parishesonline.com/bul
+ letins/01/0422/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
 END:VCALENDAR

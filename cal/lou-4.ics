@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-4-youd2fb6d-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Archery at Church of the Ascension
 DTSTART;TZID=America/New_York:20261229T161500
 DTEND;TZID=America/New_York:20261229T171500
@@ -40,7 +40,7 @@ DESCRIPTION:Archery session.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-4-youe8acd7-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Cheer at Church of the Ascension
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T183000
@@ -54,7 +54,7 @@ DESCRIPTION:Cheer practice.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-4-lit5c4426-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:New Year's Day Mass at Church of the Ascension
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -69,11 +69,11 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-4-ado2f04c6-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at Church of the Ascension
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
 LOCATION:Church of the Ascension\, Church of the Ascension\, Louisville\,
   OH
 DESCRIPTION:Weekly adoration.\nSource: Ascension family bulletin\, Dec 27
@@ -84,11 +84,11 @@ DESCRIPTION:Weekly adoration.\nSource: Ascension family bulletin\, Dec 27
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-4-con0f76af-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at Church of the Ascension
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
 LOCATION:Church of the Ascension\, Church of the Ascension\, Louisville\,
   OH
 DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
@@ -100,11 +100,11 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-4-cona7d750-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at Church of the Ascension
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
 LOCATION:Church of the Ascension\, Church of the Ascension\, Louisville\,
   OH
 DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
@@ -116,11 +116,11 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-4-ado6a5d16-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at Church of the Ascension
 DTSTART;TZID=America/New_York:20270101T150000
 DTEND;TZID=America/New_York:20270101T170000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328T045959Z
 LOCATION:Church of the Ascension\, Church of the Ascension\, Louisville\,
   OH
 DESCRIPTION:First Friday adoration.\nSource: Ascension family bulletin\, 
@@ -131,11 +131,11 @@ DESCRIPTION:First Friday adoration.\nSource: Ascension family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-4-eve7784c4-20270111@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Baptism Preparation Class at Church of the Ascension
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270326
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270327
 LOCATION:Church of the Ascension\, Church of the Ascension\, Louisville\,
   OH
 DESCRIPTION:Register online or call parish office.\nNo time printed.\nSou

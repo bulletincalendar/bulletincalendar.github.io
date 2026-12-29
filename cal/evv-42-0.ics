@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:EVV-42-youc97658-20270106@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Religious Education Resumes
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -37,11 +37,11 @@ DESCRIPTION:Returns after semester break.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-42-fel77c404-20270112@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Soul Sisters' Women's Club
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270326
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270327
 LOCATION:St. Peter Family of Parishes
 DESCRIPTION:2nd Tuesday of the month.\nNo time printed.\nSource: St. Pete
  r family bulletin\, Dec 20\, 2026\, page 3. https://stpetermontgomery.or
@@ -49,12 +49,12 @@ DESCRIPTION:2nd Tuesday of the month.\nNo time printed.\nSource: St. Pete
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-42-ado6574ee-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+UID:EVV-42-ado6574ee-20270104@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
 SUMMARY:Hour of Adoration at St. Peter
-DTSTART;TZID=America/New_York:20261228T170000
-DTEND;TZID=America/New_York:20261228T180000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270327T045959Z
+DTSTART;TZID=America/New_York:20270104T170000
+DTEND;TZID=America/New_York:20270104T180000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
 LOCATION:St. Peter\, St. Peter\, Montgomery\, OH
 DESCRIPTION:Monday hour of adoration.\nSource: St. Peter family bulletin\
  , Dec 20\, 2026\, page 1. https://stpetermontgomery.org/wp-content/uploa

@@ -24,63 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-60-lit3275ea-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Feast of the Holy Innocents Mass at St. Michael
-DTSTART;TZID=America/New_York:20261228T073000
-DTEND;TZID=America/New_York:20261228T083000
-LOCATION:St. Michael\, St. Michael\, Plymouth\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 4. https:/
- /bulletins.discovermass.com/download.php?bulletin=RjBriNGVEalOkj3KolzL4F
- LafH1oQypyXQPvRIhz8AErQSA7TMRK0Kb%2FWnWhk0D2ozxXWmdYkoFByZBT%2FYnbJUEnkY
- o%2BsaLN7Y7d2DTh%2FCQ%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-60-ado758bd7-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Holy Hour Before Cupertino Classic
-DTSTART;TZID=America/New_York:20261228T150000
-DTEND;TZID=America/New_York:20261228T160000
-LOCATION:St. Francis Convent\, Mishawaka
-DESCRIPTION:Before the basketball game.\nStart time worked out from the M
- ass time printed.\nEnd time not printed\, so it is set to 1 hour.\nSourc
- e: St. Michael family bulletin\, Dec 27\, 2026\, page 6. https://bulleti
- ns.discovermass.com/download.php?bulletin=RjBriNGVEalOkj3KolzL4FLafH1oQy
- pyXQPvRIhz8AErQSA7TMRK0Kb%2FWnWhk0D2ozxXWmdYkoFByZBT%2FYnbJUEnkYo%2BsaLN
- 7Y7d2DTh%2FCQ%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-60-lit801ab4-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Mass Before Cupertino Classic
-DTSTART;TZID=America/New_York:20261228T160000
-DTEND;TZID=America/New_York:20261228T170000
-LOCATION:St. Francis Convent\, Mishawaka
-DESCRIPTION:Before the basketball game.\nStart time worked out from the M
- ass time printed.\nEnd time not printed\, so it is set to 1 hour.\nSourc
- e: St. Michael family bulletin\, Dec 27\, 2026\, page 6. https://bulleti
- ns.discovermass.com/download.php?bulletin=RjBriNGVEalOkj3KolzL4FLafH1oQy
- pyXQPvRIhz8AErQSA7TMRK0Kb%2FWnWhk0D2ozxXWmdYkoFByZBT%2FYnbJUEnkYo%2BsaLN
- 7Y7d2DTh%2FCQ%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-60-eve88ee76-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Cupertino Classic 2026: Fort Wayne vs. South Bend
-DTSTART;TZID=America/New_York:20261228T183000
-DTEND;TZID=America/New_York:20261228T193000
-LOCATION:Saint Joseph High School\, South Bend
-DESCRIPTION:Priests and seminarians play together\; concessions available
- .\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Michael f
- amily bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discovermass.
- com/download.php?bulletin=RjBriNGVEalOkj3KolzL4FLafH1oQypyXQPvRIhz8AErQS
- A7TMRK0Kb%2FWnWhk0D2ozxXWmdYkoFByZBT%2FYnbJUEnkYo%2BsaLN7Y7d2DTh%2FCQ%3D
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-60-eve562020-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:CCD/OCIA at St. Michael
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
@@ -94,7 +39,7 @@ DESCRIPTION:Christmas break.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-adoc3face-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration After 6:00 p.m. Spanish Mass at St. Michael
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -107,7 +52,7 @@ DESCRIPTION:Starts after Spanish Mass.\nNo time printed.\nSource: St. Mic
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-con292b9e-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession After 6:00 p.m. Spanish Mass at St. Michael
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -120,7 +65,7 @@ DESCRIPTION:Starts after Spanish Mass.\nNo time printed.\nSource: St. Mic
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-lit016024-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mary\, Mother of God Mass at St. Michael
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -133,7 +78,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-lit6109aa-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mary\, Mother of God Mass at St. Michael
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -146,7 +91,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-eveb18d25-20270107@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:FSA ID and FAFSA Guidance Session (Spanish)
 DTSTART;TZID=America/New_York:20270107T163000
 DTEND;TZID=America/New_York:20270107T173000
@@ -159,7 +104,7 @@ DESCRIPTION:Families prepare FSA ID and FAFSA\; no USF enrollment require
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-lit63b97c-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:8:30 AM Mass Canceled at St. Michael
 DTSTART;TZID=America/New_York:20261231T083000
 DTEND;TZID=America/New_York:20261231T093000
@@ -173,7 +118,7 @@ DESCRIPTION:The bulletin says no Mass at this time.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-lit195816-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mass at St. Michael
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -187,7 +132,7 @@ DESCRIPTION:Intention: Maria Vargas\, Jose Angel and Elia Salazar.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-lit1ac7e7-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mass (Spanish) at St. Michael
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -200,7 +145,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-litc34069-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:7:30 AM Mass Canceled at St. Michael
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T083000
@@ -214,7 +159,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-lited85f7-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:8:30 AM Mass Canceled at St. Michael
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -228,11 +173,11 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-con39c193-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
 LOCATION:St. Michael\, St. Michael\, Plymouth\, OH
 DESCRIPTION:Source: St. Michael family bulletin\, Dec 27\, 2026\, page 1.
   https://bulletins.discovermass.com/download.php?bulletin=RjBriNGVEalOkj
@@ -242,11 +187,11 @@ DESCRIPTION:Source: St. Michael family bulletin\, Dec 27\, 2026\, page 1.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-con5c9afd-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
 LOCATION:St. Michael\, St. Michael\, Plymouth\, OH
 DESCRIPTION:Source: St. Michael family bulletin\, Dec 27\, 2026\, page 1.
   https://bulletins.discovermass.com/download.php?bulletin=RjBriNGVEalOkj
@@ -256,11 +201,11 @@ DESCRIPTION:Source: St. Michael family bulletin\, Dec 27\, 2026\, page 1.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-cond5ce34-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Michael
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270326
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327
 LOCATION:St. Michael\, St. Michael\, Plymouth\, OH
 DESCRIPTION:After 6:00 p.m. Mass.\nNo time printed.\nSource: St. Michael 
  family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass
@@ -270,11 +215,11 @@ DESCRIPTION:After 6:00 p.m. Mass.\nNo time printed.\nSource: St. Michael
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-adoe85b55-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at St. Michael
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T170000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
 LOCATION:St. Michael\, St. Michael\, Plymouth\, OH
 DESCRIPTION:Source: St. Michael family bulletin\, Dec 27\, 2026\, page 2.
   https://bulletins.discovermass.com/download.php?bulletin=RjBriNGVEalOkj
@@ -284,11 +229,11 @@ DESCRIPTION:Source: St. Michael family bulletin\, Dec 27\, 2026\, page 2.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-ado26381f-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at St. Michael
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270326
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327
 LOCATION:St. Michael\, St. Michael\, Plymouth\, OH
 DESCRIPTION:After 6:00 p.m. Spanish Mass.\nNo time printed.\nSource: St. 
  Michael family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.disc
@@ -298,11 +243,11 @@ DESCRIPTION:After 6:00 p.m. Spanish Mass.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-ado1d22f5-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at St. Michael
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328T045959Z
 LOCATION:St. Michael\, St. Michael\, Plymouth\, OH
 DESCRIPTION:Bulletin prints end time as 7:00 a.m.\nEnd time not printed\,
   so it is set to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\,
@@ -313,11 +258,11 @@ DESCRIPTION:Bulletin prints end time as 7:00 a.m.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-evebee223-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Religious Education at St. Michael
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
 LOCATION:School\, St. Michael\, St. Michael\, Plymouth\, OH
 DESCRIPTION:Aug to May\; Christmas break Dec 30.\nSource: St. Michael fam
  ily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.co
@@ -326,11 +271,11 @@ DESCRIPTION:Aug to May\; Christmas break Dec 30.\nSource: St. Michael fam
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-60-eve69d256-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+UID:FWSB-60-eve69d256-20270104@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
 SUMMARY:Exodo 90 at St. Michael
-DTSTART;TZID=America/New_York:20261228T180000
-DTEND;TZID=America/New_York:20261228T190000
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
 LOCATION:School\, St. Michael\, St. Michael\, Plymouth\, OH
 DESCRIPTION:Monday evening.\nListed on this weekday in more than one week
@@ -342,7 +287,7 @@ DESCRIPTION:Monday evening.\nListed on this weekday in more than one week
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-eve1e3a36-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Charismatic Meeting at St. Michael
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T180000
@@ -357,7 +302,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-eveffb720-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:AA Meeting at St. Michael
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -372,7 +317,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-eved48d92-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Charismatic Meeting at St. Michael
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
@@ -387,7 +332,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-60-evea997b9-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Al-Anon Meeting at St. Michael
 DTSTART;TZID=America/New_York:20270102T193000
 DTEND;TZID=America/New_York:20270102T203000

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-11-lit9a565c-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:New Year's Eve Mass at St. Nicholas
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -38,22 +38,8 @@ DESCRIPTION:Mass for New Year's Eve.\nEnd time not printed\, so it is set
  0261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-11-eve93b6a4-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Food Pantry Open at St. Nicholas
-DTSTART;TZID=America/New_York:20261228T091500
-DTEND;TZID=America/New_York:20261228T103000
-LOCATION:Parish Food Pantry\, 764 Fifth St.\, St. Nicholas\, St. Nicholas
- \, Struthers\, OH
-DESCRIPTION:Open Monday\, Dec 28.\nSource: Christ Our Savior Parish (Stru
- thers) with Holy Rosary (Lowellville) and Christ the Good Shepherd (Camp
- bell) family bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.
- com/16896/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-11-eve7225ab-20270105@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mountaineer Casino Bus Trip at St. Nicholas
 DTSTART;TZID=America/New_York:20270105T083000
 DTEND;TZID=America/New_York:20270105T093000
@@ -67,7 +53,7 @@ DESCRIPTION:$40\; casino departure 4:00pm.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-eve77648d-20270104@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Soccer and Spirituality: My Journey to Priesthood
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -81,11 +67,11 @@ DESCRIPTION:Echoing the Call episode with Deacon Arthur.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-eve4c56c9-20270107@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Bingo at St. Nicholas
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
 EXDATE;TZID=America/New_York:20261224T100000
 EXDATE;TZID=America/New_York:20261231T100000
 LOCATION:St. Nicholas Great Hall\, St. Nicholas\, St. Nicholas\, Struther
@@ -98,11 +84,11 @@ DESCRIPTION:Doors 8:30am\; no bingo Dec 24 & 31.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-eve4ce8e2-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:OCIA Classes at St. Nicholas
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
 LOCATION:Parish Office Conference Room\, St. Nicholas\, St. Nicholas\, St
  ruthers\, OH
 DESCRIPTION:Continues Wednesday nights.\nSource: Christ Our Savior Parish
@@ -113,11 +99,11 @@ DESCRIPTION:Continues Wednesday nights.\nSource: Christ Our Savior Parish
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-fel57617b-20270104@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Chapel Crochet & Knitting Group at St. Nicholas
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270327T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270328T045959Z
 LOCATION:St. Nicholas School Library\, St. Nicholas\, St. Nicholas\, Stru
  thers\, OH
 DESCRIPTION:All skill levels welcome.\nEnd time not printed\, so it is se
@@ -128,11 +114,11 @@ DESCRIPTION:All skill levels welcome.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-feleac2cd-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Quo Vadis AA Meetings at St. Nicholas
 DTSTART;TZID=America/New_York:20270101T200000
 DTEND;TZID=America/New_York:20270101T210000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
 LOCATION:St. Nicholas Lower Church Hall\, St. Nicholas\, St. Nicholas\, S
  truthers\, OH
 DESCRIPTION:Open to anyone seeking recovery from alcohol.\nEnd time not p
@@ -144,11 +130,11 @@ DESCRIPTION:Open to anyone seeking recovery from alcohol.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-fel447b85-20270104@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Knights of Columbus Council #4471 at St. Nicholas
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270327T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270328T045959Z
 LOCATION:St. Nicholas Lower Church\, St. Nicholas\, St. Nicholas\, Struth
  ers\, OH
 DESCRIPTION:Meets first and third Mondays.\nEnd time not printed\, so it 

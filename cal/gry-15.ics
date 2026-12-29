@@ -24,113 +24,196 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:GRY-15-felee9d1d-20261230@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Sunshine Quilters at St. Mary
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T100000
+LOCATION:Convent\, St. Mary\, St. Mary\, Griffith\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discover
+ mass.com/download.php?bulletin=LEC3vFs3g2fMg8k9%2BaqWlKbZ21jF4ZyUmYP5eOT
+ ad6UxVzilkbu8Qidb6%2F2x4DW3%2BwKRrYWlwO4saziF5KQSMakl%2Bp9M%2BXXjVX4fY%2
+ BGubzk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:GRY-15-eve2b0ebd-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:New Year's Day Bingo at St. Mary
 DTSTART;TZID=America/New_York:20270101T123000
 DTEND;TZID=America/New_York:20270101T133000
-LOCATION:St. Mary Athletics Association\, St. Mary\, St. Mary\, Griffith\
- , OH
-DESCRIPTION:Prepaid reservation\; set-up includes lunch and dessert.\nEnd
-  time not printed\, so it is set to 1 hour.\nSource: St. Mary family bul
- letin\, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/downl
- oad.php?bulletin=KIq%2BLfvgTKSFC3yvLKbphWPQFu1N7C7VsimuB5Re4MDOXd4RC12Tf
- NDxs754DQDOKCkibMXfHkgH3%2BP7QCW7mk22gLbmmF16ElG9yzh7OLw%3D\nUnofficial.
-  Check the bulletin before you go.
+LOCATION:Hildebrandt Hall\, St. Mary\, St. Mary\, Griffith\, OH
+DESCRIPTION:Prepaid reservations\; lunch and dessert included.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Mary family bulletin\
+ , Dec 27\, 2026\, page 5. https://bulletins.discovermass.com/download.ph
+ p?bulletin=LEC3vFs3g2fMg8k9%2BaqWlKbZ21jF4ZyUmYP5eOTad6UxVzilkbu8Qidb6%2
+ F2x4DW3%2BwKRrYWlwO4saziF5KQSMakl%2Bp9M%2BXXjVX4fY%2BGubzk%3D\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-15-evef861dc-20270104@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Religious Education Classes Begin at St. Mary
-DTSTART;TZID=America/New_York:20270104T180000
-DTEND;TZID=America/New_York:20270104T190000
+UID:GRY-15-lit0672a5-20270102@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Epiphany Vigil Mass at St. Mary
+DTSTART;TZID=America/New_York:20270102T163000
+DTEND;TZID=America/New_York:20270102T173000
 LOCATION:St. Mary\, St. Mary\, Griffith\, OH
-DESCRIPTION:Classes resume after Christmas break.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 20
- 26\, page 4. https://bulletins.discovermass.com/download.php?bulletin=KI
- q%2BLfvgTKSFC3yvLKbphWPQFu1N7C7VsimuB5Re4MDOXd4RC12TfNDxs754DQDOKCkibMXf
- HkgH3%2BP7QCW7mk22gLbmmF16ElG9yzh7OLw%3D\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Holy day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 2. http
+ s://bulletins.discovermass.com/download.php?bulletin=LEC3vFs3g2fMg8k9%2B
+ aqWlKbZ21jF4ZyUmYP5eOTad6UxVzilkbu8Qidb6%2F2x4DW3%2BwKRrYWlwO4saziF5KQSM
+ akl%2Bp9M%2BXXjVX4fY%2BGubzk%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-15-litc01705-20270103@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Epiphany Mass at St. Mary
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T090000
+LOCATION:St. Mary\, St. Mary\, Griffith\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 2. https://bu
+ lletins.discovermass.com/download.php?bulletin=LEC3vFs3g2fMg8k9%2BaqWlKb
+ Z21jF4ZyUmYP5eOTad6UxVzilkbu8Qidb6%2F2x4DW3%2BwKRrYWlwO4saziF5KQSMakl%2B
+ p9M%2BXXjVX4fY%2BGubzk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-15-lita4f08c-20270103@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Epiphany Mass at St. Mary
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:St. Mary\, St. Mary\, Griffith\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 2. https://bu
+ lletins.discovermass.com/download.php?bulletin=LEC3vFs3g2fMg8k9%2BaqWlKb
+ Z21jF4ZyUmYP5eOTad6UxVzilkbu8Qidb6%2F2x4DW3%2BwKRrYWlwO4saziF5KQSMakl%2B
+ p9M%2BXXjVX4fY%2BGubzk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-15-evea130a3-20270104@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Men's Club Officers Meeting at St. Mary
+DTSTAMP:20261229T002747Z
+SUMMARY:Men's Club Officers' Meeting at St. Mary
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
 LOCATION:Tschida Hall\, St. Mary\, St. Mary\, Griffith\, OH
 DESCRIPTION:Officers meeting.\nEnd time not printed\, so it is set to 1 h
- our.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 3. https:/
- /bulletins.discovermass.com/download.php?bulletin=KIq%2BLfvgTKSFC3yvLKbp
- hWPQFu1N7C7VsimuB5Re4MDOXd4RC12TfNDxs754DQDOKCkibMXfHkgH3%2BP7QCW7mk22gL
- bmmF16ElG9yzh7OLw%3D\nUnofficial. Check the bulletin before you go.
+ our.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3. https:/
+ /bulletins.discovermass.com/download.php?bulletin=LEC3vFs3g2fMg8k9%2BaqW
+ lKbZ21jF4ZyUmYP5eOTad6UxVzilkbu8Qidb6%2F2x4DW3%2BwKRrYWlwO4saziF5KQSMakl
+ %2Bp9M%2BXXjVX4fY%2BGubzk%3D\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-15-eveafbbb3-20270112@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Rosary Society Meeting at St. Mary
 DTSTART;TZID=America/New_York:20270112T090000
 DTEND;TZID=America/New_York:20270112T100000
 LOCATION:Tschida Hall\, St. Mary\, St. Mary\, Griffith\, OH
-DESCRIPTION:Rosary Society meeting.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 3. h
- ttps://bulletins.discovermass.com/download.php?bulletin=KIq%2BLfvgTKSFC3
- yvLKbphWPQFu1N7C7VsimuB5Re4MDOXd4RC12TfNDxs754DQDOKCkibMXfHkgH3%2BP7QCW7
- mk22gLbmmF16ElG9yzh7OLw%3D\nUnofficial. Check the bulletin before you go
- .
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discover
+ mass.com/download.php?bulletin=LEC3vFs3g2fMg8k9%2BaqWlKbZ21jF4ZyUmYP5eOT
+ ad6UxVzilkbu8Qidb6%2F2x4DW3%2BwKRrYWlwO4saziF5KQSMakl%2Bp9M%2BXXjVX4fY%2
+ BGubzk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-15-eve099b32-20270119@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Color Day at St. Mary
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+LOCATION:St. Mary School\, St. Mary\, St. Mary\, Griffith\, OH
+DESCRIPTION:Earn your student a color day.\nNo time printed.\nSource: St.
+  Mary family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discov
+ ermass.com/download.php?bulletin=LEC3vFs3g2fMg8k9%2BaqWlKbZ21jF4ZyUmYP5e
+ OTad6UxVzilkbu8Qidb6%2F2x4DW3%2BwKRrYWlwO4saziF5KQSMakl%2Bp9M%2BXXjVX4fY
+ %2BGubzk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-15-evefbeb02-20270120@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:March for Life Indianapolis Pilgrimage
+DTSTAMP:20261229T002747Z
+SUMMARY:March for Life Indianapolis
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-LOCATION:Indiana Convention Center\, Indianapolis
+LOCATION:Indiana Convention Center
 DESCRIPTION:Bus $40 adults\, $10 ages 5-18\; register online.\nNo time pr
- inted.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 2. https
- ://bulletins.discovermass.com/download.php?bulletin=KIq%2BLfvgTKSFC3yvLK
- bphWPQFu1N7C7VsimuB5Re4MDOXd4RC12TfNDxs754DQDOKCkibMXfHkgH3%2BP7QCW7mk22
- gLbmmF16ElG9yzh7OLw%3D\nUnofficial. Check the bulletin before you go.
+ inted.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 2. https
+ ://bulletins.discovermass.com/download.php?bulletin=LEC3vFs3g2fMg8k9%2Ba
+ qWlKbZ21jF4ZyUmYP5eOTad6UxVzilkbu8Qidb6%2F2x4DW3%2BwKRrYWlwO4saziF5KQSMa
+ kl%2Bp9M%2BXXjVX4fY%2BGubzk%3D\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-15-eved6ef34-20270131@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Soup\, Chili\, and Salad Buffet Fundraiser at St. Mary
+DTSTAMP:20261229T002747Z
+SUMMARY:Rosary Society Soup\, Chili\, and Salad Buffet at St. Mary
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 LOCATION:Hildebrandt Hall\, St. Mary\, St. Mary\, Griffith\, OH
-DESCRIPTION:Rosary Society fundraiser\; more details to follow.\nNo time 
- printed.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 3. htt
- ps://bulletins.discovermass.com/download.php?bulletin=KIq%2BLfvgTKSFC3yv
- LKbphWPQFu1N7C7VsimuB5Re4MDOXd4RC12TfNDxs754DQDOKCkibMXfHkgH3%2BP7QCW7mk
- 22gLbmmF16ElG9yzh7OLw%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Fundraiser\; more details to follow.\nNo time printed.\nSourc
+ e: St. Mary family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.
+ discovermass.com/download.php?bulletin=LEC3vFs3g2fMg8k9%2BaqWlKbZ21jF4Zy
+ UmYP5eOTad6UxVzilkbu8Qidb6%2F2x4DW3%2BwKRrYWlwO4saziF5KQSMakl%2Bp9M%2BXX
+ jVX4fY%2BGubzk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-15-con277664-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20270102T150000
-DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
-LOCATION:Church\, St. Mary\, St. Mary\, Griffith\, OH
-DESCRIPTION:Regular Saturday confession.\nSource: St. Mary family bulleti
- n\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/download.
- php?bulletin=KIq%2BLfvgTKSFC3yvLKbphWPQFu1N7C7VsimuB5Re4MDOXd4RC12TfNDxs
- 754DQDOKCkibMXfHkgH3%2BP7QCW7mk22gLbmmF16ElG9yzh7OLw%3D\nUnofficial. Che
- ck the bulletin before you go.
+UID:GRY-15-eve02ef97-20261229@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Tuesday Night Bingo at St. Mary
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+LOCATION:Hildebrandt Hall\, St. Mary\, St. Mary\, Griffith\, OH
+DESCRIPTION:Doors open\; license #002544.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://bulletins.discovermass.com/download.php?bulletin=LEC3vFs3g2
+ fMg8k9%2BaqWlKbZ21jF4ZyUmYP5eOTad6UxVzilkbu8Qidb6%2F2x4DW3%2BwKRrYWlwO4s
+ aziF5KQSMakl%2Bp9M%2BXXjVX4fY%2BGubzk%3D\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-15-eve88c175-20270112@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+UID:GRY-15-youf6d171-20270104@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:St. Mary Religious Education at St. Mary
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
+EXDATE;TZID=America/New_York:20270118T180000
+LOCATION:St. Mary\, St. Mary\, Griffith\, OH
+DESCRIPTION:Classes Jan 4\, 11\, 25\; no class Jan 18.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27
+ \, 2026\, page 4. https://bulletins.discovermass.com/download.php?bullet
+ in=LEC3vFs3g2fMg8k9%2BaqWlKbZ21jF4ZyUmYP5eOTad6UxVzilkbu8Qidb6%2F2x4DW3%
+ 2BwKRrYWlwO4saziF5KQSMakl%2Bp9M%2BXXjVX4fY%2BGubzk%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-15-fela23ce7-20270112@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
 SUMMARY:St. Ann's Quilting Club
 DTSTART;TZID=America/New_York:20270112T100000
 DTEND;TZID=America/New_York:20270112T120000
-RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270327T045959Z
-LOCATION:Church Hall\, St. Ann
-DESCRIPTION:Meets second and fourth Tuesdays.\nSource: St. Mary family bu
- lletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/down
- load.php?bulletin=KIq%2BLfvgTKSFC3yvLKbphWPQFu1N7C7VsimuB5Re4MDOXd4RC12T
- fNDxs754DQDOKCkibMXfHkgH3%2BP7QCW7mk22gLbmmF16ElG9yzh7OLw%3D\nUnofficial
- . Check the bulletin before you go.
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270328T045959Z
+LOCATION:Church Hall
+DESCRIPTION:Meets in St. Ann church hall.\nSource: St. Mary family bullet
+ in\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download
+ .php?bulletin=LEC3vFs3g2fMg8k9%2BaqWlKbZ21jF4ZyUmYP5eOTad6UxVzilkbu8Qidb
+ 6%2F2x4DW3%2BwKRrYWlwO4saziF5KQSMakl%2Bp9M%2BXXjVX4fY%2BGubzk%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-15-con277664-20270102@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+LOCATION:Church\, St. Mary\, St. Mary\, Griffith\, OH
+DESCRIPTION:Regular Saturday confession.\nSource: St. Mary family bulleti
+ n\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.
+ php?bulletin=LEC3vFs3g2fMg8k9%2BaqWlKbZ21jF4ZyUmYP5eOTad6UxVzilkbu8Qidb6
+ %2F2x4DW3%2BwKRrYWlwO4saziF5KQSMakl%2Bp9M%2BXXjVX4fY%2BGubzk%3D\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-123-eve12de53-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Cruzados at St. Ambrose
-DTSTART;TZID=America/New_York:20261228T180000
-DTEND;TZID=America/New_York:20261228T204500
-LOCATION:St. Ambrose\, St. Ambrose\, Seymour\, OH
-DESCRIPTION:Listed in this week's schedule.\nSource: St. Ambrose family b
- ulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/b
- ulletins/01/1328/20261227B.pdf\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-123-evefdb2f4-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Aomenatos de Fe at St. Ambrose
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T193000
@@ -49,7 +37,7 @@ DESCRIPTION:Listed in this week's schedule.\nSource: St. Ambrose family b
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-123-eve9210de-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Legion of Mary at St. Ambrose
 DTSTART;TZID=America/New_York:20261230T130000
 DTEND;TZID=America/New_York:20261230T143000
@@ -61,7 +49,7 @@ DESCRIPTION:Listed in this week's schedule.\nSource: St. Ambrose family b
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-123-litb257c0-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Ambrose
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -72,7 +60,7 @@ DESCRIPTION:New Year's Eve vigil Mass.\nSource: St. Ambrose family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-123-deafddc4c-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Year-End Giving Deadline at St. Ambrose
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -84,7 +72,7 @@ DESCRIPTION:Gifts received or postmarked by Dec 31 count for 2026.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-123-lit0fd6b8-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mary\, Mother of God Mass at St. Ambrose
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -96,7 +84,7 @@ DESCRIPTION:New Year's Day holy day Mass.\nSource: St. Ambrose family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-123-evee5b5d5-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:ESL Classes at St. Ambrose
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T120000
@@ -107,7 +95,7 @@ DESCRIPTION:Saturday ESL classes.\nSource: St. Ambrose family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-123-eve019a6b-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Apostoles de la Palabra Bible Study at St. Ambrose
 DTSTART;TZID=America/New_York:20270102T120000
 DTEND;TZID=America/New_York:20270102T140000
@@ -118,7 +106,7 @@ DESCRIPTION:Saturday Bible study.\nSource: St. Ambrose family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-123-eve1a861b-20270103@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:OCIA Spanish at St. Ambrose
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T170000
@@ -130,7 +118,7 @@ DESCRIPTION:Sunday Spanish OCIA session.\nSource: St. Ambrose family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-123-fel115389-20270109@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Knights of Columbus Christmas Event at St. Ambrose
 DTSTART;TZID=America/New_York:20270109T173000
 DTEND;TZID=America/New_York:20270109T183000
@@ -142,11 +130,11 @@ DESCRIPTION:Free\; sign up in Parish Center.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-123-confb100d-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Ambrose
 DTSTART;TZID=America/New_York:20261229T163000
 DTEND;TZID=America/New_York:20261229T171000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH,SA;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH,SA;UNTIL=20270328T045959Z
 LOCATION:St. Ambrose\, St. Ambrose\, Seymour\, OH
 DESCRIPTION:Regular weekly confession times.\nSource: St. Ambrose family 
  bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline.com/
@@ -155,11 +143,11 @@ DESCRIPTION:Regular weekly confession times.\nSource: St. Ambrose family
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-123-adob71ac2-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at St. Ambrose
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270326
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327
 LOCATION:St. Ambrose\, St. Ambrose\, Seymour\, OH
 DESCRIPTION:First Friday of month\; time not printed.\nNo time printed.\n
  Source: St. Ambrose family bulletin\, Dec 27\, 2026\, page 1. https://co

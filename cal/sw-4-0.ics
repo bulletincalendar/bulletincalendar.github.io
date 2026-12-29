@@ -24,43 +24,57 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-4-youacd970-20270110@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Youth Group Meeting
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+UID:SW-4-you690c12-20270110@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:SJB Youth Group Meeting
+DTSTART;TZID=America/New_York:20270110T100000
+DTEND;TZID=America/New_York:20270110T120000
 LOCATION:St. John Bosco Family of Parishes
-DESCRIPTION:2027 youth group meeting.\nNo time printed.\nSource: St. John
-  Bosco family bulletin\, Dec 27\, 2026\, page 9. https://bulletins.disco
- vermass.com/download.php?bulletin=C3KEzVYBxIHGfcsfD3o0uGDxGQc%2BXazBEWDn
- ZMIW4GLy6frI1DupWjknm2FLxjs%2FqjUu%2FWN1OaM07p6LPJfDR14LXbd54RR3WUcUxQFB
- WjY%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Source: St. John Bosco family bulletin\, Jan 3\, 2027\, page 
+ 6. https://bulletins.discovermass.com/download.php?bulletin=0JthQyKKHIcm
+ %2FTVMa%2FXd9GiFCAPvTx%2BWkl6BaUTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%
+ 2B5cuISxppK%2FdeuZulC2a6BJsEKJSjo%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-4-evea3aaa0-20270115@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:8Th-Grade Confirmandi Retreat
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+LOCATION:Cathedral
+DESCRIPTION:Pray for Confirmandi retreat at the Cathedral.\nNo time print
+ ed.\nSource: St. John Bosco family bulletin\, Jan 3\, 2027\, page 8. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=0JthQyKKHIcm%2FTVM
+ a%2FXd9GiFCAPvTx%2BWkl6BaUTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuI
+ SxppK%2FdeuZulC2a6BJsEKJSjo%3D\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-dea0ff3aa-20270118@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:RSVP Deadline: Catholic Date Night
+DTSTAMP:20261229T002747Z
+SUMMARY:RSVP Deadline for Date Night
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 LOCATION:St. John Bosco Family of Parishes
 DESCRIPTION:Call 513-921-9200 ext 151 or email gyuellig@wscatholic.org.\n
- No time printed.\nSource: St. John Bosco family bulletin\, Dec 27\, 2026
- \, page 9. https://bulletins.discovermass.com/download.php?bulletin=C3KE
- zVYBxIHGfcsfD3o0uGDxGQc%2BXazBEWDnZMIW4GLy6frI1DupWjknm2FLxjs%2FqjUu%2FW
- N1OaM07p6LPJfDR14LXbd54RR3WUcUxQFBWjY%3D\nUnofficial. Check the bulletin
-  before you go.
+ No time printed.\nSource: St. John Bosco family bulletin\, Jan 3\, 2027\
+ , page 8. https://bulletins.discovermass.com/download.php?bulletin=0JthQ
+ yKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2BWkl6BaUTRMYGuvu1EiM4HQsUqrcUxhB6UtOD5WXT
+ D8C8Pd%2B5cuISxppK%2FdeuZulC2a6BJsEKJSjo%3D\nUnofficial. Check the bulle
+ tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-4-you0f910c-20270207@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Youth Group Meeting
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
+UID:SW-4-eve433aeb-20270131@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Open House for New Families
+DTSTART;TZID=America/New_York:20270131T100000
+DTEND;TZID=America/New_York:20270131T120000
 LOCATION:St. John Bosco Family of Parishes
-DESCRIPTION:2027 youth group meeting.\nNo time printed.\nSource: St. John
-  Bosco family bulletin\, Dec 27\, 2026\, page 9. https://bulletins.disco
- vermass.com/download.php?bulletin=C3KEzVYBxIHGfcsfD3o0uGDxGQc%2BXazBEWDn
- ZMIW4GLy6frI1DupWjknm2FLxjs%2FqjUu%2FWN1OaM07p6LPJfDR14LXbd54RR3WUcUxQFB
- WjY%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Grades PreK-8 families welcome.\nSource: St. John Bosco famil
+ y bulletin\, Jan 3\, 2027\, page 10. https://bulletins.discovermass.com/
+ download.php?bulletin=0JthQyKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2BWkl6BaUTRMYGu
+ vu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuISxppK%2FdeuZulC2a6BJsEKJSjo%3D\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

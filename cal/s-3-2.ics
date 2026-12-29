@@ -25,36 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-3-eve5d6ca0-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:True Devotion to Mary at Immaculate Heart of Mary
-DTSTART;TZID=America/New_York:20261228T094500
-DTEND;TZID=America/New_York:20261228T104500
-LOCATION:Blessed Mother Room\, Immaculate Heart of Mary\, 7820 Beechmont 
- Ave\, Cincinnati\, OH 45255
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
- regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
- etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
- dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
- SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-3-eve4d70ef-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:St. Vincent de Paul at Immaculate Heart of Mary
-DTSTART;TZID=America/New_York:20261228T190000
-DTEND;TZID=America/New_York:20261228T200000
-LOCATION:St. Matthew East\, Immaculate Heart of Mary\, 7820 Beechmont Ave
- \, Cincinnati\, OH 45255
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
- regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
- etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
- dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
- SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-3-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Donation Deadline for 2026 Tax Year
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -68,7 +40,7 @@ DESCRIPTION:Postmarked or received by church office Dec 31.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-lit84d017-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mary\, Mother of God Mass at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -83,7 +55,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-eve50aa45-20270106@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Cor: God's Mission for Man at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270106T193000
 DTEND;TZID=America/New_York:20270106T210000
@@ -97,7 +69,7 @@ DESCRIPTION:Work-life and family balance discussion and prayer.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-dea6744be-20270107@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Registration Deadline for Union Terminal Tour
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -110,7 +82,7 @@ DESCRIPTION:Call (513) 232-4009 by Jan 7.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-fele7ef38-20270108@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Father's Team at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270108T060300
 DTEND;TZID=America/New_York:20270108T070300
@@ -124,7 +96,7 @@ DESCRIPTION:Sunday Mass readings discussion\; also GA and SJF.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-evee6b4b5-20270121@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Union Terminal Rotunda Tour
 DTSTART;TZID=America/New_York:20270121T110000
 DTEND;TZID=America/New_York:20270121T123000
@@ -137,7 +109,7 @@ DESCRIPTION:Free SGG 60+ tour\; limited to 40 people.\nSource: St. Gregor
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-evee70e83-20270220@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Reflect Synod Town Hall at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270220T090000
 DTEND;TZID=America/New_York:20270220T100000
@@ -152,11 +124,11 @@ DESCRIPTION:Parish synodal conversation.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-conbf9b17-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
 LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
  45255
 DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
@@ -167,11 +139,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-con8e7e89-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
 LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
  45255
 DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
@@ -182,11 +154,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-ado051bd7-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Exposition and Adoration at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261229T060000
 DTEND;TZID=America/New_York:20261229T220000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
 LOCATION:Church\, Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinn
  ati\, OH 45255
 DESCRIPTION:Exposition in church.\nSource: St. Gregory the Great family b
@@ -197,11 +169,11 @@ DESCRIPTION:Exposition in church.\nSource: St. Gregory the Great family b
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-evec7426d-20270112@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Faith Forward at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T203000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270327T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270328T045959Z
 LOCATION:St. Matthew Room\, IHM Welcome Center\, Immaculate Heart of Mary
  \, 7820 Beechmont Ave\, Cincinnati\, OH 45255
 DESCRIPTION:Women's series\; starting Jan 12 through May.\nSource: St. Gr

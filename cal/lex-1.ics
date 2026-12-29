@@ -24,12 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-1-eve2d462c-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+UID:LEX-1-eve2d462c-20270104@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
 SUMMARY:Catholic Way Bible Study at Church of the Annunciation
-DTSTART;TZID=America/New_York:20261228T090000
-DTEND;TZID=America/New_York:20261228T110000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270327T045959Z
+DTSTART;TZID=America/New_York:20270104T090000
+DTEND;TZID=America/New_York:20270104T110000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
 LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
  , OH
 DESCRIPTION:Morning Bible study.\nSource: Annunciation family bulletin\, 
@@ -39,12 +39,12 @@ DESCRIPTION:Morning Bible study.\nSource: Annunciation family bulletin\,
   the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-1-eve7c4275-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+UID:LEX-1-eve7c4275-20270104@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
 SUMMARY:Catholic Way Bible Study at Church of the Annunciation
-DTSTART;TZID=America/New_York:20261228T180000
-DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270327T045959Z
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
 LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
  , OH
 DESCRIPTION:Evening Bible study.\nSource: Annunciation family bulletin\, 
@@ -55,11 +55,11 @@ DESCRIPTION:Evening Bible study.\nSource: Annunciation family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-1-conad6f70-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at Church of the Annunciation
 DTSTART;TZID=America/New_York:20261229T174500
 DTEND;TZID=America/New_York:20261229T181500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
 LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
  , OH
 DESCRIPTION:Regular weekly confession.\nSource: Annunciation family bulle
@@ -70,11 +70,11 @@ DESCRIPTION:Regular weekly confession.\nSource: Annunciation family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-1-conaab464-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at Church of the Annunciation
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
 LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
  , OH
 DESCRIPTION:Regular weekly confession.\nSource: Annunciation family bulle
@@ -85,11 +85,11 @@ DESCRIPTION:Regular weekly confession.\nSource: Annunciation family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-1-conbaabe7-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at Church of the Annunciation
 DTSTART;TZID=America/New_York:20270101T091500
 DTEND;TZID=America/New_York:20270101T103000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328T045959Z
 LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
  , OH
 DESCRIPTION:First Friday confession.\nSource: Annunciation family bulleti
@@ -100,11 +100,11 @@ DESCRIPTION:First Friday confession.\nSource: Annunciation family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-1-ado369f77-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at Church of the Annunciation
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
 LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
  , OH
 DESCRIPTION:Runs until Saturday 9:00am\; Runs past midnight\, until 09:00
@@ -116,11 +116,11 @@ DESCRIPTION:Runs until Saturday 9:00am\; Runs past midnight\, until 09:00
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-1-lit933469-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Rosary at Church of the Annunciation
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
 LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
  , OH
 DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
@@ -131,11 +131,11 @@ DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-1-youe3a51f-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Youth Group at Church of the Annunciation
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
 LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
  , OH
 DESCRIPTION:Weekly youth group.\nSource: Annunciation family bulletin\, D
@@ -146,11 +146,11 @@ DESCRIPTION:Weekly youth group.\nSource: Annunciation family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-1-you8ccd21-20270103@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:CCD at Church of the Annunciation
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
 LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
  , OH
 DESCRIPTION:Religious education classes.\nSource: Annunciation family bul
@@ -161,11 +161,11 @@ DESCRIPTION:Religious education classes.\nSource: Annunciation family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-1-eve378644-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Choir Practice at Church of the Annunciation
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
 LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
  , OH
 DESCRIPTION:Weekly choir practice.\nEnd time not printed\, so it is set t
@@ -177,11 +177,11 @@ DESCRIPTION:Weekly choir practice.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-1-fel21b37f-20270103@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Coffee and Donuts at Church of the Annunciation
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327
 LOCATION:Parish Hall\, Church of the Annunciation\, Church of the Annunci
  ation\, Paris\, OH
 DESCRIPTION:After 10:30 Mass.\nNo time printed.\nSource: Annunciation fam
@@ -192,11 +192,11 @@ DESCRIPTION:After 10:30 Mass.\nNo time printed.\nSource: Annunciation fam
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-1-eve7c135b-20270103@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:O.C.I.A. at Church of the Annunciation
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270326
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327
 LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
  , OH
 DESCRIPTION:Adults preparing for sacraments\; after 10:30 Mass.\nNo time 
@@ -208,7 +208,7 @@ DESCRIPTION:Adults preparing for sacraments\; after 10:30 Mass.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-1-fel896dd8-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Bunco at Church of the Annunciation
 DTSTART;TZID=America/New_York:20270102T173000
 DTEND;TZID=America/New_York:20270102T183000

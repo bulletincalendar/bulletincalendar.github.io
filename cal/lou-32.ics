@@ -23,4 +23,98 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LOU-32-evea2e9e8-20261230@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Respect Life Rosary at Church of the Holy Spirit
+DTSTART;TZID=America/New_York:20261230T153000
+DTEND;TZID=America/New_York:20261230T163000
+LOCATION:Church of the Holy Spirit\, Church of the Holy Spirit\, Louisvil
+ le\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 27\, 2026\, page 1. https://container.paris
+ hesonline.com/bulletins/01/1356/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-32-litcb99be-20261231@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:New Year's Eve Mass at Church of the Holy Spirit
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Church of the Holy Spirit\, Church of the Holy Spirit\, Louisvil
+ le\, OH
+DESCRIPTION:No 8:15 AM Mass that day.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Holy Spirit family bulletin\, Dec 27\, 2026\, page
+  1. https://container.parishesonline.com/bulletins/01/1356/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-32-lit04b0ba-20270101@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:New Year's Day Mass at Church of the Holy Spirit
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Church of the Holy Spirit\, Church of the Holy Spirit\, Louisvil
+ le\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Holy Spirit family bulletin\, Dec 27\, 2026\, page 1. https:/
+ /container.parishesonline.com/bulletins/01/1356/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-32-eve3f0abf-20270117@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Blood Drive at Church of the Holy Spirit
+DTSTART;TZID=America/New_York:20270117T080000
+DTEND;TZID=America/New_York:20270117T130000
+LOCATION:Church of the Holy Spirit\, Church of the Holy Spirit\, Louisvil
+ le\, OH
+DESCRIPTION:Jordan Savage's last drive as coordinator\; volunteers sought
+ .\nSource: Holy Spirit family bulletin\, Dec 27\, 2026\, page 4. https:/
+ /container.parishesonline.com/bulletins/01/1356/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-32-ado68f895-20270104@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Adoration at Church of the Holy Spirit
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
+LOCATION:Church of the Holy Spirit\, Church of the Holy Spirit\, Louisvil
+ le\, OH
+DESCRIPTION:Printed in this week's schedule.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Holy Spirit family bulletin\, Dec 27\, 2026
+ \, page 1. https://container.parishesonline.com/bulletins/01/1356/202612
+ 27B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-32-cona7e688-20261230@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at Church of the Holy Spirit
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T173000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
+LOCATION:Church of the Holy Spirit\, Church of the Holy Spirit\, Louisvil
+ le\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
+ oly Spirit family bulletin\, Dec 27\, 2026\, page 6. https://container.p
+ arishesonline.com/bulletins/01/1356/20261227B.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-32-con5ec02b-20270102@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at Church of the Holy Spirit
+DTSTART;TZID=America/New_York:20270102T153000
+DTEND;TZID=America/New_York:20270102T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+LOCATION:Church of the Holy Spirit\, Church of the Holy Spirit\, Louisvil
+ le\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
+ oly Spirit family bulletin\, Dec 27\, 2026\, page 6. https://container.p
+ arishesonline.com/bulletins/01/1356/20261227B.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
 END:VCALENDAR

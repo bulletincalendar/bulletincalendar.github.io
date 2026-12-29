@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-19-eve00eaff-20261228@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Bingo at St. Henry
-DTSTART;TZID=America/New_York:20261228T164500
-DTEND;TZID=America/New_York:20261228T174500
-LOCATION:St. Henry\, St. Henry\, Elsmere\, OH
-DESCRIPTION:Doors open at 4:45 PM.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. Henry family bulletin\, Dec 27\, 2026\, page 2. h
- ttps://bulletins.discovermass.com/download.php?bulletin=O8850%2FhcNudbYk
- f0VxaBIU9AsRe4Vy8K8UgG18so21HS2LtPG%2FjKcVITrduXEd2%2BPRPFRdf%2FPjHowzvy
- WjLk%2Bt0ewutziq2%2B0gvzT3cvJag%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-19-lit35552a-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mass at St. Henry
 DTSTART;TZID=America/New_York:20261231T080000
 DTEND;TZID=America/New_York:20261231T090000
@@ -53,7 +39,7 @@ DESCRIPTION:Intention: Souls in Purgatory.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-19-lit2a3287-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mass at St. Henry
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -67,7 +53,7 @@ DESCRIPTION:Intention: Bruce Biedenharn.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-19-deaf1d6f6-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Year-End Giving Deadline at St. Henry
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -81,7 +67,7 @@ DESCRIPTION:Complete year-end gift\, QCD or DPAA\, by Dec 31.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-19-litd91692-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mass at St. Henry
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -95,7 +81,7 @@ DESCRIPTION:Intention: Joseph & Patricia Lauer.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-19-lit6ff7f6-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mass at St. Henry
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000

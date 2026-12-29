@@ -24,8 +24,81 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:NW-7-eve6b1c4a-20270106@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Dine to Donate: Holy Angels School
+DTSTART;TZID=America/New_York:20270106T160000
+DTEND;TZID=America/New_York:20270106T210000
+LOCATION:Buffalo Wild Wings\, Sidney
+DESCRIPTION:Present flyer for Holy Angels School credit.\nSource: St. Jos
+ eph\, Pillar of Families family bulletin\, Jan 3\, 2027\, page 8. https:
+ //container.parishesonline.com/bulletins/14/1852/20270103B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-dea6744be-20270107@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Bulletin Deadline
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:St. Joseph\, Pillar of Families Family of Parishes
+DESCRIPTION:Notices in writing to communications@nw7family.com.\nNo time 
+ printed.\nSource: St. Joseph\, Pillar of Families family bulletin\, Jan 
+ 3\, 2027\, page 6. https://container.parishesonline.com/bulletins/14/185
+ 2/20270103B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-youc19116-20270116@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Ice Skating
+DTSTART;TZID=America/New_York:20270116T180000
+DTEND;TZID=America/New_York:20270116T193000
+LOCATION:Hobart Arena\, Troy
+DESCRIPTION:Winter youth activity with St. Joseph parishes.\nSource: St. 
+ Joseph\, Pillar of Families family bulletin\, Jan 3\, 2027\, page 7. htt
+ ps://container.parishesonline.com/bulletins/14/1852/20270103B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve7ae962-20270117@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Baptism Preparation Class at St. Michael
+DTSTART;TZID=America/New_York:20270117T153000
+DTEND;TZID=America/New_York:20270117T170000
+LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
+DESCRIPTION:Baptism preparation class.\nSource: St. Joseph\, Pillar of Fa
+ milies family bulletin\, Jan 3\, 2027\, page 6. https://container.parish
+ esonline.com/bulletins/14/1852/20270103B.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve5db743-20270127@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Practice of the Presence of God Discussion
+DTSTART;TZID=America/New_York:20270127T103000
+DTEND;TZID=America/New_York:20270127T113000
+LOCATION:St. Mike's Place
+DESCRIPTION:Discussion of Pope Leo's favorite book\; all welcome.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Joseph\, Pillar of
+  Families family bulletin\, Jan 3\, 2027\, page 7. https://container.par
+ ishesonline.com/bulletins/14/1852/20270103B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve41367e-20270206@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Ladies Welcome Retreat
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:Spiritual Center\, Montezuma
+DESCRIPTION:Overnight Feb 6-7\; contact Erin Poeppelman 937-726-1368.\nNo
+  time printed.\nSource: St. Joseph\, Pillar of Families family bulletin\
+ , Jan 3\, 2027\, page 3. https://container.parishesonline.com/bulletins/
+ 14/1852/20270103B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NW-7-lit094b57-20261231@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Michael
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -37,7 +110,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-lit40247d-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mary\, Mother of God Mass at St. Michael
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -49,7 +122,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-litf0732a-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Mary\, Mother of God Mass at St. Michael
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -60,8 +133,8 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  1227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-7-fel377fed-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+UID:NW-7-fel6b38e7-20261229@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
 SUMMARY:Knights of Columbus Roller Skating Party
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T200000
@@ -72,248 +145,348 @@ DESCRIPTION:Free admission and skate rental\; all welcome.\nSource: St. J
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-7-youc19116-20270116@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Winter Youth Ice Skating
-DTSTART;TZID=America/New_York:20270116T180000
-DTEND;TZID=America/New_York:20270116T193000
-LOCATION:Hobart Arena\, Troy
-DESCRIPTION:Details and registration coming soon.\nSource: St. Joseph\, P
- illar of Families family bulletin\, Dec 27\, 2026\, page 6. https://cont
- ainer.parishesonline.com/bulletins/14/1852/20261227B.pdf\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-7-eve7ae962-20270117@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Baptism Preparation Class at St. Michael
-DTSTART;TZID=America/New_York:20270117T153000
-DTEND;TZID=America/New_York:20270117T170000
-LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
-DESCRIPTION:Baptism preparation class.\nSource: St. Joseph\, Pillar of Fa
- milies family bulletin\, Dec 27\, 2026\, page 7. https://container.paris
- hesonline.com/bulletins/14/1852/20261227B.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-7-eve41367e-20270206@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Ladies Welcome Retreat
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-LOCATION:Spiritual Center\, Montezuma
-DESCRIPTION:Overnight Feb 6-7\; contact Erin Poeppelman 937-726-1368.\nNo
-  time printed.\nSource: St. Joseph\, Pillar of Families family bulletin\
- , Dec 27\, 2026\, page 3. https://container.parishesonline.com/bulletins
- /14/1852/20261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-7-you3fc3f1-20270116@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Youth Ice Skating
-DTSTART;TZID=America/New_York:20270116T180000
-DTEND;TZID=America/New_York:20270116T193000
+UID:NW-7-dea0d7614-20270107@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Bulletin Deadline
+DTSTART;TZID=America/New_York:20270107T080000
+DTEND;TZID=America/New_York:20270107T081500
 LOCATION:St. Joseph\, Pillar of Families Family of Parishes
-DESCRIPTION:Hobart Arena\, Troy\; registration details coming soon.\nSour
- ce: Sacred Heart Bulletin\, Dec 27\, page 6. https://container.parisheso
- nline.com/bulletins/14/0900/20261227B.pdf\nUnofficial. Check the bulleti
+DESCRIPTION:Notices in writing\; email communications@nw7family.com.\nSou
+ rce: Sacred Heart Bulletin\, Jan 3\, page 6. https://container.parisheso
+ nline.com/bulletins/14/0900/20270103B.pdf\nUnofficial. Check the bulleti
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NW-7-youa8c1de-20270116@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Winter Youth: Ice Skating
+DTSTART;TZID=America/New_York:20270116T180000
+DTEND;TZID=America/New_York:20270116T193000
+LOCATION:Hobart Arena\, Troy
+DESCRIPTION:Save the date\; SJPF parishes and friends.\nSource: Sacred He
+ art Bulletin\, Jan 3\, page 7. https://container.parishesonline.com/bull
+ etins/14/0900/20270103B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-evee6832e-20270117@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Baptism Preparation Class
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:St. Joseph\, Pillar of Families Family of Parishes
+DESCRIPTION:Three locations and times listed on page 6.\nNo time printed.
+ \nSource: Sacred Heart Bulletin\, Jan 3\, page 6. https://container.pari
+ shesonline.com/bulletins/14/0900/20270103B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve48d30a-20270125@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Evangelization Meeting
+DTSTART;TZID=America/New_York:20270125T180000
+DTEND;TZID=America/New_York:20270125T190000
+LOCATION:Parish Office
+DESCRIPTION:All welcome to attend and share ideas.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Sacred Heart Bulletin\, Jan 3\, page 
+ 4. https://container.parishesonline.com/bulletins/14/0900/20270103B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve06df3f-20270127@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Practice of the Presence of God Discussion
+DTSTART;TZID=America/New_York:20270127T103000
+DTEND;TZID=America/New_York:20270127T113000
+LOCATION:St. Mike's Place
+DESCRIPTION:Discussion of Pope Leo's favorite book.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Sacred Heart Bulletin\, Jan 3\, page
+  7. https://container.parishesonline.com/bulletins/14/0900/20270103B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NW-7-eveb10f58-20270206@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Ladies Welcome Retreat
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 LOCATION:Spiritual Center\, Montezuma
-DESCRIPTION:Overnight retreat Feb 6-7\; spots limited.\nNo time printed.\
- nSource: Sacred Heart Bulletin\, Dec 27\, page 3. https://container.pari
- shesonline.com/bulletins/14/0900/20261227B.pdf\nUnofficial. Check the bu
+DESCRIPTION:Overnight\; through Feb 7\; contact Erin Poeppelman 937-726-1
+ 368.\nNo time printed.\nSource: Sacred Heart Bulletin\, Jan 3\, page 3. 
+ https://container.parishesonline.com/bulletins/14/0900/20270103B.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve5a52c7-20270221@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Baptism Preparation Class
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:St. Joseph\, Pillar of Families Family of Parishes
+DESCRIPTION:Three locations and times listed on page 6.\nNo time printed.
+ \nSource: Sacred Heart Bulletin\, Jan 3\, page 6. https://container.pari
+ shesonline.com/bulletins/14/0900/20270103B.pdf\nUnofficial. Check the bu
  lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-con0e5a57-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T174500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270327T045959Z
-LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
-DESCRIPTION:Regular weekly confession.\nSource: St. Joseph\, Pillar of Fa
- milies family bulletin\, Dec 27\, 2026\, page 3. https://container.paris
- hesonline.com/bulletins/14/1852/20261227B.pdf\nUnofficial. Check the bul
- letin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+LOCATION:Church\, St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
+DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Jan
+  3\, 2027\, page 3. https://container.parishesonline.com/bulletins/14/18
+ 52/20270103B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-con74cb83-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
-LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
-DESCRIPTION:Regular weekly confession.\nSource: St. Joseph\, Pillar of Fa
- milies family bulletin\, Dec 27\, 2026\, page 3. https://container.paris
- hesonline.com/bulletins/14/1852/20261227B.pdf\nUnofficial. Check the bul
- letin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+LOCATION:Church\, St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
+DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Jan
+  3\, 2027\, page 3. https://container.parishesonline.com/bulletins/14/18
+ 52/20270103B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-conac7147-20270103@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20270103T101500
 DTEND;TZID=America/New_York:20270103T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
-LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
-DESCRIPTION:Regular weekly confession.\nSource: St. Joseph\, Pillar of Fa
- milies family bulletin\, Dec 27\, 2026\, page 3. https://container.paris
- hesonline.com/bulletins/14/1852/20261227B.pdf\nUnofficial. Check the bul
- letin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+LOCATION:Church\, St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
+DESCRIPTION:Source: St. Joseph\, Pillar of Families family bulletin\, Jan
+  3\, 2027\, page 3. https://container.parishesonline.com/bulletins/14/18
+ 52/20270103B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-ado48a319-20261230@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Adoration at St. Michael
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327
+LOCATION:Church\, St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
+DESCRIPTION:Exposition after 8:25 AM Mass\; Reposition 9 PM.\nNo time pri
+ nted.\nSource: St. Joseph\, Pillar of Families family bulletin\, Jan 3\,
+  2027\, page 2. https://container.parishesonline.com/bulletins/14/1852/2
+ 0270103B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-ado860121-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Adoration at St. Michael
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T210000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327T045959Z
-LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
-DESCRIPTION:Exposition 9 AM-9 PM.\nSource: St. Joseph\, Pillar of Familie
- s family bulletin\, Dec 27\, 2026\, page 3. https://container.parisheson
- line.com/bulletins/14/1852/20261227B.pdf\nUnofficial. Check the bulletin
-  before you go.
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
+LOCATION:Church\, St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
+DESCRIPTION:Exposition 9 AM to 9 PM.\nSource: St. Joseph\, Pillar of Fami
+ lies family bulletin\, Jan 3\, 2027\, page 3. https://container.parishes
+ online.com/bulletins/14/1852/20270103B.pdf\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-eve4cc31a-20270104@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:GriefShare at St. Michael
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T200000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270316T045959Z
-LOCATION:St. Michael Parish Office Center\, St. Michael\, 33 Elm St\, For
+LOCATION:Parish Office Center\, 33 Elm St\, St. Michael\, 33 Elm St\, For
  t Loramie\, OH 45845
-DESCRIPTION:Jan 4-Mar 15\; $25\; contact Bobby Bender 614-571-1223.\nSour
- ce: St. Joseph\, Pillar of Families family bulletin\, Dec 27\, 2026\, pa
- ge 7. https://container.parishesonline.com/bulletins/14/1852/20261227B.p
- df\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Starting Jan 4\; through Mar 15\; $25 cost.\nSource: St. Jose
+ ph\, Pillar of Families family bulletin\, Jan 3\, 2027\, page 7. https:/
+ /container.parishesonline.com/bulletins/14/1852/20270103B.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-7-fel9f14ce-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+DTSTAMP:20261229T002747Z
 SUMMARY:Friday Breakfast Club
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T074500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270327T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
 LOCATION:St. Mike's Place
-DESCRIPTION:High school students: donuts\, fellowship\, Scripture.\nSourc
- e: St. Joseph\, Pillar of Families family bulletin\, Dec 27\, 2026\, pag
- e 3. https://container.parishesonline.com/bulletins/14/1852/20261227B.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:High school students\; donuts and Scripture.\nSource: St. Jos
+ eph\, Pillar of Families family bulletin\, Jan 3\, 2027\, page 3. https:
+ //container.parishesonline.com/bulletins/14/1852/20270103B.pdf\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-7-evedd789d-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
+UID:NW-7-eve2092d5-20270202@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
 SUMMARY:Bible Timeline
-DTSTART;TZID=America/New_York:20261229T190000
-DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
-LOCATION:St. Joseph\, Pillar of Families Family of Parishes
-DESCRIPTION:First Tuesday session at St. Mike's Place.\nListed on this we
- ekday in more than one week\, so shown weekly.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Joseph\, Pillar of Families family b
- ulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/b
- ulletins/14/1852/20261227B.pdf\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-7-cona5a0f6-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Confession at St. Michael
-DTSTART;TZID=America/New_York:20261229T170000
-DTEND;TZID=America/New_York:20261229T174500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270327T045959Z
-LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
-DESCRIPTION:Regular weekly confession time.\nSource: Sacred Heart Bulleti
- n\, Dec 27\, page 3. https://container.parishesonline.com/bulletins/14/0
- 900/20261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-7-conddd8b7-20270102@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Confession at St. Michael
-DTSTART;TZID=America/New_York:20270102T150000
-DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270327T045959Z
-LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
-DESCRIPTION:Regular weekly confession time.\nSource: Sacred Heart Bulleti
- n\, Dec 27\, page 3. https://container.parishesonline.com/bulletins/14/0
- 900/20261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-7-conc4893e-20270103@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Confession at St. Michael
-DTSTART;TZID=America/New_York:20270103T101500
-DTEND;TZID=America/New_York:20270103T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327T045959Z
-LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
-DESCRIPTION:Regular weekly confession time.\nSource: Sacred Heart Bulleti
- n\, Dec 27\, page 3. https://container.parishesonline.com/bulletins/14/0
- 900/20261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-7-adoa6efe6-20261230@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Adoration at St. Michael
-DTSTART;TZID=America/New_York:20261230T090000
-DTEND;TZID=America/New_York:20261230T210000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327T045959Z
-LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
-DESCRIPTION:Exposition with Adoration 9 AM-9 PM.\nSource: Sacred Heart Bu
- lletin\, Dec 27\, page 3. https://container.parishesonline.com/bulletins
- /14/0900/20261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-7-fele43380-20270101@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Friday Breakfast Club at St. Michael
-DTSTART;TZID=America/New_York:20270101T070000
-DTEND;TZID=America/New_York:20270101T074500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270327T045959Z
-LOCATION:St. Mike's Place\, St. Michael\, 33 Elm St\, Fort Loramie\, OH 4
- 5845
-DESCRIPTION:Donuts\, fellowship\, Scripture for high school students.\nSo
- urce: Sacred Heart Bulletin\, Dec 27\, page 6. https://container.parishe
- sonline.com/bulletins/14/0900/20261227B.pdf\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-7-eve4fcb4b-20270104@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:GriefShare Support Group at St. Michael
-DTSTART;TZID=America/New_York:20270104T183000
-DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270316T045959Z
-LOCATION:St. Michael Parish Office Center\, 33 Elm St.\, St. Michael\, 33
-  Elm St\, Fort Loramie\, OH 45845
-DESCRIPTION:Jan 4-Mar 15\, 2027\; $25\; contact Bobby Bender.\nSource: Sa
- cred Heart Bulletin\, Dec 27\, page 7. https://container.parishesonline.
- com/bulletins/14/0900/20261227B.pdf\nUnofficial. Check the bulletin befo
+DTSTART;TZID=America/New_York:20270202T190000
+DTEND;TZID=America/New_York:20270202T200000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270328T045959Z
+LOCATION:St. Mike's Place
+DESCRIPTION:Resumes Feb 2\; first and third Tuesdays.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Joseph\, Pillar of Families fa
+ mily bulletin\, Jan 3\, 2027\, page 7. https://container.parishesonline.
+ com/bulletins/14/1852/20270103B.pdf\nUnofficial. Check the bulletin befo
  re you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-7-evea67192-20261229@bulletin-to-calendar
-DTSTAMP:20261228T044323Z
-SUMMARY:Bible Timeline Session at St. Michael
+UID:NW-7-evec99e52-20270216@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Bible Timeline
+DTSTART;TZID=America/New_York:20270216T190000
+DTEND;TZID=America/New_York:20270216T200000
+RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270328T045959Z
+LOCATION:St. Mike's Place
+DESCRIPTION:Resumes Feb 2\; first and third Tuesdays.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Joseph\, Pillar of Families fa
+ mily bulletin\, Jan 3\, 2027\, page 7. https://container.parishesonline.
+ com/bulletins/14/1852/20270103B.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve0e39e8-20270217@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Lenten Scripture Journaling at St. Michael
+DTSTART;TZID=America/New_York:20270217T130000
+DTEND;TZID=America/New_York:20270217T140000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
+LOCATION:St. Michael's\, St. Michael\, 33 Elm St\, Fort Loramie\, OH 4584
+ 5
+DESCRIPTION:Starting Feb 17\; five weeks\; register Monica Sowards.\nSour
+ ce: St. Joseph\, Pillar of Families family bulletin\, Jan 3\, 2027\, pag
+ e 7. https://container.parishesonline.com/bulletins/14/1852/20270103B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eveaa5a91-20270218@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Lenten Scripture Journaling at St. Michael
+DTSTART;TZID=America/New_York:20270218T190000
+DTEND;TZID=America/New_York:20270218T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+LOCATION:St. Michael's\, St. Michael\, 33 Elm St\, Fort Loramie\, OH 4584
+ 5
+DESCRIPTION:Starting Feb 18\; five weeks\; register Monica Sowards.\nSour
+ ce: St. Joseph\, Pillar of Families family bulletin\, Jan 3\, 2027\, pag
+ e 7. https://container.parishesonline.com/bulletins/14/1852/20270103B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-cona5a0f6-20261229@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at St. Michael
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T174500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
+DESCRIPTION:Source: Sacred Heart Bulletin\, Jan 3\, page 3. https://conta
+ iner.parishesonline.com/bulletins/14/0900/20270103B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-conddd8b7-20270102@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at St. Michael
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
+DESCRIPTION:Source: Sacred Heart Bulletin\, Jan 3\, page 3. https://conta
+ iner.parishesonline.com/bulletins/14/0900/20270103B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-conc4893e-20270103@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Confession at St. Michael
+DTSTART;TZID=America/New_York:20270103T101500
+DTEND;TZID=America/New_York:20270103T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
+DESCRIPTION:Source: Sacred Heart Bulletin\, Jan 3\, page 3. https://conta
+ iner.parishesonline.com/bulletins/14/0900/20270103B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-adof1dcee-20261230@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Adoration at St. Michael
+DTSTART;TZID=America/New_York:20261230T082500
+DTEND;TZID=America/New_York:20261230T210000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
+LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
+DESCRIPTION:Exposition after 8:25 AM Mass\; reposition 9 PM.\nSource: Sac
+ red Heart Bulletin\, Jan 3\, page 2. https://container.parishesonline.co
+ m/bulletins/14/0900/20270103B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-you57eb83-20270101@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Friday Breakfast Club
+DTSTART;TZID=America/New_York:20270101T070000
+DTEND;TZID=America/New_York:20270101T074500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
+LOCATION:St. Mike's Place
+DESCRIPTION:High school students\; donuts\, fellowship\, Scripture.\nSour
+ ce: Sacred Heart Bulletin\, Jan 3\, page 3. https://container.parisheson
+ line.com/bulletins/14/0900/20270103B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-evefeb9a0-20270104@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:GriefShare at St. Michael
+DTSTART;TZID=America/New_York:20270104T183000
+DTEND;TZID=America/New_York:20270104T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270316T045959Z
+LOCATION:Parish Office Center\, 33 Elm St.\, St. Michael\, 33 Elm St\, Fo
+ rt Loramie\, OH 45845
+DESCRIPTION:Starting Jan 4\; through Mar 15\; $25\; Bobby Bender 614-571-
+ 1223.\nSource: Sacred Heart Bulletin\, Jan 3\, page 7. https://container
+ .parishesonline.com/bulletins/14/0900/20270103B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve09e32c-20270217@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Lenten Scripture Journaling at St. Michael
+DTSTART;TZID=America/New_York:20270217T130000
+DTEND;TZID=America/New_York:20270217T140000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
+LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
+DESCRIPTION:Starting Feb 17\; five weeks\; register Monica Sowards 937-72
+ 6-7491.\nSource: Sacred Heart Bulletin\, Jan 3\, page 7. https://contain
+ er.parishesonline.com/bulletins/14/0900/20270103B.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-eve18e815-20270218@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Lenten Scripture Journaling at St. Michael
+DTSTART;TZID=America/New_York:20270218T190000
+DTEND;TZID=America/New_York:20270218T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+LOCATION:St. Michael\, 33 Elm St\, Fort Loramie\, OH 45845
+DESCRIPTION:Starting Feb 18\; five weeks\; register Monica Sowards 937-72
+ 6-7491.\nSource: Sacred Heart Bulletin\, Jan 3\, page 7. https://contain
+ er.parishesonline.com/bulletins/14/0900/20270103B.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-7-evea7d584-20261229@bulletin-to-calendar
+DTSTAMP:20261229T002747Z
+SUMMARY:Bible Timeline Session
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
-LOCATION:St. Mike's Place\, St. Michael\, 33 Elm St\, Fort Loramie\, OH 4
- 5845
-DESCRIPTION:First and third Tuesday sessions.\nListed on this weekday in 
- more than one week\, so shown weekly.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Sacred Heart Bulletin\, Dec 27\, page 6. https://
- container.parishesonline.com/bulletins/14/0900/20261227B.pdf\nUnofficial
- . Check the bulletin before you go.
+LOCATION:St. Mike's Place
+DESCRIPTION:Resumes\; 1st and 3rd Tuesdays\; through Apr 20.\nListed on t
+ his weekday in more than one week\, so shown weekly.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Sacred Heart Bulletin\, Jan 3\, pa
+ ge 7. https://container.parishesonline.com/bulletins/14/0900/20270103B.p
+ df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR
