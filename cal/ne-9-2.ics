@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-9-lit874ce5-20270105@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041904Z
 SUMMARY:Funeral Mass for Matthew Mitchell
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -38,7 +38,7 @@ DESCRIPTION:Time and church not printed.\nNo time printed.\nSource: Saint
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-eve8a57a3-20270108@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041904Z
 SUMMARY:Vineyard & Wheatland Rosary Ministry
 DTSTART;TZID=America/New_York:20270108T090000
 DTEND;TZID=America/New_York:20270108T100000
@@ -51,7 +51,7 @@ DESCRIPTION:Rosary outside facility\; moved to second Friday due to holid
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-fel76f219-20270111@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041904Z
 SUMMARY:Dayton Catholic Women's Club
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T190000
@@ -64,7 +64,7 @@ DESCRIPTION:Pink Ribbon Good presentation\; all members welcome.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-fel8fd8d9-20270113@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041904Z
 SUMMARY:St. Mary Council #14400 Meeting at St. Mary of the Assumption
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -77,7 +77,7 @@ DESCRIPTION:Follows 7:00 PM Mass.\nNo time printed.\nSource: Saint John P
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-eve145ae5-20270116@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041904Z
 SUMMARY:Bethany Brunch
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T120000
@@ -89,7 +89,7 @@ DESCRIPTION:Women ages 16-35\; RSVP online.\nSource: Saint John Paul II f
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-fel5110e3-20270116@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041904Z
 SUMMARY:Pint with the Knights
 DTSTART;TZID=America/New_York:20270116T160000
 DTEND;TZID=America/New_York:20270116T170000
@@ -101,7 +101,7 @@ DESCRIPTION:St. Mary Council #14400.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-eve32d9ee-20270206@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041904Z
 SUMMARY:Hearing God's Voice Workshop at St. Mary of the Assumption
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -114,7 +114,7 @@ DESCRIPTION:Jonna Schuster\; register at stjohnpaulii.org/hearing-gods-vo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-litaaef4d-20261231@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041904Z
 SUMMARY:New Year's Eve Mass at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -127,7 +127,7 @@ DESCRIPTION:Mass on New Year's Eve.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-lit604445-20270101@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041904Z
 SUMMARY:New Year's Day Mass at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -140,7 +140,7 @@ DESCRIPTION:Mass on New Year's Day.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041904Z
 SUMMARY:Manning High School Scholarship Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -151,8 +151,22 @@ DESCRIPTION:Apply at scholarship.kofc14400.org.\nNo time printed.\nSource
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NE-9-litf57221-20261231@bulletin-to-calendar
+DTSTAMP:20261229T041904Z
+SUMMARY:8:00 AM Mass Canceled at St. Mary of the Assumption
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T090000
+LOCATION:St. Mary of the Assumption\, 9579 Yankee Rd\, Springboro\, OH 45
+ 066
+DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: Saint John Pau
+ l II family bulletin\, Dec 27\, 2026\, page 2. https://container.parishe
+ sonline.com/bulletins/14/1793/20261227B.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-9-cona6f875-20270102@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041904Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20270102T144500
 DTEND;TZID=America/New_York:20270102T154500
@@ -166,7 +180,7 @@ DESCRIPTION:Also available by appointment.\nSource: Saint John Paul II fa
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-con60b426-20261230@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041904Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T183000

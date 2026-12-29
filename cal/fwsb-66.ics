@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-66-litbc1a37-20270101@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
-SUMMARY:Holy Day Mass (English) at St. Patrick
-DTSTART;TZID=America/New_York:20270101T043000
-DTEND;TZID=America/New_York:20270101T053000
-LOCATION:St. Patrick\, St. Patrick\, Ligonier\, OH
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Patrick\, Ligonier family bulletin\, Dec 27\, 20
- 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=ND
- 2sNrley5tO6%2Bw4yOVn9aheWV7xXeDXjPU%2B9DDRQAnF%2FwUHiO9%2F%2BU1AQGWzAKwQ
- l8vRMan7YbCxcEj6ThtBweq9OBaGJbU6iPpPzF0ZqPE%3D\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-66-litea3a01-20270101@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Holy Day Mass (Spanish) at St. Patrick
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
@@ -53,7 +39,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-you50bb4f-20270101@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Young Adults Trip to Columbus
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -67,7 +53,7 @@ DESCRIPTION:Jan 1-5\; 20\,000 Catholics\; pray for young adults.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-you8ca4db-20270110@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Catechism Classes Resume at St. Patrick
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -79,8 +65,36 @@ DESCRIPTION:Classes resume Sunday Jan 10.\nNo time printed.\nSource: St.
  OBaGJbU6iPpPzF0ZqPE%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:FWSB-66-lit6ca03c-20261231@bulletin-to-calendar
+DTSTAMP:20261229T041905Z
+SUMMARY:New Year's Eve Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Patrick\, St. Patrick\, Ligonier\, OH
+DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Patrick\, Ligonier family bulletin\, Dec 27\, 2026\, page 3. ht
+ tps://bulletins.discovermass.com/download.php?bulletin=ND2sNrley5tO6%2Bw
+ 4yOVn9aheWV7xXeDXjPU%2B9DDRQAnF%2FwUHiO9%2F%2BU1AQGWzAKwQl8vRMan7YbCxcEj
+ 6ThtBweq9OBaGJbU6iPpPzF0ZqPE%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-66-litc30bc9-20270101@bulletin-to-calendar
+DTSTAMP:20261229T041905Z
+SUMMARY:Mass (Check the Bulletin) at St. Patrick
+DTSTART;TZID=America/New_York:20270101T163000
+DTEND;TZID=America/New_York:20270101T173000
+LOCATION:St. Patrick\, St. Patrick\, Ligonier\, OH
+DESCRIPTION:The bulletin prints 4:30 AM\, which may mean 4:30 PM.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Patrick\, Ligonier
+  family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermas
+ s.com/download.php?bulletin=ND2sNrley5tO6%2Bw4yOVn9aheWV7xXeDXjPU%2B9DDR
+ QAnF%2FwUHiO9%2F%2BU1AQGWzAKwQl8vRMan7YbCxcEj6ThtBweq9OBaGJbU6iPpPzF0ZqP
+ E%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:FWSB-66-cona2efb8-20270102@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Confession at St. Patrick
 DTSTART;TZID=America/New_York:20270102T180000
 DTEND;TZID=America/New_York:20270102T182000
@@ -94,7 +108,7 @@ DESCRIPTION:30 min before 6:30 PM Mass.\nSource: St. Patrick\, Ligonier f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-concb7875-20270102@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Confession at St. Patrick
 DTSTART;TZID=America/New_York:20270102T073000
 DTEND;TZID=America/New_York:20270102T075000
@@ -108,7 +122,7 @@ DESCRIPTION:30 min before 8:00 AM Mass.\nSource: St. Patrick\, Ligonier f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-con8be459-20270103@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Confession at St. Patrick
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T102000
@@ -122,7 +136,7 @@ DESCRIPTION:30 min before 10:30 AM Mass.\nSource: St. Patrick\, Ligonier
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-cone954ac-20270103@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Confession at St. Patrick
 DTSTART;TZID=America/New_York:20270103T123000
 DTEND;TZID=America/New_York:20270103T125000
@@ -136,7 +150,7 @@ DESCRIPTION:30 min before 1:00 PM Mass.\nSource: St. Patrick\, Ligonier f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-cone854e8-20270103@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Confession at St. Patrick
 DTSTART;TZID=America/New_York:20270103T173000
 DTEND;TZID=America/New_York:20270103T175000
@@ -150,7 +164,7 @@ DESCRIPTION:30 min before 6:00 PM Mass.\nSource: St. Patrick\, Ligonier f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-conc09dc4-20261229@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Confession at St. Patrick
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T175000
@@ -164,7 +178,7 @@ DESCRIPTION:30 min before 6:00 PM Mass.\nSource: St. Patrick\, Ligonier f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-ado130998-20270102@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Adoration at St. Patrick
 DTSTART;TZID=America/New_York:20270102T173000
 DTEND;TZID=America/New_York:20270102T183000
@@ -178,7 +192,7 @@ DESCRIPTION:1 hour before 6:30 PM Mass.\nSource: St. Patrick\, Ligonier f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-ado3c73c3-20270102@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Adoration at St. Patrick
 DTSTART;TZID=America/New_York:20270102T070000
 DTEND;TZID=America/New_York:20270102T080000
@@ -192,7 +206,7 @@ DESCRIPTION:1 hour before 8:00 AM Mass.\nSource: St. Patrick\, Ligonier f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-adoee78fb-20270103@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Adoration at St. Patrick
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T103000
@@ -206,7 +220,7 @@ DESCRIPTION:1 hour before 10:30 AM Mass.\nSource: St. Patrick\, Ligonier
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-adod3666d-20270103@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Adoration at St. Patrick
 DTSTART;TZID=America/New_York:20270103T120000
 DTEND;TZID=America/New_York:20270103T130000
@@ -220,7 +234,7 @@ DESCRIPTION:1 hour before 1:00 PM Mass.\nSource: St. Patrick\, Ligonier f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-ado30b33d-20270103@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Adoration at St. Patrick
 DTSTART;TZID=America/New_York:20270103T170000
 DTEND;TZID=America/New_York:20270103T180000
@@ -234,7 +248,7 @@ DESCRIPTION:1 hour before 6:00 PM Mass.\nSource: St. Patrick\, Ligonier f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-adoc7894c-20261229@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Adoration at St. Patrick
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T180000
@@ -248,7 +262,7 @@ DESCRIPTION:1 hour before 6:00 PM Mass.\nSource: St. Patrick\, Ligonier f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-ado6dc15b-20261231@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Adoration at St. Patrick
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -262,7 +276,7 @@ DESCRIPTION:Thursday adoration.\nSource: St. Patrick\, Ligonier family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-66-ado5d3a79-20270101@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Nocturnal Adoration at St. Patrick
 DTSTART;TZID=America/New_York:20270101T200000
 DTEND;TZID=America/New_York:20270101T210000

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-66-eve9f50b3-20261230@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Directory Photo Appointments at St. Pius X
 DTSTART;TZID=America/New_York:20261230T093000
 DTEND;TZID=America/New_York:20261230T153000
@@ -39,7 +39,7 @@ DESCRIPTION:Universal Church Directories sittings.\nSource: St. Pius X fa
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-lit360c03-20261231@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Pius X
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -53,7 +53,7 @@ DESCRIPTION:Holy Day of Obligation vigil\; intention Dave Kaplan.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-dea802767-20261231@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Matching Gift Pledge Deadline at St. Pius X
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -66,7 +66,7 @@ DESCRIPTION:Pledges and gifts matched up to $2 million.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-litf0a5d6-20270101@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Mary\, Mother of God Mass at St. Pius X
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -80,7 +80,7 @@ DESCRIPTION:Holy Day of Obligation\; Special Intentions for the Sahm fami
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-dea2457a8-20270107@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Senior Fellowship Registration Deadline at St. Pius X
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -94,7 +94,7 @@ DESCRIPTION:Return form with check or cash\; no late reservations.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-fel0f88ba-20270110@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Village of Merici Charity Breakfast Buffet
 DTSTART;TZID=America/New_York:20270110T083000
 DTEND;TZID=America/New_York:20270110T123000
@@ -107,7 +107,7 @@ DESCRIPTION:Suggested donation $7-10 per person.\nSource: St. Pius X fami
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-lit475b30-20270110@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Sensory Friendly Mass
 DTSTART;TZID=America/New_York:20270110T143000
 DTEND;TZID=America/New_York:20270110T153000
@@ -121,7 +121,7 @@ DESCRIPTION:North Deanery Sensory Friendly Mass at St. Lawrence.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-fel3d9f99-20270112@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Senior Fellowship: Online Security & Community Safety at St. Pius
   X
 DTSTART;TZID=America/New_York:20270112T111500
@@ -136,7 +136,7 @@ DESCRIPTION:Mass 11:15\, lunch 11:45\, $17\, presenter Bryce Wolf.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-eve4cd343-20270123@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Sock Drive at St. Pius X
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -149,7 +149,7 @@ DESCRIPTION:Drop off socks in narthex\; also Jan 24.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-lita97846-20270214@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Sensory Friendly Mass at St. Pius X
 DTSTART;TZID=America/New_York:20270214T124500
 DTEND;TZID=America/New_York:20270214T134500
@@ -162,8 +162,22 @@ DESCRIPTION:North Deanery sensory-friendly Mass.\nEnd time not printed\,
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:IND-66-litba9705-20261231@bulletin-to-calendar
+DTSTAMP:20261229T041905Z
+SUMMARY:9:00 AM Mass Canceled at St. Pius X
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T100000
+LOCATION:St. Pius X\, St. Pius X\, Indianapolis\, OH
+DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Pius X fam
+ ily bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.co
+ m/download.php?bulletin=unYtiHYU1nSrN2lLdMuUQVM0%2FI%2BS3shbtf9MtzgLgxph
+ xGCsNO9IyiEG4KCTLgmflkyttnH%2B2%2B%2F1TwsSDo5lx1hq2Obe1H4UK8qs7WZvbWE%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:IND-66-con7b8cd4-20261230@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Confession at St. Pius X
 DTSTART;TZID=America/New_York:20261230T083000
 DTEND;TZID=America/New_York:20261230T085500
@@ -177,7 +191,7 @@ DESCRIPTION:Also by appointment.\nSource: St. Pius X family bulletin\, De
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-con53363f-20270102@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Confession at St. Pius X
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T164500
@@ -191,7 +205,7 @@ DESCRIPTION:Also by appointment.\nSource: St. Pius X family bulletin\, De
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-eved34e2c-20270104@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Directory Photo Appointments at St. Pius X
 DTSTART;TZID=America/New_York:20270104T130000
 DTEND;TZID=America/New_York:20270104T193000
@@ -207,7 +221,7 @@ DESCRIPTION:Universal Church Directories sittings.\nListed on this weekda
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-evefbd960-20261229@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Directory Photo Appointments at St. Pius X
 DTSTART;TZID=America/New_York:20261229T130000
 DTEND;TZID=America/New_York:20261229T193000
@@ -223,7 +237,7 @@ DESCRIPTION:Universal Church Directories sittings.\nListed on this weekda
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-eve6c6619-20261230@bulletin-to-calendar
-DTSTAMP:20261229T002747Z
+DTSTAMP:20261229T041905Z
 SUMMARY:Directory Photo Appointments at St. Pius X
 DTSTART;TZID=America/New_York:20261230T130000
 DTEND;TZID=America/New_York:20261230T190000
