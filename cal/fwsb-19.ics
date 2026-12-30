@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-19-lit1352b3-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T181923Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -39,7 +39,7 @@ DESCRIPTION:No 8:15 AM Mass Thu Dec 31.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-lit2d8e33-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T181923Z
 SUMMARY:Mary\, Mother of God Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -52,8 +52,22 @@ DESCRIPTION:Holy day\; parish office closed.\nEnd time not printed\, so i
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:FWSB-19-litba0248-20261231@bulletin-to-calendar
+DTSTAMP:20261230T181923Z
+SUMMARY:8:15 AM Mass Canceled at Sacred Heart
+DTSTART;TZID=America/New_York:20261231T081500
+DTEND;TZID=America/New_York:20261231T091500
+LOCATION:Sacred Heart\, Sacred Heart\, Warsaw\, IN
+DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Sacred Heart\, Warsaw famil
+ y bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/
+ download.php?bulletin=%2FFlYhUoPpTP8dXg9e0Tq%2BVnbtjt2KYB%2Fx0fvmcDlXNy%
+ 2BFNGOvB4gm64rA3fCg9dGO5CCdElxWcc2kLY%2B8tV1rHYvA%2F4acrstwqpTZu5A%2B6c%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:FWSB-19-con6eca24-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T181923Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20270103T073000
 DTEND;TZID=America/New_York:20270103T080000
@@ -67,7 +81,7 @@ DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-conda6272-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T181923Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20270105T073000
 DTEND;TZID=America/New_York:20270105T080000
@@ -81,7 +95,7 @@ DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-con1e5906-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T181923Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T073000
 DTEND;TZID=America/New_York:20261231T080000
@@ -95,7 +109,7 @@ DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-con30a8bc-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T181923Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -109,7 +123,7 @@ DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-con9e3922-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T181923Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T093000
@@ -123,7 +137,7 @@ DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-con51f605-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T181923Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T161500
@@ -137,7 +151,7 @@ DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-evefeb151-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T181923Z
 SUMMARY:Bible Study at Sacred Heart
 DTSTART;TZID=America/New_York:20270105T093000
 DTEND;TZID=America/New_York:20270105T103000
@@ -151,7 +165,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-ado1e4e33-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T181923Z
 SUMMARY:Overnight Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
