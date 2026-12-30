@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LEX-50-litff9699-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Misa de Año Nuevo\, Solemnidad de María at St. Patrick
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
@@ -38,7 +38,7 @@ DESCRIPTION:Volunteers needed\; sign up at back of church.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-50-evef06b79-20270106@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Reunión del Consejo Parroquial at St. Patrick
 DTSTART;TZID=America/New_York:20270106T174500
 DTEND;TZID=America/New_York:20270106T184500
@@ -50,11 +50,11 @@ DESCRIPTION:Parish council meeting.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-50-conf97e79-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confesión\, P. Rob at St. Patrick
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328
 LOCATION:St. Patrick\, St. Patrick\, Mt. Sterling\, KY
 DESCRIPTION:Before Wed 5pm Mass.\nNo time printed.\nSource: St. Patrick f
  amily bulletin\, Dec 27\, 2026\, page 1. https://www.stpatrickmtsterling
@@ -63,11 +63,11 @@ DESCRIPTION:Before Wed 5pm Mass.\nNo time printed.\nSource: St. Patrick f
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-50-con090def-20270103@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confesión\, P. Ben at St. Patrick
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328
 LOCATION:St. Patrick\, St. Patrick\, Mt. Sterling\, KY
 DESCRIPTION:Before Sunday Masses.\nNo time printed.\nSource: St. Patrick 
  family bulletin\, Dec 27\, 2026\, page 1. https://www.stpatrickmtsterlin
@@ -76,11 +76,11 @@ DESCRIPTION:Before Sunday Masses.\nNo time printed.\nSource: St. Patrick
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-50-conc50b53-20270103@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confesión\, P. Ben at St. Patrick
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270327
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328
 LOCATION:St. Patrick\, St. Patrick\, Mt. Sterling\, KY
 DESCRIPTION:After Sunday Mass.\nNo time printed.\nSource: St. Patrick fam
  ily bulletin\, Dec 27\, 2026\, page 1. https://www.stpatrickmtsterling.c

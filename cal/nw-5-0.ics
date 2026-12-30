@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-5-fel823eba-20270110@bulletin-to-calendar
-DTSTAMP:20261229T143026Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Coffee and Donuts at St. Louis
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -38,7 +38,7 @@ DESCRIPTION:After Mass\; Holy Name Sodality serving.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-evedd5055-20270112@bulletin-to-calendar
-DTSTAMP:20261229T143026Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Pastoral Council at St. Louis
 DTSTART;TZID=America/New_York:20270112T191500
 DTEND;TZID=America/New_York:20270112T201500
@@ -51,7 +51,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lit2232ce-20270115@bulletin-to-calendar
-DTSTAMP:20261229T143026Z
+DTSTAMP:20261230T135855Z
 SUMMARY:All-Night Vigil for Life Mass at St. Louis
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T200000
@@ -63,7 +63,7 @@ DESCRIPTION:Exposition continues through the night.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lit396136-20270116@bulletin-to-calendar
-DTSTAMP:20261229T143026Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Closing Service\, All-Night Vigil at St. Louis
 DTSTART;TZID=America/New_York:20270116T080000
 DTEND;TZID=America/New_York:20270116T090000
@@ -75,7 +75,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lit4117c0-20261231@bulletin-to-calendar
-DTSTAMP:20261229T143026Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Louis
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -87,7 +87,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-litf59e87-20261231@bulletin-to-calendar
-DTSTAMP:20261229T143026Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mass (Check the Bulletin) at St. Louis
 DTSTART;TZID=America/New_York:20261231T081500
 DTEND;TZID=America/New_York:20261231T091500
@@ -98,12 +98,12 @@ DESCRIPTION:Not on the parish's New Year's list. Check the bulletin.\nEnd
  b32628a4eb00.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-5-conea037f-20261229@bulletin-to-calendar
-DTSTAMP:20261229T143026Z
+UID:NW-5-conea037f-20270105@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Louis
-DTSTART;TZID=America/New_York:20261229T164500
-DTEND;TZID=America/New_York:20261229T174500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+DTSTART;TZID=America/New_York:20270105T164500
+DTEND;TZID=America/New_York:20270105T174500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329T045959Z
 LOCATION:St. Louis\, 15 E Star Rd\, North Star\, OH 45350
 DESCRIPTION:Printed for Jan 5\; benediction 5:45 p.m.\nSource: NWV family
   bulletin\, Jan 3\, 2027\, page 6. https://files.cdn-files-a.com/uploads
@@ -111,12 +111,12 @@ DESCRIPTION:Printed for Jan 5\; benediction 5:45 p.m.\nSource: NWV family
  e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-5-adoca1e20-20261229@bulletin-to-calendar
-DTSTAMP:20261229T143026Z
+UID:NW-5-adoca1e20-20270105@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
 SUMMARY:Adoration at St. Louis
-DTSTART;TZID=America/New_York:20261229T083000
-DTEND;TZID=America/New_York:20261229T174500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+DTSTART;TZID=America/New_York:20270105T083000
+DTEND;TZID=America/New_York:20270105T174500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329T045959Z
 LOCATION:St. Louis\, 15 E Star Rd\, North Star\, OH 45350
 DESCRIPTION:Benediction 5:45 p.m.\nSource: NWV family bulletin\, Jan 3\, 
  2027\, page 6. https://files.cdn-files-a.com/uploads/10753125/normal_6b3
@@ -124,11 +124,11 @@ DESCRIPTION:Benediction 5:45 p.m.\nSource: NWV family bulletin\, Jan 3\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-conb63ad9-20270103@bulletin-to-calendar
-DTSTAMP:20261229T143026Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Louis
 DTSTART;TZID=America/New_York:20270103T073000
 DTEND;TZID=America/New_York:20270103T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329T045959Z
 LOCATION:St. Louis\, 15 E Star Rd\, North Star\, OH 45350
 DESCRIPTION:Before 8:30 a.m. Mass.\nStart time worked out from the Mass t
  ime printed.\nSource: NWV family bulletin\, Jan 3\, 2027\, page 6. https

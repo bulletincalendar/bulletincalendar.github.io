@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-28-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Catholic Service Appeal Payment Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -39,11 +39,11 @@ DESCRIPTION:All CSA payments due before Dec 31\, 2026.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-felde9663-20270110@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Coffee and Donuts at St. Martin of Tours Mission
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270327
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270328
 LOCATION:St. Martin of Tours Mission\, St. Martin of Tours Mission\, LaCr
  osse\, IN
 DESCRIPTION:Hosted by Parishioners of St. Martin.\nNo time printed.\nSour
@@ -54,11 +54,11 @@ DESCRIPTION:Hosted by Parishioners of St. Martin.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-eve4580cf-20270119@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Bowls of Plenty
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270327
+RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270328
 LOCATION:Sacred Heart Family of Parishes
 DESCRIPTION:No meal January or February.\nNo time printed.\nSource: Sacre
  d Heart family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.disc
@@ -68,11 +68,11 @@ DESCRIPTION:No meal January or February.\nNo time printed.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-dea1537c7-20270104@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/Chicago:20270104T120000
 DTEND;TZID=America/Chicago:20270104T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270329T055959Z
 LOCATION:Sacred Heart Family of Parishes
 DESCRIPTION:Bulletin information due Monday noon.\nSource: Sacred Heart f
  amily bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.

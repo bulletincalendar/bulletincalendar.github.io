@@ -24,45 +24,103 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-172-evea7c840-20270123@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Slovenska Pristava's Pristavska Noč 2027
-DTSTART;TZID=America/New_York:20270123T173000
-DTEND;TZID=America/New_York:20270123T183000
-LOCATION:Slovenian National Home\, St. Clair Ave.
-DESCRIPTION:Reservations required\; $65 per person.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Vitus in Cleveland family bullet
- in\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download
- .php?bulletin=fz1hpDjUXjeXbCG179iMp%2BBdg6abHRNcBrF5hj%2FEnCxuTDsG94FAte
- zOLqhHVWGvGAXpVLRaI8Fwf5EUjH3IBa4fuaO76NR3qGkcsdAqOrt4OdPcs1ODF0DmCf1cNG
- dd\nUnofficial. Check the bulletin before you go.
+UID:CLE-172-litb11e29-20261231@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Vitus in Cleveland
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Vitus in Cleveland\, St. Vitus in Cleveland\, Cleveland\, OH
+DESCRIPTION:Vigil Mass in church.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Vitus in Cleveland family bulletin\, Dec 27\, 2026
+ \, page 2. https://bulletins.discovermass.com/download.php?bulletin=ks0S
+ CdyTLo%2BFKL0v1%2BNTY0grgL3mQMUb3VY7gjeFM71YMtZz4sapMNTYI7%2FQ76nbZRiyAq
+ Igw13DT1qM8qzYWGad7ic6K%2BeP887E1SS1BSLEPpCr4XS7QaaSXAvfMert\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-172-litb640b9-20270101@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Mary\, Mother of God Mass at St. Vitus in Cleveland
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Vitus in Cleveland\, St. Vitus in Cleveland\, Cleveland\, OH
+DESCRIPTION:All-parish Mass.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Vitus in Cleveland family bulletin\, Dec 27\, 2026\, pa
+ ge 2. https://bulletins.discovermass.com/download.php?bulletin=ks0SCdyTL
+ o%2BFKL0v1%2BNTY0grgL3mQMUb3VY7gjeFM71YMtZz4sapMNTYI7%2FQ76nbZRiyAqIgw13
+ DT1qM8qzYWGad7ic6K%2BeP887E1SS1BSLEPpCr4XS7QaaSXAvfMert\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-172-litd1fc42-20270101@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Mass at St. Vitus in Cleveland
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Village Chapel\, St. Vitus in Cleveland\, St. Vitus in Cleveland
+ \, Cleveland\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
+ itus in Cleveland family bulletin\, Dec 27\, 2026\, page 2. https://bull
+ etins.discovermass.com/download.php?bulletin=ks0SCdyTLo%2BFKL0v1%2BNTY0g
+ rgL3mQMUb3VY7gjeFM71YMtZz4sapMNTYI7%2FQ76nbZRiyAqIgw13DT1qM8qzYWGad7ic6K
+ %2BeP887E1SS1BSLEPpCr4XS7QaaSXAvfMert\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-172-lit116a64-20270104@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Epiphany Holy Water Blessing at St. Vitus in Cleveland
+DTSTART;TZID=America/New_York:20270104T184500
+DTEND;TZID=America/New_York:20270104T194500
+LOCATION:St. Vitus in Cleveland\, St. Vitus in Cleveland\, Cleveland\, OH
+DESCRIPTION:Commemorates Baptism of Jesus\; then Holy Hour.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Vitus in Cleveland famil
+ y bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/
+ download.php?bulletin=ks0SCdyTLo%2BFKL0v1%2BNTY0grgL3mQMUb3VY7gjeFM71YMt
+ Zz4sapMNTYI7%2FQ76nbZRiyAqIgw13DT1qM8qzYWGad7ic6K%2BeP887E1SS1BSLEPpCr4X
+ S7QaaSXAvfMert\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-172-you7c8e4c-20270104@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:St. Vitus Young Adult Holy Hour at St. Vitus in Cleveland
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+LOCATION:St. Vitus in Cleveland\, St. Vitus in Cleveland\, Cleveland\, OH
+DESCRIPTION:Prayer and adoration of Blessed Sacrament\; west side entranc
+ e.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Vitus in
+  Cleveland family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.d
+ iscovermass.com/download.php?bulletin=ks0SCdyTLo%2BFKL0v1%2BNTY0grgL3mQM
+ Ub3VY7gjeFM71YMtZz4sapMNTYI7%2FQ76nbZRiyAqIgw13DT1qM8qzYWGad7ic6K%2BeP88
+ 7E1SS1BSLEPpCr4XS7QaaSXAvfMert\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-172-con5b8270-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Vitus in Cleveland
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
 LOCATION:St. Vitus in Cleveland\, St. Vitus in Cleveland\, Cleveland\, OH
-DESCRIPTION:Regular weekly confessions.\nSource: St. Vitus in Cleveland f
- amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.
- com/download.php?bulletin=fz1hpDjUXjeXbCG179iMp%2BBdg6abHRNcBrF5hj%2FEnC
- xuTDsG94FAtezOLqhHVWGvGAXpVLRaI8Fwf5EUjH3IBa4fuaO76NR3qGkcsdAqOrt4OdPcs1
- ODF0DmCf1cNGdd\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Regular Saturday confession.\nSource: St. Vitus in Cleveland 
+ family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass
+ .com/download.php?bulletin=ks0SCdyTLo%2BFKL0v1%2BNTY0grgL3mQMUb3VY7gjeFM
+ 71YMtZz4sapMNTYI7%2FQ76nbZRiyAqIgw13DT1qM8qzYWGad7ic6K%2BeP887E1SS1BSLEP
+ pCr4XS7QaaSXAvfMert\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-172-con3f5add-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Vitus in Cleveland
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329T045959Z
 LOCATION:St. Vitus in Cleveland\, St. Vitus in Cleveland\, Cleveland\, OH
-DESCRIPTION:Regular weekly confessions.\nSource: St. Vitus in Cleveland f
- amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.
- com/download.php?bulletin=fz1hpDjUXjeXbCG179iMp%2BBdg6abHRNcBrF5hj%2FEnC
- xuTDsG94FAtezOLqhHVWGvGAXpVLRaI8Fwf5EUjH3IBa4fuaO76NR3qGkcsdAqOrt4OdPcs1
- ODF0DmCf1cNGdd\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Regular Sunday confession.\nSource: St. Vitus in Cleveland fa
+ mily bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.c
+ om/download.php?bulletin=ks0SCdyTLo%2BFKL0v1%2BNTY0grgL3mQMUb3VY7gjeFM71
+ YMtZz4sapMNTYI7%2FQ76nbZRiyAqIgw13DT1qM8qzYWGad7ic6K%2BeP887E1SS1BSLEPpC
+ r4XS7QaaSXAvfMert\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

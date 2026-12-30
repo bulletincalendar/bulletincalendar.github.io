@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-15-lite5bf22-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:New Year's Eve Mass at St. Brendan
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -39,7 +39,7 @@ DESCRIPTION:Mary\, the Holy Mother of God\; intention Lawrence and Rhoda
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-15-litf48bfc-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:New Year's Day Mass at St. Brendan
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -53,7 +53,7 @@ DESCRIPTION:Mary\, the Holy Mother of God\; intention B.J. Burch.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-15-eve3c9541-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Altar Flower Sign-Ups Begin at St. Brendan
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -68,7 +68,7 @@ DESCRIPTION:Circle "in memory of" or "in honor of" when signing.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-15-lit86500c-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:9:30 AM Mass Canceled at St. Brendan
 DTSTART;TZID=America/New_York:20261231T093000
 DTEND;TZID=America/New_York:20261231T103000
@@ -82,11 +82,11 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-15-cona01a92-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Brendan
 DTSTART;TZID=America/New_York:20270102T161500
 DTEND;TZID=America/New_York:20270102T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
 LOCATION:St. Brendan\, St. Brendan\, Elkins\, WV
 DESCRIPTION:Or by appointment.\nSource: St. Brendan family bulletin\, Dec
   27\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bul
@@ -96,11 +96,11 @@ DESCRIPTION:Or by appointment.\nSource: St. Brendan family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-15-adoe1009d-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Morning Rosary and Eucharistic Adoration at St. Brendan
 DTSTART;TZID=America/New_York:20261230T084500
 DTEND;TZID=America/New_York:20261230T094500
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR;UNTIL=20270329T045959Z
 LOCATION:Eucharistic Chapel\, St. Brendan\, St. Brendan\, Elkins\, WV
 DESCRIPTION:Rosary\, quiet prayer\, adoration\; before 9:30 am Mass.\nEnd
   time not printed\, so it is set to 1 hour.\nSource: St. Brendan family 
@@ -111,11 +111,11 @@ DESCRIPTION:Rosary\, quiet prayer\, adoration\; before 9:30 am Mass.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-15-evec5134c-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Scripture Study Group at St. Brendan
 DTSTART;TZID=America/New_York:20261231T133000
 DTEND;TZID=America/New_York:20261231T143000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270329T045959Z
 LOCATION:Conference Room Behind Parish Office\, St. Brendan\, St. Brendan
  \, Elkins\, WV
 DESCRIPTION:Studies upcoming weekend Scriptures\; all welcome.\nEnd time 
@@ -127,11 +127,11 @@ DESCRIPTION:Studies upcoming weekend Scriptures\; all welcome.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-15-evea5da2e-20270114@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Parish Grief Support Group at St. Brendan
 DTSTART;TZID=America/New_York:20270114T120000
 DTEND;TZID=America/New_York:20270114T130000
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270329T045959Z
 LOCATION:St. Brendan\, St. Brendan\, Elkins\, WV
 DESCRIPTION:Light lunch provided\; next meeting Jan 14 (printed as 2026).
  \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Brendan fa

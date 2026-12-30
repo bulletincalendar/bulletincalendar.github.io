@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-3-evee0e6fd-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:Intercessory Prayer at Guardian Angels
-DTSTART;TZID=America/New_York:20261229T170000
-DTEND;TZID=America/New_York:20261229T180000
-LOCATION:Church\, Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 
- 45230
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
- regory the Great family bulletin\, Dec 27\, 2026\, page 12. https://bull
- etins.discovermass.com/download.php?bulletin=86AcKTA4zppGub6jKURtTbXgjiW
- dVaU%2FhBsRzJw9HeyZdsyf%2BPAdvvquQjOE5fCpDJWVyJNfEKjXoQRYzcdQU07GFpRN3Ie
- SljNEQWluShk%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-3-eve36e4fd-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Legion of Mary at Guardian Angels
 DTSTART;TZID=America/New_York:20261230T140000
 DTEND;TZID=America/New_York:20261230T150000
@@ -53,7 +39,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-litcf1e83-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Vigil Mass at Guardian Angels
 DTSTART;TZID=America/New_York:20261231T153000
 DTEND;TZID=America/New_York:20261231T163000
@@ -67,7 +53,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Donation Deadline for 2026 Tax Year
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -81,7 +67,7 @@ DESCRIPTION:Postmarked or received by church office Dec 31.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-dea6744be-20270107@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Registration Deadline for Union Terminal Tour
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -94,7 +80,7 @@ DESCRIPTION:Call (513) 232-4009 by Jan 7.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-you6de10d-20270111@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Young Men's Faith & Fellowship at Guardian Angels
 DTSTART;TZID=America/New_York:20270111T200000
 DTEND;TZID=America/New_York:20270111T210000
@@ -108,7 +94,7 @@ DESCRIPTION:Topic: The Cornerstone.\nSource: St. Gregory the Great family
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-youd277db-20270114@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Young Women's Faith & Fellowship at Guardian Angels
 DTSTART;TZID=America/New_York:20270114T201500
 DTEND;TZID=America/New_York:20270114T211500
@@ -122,7 +108,7 @@ DESCRIPTION:Source: St. Gregory the Great family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-evee6b4b5-20270121@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Union Terminal Rotunda Tour
 DTSTART;TZID=America/New_York:20270121T110000
 DTEND;TZID=America/New_York:20270121T123000
@@ -135,7 +121,7 @@ DESCRIPTION:Free SGG 60+ tour\; limited to 40 people.\nSource: St. Gregor
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-eveca74fc-20270218@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Reflect Synod Town Hall at Guardian Angels
 DTSTART;TZID=America/New_York:20270218T190000
 DTEND;TZID=America/New_York:20270218T200000
@@ -150,7 +136,7 @@ DESCRIPTION:Parish synodal conversation.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-lit5fb877-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:7:30 AM Mass Canceled at Guardian Angels
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T083000
@@ -164,11 +150,11 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-con31558a-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at Guardian Angels
 DTSTART;TZID=America/New_York:20270102T140000
 DTEND;TZID=America/New_York:20270102T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
 LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
 DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
  ily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.co
@@ -178,11 +164,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-ado634e02-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Adoration at Guardian Angels
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270329T045959Z
 LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
 DESCRIPTION:Regular weekly adoration.\nSource: St. Gregory the Great fami
  ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
@@ -192,11 +178,11 @@ DESCRIPTION:Regular weekly adoration.\nSource: St. Gregory the Great fami
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-ado0e6583-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Adoration at Guardian Angels
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T200000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270329T045959Z
 LOCATION:Guardian Angels\, 6539 Beechmont Ave\, Cincinnati\, OH 45230
 DESCRIPTION:First Friday adoration.\nSource: St. Gregory the Great family
   bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/d

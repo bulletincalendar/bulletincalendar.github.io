@@ -25,30 +25,44 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-2-eve7e452b-20270119@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:Mary Series with Dr. Brant Pitre at St. Benignus
+DTSTAMP:20261230T135855Z
+SUMMARY:Marian Series: Why Is Mary So Important? at St. Benignus
 DTSTART;TZID=America/New_York:20270119T180000
 DTEND;TZID=America/New_York:20270119T190000
 LOCATION:Religious Ed. Building\, St. Benignus\, 204 S 2nd St\, Greenfiel
  d\, OH 45123
-DESCRIPTION:8-part series\, session 1 of 8.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: Our Lady of the Hills family bulletin\, Dec 
- 27\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bull
- etin=jtpcSLD8GglQS977r%2FMq9bCfxQhMZWYEliZ8D2RtNcAsVrA%2BDmE8azxkJpMPcmc
- W4JFbyycyIi2Vcjo4BxEpgr00Bufel7rV24vpEpl9vxA%3D\nUnofficial. Check the b
- ulletin before you go.
+DESCRIPTION:8-part series with Dr. Brant Pires.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Our Lady of the Hills family bulletin\, 
+ Jan 3\, 2027\, page 5. https://bulletins.discovermass.com/download.php?b
+ ulletin=4PsVMghzC6qaQjm1Ggb%2Bs66OOuic9niJekQcS%2Fe6MlX%2BpcxkGUHWSJ%2Bw
+ wgks1ja%2FboLV7Ckj%2Fe6UQGcBgAPZzyBx474%2BMxKw6VFPjZRTQ0g%3D\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-eve60d3c8-20270126@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Catholic Charities Food Distribution
 DTSTART;TZID=America/New_York:20270126T110000
 DTEND;TZID=America/New_York:20270126T130000
+LOCATION:Adams County Fairgrounds
+DESCRIPTION:Volunteers welcome.\nSource: Our Lady of the Hills family bul
+ letin\, Jan 3\, 2027\, page 7. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=4PsVMghzC6qaQjm1Ggb%2Bs66OOuic9niJekQcS%2Fe6MlX%2BpcxkGU
+ HWSJ%2Bwwgks1ja%2FboLV7Ckj%2Fe6UQGcBgAPZzyBx474%2BMxKw6VFPjZRTQ0g%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-2-dea1537c7-20270104@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Bulletin Deadline
+DTSTART;TZID=America/New_York:20270104T120000
+DTEND;TZID=America/New_York:20270104T121500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270329T045959Z
 LOCATION:Our Lady of the Hills Family of Parishes
-DESCRIPTION:Adams County Fairgrounds\; volunteers welcome.\nSource: Our L
- ady of the Hills family bulletin\, Dec 27\, 2026\, page 7. https://bulle
- tins.discovermass.com/download.php?bulletin=jtpcSLD8GglQS977r%2FMq9bCfxQ
- hMZWYEliZ8D2RtNcAsVrA%2BDmE8azxkJpMPcmcW4JFbyycyIi2Vcjo4BxEpgr00Bufel7rV
- 24vpEpl9vxA%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Submit to karnold@ourladyofthehillsoh.com.\nSource: Our Lady 
+ of the Hills family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.
+ discovermass.com/download.php?bulletin=4PsVMghzC6qaQjm1Ggb%2Bs66OOuic9ni
+ JekQcS%2Fe6MlX%2BpcxkGUHWSJ%2Bwwgks1ja%2FboLV7Ckj%2Fe6UQGcBgAPZzyBx474%2
+ BMxKw6VFPjZRTQ0g%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

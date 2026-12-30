@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-54-ado700e8d-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:Tuesday Adoration at St. Gabriel
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-LOCATION:St. Gabriel\, St. Gabriel\, Connersville\, IN
-DESCRIPTION:Mass schedule lists 8:30am Mass/Confessions canceled.\nNo tim
- e printed.\nSource: St. Bridget family bulletin\, Dec 27\, 2026\, page 4
- . https://bulletins.discovermass.com/download.php?bulletin=saZMk%2FTZkGA
- fCTXETY4LnR33HPw729wrmFFnAvfUFZisJ9kdy%2F%2BSn833lcmuGAMMmz0YDL9EP3QImRX
- fiUSIhqnUNcbDJWuafMaNK%2ByOqyA%3D\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-54-lit015fa3-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass at St. Gabriel
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -53,7 +39,7 @@ DESCRIPTION:Holy Day of Obligation\; St. Bridget 8:00am canceled.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-you2c032d-20270120@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Youth Group Meeting at St. Gabriel
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T193000
@@ -66,7 +52,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-you1c1464-20270220@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Youth Group Meeting at St. Gabriel
 DTSTART;TZID=America/New_York:20270220T183000
 DTEND;TZID=America/New_York:20270220T193000
@@ -79,11 +65,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-eve94f219-20270124@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Community Meal Serving at St. Gabriel
 DTSTART;TZID=America/New_York:20270124T160000
 DTEND;TZID=America/New_York:20270124T180000
-RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270329T045959Z
 LOCATION:Presbyterian Church\, St. Gabriel\, St. Gabriel\, Connersville\,
   IN
 DESCRIPTION:Serving 5:00pm\; contact Lisa Amrhein 765-265-3348.\nSource: 
@@ -94,11 +80,11 @@ DESCRIPTION:Serving 5:00pm\; contact Lisa Amrhein 765-265-3348.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-con298a77-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Gabriel
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T103000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
 EXDATE;TZID=America/New_York:20261226T090000
 LOCATION:St. Gabriel\, St. Gabriel\, Connersville\, IN
 DESCRIPTION:Canceled Dec 26.\nSource: St. Bridget family bulletin\, Dec 2

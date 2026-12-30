@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-69-eve77e94a-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:AA Meeting at St. Augustine
-DTSTART;TZID=America/New_York:20261229T093000
-DTEND;TZID=America/New_York:20261229T103000
-LOCATION:Walsh Hall\, St. Augustine\, St. Augustine\, Cleveland\, OH
-DESCRIPTION:Alcoholics Anonymous meeting this week.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Augustine\, Cleveland family bul
- letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
- letins/14/1900/20261227B.pdf\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-69-fele77b72-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Links at St. Augustine
 DTSTART;TZID=America/New_York:20261230T150000
 DTEND;TZID=America/New_York:20261230T160000
@@ -51,7 +38,7 @@ DESCRIPTION:Links West mental health ministry gathering.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-69-litd5659b-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Rosary at St. Augustine
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
@@ -63,7 +50,7 @@ DESCRIPTION:Rosary in church this week.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-69-eveb2b292-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:AA Meeting at St. Augustine
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
@@ -76,7 +63,7 @@ DESCRIPTION:Alcoholics Anonymous meeting this week.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-69-eve6010f4-20261230@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Signing Hands at St. Augustine
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000
@@ -88,7 +75,7 @@ DESCRIPTION:Listed for this evening.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-69-lit35499e-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Augustine
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -100,7 +87,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-69-eved3ec1d-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:AA Meeting at St. Augustine
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -113,7 +100,7 @@ DESCRIPTION:Alcoholics Anonymous meeting this week.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-69-lit0b91b5-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass at St. Augustine
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -125,7 +112,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-69-lit6ffaac-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Rosary at St. Augustine
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T090000
@@ -137,7 +124,7 @@ DESCRIPTION:Rosary before 8:30 am Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-69-evec11354-20270103@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Community Cupboard and Closet at St. Augustine
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T150000
@@ -149,7 +136,7 @@ DESCRIPTION:Open 11:00 am to 3:00 pm.\nSource: St. Augustine\, Cleveland
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-69-eve1fa7ed-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Spirit of Life Dancers Holiday Program at St. Augustine
 DTSTART;TZID=America/New_York:20270109T173000
 DTEND;TZID=America/New_York:20270109T183000
@@ -161,7 +148,7 @@ DESCRIPTION:Holiday program\, all are welcome.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-69-eve4945c9-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Presentation on the Byzantine Rite at St. Augustine
 DTSTART;TZID=America/New_York:20270110T123000
 DTEND;TZID=America/New_York:20270110T133000
@@ -174,11 +161,11 @@ DESCRIPTION:Follows 11:00 am Mass\; all are welcome.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-69-con9b5e48-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Augustine
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
 LOCATION:Church\, St. Augustine\, St. Augustine\, Cleveland\, OH
 DESCRIPTION:Or by appointment.\nSource: St. Augustine\, Cleveland family 
  bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline.com/

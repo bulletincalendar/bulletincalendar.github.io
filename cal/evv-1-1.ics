@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:EVV-1-con3ebdcd-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:Confession at St. Rupert
-DTSTART;TZID=America/Chicago:20261229T170000
-DTEND;TZID=America/Chicago:20261229T173000
-LOCATION:St. Rupert\, St. Rupert\, Newburgh\, IN
-DESCRIPTION:Before 6:00 Mass.\nStart time worked out from the Mass time p
- rinted.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St.
-  Clement family bulletin\, Dec 27\, 2026\, page 5. https://container.par
- ishesonline.com/bulletins/01/0743/20261227B.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-1-eve0f6b47-20270109@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Men's Club Dinner & Reverse Draw
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -50,7 +37,7 @@ DESCRIPTION:Tickets $25 at weekend Masses or from Men's Club member.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-1-eve4f6103-20270212@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Lenten Auction First Night
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -61,12 +48,12 @@ DESCRIPTION:Weekly Lenten auctions begin\; donations to parish office.\nN
  pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-1-ado2206ad-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+UID:EVV-1-ado2206ad-20270105@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
 SUMMARY:Adoration at St. Rupert
-DTSTART;TZID=America/Chicago:20261229T170000
-DTEND;TZID=America/Chicago:20261229T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T055959Z
+DTSTART;TZID=America/Chicago:20270105T170000
+DTEND;TZID=America/Chicago:20270105T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329T055959Z
 LOCATION:St. Rupert\, St. Rupert\, Newburgh\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
  lement family bulletin\, Dec 27\, 2026\, page 1. https://container.paris
@@ -75,7 +62,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-1-conacd3cd-20270103@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Rupert
 DTSTART;TZID=America/Chicago:20270103T070000
 DTEND;TZID=America/Chicago:20270103T073000

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LEX-25-lit9cff4c-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Solemnity of Mary\, Mother of God: New Year's Eve Vigil Mass at S
  s. Peter and Paul
 DTSTART;TZID=America/New_York:20261231T183000
@@ -40,7 +40,7 @@ DESCRIPTION:Holy-day Mass replaces normal daily Mass.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-litae3fbf-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Solemnity of Mary\, Mother of God: New Year's Day Mass at Ss. Pet
  er and Paul
 DTSTART;TZID=America/New_York:20270101T100000
@@ -55,7 +55,7 @@ DESCRIPTION:Holy-day Mass replaces normal daily Mass.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-eveaa2ea2-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Homeless Outreach Meals at Ss. Peter and Paul
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T110000
@@ -70,7 +70,7 @@ DESCRIPTION:Homeless outreach meals.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-eve3c78ea-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Prison Ministry
 DTSTART;TZID=America/New_York:20261231T130000
 DTEND;TZID=America/New_York:20261231T140000
@@ -84,7 +84,7 @@ DESCRIPTION:Prison ministry at North Point.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-eve0f4e75-20270123@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Soups-On-Us at Ss. Peter and Paul
 DTSTART;TZID=America/New_York:20270123T070000
 DTEND;TZID=America/New_York:20270123T110000
@@ -97,7 +97,7 @@ DESCRIPTION:Come any time\; no sign-up needed.\nSource: Ss. Peter and Pau
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-litd23a57-20270210@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Ash Wednesday at Ss. Peter and Paul
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -110,7 +110,7 @@ DESCRIPTION:Times not printed.\nNo time printed.\nSource: Ss. Peter and P
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-eve95dd24-20270212@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:First Fish Fry and Kitchen Grand Opening at Ss. Peter and Paul
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -125,11 +125,11 @@ DESCRIPTION:Kitchen remodel target completion Feb 5.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-conf8aeb1-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at Ss. Peter and Paul
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
 LOCATION:Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\, KY
 DESCRIPTION:Or by appointment.\nSource: Ss. Peter and Paul family bulleti
  n\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.
@@ -138,12 +138,12 @@ DESCRIPTION:Or by appointment.\nSource: Ss. Peter and Paul family bulleti
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-25-eve4417b9-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+UID:LEX-25-eve4417b9-20270105@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
 SUMMARY:Women's Faith: Sharing & Scripture at Ss. Peter and Paul
-DTSTART;TZID=America/New_York:20261229T103000
-DTEND;TZID=America/New_York:20261229T113000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+DTSTART;TZID=America/New_York:20270105T103000
+DTEND;TZID=America/New_York:20270105T113000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329T045959Z
 LOCATION:Catholic Center Room 201\, Ss. Peter and Paul\, Ss. Peter and Pa
  ul\, Danville\, KY
 DESCRIPTION:Studying Wild Goose with Fr. Dave Piconka.\nEnd time not prin
@@ -155,11 +155,11 @@ DESCRIPTION:Studying Wild Goose with Fr. Dave Piconka.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-youffed57-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Young Adult Group at Ss. Peter and Paul
 DTSTART;TZID=America/New_York:20261230T093000
 DTEND;TZID=America/New_York:20261230T123000
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR,SA;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR,SA;UNTIL=20270329T045959Z
 LOCATION:Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\, KY
 DESCRIPTION:Open Wednesday through Saturday\; connect via Flock Note.\nSo
  urce: Ss. Peter and Paul family bulletin\, Dec 27\, 2026\, page 7. https
@@ -170,12 +170,12 @@ DESCRIPTION:Open Wednesday through Saturday\; connect via Flock Note.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-eved162e9-20270103@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Order of Christian Initiation of Adults (OCIA) at Ss. Peter and P
  aul
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329T045959Z
 LOCATION:Grotto\, Catholic Center\, Ss. Peter and Paul\, Ss. Peter and Pa
  ul\, Danville\, KY
 DESCRIPTION:Contact Deacon Jeremy Watson.\nSource: Ss. Peter and Paul fam
@@ -186,11 +186,11 @@ DESCRIPTION:Contact Deacon Jeremy Watson.\nSource: Ss. Peter and Paul fam
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-eveff1505-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Soup Kitchen & Homeless Outreach Ministry at Ss. Peter and Paul
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270329T045959Z
 LOCATION:Undercroft\, Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\
  , KY
 DESCRIPTION:Contact Cliff Dunne.\nSource: Ss. Peter and Paul family bulle
@@ -201,11 +201,11 @@ DESCRIPTION:Contact Cliff Dunne.\nSource: Ss. Peter and Paul family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-evede0bfe-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Prayer Shawl Ministry at Ss. Peter and Paul
 DTSTART;TZID=America/New_York:20261230T130000
 DTEND;TZID=America/New_York:20261230T140000
-RRULE:FREQ=MONTHLY;BYDAY=-1WE;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=-1WE;UNTIL=20270329T045959Z
 LOCATION:Undercroft\, Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\
  , KY
 DESCRIPTION:Next meeting Wed 27 Jan\; yarn available.\nEnd time not print

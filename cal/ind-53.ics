@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-53-litf02280-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:No Weekday Mass
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-LOCATION:St. Elizabeth Church
-DESCRIPTION:No weekday Mass.\nNo time printed.\nSource: St. Anne family b
- ulletin\, Dec 27\, 2026\, page 2. https://www.sa-se.org/_files/ugd/9a5ef
- a_5969de9bca3b4c9a9c5b2d2292258770.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-53-lit568053-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:No Weekday Mass at St. Anne
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -49,7 +37,7 @@ DESCRIPTION:No weekday Mass.\nNo time printed.\nSource: St. Anne family b
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-53-lit2afca6-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:No Weekday Mass at St. Anne
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -61,7 +49,7 @@ DESCRIPTION:No weekday Mass.\nNo time printed.\nSource: St. Anne family b
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-53-lit6ce0fd-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -73,7 +61,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-53-litf5d688-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass at St. Anne
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -85,7 +73,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-53-eve0f6b47-20270109@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Saturday Lessons
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -96,12 +84,12 @@ DESCRIPTION:Beginning Jan 9\; with Bible & Beer for Men.\nNo time printed
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-53-con00a307-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+UID:IND-53-con00a307-20270105@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
 SUMMARY:Holy Hour and Confession
-DTSTART;TZID=America/New_York:20261229T163000
-DTEND;TZID=America/New_York:20261229T171500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+DTSTART;TZID=America/New_York:20270105T163000
+DTEND;TZID=America/New_York:20270105T171500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329T045959Z
 LOCATION:St. Elizabeth Church
 DESCRIPTION:Also available by appointment.\nSource: St. Anne family bulle
  tin\, Dec 27\, 2026\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_59
@@ -110,11 +98,11 @@ DESCRIPTION:Also available by appointment.\nSource: St. Anne family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-53-con4f3001-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Holy Hour and Confession at St. Anne
 DTSTART;TZID=America/New_York:20261230T163000
 DTEND;TZID=America/New_York:20261230T171500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270329T045959Z
 LOCATION:St. Anne\, St. Anne\, New Castle\, IN
 DESCRIPTION:Also available by appointment.\nSource: St. Anne family bulle
  tin\, Dec 27\, 2026\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_59
@@ -123,11 +111,11 @@ DESCRIPTION:Also available by appointment.\nSource: St. Anne family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-53-con7d8b67-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Holy Hour and Confession at St. Anne
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T113000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270329T045959Z
 LOCATION:St. Anne\, St. Anne\, New Castle\, IN
 DESCRIPTION:First Fridays\; Sacred Heart devotion.\nEnd time not printed\
  , so it is set to 30 minutes.\nSource: St. Anne family bulletin\, Dec 27
@@ -136,11 +124,11 @@ DESCRIPTION:First Fridays\; Sacred Heart devotion.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-53-litd03f63-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Holy Mass and Devotion at St. Anne
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270329T045959Z
 LOCATION:St. Anne\, St. Anne\, New Castle\, IN
 DESCRIPTION:First Fridays\; Sacred Heart devotion.\nEnd time not printed\
  , so it is set to 1 hour.\nSource: St. Anne family bulletin\, Dec 27\, 2

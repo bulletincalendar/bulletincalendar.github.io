@@ -24,8 +24,69 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:CLE-97-eve0207d2-20261231@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Epiphany Kits Available at St. Frances Xavier Cabrini
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Vestibule\, St. Frances Xavier Cabrini\, St. Frances Xavier Cabr
+ ini\, Lorain\, OH
+DESCRIPTION:Free kits\; through Jan 12 while supplies last.\nNo time prin
+ ted.\nSource: St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria 
+ Township family bulletin\, Jan 3\, 2027\, page 4. https://bulletins.disc
+ overmass.com/download.php?bulletin=HX1JtQfoojuCcFC6XUi%2FxgRtrdLltPMxSic
+ JXICyChtbaUytdYfebT3jKlJHil0R2hl0SlBkBWRHfeNreZ8Gnh6qvjGOwbbFqVNf9ci330M
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-97-deafb0182-20270108@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Living Angel Award Nominations Due
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Townsh
+ ip Family of Parishes
+DESCRIPTION:Digital or mailed letter to American Cancer Society.\nNo time
+  printed.\nSource: St. Frances Xavier Cabrini\, St. Vincent De Paul\, El
+ yria Township family bulletin\, Jan 3\, 2027\, page 7. https://bulletins
+ .discovermass.com/download.php?bulletin=HX1JtQfoojuCcFC6XUi%2FxgRtrdLltP
+ MxSicJXICyChtbaUytdYfebT3jKlJHil0R2hl0SlBkBWRHfeNreZ8Gnh6qvjGOwbbFqVNf9c
+ i330M%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-97-eve354cbd-20270110@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:OCIA Resumes
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Townsh
+ ip Family of Parishes
+DESCRIPTION:Resumes Jan 10.\nNo time printed.\nSource: St. Frances Xavier
+  Cabrini\, St. Vincent De Paul\, Elyria Township family bulletin\, Jan 3
+ \, 2027\, page 4. https://bulletins.discovermass.com/download.php?bullet
+ in=HX1JtQfoojuCcFC6XUi%2FxgRtrdLltPMxSicJXICyChtbaUytdYfebT3jKlJHil0R2hl
+ 0SlBkBWRHfeNreZ8Gnh6qvjGOwbbFqVNf9ci330M%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-97-dea7c1491-20270210@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Liturgical Minister Forms and Virtus Due at St. Frances Xavier Ca
+ brini
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+LOCATION:Sacristy\, St. Frances Xavier Cabrini\, St. Frances Xavier Cabri
+ ni\, Lorain\, OH
+DESCRIPTION:Signed policies and forms\; background checks to follow.\nNo 
+ time printed.\nSource: St. Frances Xavier Cabrini\, St. Vincent De Paul\
+ , Elyria Township family bulletin\, Jan 3\, 2027\, page 4. https://bulle
+ tins.discovermass.com/download.php?bulletin=HX1JtQfoojuCcFC6XUi%2FxgRtrd
+ LltPMxSicJXICyChtbaUytdYfebT3jKlJHil0R2hl0SlBkBWRHfeNreZ8Gnh6qvjGOwbbFqV
+ Nf9ci330M%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:CLE-97-litc8faf6-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:New Year's Eve Mass at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -41,7 +102,7 @@ DESCRIPTION:Vigil Mass\, Solemnity of Mary Mother of God.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve1ca8b8-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Epiphany Kits Available
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -56,7 +117,7 @@ DESCRIPTION:Pick up in church vestibules through Jan 12.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-lit590a88-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:9:00 AM Mass Canceled at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T100000
@@ -72,7 +133,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-lit3d0756-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:9:00 AM Mass Canceled at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -87,49 +148,19 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-97-deafb0182-20270108@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Living Angel Award Nominations Due
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-LOCATION:St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Townsh
- ip Family of Parishes
-DESCRIPTION:Digital or mailed nominations due by this date.\nNo time prin
- ted.\nSource: St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria 
- Township family bulletin\, Dec 27\, 2026\, page 7. https://bulletins.dis
- covermass.com/download.php?bulletin=ZNkPGtZGGA0qICriusQVtAvfrj4ADxFjFWVU
- n%2FY%2BH7xh6OHaAjcFhgUoUexVMWH4G2R%2FI2kz2vUfTT5ZQLt1OnoOfLEyYqsLF5PFgy
- WlaWE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-97-dea7a55bf-20270210@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Liturgical Minister Policy Forms Due
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-LOCATION:St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Townsh
- ip Family of Parishes
-DESCRIPTION:Signed forms returned to sacristies.\nNo time printed.\nSourc
- e: St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Township fa
- mily bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.c
- om/download.php?bulletin=ZNkPGtZGGA0qICriusQVtAvfrj4ADxFjFWVUn%2FY%2BH7x
- h6OHaAjcFhgUoUexVMWH4G2R%2FI2kz2vUfTT5ZQLt1OnoOfLEyYqsLF5PFgyWlaWE%3D\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-97-cone86812-20270102@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
 LOCATION:St. Frances Xavier Cabrini\, St. Frances Xavier Cabrini\, Lorain
  \, OH
-DESCRIPTION:Before Saturday 4 PM Mass.\nStart time worked out from the Ma
- ss time printed.\nSource: St. Frances Xavier Cabrini\, St. Vincent De Pa
- ul\, Elyria Township family bulletin\, Dec 27\, 2026\, page 1. https://b
- ulletins.discovermass.com/download.php?bulletin=ZNkPGtZGGA0qICriusQVtAvf
- rj4ADxFjFWVUn%2FY%2BH7xh6OHaAjcFhgUoUexVMWH4G2R%2FI2kz2vUfTT5ZQLt1OnoOfL
- EyYqsLF5PFgyWlaWE%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Before the 4 PM Mass.\nStart time worked out from the Mass ti
+ me printed.\nSource: St. Frances Xavier Cabrini\, St. Vincent De Paul\, 
+ Elyria Township family bulletin\, Jan 3\, 2027\, page 1. https://bulleti
+ ns.discovermass.com/download.php?bulletin=HX1JtQfoojuCcFC6XUi%2FxgRtrdLl
+ tPMxSicJXICyChtbaUytdYfebT3jKlJHil0R2hl0SlBkBWRHfeNreZ8Gnh6qvjGOwbbFqVNf
+ 9ci330M%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

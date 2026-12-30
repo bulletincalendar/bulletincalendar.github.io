@@ -25,24 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-28-con5b6919-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Adoration and Confession at Newman Center (Immaculate Heart of Ma
- ry Chapel)
-DTSTART;TZID=America/New_York:20261229T170000
-DTEND;TZID=America/New_York:20261229T180000
-LOCATION:Newman Center (Immaculate Heart of Mary Chapel)\, Newman Center 
- (Immaculate Heart of Mary Chapel)\, Kent\, OH
-DESCRIPTION:Before 6:00 PM Mass.\nStart time worked out from the Mass tim
- e printed.\nSource: St. Katharine Drexel Parish (Kent and Ravenna) famil
- y bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/
- download.php?bulletin=01fYk%2FQVsJjy7F8cbW9BRFrfAVcSTAVZ2AUK1GYtiKoC97LR
- u1CosymXknYrZkVP%2BzkZ8Em%2FbYk6Wm4JaRCGm18j00ozSugU1QTjX5ZQ4ZU%3D\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-28-lit2713e9-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mass at Newman Center (Immaculate Heart of Mary Chapel)
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -58,7 +42,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; Holy Day of Obligation.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-28-eveae6dcb-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:2Nd Annual Epiphany Party
 DTSTART;TZID=America/New_York:20270109T180000
 DTEND;TZID=America/New_York:20270109T220000
@@ -72,7 +56,7 @@ DESCRIPTION:$50 per person\, semi-formal\, 21+\, live band Backbeat.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-28-eve0c1d37-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Christmas Take-Down Volunteers at Newman Center (Immaculate Heart
   of Mary Chapel)
 DTSTART;VALUE=DATE:20270110
@@ -87,12 +71,12 @@ DESCRIPTION:Volunteers needed after 12:00 PM Mass.\nNo time printed.\nSou
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-28-ado7f495b-20261229@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+UID:YNG-28-ado7f495b-20270105@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
 SUMMARY:Adoration at Newman Center (Immaculate Heart of Mary Chapel)
-DTSTART;TZID=America/New_York:20261229T170000
-DTEND;TZID=America/New_York:20261229T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329T045959Z
 LOCATION:Newman Center (Immaculate Heart of Mary Chapel)\, Newman Center 
  (Immaculate Heart of Mary Chapel)\, Kent\, OH
 DESCRIPTION:Tuesday adoration.\nSource: St. Katharine Drexel Parish (Kent

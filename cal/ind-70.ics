@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-70-you57d409-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:Boy Scouts at Our Lady of Lourdes
-DTSTART;TZID=America/New_York:20261229T190000
-DTEND;TZID=America/New_York:20261229T200000
-LOCATION:Cafeteria\, Our Lady of Lourdes\, Our Lady of Lourdes\, Indianap
- olis\, IN
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Lourdes family bulletin\, Dec 27\, 2026\, page 5. https://contain
- er.parishesonline.com/bulletins/01/1050/20261227B.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-70-eve45644f-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:Exodus 90 at Our Lady of Lourdes
-DTSTART;TZID=America/New_York:20261229T203000
-DTEND;TZID=America/New_York:20261229T213000
-LOCATION:2Nd Fl Sacristy\, Our Lady of Lourdes\, Our Lady of Lourdes\, In
- dianapolis\, IN
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Lourdes family bulletin\, Dec 27\, 2026\, page 5. https://contain
- er.parishesonline.com/bulletins/01/1050/20261227B.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-70-litcee4c0-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -63,7 +37,7 @@ DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-70-lita737c3-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -76,7 +50,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-70-eve2d53fa-20270105@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:OCIA: Introduction to the Sacraments at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T203000
@@ -89,7 +63,7 @@ DESCRIPTION:Break Dec 22 and 29.\nSource: Our Lady of Lourdes family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-70-felaa8d29-20270114@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Socialaires Lunch
 DTSTART;TZID=America/New_York:20270114T114500
 DTEND;TZID=America/New_York:20270114T124500
@@ -102,7 +76,7 @@ DESCRIPTION:Call Diane Beasley before Jan 11 for reservations.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-70-evec378d9-20270219@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Worldwide Marriage Encounter Weekend
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -114,11 +88,11 @@ DESCRIPTION:Feb 19-21\; apply early\, weekends fill quickly.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-70-con3c9e9e-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
 LOCATION:Church\, Our Lady of Lourdes\, Our Lady of Lourdes\, Indianapoli
  s\, IN
 DESCRIPTION:Saturday prior to Mass.\nEnd time not printed\, so it is set 

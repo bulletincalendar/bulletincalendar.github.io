@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-27-you0ce96b-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:MS/HS Ministry at St. Bernard
-DTSTART;TZID=America/New_York:20261229T180000
-DTEND;TZID=America/New_York:20261229T190000
-LOCATION:St. Bernard\, St. Bernard\, Wabash\, IN
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
- ernard family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disco
- vermass.com/download.php?bulletin=bJfA9gcXezpNoqdUR1cUq7l8C1teyJjraS5U9k
- 9QzUjIPXxqGrfDusyVGuDhXXj%2FmPQJl5JyFzaaa3w25xtXlF5gSD06Hl%2BD4kzbZO19YE
- 8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-27-con3b8a7a-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:No Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261230T164500
 DTEND;TZID=America/New_York:20261230T171500
@@ -52,7 +39,7 @@ DESCRIPTION:No Confession this date.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-lit998dfc-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Holy Day Vigil Mass at St. Bernard
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -66,7 +53,7 @@ DESCRIPTION:Mary\, Mother of God holy day.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-lit7f787f-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Holy Day Mass at St. Bernard
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -80,7 +67,7 @@ DESCRIPTION:Mary\, Mother of God holy day.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-adoaa84c4-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Adoration and Confession at St. Bernard
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T164500
@@ -93,7 +80,7 @@ DESCRIPTION:First Saturday\, confession until 4:45pm.\nSource: St. Bernar
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-eve087205-20270105@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Capital Campaign Reception at St. Bernard
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T130000
@@ -107,7 +94,7 @@ DESCRIPTION:Awake\, Arise\, Assemble campaign.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-evec9633d-20270105@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Capital Campaign Reception at St. Bernard
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
@@ -121,7 +108,7 @@ DESCRIPTION:Awake\, Arise\, Assemble campaign.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-eve2cab16-20270106@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Capital Campaign Reception at St. Bernard
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
@@ -135,11 +122,11 @@ DESCRIPTION:Awake\, Arise\, Assemble campaign.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-adoe81324-20270103@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Adoration at St. Bernard
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329T045959Z
 LOCATION:St. Bernard\, St. Bernard\, Wabash\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
  ernard family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disco

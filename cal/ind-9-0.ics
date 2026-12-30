@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-9-deadd4061-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Last Parish Office Day for Year-End Donations at St. Lawrence
 DTSTART;TZID=America/New_York:20261230T080000
 DTEND;TZID=America/New_York:20261230T120000
@@ -39,7 +39,7 @@ DESCRIPTION:Last office day before New Year closure.\nSource: St. Lawrenc
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -52,7 +52,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lit948f32-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T083000
@@ -65,7 +65,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lita36f15-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T091500
 DTEND;TZID=America/New_York:20270101T101500
@@ -78,7 +78,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lit78835a-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -90,22 +90,8 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
  fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-9-lit97ab2b-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:No Mass at St. Lawrence at St. Lawrence
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-LOCATION:St. Lawrence\, St. Lawrence\, Lawrenceburg\, IN
-DESCRIPTION:Church restoration. The 8:45 AM Mass moves to St. Mary\, Auro
- ra.\nNo time printed.\nSource: St. Lawrence family bulletin\, Dec 20\, 2
- 026\, page 7. https://bulletins.discovermass.com/download.php?bulletin=G
- ecqudVzlA9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsC
- uIKijxz%2B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-9-litac55d5-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:No Mass at St. Lawrence at St. Lawrence
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -119,7 +105,7 @@ DESCRIPTION:Church restoration. New Year's Day Masses: St. Mary\, Aurora
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lit5fd21a-20270105@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:No Daily Mass at St. Lawrence
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -132,7 +118,7 @@ DESCRIPTION:Both priests attending SEEK 2027 in Columbus.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:E6 Catholic Men's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -145,11 +131,11 @@ DESCRIPTION:Tickets at e6cmc.com\; promo code CHRISTMAS.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-eve6373b9-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Friday Rosary Walk at St. Lawrence
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329T045959Z
 LOCATION:Outside St. Lawrence\, St. Lawrence\, St. Lawrence\, Lawrencebur
  g\, IN
 DESCRIPTION:Praying for closure of Concepts Gentlemen's Club.\nEnd time n
@@ -161,11 +147,11 @@ DESCRIPTION:Praying for closure of Concepts Gentlemen's Club.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-eve39615b-20270125@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Community Prayer Day
 DTSTART;TZID=America/New_York:20270125T170000
 DTEND;TZID=America/New_York:20270125T180000
-RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270329T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:Aurora Churches Association\; colder months at City Hall.\nEn
  d time not printed\, so it is set to 1 hour.\nSource: St. Lawrence famil
@@ -176,11 +162,11 @@ DESCRIPTION:Aurora Churches Association\; colder months at City Hall.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-evec0e637-20270103@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Natural Family Planning Classes
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270329T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:Sympto-Thermal method\; $40 materials fee\; call or text to r
  eserve.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 9. 
@@ -191,11 +177,11 @@ DESCRIPTION:Sympto-Thermal method\; $40 materials fee\; call or text to r
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-con92a370-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Dearborn County Confession (12 Hours)
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T210000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270329T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:At St. Martin church.\nSource: St. Lawrence family bulletin\,
   Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/download.ph
@@ -205,11 +191,11 @@ DESCRIPTION:At St. Martin church.\nSource: St. Lawrence family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-concd543c-20270112@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20270112T081500
 DTEND;TZID=America/New_York:20270112T084500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329T045959Z
 EXDATE;TZID=America/New_York:20261229T081500
 EXDATE;TZID=America/New_York:20270105T081500
 LOCATION:St. Lawrence\, St. Lawrence\, St. Lawrence\, Lawrenceburg\, IN
@@ -222,11 +208,11 @@ DESCRIPTION:30 minutes before Mass\, except Dec 29 and Jan 5.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-cona5f306-20270108@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20270108T081500
 DTEND;TZID=America/New_York:20270108T084500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329T045959Z
 EXDATE;TZID=America/New_York:20261225T081500
 EXDATE;TZID=America/New_York:20270101T081500
 LOCATION:St. Lawrence\, St. Lawrence\, St. Lawrence\, Lawrenceburg\, IN

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-11-lit1e7e75-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:New Year's Eve Mass
 DTSTART;TZID=America/Chicago:20261231T080000
 DTEND;TZID=America/Chicago:20261231T090000
@@ -39,7 +39,7 @@ DESCRIPTION:Parishioners of St. Mary of the Lake.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-lit9ead6c-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:New Year's Eve Mass at St. Joseph the Worker
 DTSTART;TZID=America/Chicago:20261231T090000
 DTEND;TZID=America/Chicago:20261231T100000
@@ -53,7 +53,7 @@ DESCRIPTION:Blessings and Graces for Nick Fitcht and Samantha.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/Chicago:20270101T090000
 DTEND;TZID=America/Chicago:20270101T100000
@@ -67,7 +67,7 @@ DESCRIPTION:Parishioners of St. Mary of the Lake.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-litd704aa-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass at St. Joseph the Worker
 DTSTART;TZID=America/Chicago:20270101T090000
 DTEND;TZID=America/Chicago:20270101T100000
@@ -82,7 +82,7 @@ DESCRIPTION:Parishioners of St. Joseph the Worker\, Holy Angels Cathedral
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-lit45c8e4-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass at St. Joseph the Worker
 DTSTART;TZID=America/Chicago:20270101T110000
 DTEND;TZID=America/Chicago:20270101T120000
@@ -96,7 +96,7 @@ DESCRIPTION:Intention: † Juan Xique.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-lit78835a-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/Chicago:20270101T110000
 DTEND;TZID=America/Chicago:20270101T120000
@@ -110,7 +110,7 @@ DESCRIPTION:Parishioners of Holy Angels Cathedral.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-fel4bed19-20270117@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Hospitality Sunday
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -123,7 +123,7 @@ DESCRIPTION:Save the date\; no time printed.\nNo time printed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-evea2d355-20270118@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Food Pantry
 DTSTART;TZID=America/Chicago:20270118T090000
 DTEND;TZID=America/Chicago:20270118T110000
@@ -136,7 +136,7 @@ DESCRIPTION:Food distribution\; all in need welcome.\nSource: St. Joseph
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-eve4e5035-20270120@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Outreach Meeting
 DTSTART;TZID=America/Chicago:20270120T183000
 DTEND;TZID=America/Chicago:20270120T193000
@@ -150,7 +150,7 @@ DESCRIPTION:Outreach meeting.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-lit51771b-20270131@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Diocesan Enthronement of Our Lady of Guadalupe's Tilma
 DTSTART;TZID=America/Chicago:20270131T110000
 DTEND;TZID=America/Chicago:20270131T120000
@@ -164,11 +164,11 @@ DESCRIPTION:Diocesan enthronement.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-con959284-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Joseph the Worker
 DTSTART;TZID=America/Chicago:20270101T183000
 DTEND;TZID=America/Chicago:20270101T193000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329T055959Z
 LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Gary\, IN
 DESCRIPTION:Every Friday.\nSource: St. Joseph the Worker family bulletin\
  , Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.ph
@@ -178,11 +178,11 @@ DESCRIPTION:Every Friday.\nSource: St. Joseph the Worker family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-con62b9f2-20270108@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession
 DTSTART;TZID=America/Chicago:20270108T183000
 DTEND;TZID=America/Chicago:20270108T193000
-RRULE:FREQ=MONTHLY;BYDAY=2FR;UNTIL=20270328T055959Z
+RRULE:FREQ=MONTHLY;BYDAY=2FR;UNTIL=20270329T055959Z
 LOCATION:St. Mary of the Lake
 DESCRIPTION:Second Fridays of the month.\nSource: St. Joseph the Worker f
  amily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.
@@ -192,11 +192,11 @@ DESCRIPTION:Second Fridays of the month.\nSource: St. Joseph the Worker f
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-con9fe108-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession
 DTSTART;TZID=America/Chicago:20270101T093000
 DTEND;TZID=America/Chicago:20270101T123000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328T055959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270329T055959Z
 LOCATION:Holy Angels Cathedral
 DESCRIPTION:First Fridays of the month.\nSource: St. Joseph the Worker fa
  mily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.c
@@ -206,11 +206,11 @@ DESCRIPTION:First Fridays of the month.\nSource: St. Joseph the Worker fa
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-adoa425d9-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Adoration at St. Joseph the Worker
 DTSTART;TZID=America/Chicago:20270101T183000
 DTEND;TZID=America/Chicago:20270101T193000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270328T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329T055959Z
 LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Gary\, IN
 DESCRIPTION:Every Friday.\nSource: St. Joseph the Worker family bulletin\
  , Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.ph
@@ -220,11 +220,11 @@ DESCRIPTION:Every Friday.\nSource: St. Joseph the Worker family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-ado764344-20270108@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Adoration
 DTSTART;TZID=America/Chicago:20270108T183000
 DTEND;TZID=America/Chicago:20270108T193000
-RRULE:FREQ=MONTHLY;BYDAY=2FR;UNTIL=20270328T055959Z
+RRULE:FREQ=MONTHLY;BYDAY=2FR;UNTIL=20270329T055959Z
 LOCATION:St. Mary of the Lake
 DESCRIPTION:Second Fridays of the month.\nSource: St. Joseph the Worker f
  amily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.
@@ -234,11 +234,11 @@ DESCRIPTION:Second Fridays of the month.\nSource: St. Joseph the Worker f
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-adoe5eb8d-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Adoration
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270327
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328
 LOCATION:Holy Angels Cathedral
 DESCRIPTION:First Fridays after 9:00 a.m. Mass until 4:00 p.m.\nNo time p
  rinted.\nSource: St. Joseph the Worker family bulletin\, Dec 27\, 2026\,

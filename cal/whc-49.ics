@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-49-ado3732c1-20261231@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -37,7 +37,7 @@ DESCRIPTION:Followed by 8 PM Mass.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-lit2c8f1a-20261231@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:New Year's Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T210000
@@ -49,7 +49,7 @@ DESCRIPTION:Adoration at 7 PM first.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-litb3fc7e-20270101@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:New Year's Day Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -61,7 +61,7 @@ DESCRIPTION:Friday January 1 Mass.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-lit839225-20270101@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:New Year's Day Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -74,7 +74,7 @@ DESCRIPTION:Friday January 1 Mass.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-litffc4d9-20270101@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mass (Check the Bulletin) at St. Mary
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -87,11 +87,11 @@ DESCRIPTION:Not on the parish's New Year's list. Check the bulletin.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-con08e249-20261230@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Mary
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270327
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270328
 LOCATION:St. Mary\, St. Mary\, Petersburg\, WV
 DESCRIPTION:After Wednesday Mass\; appointments by calling parish office.
  \nNo time printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, p
@@ -100,11 +100,11 @@ DESCRIPTION:After Wednesday Mass\; appointments by calling parish office.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-con684770-20270103@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270103T083000
 DTEND;TZID=America/New_York:20270103T091500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329T045959Z
 LOCATION:St. Mary\, St. Mary\, Petersburg\, WV
 DESCRIPTION:Appointments may be made by calling parish office.\nSource: S
  t. Mary family bulletin\, Dec 27\, 2026\, page 2. https://www.potomachig
@@ -112,12 +112,12 @@ DESCRIPTION:Appointments may be made by calling parish office.\nSource: S
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-49-con61da38-20261229@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+UID:WHC-49-con61da38-20270105@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at St. Elizabeth Ann Seton
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270327
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
  V
 DESCRIPTION:After weekday Mass or call to schedule.\nNo time printed.\nSo
@@ -127,11 +127,11 @@ DESCRIPTION:After weekday Mass or call to schedule.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-adoecc781-20270101@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270329T045959Z
 LOCATION:St. Mary\, St. Mary\, Petersburg\, WV
 DESCRIPTION:Followed by noon Mass\; Jan 8 and 9 moved for New Year's.\nEn
  d time not printed\, so it is set to 1 hour.\nSource: St. Mary family bu
@@ -141,11 +141,11 @@ DESCRIPTION:Followed by noon Mass\; Jan 8 and 9 moved for New Year's.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-lit2ee50b-20270102@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mass at St. Mary
 DTSTART;TZID=America/New_York:20270102T120000
 DTEND;TZID=America/New_York:20270102T130000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270329T045959Z
 LOCATION:St. Mary\, St. Mary\, Petersburg\, WV
 DESCRIPTION:First Saturday of the month.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page
@@ -154,11 +154,11 @@ DESCRIPTION:First Saturday of the month.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-eve7c7cd6-20270103@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Rosary Prayer at St. Mary
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329T045959Z
 LOCATION:St. Mary\, St. Mary\, Petersburg\, WV
 DESCRIPTION:Please join us before Sunday Mass.\nEnd time not printed\, so
   it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\
@@ -167,11 +167,11 @@ DESCRIPTION:Please join us before Sunday Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-eve3227c7-20270104@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Our Lady of the Valley Legion of Mary Praesidium at St. Mary
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270329T045959Z
 LOCATION:Narthex\, St. Mary\, St. Mary\, Petersburg\, WV
 DESCRIPTION:All are invited\; contact John Western for visitation.\nEnd t
  ime not printed\, so it is set to 1 hour.\nSource: St. Mary family bulle
@@ -181,11 +181,11 @@ DESCRIPTION:All are invited\; contact John Western for visitation.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-fel2e7e70-20270103@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Birthday Sunday at St. Mary
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270327
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270328
 LOCATION:St. Mary\, St. Mary\, Petersburg\, WV
 DESCRIPTION:Stay after Mass for dessert and conversation.\nNo time printe
  d.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 2. https://w
@@ -194,12 +194,12 @@ DESCRIPTION:Stay after Mass for dessert and conversation.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-lit380e69-20270103@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Blessing of Wedding Anniversary Couples at St. Elizabeth Ann Seto
  n
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270327
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270328
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
  V
 DESCRIPTION:Special blessing for couples celebrating anniversaries.\nNo t
@@ -209,11 +209,11 @@ DESCRIPTION:Special blessing for couples celebrating anniversaries.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-felbd65b5-20270117@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Birthday Sunday at St. Elizabeth Ann Seton
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270327
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270328
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
  V
 DESCRIPTION:Stay after service for dessert and conversation.\nNo time pri
@@ -223,11 +223,11 @@ DESCRIPTION:Stay after service for dessert and conversation.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-deaa17392-20261231@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Bulletin and Mass Intention Deadline at St. Mary
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270327
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270328
 LOCATION:St. Mary\, St. Mary\, Petersburg\, WV
 DESCRIPTION:Send to general office email by Thursday evening.\nNo time pr
  inted.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 1. https
@@ -236,11 +236,11 @@ DESCRIPTION:Send to general office email by Thursday evening.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-litd13f41-20270205@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mass at St. Mary
 DTSTART;TZID=America/New_York:20270205T120000
 DTEND;TZID=America/New_York:20270205T130000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270329T045959Z
 EXDATE;TZID=America/New_York:20270101T120000
 LOCATION:St. Mary\, St. Mary\, Petersburg\, WV
 DESCRIPTION:1st Fri only.\nEnd time not printed\, so it is set to 1 hour.
@@ -250,11 +250,11 @@ DESCRIPTION:1st Fri only.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-lit277c80-20270105@bulletin-to-calendar
-DTSTAMP:20261229T171710Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T130000
-RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270328T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270329T045959Z
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
  V
 DESCRIPTION:1st & 3rd Tue only.\nEnd time not printed\, so it is set to 1

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-6-lit04749b-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:7:30 AM Mass Canceled at Emmanuel
 DTSTART;TZID=America/New_York:20261231T073000
 DTEND;TZID=America/New_York:20261231T083000
@@ -39,7 +39,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve19c878-20270106@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Program & Lunch
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T140000
@@ -52,7 +52,7 @@ DESCRIPTION:Sponsored by Brookhaven\; reservations required.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -65,34 +65,87 @@ DESCRIPTION:Free\; register via Flocknote or St. Paul office.\nEnd time n
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-you9a2a58-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:Youth Ministry Ice Skating
-DTSTART;TZID=America/New_York:20261229T170000
-DTEND;TZID=America/New_York:20261229T200000
-LOCATION:St. Gaspar Family of Parishes
-DESCRIPTION:Youth Ministry\; RiverScape MetroPark.\nSource: Downtown Dayt
- on Bulletin\, Dec 27\, page 3. https://bulletins.discovermass.com/downlo
- ad.php?bulletin=tEr09KbnzV0wOzuadnrVLnGapaddAGD6DRca0wNgIrHZ1qKC7hh6ax8Z
- nt0KIR7yjTjRzi6XRGsL%2B78a4lx4OuoKtVE%2FUIqICfXb9fB9Aq4%3D\nUnofficial. 
- Check the bulletin before you go.
+UID:NE-6-litebe3ba-20270105@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Novena at Emmanuel
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
+DESCRIPTION:Novena prayer service.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Downtown Dayton Bulletin\, Jan 3\, page 3. https://bu
+ lletins.discovermass.com/download.php?bulletin=%2FI7SbO2E8dQ2IXqUu3mE9w%
+ 2BDfzsuyt6dFlAEjkLENiPDdP%2FZjh4Z3HolzP%2F4cjnK8LXRjp%2BOmI9CWYwGjLc4K2O
+ 7crAzGMhEJPb7X%2Bj%2BLDc%3D\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-lit60a3ea-20261229@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:Novena at Emmanuel
-DTSTART;TZID=America/New_York:20261229T190000
-DTEND;TZID=America/New_York:20261229T200000
+UID:NE-6-eveef5010-20270105@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Bible Study at Emmanuel
+DTSTART;TZID=America/New_York:20270105T200000
+DTEND;TZID=America/New_York:20270105T213000
 LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
-DESCRIPTION:Tuesday novena.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Downtown Dayton Bulletin\, Dec 27\, page 3. https://bulletin
- s.discovermass.com/download.php?bulletin=tEr09KbnzV0wOzuadnrVLnGapaddAGD
- 6DRca0wNgIrHZ1qKC7hh6ax8Znt0KIR7yjTjRzi6XRGsL%2B78a4lx4OuoKtVE%2FUIqICfX
- b9fB9Aq4%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Bible study.\nSource: Downtown Dayton Bulletin\, Jan 3\, page
+  3. https://bulletins.discovermass.com/download.php?bulletin=%2FI7SbO2E8
+ dQ2IXqUu3mE9w%2BDfzsuyt6dFlAEjkLENiPDdP%2FZjh4Z3HolzP%2F4cjnK8LXRjp%2BOm
+ I9CWYwGjLc4K2O7crAzGMhEJPb7X%2Bj%2BLDc%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-evefc635e-20270109@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Religious Education & Bible Study at Emmanuel
+DTSTART;TZID=America/New_York:20270109T093000
+DTEND;TZID=America/New_York:20270109T110000
+LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
+DESCRIPTION:Religious education and Bible study.\nSource: Downtown Dayton
+  Bulletin\, Jan 3\, page 3. https://bulletins.discovermass.com/download.
+ php?bulletin=%2FI7SbO2E8dQ2IXqUu3mE9w%2BDfzsuyt6dFlAEjkLENiPDdP%2FZjh4Z3
+ HolzP%2F4cjnK8LXRjp%2BOmI9CWYwGjLc4K2O7crAzGMhEJPb7X%2Bj%2BLDc%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-evec77455-20270117@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Altar Rosary Society First Meeting at Emmanuel
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
+DESCRIPTION:Sunday Social after 10:30 AM Mass.\nNo time printed.\nSource:
+  Downtown Dayton Bulletin\, Jan 3\, page 6. https://bulletins.discoverma
+ ss.com/download.php?bulletin=%2FI7SbO2E8dQ2IXqUu3mE9w%2BDfzsuyt6dFlAEjkL
+ ENiPDdP%2FZjh4Z3HolzP%2F4cjnK8LXRjp%2BOmI9CWYwGjLc4K2O7crAzGMhEJPb7X%2Bj
+ %2BLDc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-evef35ecb-20270117@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:Altar Server Training at Emmanuel
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
+DESCRIPTION:Sunday Social after 10:30 AM Mass.\nNo time printed.\nSource:
+  Downtown Dayton Bulletin\, Jan 3\, page 6. https://bulletins.discoverma
+ ss.com/download.php?bulletin=%2FI7SbO2E8dQ2IXqUu3mE9w%2BDfzsuyt6dFlAEjkL
+ ENiPDdP%2FZjh4Z3HolzP%2F4cjnK8LXRjp%2BOmI9CWYwGjLc4K2O7crAzGMhEJPb7X%2Bj
+ %2BLDc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-fel3b876f-20270130@bulletin-to-calendar
+DTSTAMP:20261230T135855Z
+SUMMARY:13Th Annual Dinner & Fundraiser at Emmanuel
+DTSTART;TZID=America/New_York:20270130T180000
+DTEND;TZID=America/New_York:20270130T213000
+LOCATION:Bainbridge Hall\, Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
+DESCRIPTION:Tickets $25\; 21 and older only.\nSource: Downtown Dayton Bul
+ letin\, Jan 3\, page 11. https://bulletins.discovermass.com/download.php
+ ?bulletin=%2FI7SbO2E8dQ2IXqUu3mE9w%2BDfzsuyt6dFlAEjkLENiPDdP%2FZjh4Z3Hol
+ zP%2F4cjnK8LXRjp%2BOmI9CWYwGjLc4K2O7crAzGMhEJPb7X%2Bj%2BLDc%3D\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-litc205e4-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Mary\, Mother of God Mass at Emmanuel
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -104,56 +157,17 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
  FUIqICfXb9fB9Aq4%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-you2d3c03-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:Youth Ministry Gingerbread Decorating Contest at Emmanuel
-DTSTART;TZID=America/New_York:20270102T180000
-DTEND;TZID=America/New_York:20270102T200000
-LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
-DESCRIPTION:Youth Ministry event.\nSource: Downtown Dayton Bulletin\, Dec
-  27\, page 3. https://bulletins.discovermass.com/download.php?bulletin=t
- Er09KbnzV0wOzuadnrVLnGapaddAGD6DRca0wNgIrHZ1qKC7hh6ax8Znt0KIR7yjTjRzi6XR
- GsL%2B78a4lx4OuoKtVE%2FUIqICfXb9fB9Aq4%3D\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-6-eve8bf8cb-20270109@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:Sixth Annual Epiphany Ball
-DTSTART;TZID=America/New_York:20270109T190000
-DTEND;TZID=America/New_York:20270109T230000
-LOCATION:St. Gaspar Family of Parishes
-DESCRIPTION:Dayton Catholic Young Adults\; tickets $20 online.\nSource: D
- owntown Dayton Bulletin\, Dec 27\, page 14. https://bulletins.discoverma
- ss.com/download.php?bulletin=tEr09KbnzV0wOzuadnrVLnGapaddAGD6DRca0wNgIrH
- Z1qKC7hh6ax8Znt0KIR7yjTjRzi6XRGsL%2B78a4lx4OuoKtVE%2FUIqICfXb9fB9Aq4%3D\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-6-fel91e09c-20270117@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:Altar Rosary Society First Meeting at Emmanuel
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-LOCATION:Sunday Social\, Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
-DESCRIPTION:After 10:30 AM Mass\; women of all ages invited.\nNo time pri
- nted.\nSource: Downtown Dayton Bulletin\, Dec 27\, page 6. https://bulle
- tins.discovermass.com/download.php?bulletin=tEr09KbnzV0wOzuadnrVLnGapadd
- AGD6DRca0wNgIrHZ1qKC7hh6ax8Znt0KIR7yjTjRzi6XRGsL%2B78a4lx4OuoKtVE%2FUIqI
- CfXb9fB9Aq4%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-6-con205edf-20270102@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261230T135855Z
 SUMMARY:Confession at Emmanuel
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
 LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
-DESCRIPTION:Regular confession.\nSource: Downtown Dayton Bulletin\, Dec 2
- 7\, page 2. https://bulletins.discovermass.com/download.php?bulletin=tEr
- 09KbnzV0wOzuadnrVLnGapaddAGD6DRca0wNgIrHZ1qKC7hh6ax8Znt0KIR7yjTjRzi6XRGs
- L%2B78a4lx4OuoKtVE%2FUIqICfXb9fB9Aq4%3D\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Saturday confession.\nSource: Downtown Dayton Bulletin\, Jan 
+ 3\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
+ I7SbO2E8dQ2IXqUu3mE9w%2BDfzsuyt6dFlAEjkLENiPDdP%2FZjh4Z3HolzP%2F4cjnK8LX
+ Rjp%2BOmI9CWYwGjLc4K2O7crAzGMhEJPb7X%2Bj%2BLDc%3D\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 END:VCALENDAR
