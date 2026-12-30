@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-2-eve65538a-20270112@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Knights of Columbus Meeting at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
@@ -39,7 +39,7 @@ DESCRIPTION:Monthly Knights of Columbus meeting.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-evecf30c2-20270116@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Reflect Synod at St. Mary
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T153000
@@ -53,7 +53,7 @@ DESCRIPTION:Parish finances\, sacraments\, synodal discussion\; lunch pro
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-eve00072e-20270118@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Marian Series: Why Is Mary So Important? at Holy Trinity
 DTSTART;TZID=America/New_York:20270118T173000
 DTEND;TZID=America/New_York:20270118T183000
@@ -68,7 +68,7 @@ DESCRIPTION:8-part series with Dr. Brant Pires.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-eve7e452b-20270119@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Marian Series: Why Is Mary So Important? at St. Benignus
 DTSTART;TZID=America/New_York:20270119T180000
 DTEND;TZID=America/New_York:20270119T190000
@@ -83,7 +83,7 @@ DESCRIPTION:8-part series with Dr. Brant Pires.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-eve60d3c8-20270126@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Catholic Charities Food Distribution
 DTSTART;TZID=America/New_York:20270126T110000
 DTEND;TZID=America/New_York:20270126T130000
@@ -96,7 +96,7 @@ DESCRIPTION:Volunteers welcome.\nSource: Our Lady of the Hills family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-evea736e9-20270203@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Finance Council Meeting at Holy Trinity
 DTSTART;TZID=America/New_York:20270203T180000
 DTEND;TZID=America/New_York:20270203T190000
@@ -111,7 +111,7 @@ DESCRIPTION:Finance Council meeting.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-evef12f73-20270224@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Pastoral Council Meeting at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20270224T173000
 DTEND;TZID=America/New_York:20270224T183000
@@ -125,7 +125,7 @@ DESCRIPTION:Pastoral Council meeting.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-lit26840f-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Vigil\, Mary Mother of God at Holy Trinity
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -139,8 +139,8 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-litd87272-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Mary\, Mother of God at St. Mary Queen of Heaven
+DTSTAMP:20261230T171716Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Mary Queen of Heaven\, 205 Wendell Ave\, Peebles\, OH 45660
@@ -152,8 +152,50 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  u go.
 END:VEVENT
 BEGIN:VEVENT
+UID:SE-2-lit3cc127-20261231@bulletin-to-calendar
+DTSTAMP:20261230T171716Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:St. Mary\, 212 S High St\, Hillsboro\, OH 45133
+DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Our Lady of the Hills family bulletin\, Jan 3\
+ , 2027. https://bulletins.discovermass.com/download.php?bulletin=4PsVMgh
+ zC6qaQjm1Ggb%2Bs66OOuic9niJekQcS%2Fe6MlX%2BpcxkGUHWSJ%2Bwwgks1ja%2FboLV7
+ Ckj%2Fe6UQGcBgAPZzyBx474%2BMxKw6VFPjZRTQ0g%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-2-lit93c8dd-20270101@bulletin-to-calendar
+DTSTAMP:20261230T171716Z
+SUMMARY:Mary\, Mother of God Mass at St. Benignus
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Benignus\, 204 S 2nd St\, Greenfield\, OH 45123
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of the Hills family bulletin\, Jan 3\, 2027
+ . https://bulletins.discovermass.com/download.php?bulletin=4PsVMghzC6qaQ
+ jm1Ggb%2Bs66OOuic9niJekQcS%2Fe6MlX%2BpcxkGUHWSJ%2Bwwgks1ja%2FboLV7Ckj%2F
+ e6UQGcBgAPZzyBx474%2BMxKw6VFPjZRTQ0g%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-2-lit9d3fc7-20261231@bulletin-to-calendar
+DTSTAMP:20261230T171716Z
+SUMMARY:9:00 AM Mass Canceled at Holy Trinity
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T100000
+LOCATION:Holy Trinity\, 612 E Mulberry St\, West Union\, OH 45693
+DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of th
+ e Hills family bulletin\, Jan 3\, 2027. https://bulletins.discovermass.c
+ om/download.php?bulletin=4PsVMghzC6qaQjm1Ggb%2Bs66OOuic9niJekQcS%2Fe6MlX
+ %2BpcxkGUHWSJ%2Bwwgks1ja%2FboLV7Ckj%2Fe6UQGcBgAPZzyBx474%2BMxKw6VFPjZRTQ
+ 0g%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-2-con5ccd12-20270104@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T183000
@@ -168,7 +210,7 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-conbbfc7f-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Confession at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20261230T093000
 DTEND;TZID=America/New_York:20261230T100000
@@ -183,7 +225,7 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-cona0604a-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20270102T093000
 DTEND;TZID=America/New_York:20270102T100000
@@ -198,7 +240,7 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-conaf9d93-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T163000
@@ -213,7 +255,7 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-confbd229-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Confession at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T083000
@@ -228,7 +270,7 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-adof6fa5e-20270104@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Adoration at Holy Trinity
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T190000
@@ -243,7 +285,7 @@ DESCRIPTION:Starting Jan 4\; benediction before 7PM Mass\; confessions of
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-ado9bdaa3-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Adoration at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T180000
@@ -258,7 +300,7 @@ DESCRIPTION:New weekly exposition beginning this month.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-lit8d68ff-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Rosary for Parish and World Peace at Holy Trinity
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T173000
@@ -273,7 +315,7 @@ DESCRIPTION:30 minutes before Saturday 5:00PM Mass.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-lit34356e-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Rosary for Parish and World Peace at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T090000
@@ -288,7 +330,7 @@ DESCRIPTION:30 minutes before 8:30AM Mass.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-litf5af62-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Rosary for Parish and World Peace at Holy Trinity
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T113000
@@ -303,7 +345,7 @@ DESCRIPTION:30 minutes before 11:00AM Mass.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-you7db347-20270110@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:PREP Faith Formation at Holy Trinity
 DTSTART;TZID=America/New_York:20270110T094500
 DTEND;TZID=America/New_York:20270110T104500
@@ -320,7 +362,7 @@ DESCRIPTION:No class Jan 3\; Jan 10 Mass assist\; Jan 24 class.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-evede964d-20270118@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Lectio at Holy Trinity
 DTSTART;TZID=America/New_York:20270118T173000
 DTEND;TZID=America/New_York:20270118T183000
@@ -336,7 +378,7 @@ DESCRIPTION:Starting Jan 18\; through Mar 8.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-dea1537c7-20270104@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T121500
@@ -350,7 +392,7 @@ DESCRIPTION:Submit to karnold@ourladyofthehillsoh.com.\nSource: Our Lady
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-felcfa04d-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Coffee and Donut Sunday at St. Mary Queen of Heaven
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -364,7 +406,7 @@ DESCRIPTION:After Mass on first Sunday.\nNo time printed.\nSource: Our La
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-evecd84e1-20270128@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:St. Joseph Men's Group at Holy Trinity
 DTSTART;TZID=America/New_York:20270128T184500
 DTEND;TZID=America/New_York:20270128T194500
@@ -379,7 +421,7 @@ DESCRIPTION:4th Thursdays of the month.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-adoe4b5f4-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Adoration at Holy Trinity
 DTSTART;TZID=America/New_York:20270102T093000
 DTEND;TZID=America/New_York:20270102T103000

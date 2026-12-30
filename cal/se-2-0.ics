@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-2-eve7e452b-20270119@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Marian Series: Why Is Mary So Important? at St. Benignus
 DTSTART;TZID=America/New_York:20270119T180000
 DTEND;TZID=America/New_York:20270119T190000
@@ -40,7 +40,7 @@ DESCRIPTION:8-part series with Dr. Brant Pires.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-eve60d3c8-20270126@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Catholic Charities Food Distribution
 DTSTART;TZID=America/New_York:20270126T110000
 DTEND;TZID=America/New_York:20270126T130000
@@ -52,8 +52,22 @@ DESCRIPTION:Volunteers welcome.\nSource: Our Lady of the Hills family bul
  official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:SE-2-lit93c8dd-20270101@bulletin-to-calendar
+DTSTAMP:20261230T171716Z
+SUMMARY:Mary\, Mother of God Mass at St. Benignus
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Benignus\, 204 S 2nd St\, Greenfield\, OH 45123
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of the Hills family bulletin\, Jan 3\, 2027
+ . https://bulletins.discovermass.com/download.php?bulletin=4PsVMghzC6qaQ
+ jm1Ggb%2Bs66OOuic9niJekQcS%2Fe6MlX%2BpcxkGUHWSJ%2Bwwgks1ja%2FboLV7Ckj%2F
+ e6UQGcBgAPZzyBx474%2BMxKw6VFPjZRTQ0g%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-2-dea1537c7-20270104@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T121500

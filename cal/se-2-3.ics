@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-2-eve00072e-20270118@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Marian Series: Why Is Mary So Important? at Holy Trinity
 DTSTART;TZID=America/New_York:20270118T173000
 DTEND;TZID=America/New_York:20270118T183000
@@ -40,7 +40,7 @@ DESCRIPTION:8-part series with Dr. Brant Pires.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-eve60d3c8-20270126@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Catholic Charities Food Distribution
 DTSTART;TZID=America/New_York:20270126T110000
 DTEND;TZID=America/New_York:20270126T130000
@@ -53,7 +53,7 @@ DESCRIPTION:Volunteers welcome.\nSource: Our Lady of the Hills family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-evea736e9-20270203@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Finance Council Meeting at Holy Trinity
 DTSTART;TZID=America/New_York:20270203T180000
 DTEND;TZID=America/New_York:20270203T190000
@@ -68,7 +68,7 @@ DESCRIPTION:Finance Council meeting.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-lit26840f-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Vigil\, Mary Mother of God at Holy Trinity
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -81,8 +81,22 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  u go.
 END:VEVENT
 BEGIN:VEVENT
+UID:SE-2-lit9d3fc7-20261231@bulletin-to-calendar
+DTSTAMP:20261230T171716Z
+SUMMARY:9:00 AM Mass Canceled at Holy Trinity
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T100000
+LOCATION:Holy Trinity\, 612 E Mulberry St\, West Union\, OH 45693
+DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of th
+ e Hills family bulletin\, Jan 3\, 2027. https://bulletins.discovermass.c
+ om/download.php?bulletin=4PsVMghzC6qaQjm1Ggb%2Bs66OOuic9niJekQcS%2Fe6MlX
+ %2BpcxkGUHWSJ%2Bwwgks1ja%2FboLV7Ckj%2Fe6UQGcBgAPZzyBx474%2BMxKw6VFPjZRTQ
+ 0g%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-2-con5ccd12-20270104@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T183000
@@ -97,7 +111,7 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-cona0604a-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20270102T093000
 DTEND;TZID=America/New_York:20270102T100000
@@ -112,7 +126,7 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-conaf9d93-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T163000
@@ -127,7 +141,7 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-adof6fa5e-20270104@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Adoration at Holy Trinity
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T190000
@@ -142,7 +156,7 @@ DESCRIPTION:Starting Jan 4\; benediction before 7PM Mass\; confessions of
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-lit8d68ff-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Rosary for Parish and World Peace at Holy Trinity
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T173000
@@ -157,7 +171,7 @@ DESCRIPTION:30 minutes before Saturday 5:00PM Mass.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-litf5af62-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Rosary for Parish and World Peace at Holy Trinity
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T113000
@@ -172,7 +186,7 @@ DESCRIPTION:30 minutes before 11:00AM Mass.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-you7db347-20270110@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:PREP Faith Formation at Holy Trinity
 DTSTART;TZID=America/New_York:20270110T094500
 DTEND;TZID=America/New_York:20270110T104500
@@ -189,7 +203,7 @@ DESCRIPTION:No class Jan 3\; Jan 10 Mass assist\; Jan 24 class.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-evede964d-20270118@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Lectio at Holy Trinity
 DTSTART;TZID=America/New_York:20270118T173000
 DTEND;TZID=America/New_York:20270118T183000
@@ -205,7 +219,7 @@ DESCRIPTION:Starting Jan 18\; through Mar 8.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-dea1537c7-20270104@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T121500
@@ -219,7 +233,7 @@ DESCRIPTION:Submit to karnold@ourladyofthehillsoh.com.\nSource: Our Lady
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-evecd84e1-20270128@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:St. Joseph Men's Group at Holy Trinity
 DTSTART;TZID=America/New_York:20270128T184500
 DTEND;TZID=America/New_York:20270128T194500
@@ -234,7 +248,7 @@ DESCRIPTION:4th Thursdays of the month.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-adoe4b5f4-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261230T171716Z
 SUMMARY:Adoration at Holy Trinity
 DTSTART;TZID=America/New_York:20270102T093000
 DTEND;TZID=America/New_York:20270102T103000
