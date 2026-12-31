@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-86-lit28ace0-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:8:15 AM Mass Canceled at St. Clement
 DTSTART;TZID=America/New_York:20261231T081500
 DTEND;TZID=America/New_York:20261231T091500
@@ -38,11 +38,11 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-86-con5892d4-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Clement
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
 LOCATION:St. Clement\, St. Clement\, Lakewood\, OH
 DESCRIPTION:Source: Lakewood Catholic Parishes (St. Clement\, St. James\,
   St. Luke) family bulletin\, Dec 27\, 2026\, page 1. https://container.p
@@ -50,12 +50,12 @@ DESCRIPTION:Source: Lakewood Catholic Parishes (St. Clement\, St. James\,
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-86-adoa80923-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+UID:CLE-86-adoa80923-20261231@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
 SUMMARY:Adoration at St. Clement
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270328
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270329
 LOCATION:St. Clement\, St. Clement\, Lakewood\, OH
 DESCRIPTION:Daily\; call parish office for times.\nNo time printed.\nSour
  ce: Lakewood Catholic Parishes (St. Clement\, St. James\, St. Luke) fami
@@ -65,11 +65,11 @@ DESCRIPTION:Daily\; call parish office for times.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-86-eve09ff6e-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Precatechumenate at St. Clement
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T203000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270329T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270330T045959Z
 LOCATION:St. Clement\, St. Clement\, Lakewood\, OH
 DESCRIPTION:Starting Jan 5\; The Rescue Project\; no cost.\nSource: Lakew
  ood Catholic Parishes (St. Clement\, St. James\, St. Luke) family bullet

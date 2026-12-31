@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-21-adob5acc5-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:No Adoration or Confessions at St. Edward
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -38,7 +38,7 @@ DESCRIPTION:No adoration or confessions this day.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-21-fel393591-20270124@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Clergy Appreciation Dinner
 DTSTART;TZID=America/New_York:20270124T160000
 DTEND;TZID=America/New_York:20270124T180000
@@ -51,11 +51,11 @@ DESCRIPTION:Tickets $30\; contact Bill Ward 502-836-0678.\nSource: St. Ed
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-21-con850c1c-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Edward
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270330T045959Z
 LOCATION:St. Edward\, St. Edward\, Louisville\, KY
 DESCRIPTION:Regular weekly penance time.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: St. Edward family bulletin\, Dec 20\, 2026\
@@ -66,11 +66,11 @@ DESCRIPTION:Regular weekly penance time.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-21-con61d42c-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Edward
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
 LOCATION:St. Edward\, St. Edward\, Louisville\, KY
 DESCRIPTION:Regular weekly penance time.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: St. Edward family bulletin\, Dec 20\, 2026\
@@ -81,11 +81,11 @@ DESCRIPTION:Regular weekly penance time.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-21-con86abd8-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Edward
 DTSTART;TZID=America/New_York:20270103T114500
 DTEND;TZID=America/New_York:20270103T121500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
 LOCATION:St. Edward\, St. Edward\, Louisville\, KY
 DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: St. Edward family bulletin\, Dec 20\, 2026\, page 2. 

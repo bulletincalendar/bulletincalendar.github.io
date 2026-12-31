@@ -24,35 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-18-dea0771d9-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Daily Bread Food Donation Drop-Off at St. John the Baptist (Churc
- htown)
-DTSTART;TZID=America/New_York:20261230T080000
-DTEND;TZID=America/New_York:20261230T081500
-LOCATION:Church Entry Box\, St. John the Baptist (Churchtown)\, St. John 
- the Baptist (Churchtown)\, Marietta\, OH
-DESCRIPTION:Snacks\, pastries\, fruit cups\; cash can in entry.\nSource: 
- St. John the Baptist Churchtown family bulletin\, Dec 27\, 2026\, page 3
- . https://www.stjohnchurchtown.com/_files/ugd/21771f_f75f5c8432b34abd891
- 69bf5facd1e3d.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-18-eve756e65-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Daily Bread Kitchen Takeout Lunches
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-LOCATION:Marietta KofC Hall\, Gilman Ave
-DESCRIPTION:Group cooks and hands out takeout lunches.\nNo time printed.\
- nSource: St. John the Baptist Churchtown family bulletin\, Dec 27\, 2026
- \, page 3. https://www.stjohnchurchtown.com/_files/ugd/21771f_f75f5c8432
- b34abd89169bf5facd1e3d.pdf\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:STB-18-lite32cd2-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:New Year's Eve Mass at St. John the Baptist (Churchtown)
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -66,7 +39,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-18-dea076813-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:DPSC Donations Deadline at St. John the Baptist (Churchtown)
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -80,7 +53,7 @@ DESCRIPTION:Later collections count toward next year's goal.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-18-lit5a623c-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Mass at St. John the Baptist (Churchtown)
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -94,7 +67,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-18-eve656a5a-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:St. John School Is Back in Session
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -106,7 +79,7 @@ DESCRIPTION:No time printed.\nSource: St. John the Baptist Churchtown fam
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-18-eve4e54cd-20270107@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Sr. Citizens Meeting at St. John the Baptist (Churchtown)
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -119,7 +92,7 @@ DESCRIPTION:No time printed.\nSource: St. John the Baptist Churchtown fam
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-18-eve7b3d06-20270111@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:CWC Meeting at St. John the Baptist (Churchtown)
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -132,7 +105,7 @@ DESCRIPTION:No time printed.\nSource: St. John the Baptist Churchtown fam
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-18-dea357645-20270115@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Pre-Cana Registration Deadline
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -144,7 +117,7 @@ DESCRIPTION:Register at stmarysmarietta.org/precana.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-18-eve234213-20270206@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Pre-Cana Session
 DTSTART;TZID=America/New_York:20270206T083000
 DTEND;TZID=America/New_York:20270206T173000
@@ -157,7 +130,7 @@ DESCRIPTION:All-day session\; concludes with 5:30 p.m. Vigil Mass.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-18-litd97cdd-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:8:00 AM Mass Canceled at St. John the Baptist (Churchtown)
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -171,11 +144,11 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-18-conadb4c5-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. John the Baptist (Churchtown)
 DTSTART;TZID=America/New_York:20270102T170000
 DTEND;TZID=America/New_York:20270102T174500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
 LOCATION:St. John the Baptist (Churchtown)\, St. John the Baptist (Church
  town)\, Marietta\, OH
 DESCRIPTION:Individual appointments by calling parish office.\nSource: St
@@ -185,11 +158,11 @@ DESCRIPTION:Individual appointments by calling parish office.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-18-confc2306-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. John the Baptist (Churchtown)
 DTSTART;TZID=America/New_York:20270103T064500
 DTEND;TZID=America/New_York:20270103T071500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
 LOCATION:St. John the Baptist (Churchtown)\, St. John the Baptist (Church
  town)\, Marietta\, OH
 DESCRIPTION:Source: St. John the Baptist Churchtown family bulletin\, Dec
@@ -199,11 +172,11 @@ DESCRIPTION:Source: St. John the Baptist Churchtown family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-18-con2c7c88-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. John the Baptist (Churchtown)
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
 LOCATION:St. John the Baptist (Churchtown)\, St. John the Baptist (Church
  town)\, Marietta\, OH
 DESCRIPTION:Individual appointments by calling parish office.\nSource: St
@@ -212,12 +185,12 @@ DESCRIPTION:Individual appointments by calling parish office.\nSource: St
  bf5facd1e3d.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:STB-18-dea8bbd89-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+UID:STB-18-dea8bbd89-20270106@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
 SUMMARY:Bulletin Deadline at St. John the Baptist (Churchtown)
-DTSTART;TZID=America/New_York:20261230T180000
-DTEND;TZID=America/New_York:20261230T181500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270329T045959Z
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T181500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
 LOCATION:Rectory\, St. John the Baptist (Churchtown)\, St. John the Bapti
  st (Churchtown)\, Marietta\, OH
 DESCRIPTION:All bulletin information due to Rectory.\nSource: St. John th

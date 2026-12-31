@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-26-fel44ede0-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Coffee and Donuts at St. Peter
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -36,20 +36,8 @@ DESCRIPTION:Sunday coffee and donuts.\nEnd time not printed\, so it is se
  1227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-26-ado141e82-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Adoration
-DTSTART;TZID=America/New_York:20261230T000000
-DTEND;TZID=America/New_York:20261230T120000
-LOCATION:Adoration Chapel
-DESCRIPTION:Printed 12:00 a.m.\; chapel closed rest of week.\nSource: Our
-  Lady\, Queen of the Apostles family bulletin\, Dec 27\, 2026\, page 4. 
- https://files.ecatholic.com/2414/bulletins/20261227.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-26-litd4fff7-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -61,7 +49,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-lit63ad07-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:First Saturday Mass at St. Peter
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T093000
@@ -73,7 +61,7 @@ DESCRIPTION:First Saturday Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-fela413e4-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Waverly Men's Group
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T093000
@@ -85,7 +73,7 @@ DESCRIPTION:Men's group meeting.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-adoe4fafa-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Adoration and Confession at St. Peter
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -97,7 +85,7 @@ DESCRIPTION:Adoration with confessions.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-eve9a98d0-20270113@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Relic of St. Francis Pilgrimage
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -109,7 +97,7 @@ DESCRIPTION:Through Jan 18\; time not printed.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-eve94428c-20270129@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Clergy Who Cook
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T190000
@@ -121,7 +109,7 @@ DESCRIPTION:Fundraiser for Josephinum seminarians.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Catholic Man of the Year Luncheon
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -133,7 +121,7 @@ DESCRIPTION:Bishop Fernandes presents award\; time not printed.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Catholic Man of the Year Nominations Close
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -145,7 +133,7 @@ DESCRIPTION:Nominations accepted through Dec 31\, 2026.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Columbus Catholic Women's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -157,11 +145,11 @@ DESCRIPTION:Early bird registration open\; bus available.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-you744d0a-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:The Well High School Youth Group at St. Peter
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T200000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
 LOCATION:St. Peter Bosco Room\, St. Peter\, St. Peter\, Chillicothe\, OH
 DESCRIPTION:Sept-April\, every Sunday.\nSource: Our Lady\, Queen of the A
  postles family bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholi
@@ -170,11 +158,11 @@ DESCRIPTION:Sept-April\, every Sunday.\nSource: Our Lady\, Queen of the A
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-eve7f839a-20270110@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Faith Formation at St. Peter
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270328
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270329
 LOCATION:St. Peter Parish Hall\, St. Peter\, St. Peter\, Chillicothe\, OH
 DESCRIPTION:Sept-April\; pancake breakfast after 8:00 Mass.\nNo time prin
  ted.\nSource: Our Lady\, Queen of the Apostles family bulletin\, Dec 27\

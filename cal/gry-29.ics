@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-29-litbd5ea2-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:New Year's Eve Mass at St. Francis Xavier
 DTSTART;TZID=America/Chicago:20261231T160000
 DTEND;TZID=America/Chicago:20261231T170000
@@ -39,7 +39,7 @@ DESCRIPTION:Seventh Day within the Octave of Nativity.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-29-litdbc37b-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Mass at St. Francis Xavier
 DTSTART;TZID=America/Chicago:20270101T100000
 DTEND;TZID=America/Chicago:20270101T110000
@@ -53,7 +53,7 @@ DESCRIPTION:Bilingual Mass.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-29-lita06df0-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Epiphany Vigil Mass at St. Francis Xavier
 DTSTART;TZID=America/Chicago:20270102T160000
 DTEND;TZID=America/Chicago:20270102T170000
@@ -67,7 +67,7 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-29-deaa1ea39-20270110@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:First Friday Memorial Requests Due at St. Francis Xavier
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -81,11 +81,11 @@ DESCRIPTION:For Feb 1st Friday Mass\; $60 donation.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-29-conc61caa-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Francis Xavier
 DTSTART;TZID=America/Chicago:20261231T180000
 DTEND;TZID=America/Chicago:20261231T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270329T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T055959Z
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Lake Station\, IN
 DESCRIPTION:Regular Thursday confession.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: St. Francis Xavier family bulletin\, Dec 27
@@ -96,11 +96,11 @@ DESCRIPTION:Regular Thursday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-29-con1f14b0-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Francis Xavier
 DTSTART;TZID=America/Chicago:20270102T150000
 DTEND;TZID=America/Chicago:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T055959Z
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Lake Station\, IN
 DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: St. Francis Xavier family bulletin\, Dec 27
@@ -111,11 +111,11 @@ DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-29-adoeef980-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Adoration at St. Francis Xavier
 DTSTART;TZID=America/Chicago:20270101T090000
 DTEND;TZID=America/Chicago:20270101T150000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270329T055959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330T055959Z
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Lake Station\, IN
 DESCRIPTION:First Friday adoration.\nSource: St. Francis Xavier family bu
  lletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/down
@@ -124,12 +124,12 @@ DESCRIPTION:First Friday adoration.\nSource: St. Francis Xavier family bu
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-29-eveebb9d5-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+UID:GRY-29-eveebb9d5-20261231@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
 SUMMARY:Rosary at St. Francis Xavier
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270328
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270329
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Lake Station\, IN
 DESCRIPTION:After 8:00 am Mass.\nNo time printed.\nSource: St. Francis Xa
  vier family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discove
@@ -139,11 +139,11 @@ DESCRIPTION:After 8:00 am Mass.\nNo time printed.\nSource: St. Francis Xa
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-29-litc1a718-20270109@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Spanish Baptisms at St. Francis Xavier
 DTSTART;TZID=America/Chicago:20270109T130000
 DTEND;TZID=America/Chicago:20270109T140000
-RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270329T055959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270330T055959Z
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Lake Station\, IN
 DESCRIPTION:Register through Faith Formation Office.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Francis Xavier family bulletin\
@@ -154,11 +154,11 @@ DESCRIPTION:Register through Faith Formation Office.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-29-lit86d370-20270123@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:English Baptisms at St. Francis Xavier
 DTSTART;TZID=America/Chicago:20270123T130000
 DTEND;TZID=America/Chicago:20270123T140000
-RRULE:FREQ=MONTHLY;BYDAY=4SA;UNTIL=20270329T055959Z
+RRULE:FREQ=MONTHLY;BYDAY=4SA;UNTIL=20270330T055959Z
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Lake Station\, IN
 DESCRIPTION:Register through Faith Formation Office.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Francis Xavier family bulletin\

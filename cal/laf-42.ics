@@ -24,19 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-42-eve35cf95-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Women's Welcome/CRHP at St. Louis de Montfort
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T210000
-LOCATION:St. Louis de Montfort\, St. Louis de Montfort\, Fishers\, IN
-DESCRIPTION:Source: St. Louis de Montfort family bulletin\, Dec 27\, 2026
- \, page 2. https://container.parishesonline.com/bulletins/01/1184/202612
- 27B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-42-confe4db2-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T123000
@@ -48,7 +37,7 @@ DESCRIPTION:Offered 12:00pm December 31st.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-lit4b958d-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -60,7 +49,7 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-lit987226-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -72,7 +61,7 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-lit5f28f6-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Mass at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -84,7 +73,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-litdf6bb5-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Mass at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -96,7 +85,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-evef00977-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:First Saturday Rosary Rally in Honor of Our Lady of Fatima
 DTSTART;TZID=America/New_York:20270102T120000
 DTEND;TZID=America/New_York:20270102T130000
@@ -109,7 +98,7 @@ DESCRIPTION:Pray for country\, priests\, Fishers parishes.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-fel57f468-20270108@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:St. Anne's Guild Luncheon at St. Louis de Montfort
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -122,7 +111,7 @@ DESCRIPTION:Moved from Jan 1\; after noon Mass.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-evec72323-20270109@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Adult Formation: From Christendom to Apostolic Mission at St. Lou
  is de Montfort
 DTSTART;TZID=America/New_York:20270109T190000
@@ -136,7 +125,7 @@ DESCRIPTION:Fr. Cole Daily\; doors 6:00pm.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-eve40a4ef-20270110@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Exodus 90 Info Session (Men) at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270110T180000
 DTEND;TZID=America/New_York:20270110T200000
@@ -148,7 +137,7 @@ DESCRIPTION:Calling all men.\nSource: St. Louis de Montfort family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-evee43117-20270110@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Exodus 90 Info Session (Women) at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270110T123000
 DTEND;TZID=America/New_York:20270110T140000
@@ -161,7 +150,7 @@ DESCRIPTION:Lunch provided\; Magnify 90 runs Jan 11 through Mar 27.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-fel00fe2c-20270123@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:New Parishioner Welcome Dinner at St. Louis de Montfort
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -174,7 +163,7 @@ DESCRIPTION:Following 5pm Mass\; RSVP tinyurl.com/welcomedinner2027.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Women's Retreat Weekend
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -186,7 +175,7 @@ DESCRIPTION:Jan 30-31\; no cost\; contact Audrey Larkins.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-eve5e9bfd-20270203@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Adult Confirmation at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270203T190000
 DTEND;TZID=America/New_York:20270203T210000
@@ -198,7 +187,7 @@ DESCRIPTION:Next session begins\; contact Deacon Brian Freyberger.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-eve41367e-20270206@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Men's Retreat Weekend
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -210,7 +199,7 @@ DESCRIPTION:Feb 6-7\; no cost\; contact SLDM.Team42.CRHP@gmail.com.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:25Th Annual Mardi de Montfort Gala and Auction
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -222,7 +211,7 @@ DESCRIPTION:Details at qtego.us/l/mardi2027/home.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-eve2649e8-20270222@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Lenten Parish Mission at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270222T190000
 DTEND;TZID=America/New_York:20270222T200000
@@ -234,7 +223,7 @@ DESCRIPTION:Fr. Patrick Hyde\, OP\; nightly talks.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-eve86777e-20270223@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Lenten Parish Mission at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270223T190000
 DTEND;TZID=America/New_York:20270223T200000
@@ -246,7 +235,7 @@ DESCRIPTION:Fr. Patrick Hyde\, OP\; nightly talks.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-evef5d48a-20270224@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Lenten Parish Mission at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270224T190000
 DTEND;TZID=America/New_York:20270224T200000
@@ -258,11 +247,11 @@ DESCRIPTION:Fr. Patrick Hyde\, OP\; nightly talks.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-con8c8b2e-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
 LOCATION:St. Louis de Montfort\, St. Louis de Montfort\, Fishers\, IN
 DESCRIPTION:Regular confession.\nSource: St. Louis de Montfort family bul
  letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
@@ -271,11 +260,11 @@ DESCRIPTION:Regular confession.\nSource: St. Louis de Montfort family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-con8e086c-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Louis de Montfort
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270328
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329
 LOCATION:St. Louis de Montfort\, St. Louis de Montfort\, Fishers\, IN
 DESCRIPTION:Following 8am Mass or by appointment.\nNo time printed.\nSour
  ce: St. Louis de Montfort family bulletin\, Dec 27\, 2026\, page 2. http
@@ -284,11 +273,11 @@ DESCRIPTION:Following 8am Mass or by appointment.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-ado7cbcad-20270110@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Perpetual Adoration at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270110T170000
 DTEND;TZID=America/New_York:20270110T180000
-RRULE:FREQ=MONTHLY;BYDAY=2SU,4SU,5SU;UNTIL=20270329T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SU,4SU,5SU;UNTIL=20270330T045959Z
 LOCATION:Adoration Chapel\, St. Louis de Montfort\, St. Louis de Montfort
  \, Fishers\, IN
 DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
@@ -298,11 +287,11 @@ DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-ado16b7c5-20270117@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Perpetual Adoration at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270117T180000
 DTEND;TZID=America/New_York:20270117T190000
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270329T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270330T045959Z
 LOCATION:Adoration Chapel\, St. Louis de Montfort\, St. Louis de Montfort
  \, Fishers\, IN
 DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
@@ -312,11 +301,11 @@ DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-ado577f5d-20270112@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Perpetual Adoration at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T180000
-RRULE:FREQ=MONTHLY;BYDAY=2TU,3TU,5TU;UNTIL=20270329T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU,3TU,5TU;UNTIL=20270330T045959Z
 LOCATION:Adoration Chapel\, St. Louis de Montfort\, St. Louis de Montfort
  \, Fishers\, IN
 DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
@@ -326,11 +315,11 @@ DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-ado023abf-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Perpetual Adoration at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
 LOCATION:Adoration Chapel\, St. Louis de Montfort\, St. Louis de Montfort
  \, Fishers\, IN
 DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
@@ -340,11 +329,11 @@ DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-ado99ba49-20270108@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Perpetual Adoration at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270108T180000
 DTEND;TZID=America/New_York:20270108T190000
-RRULE:FREQ=MONTHLY;BYDAY=2FR,4FR,5FR;UNTIL=20270329T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2FR,4FR,5FR;UNTIL=20270330T045959Z
 LOCATION:Adoration Chapel\, St. Louis de Montfort\, St. Louis de Montfort
  \, Fishers\, IN
 DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
@@ -354,11 +343,11 @@ DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-ado81dc25-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Perpetual Adoration at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA,4SA,5SA;UNTIL=20270329T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA,4SA,5SA;UNTIL=20270330T045959Z
 LOCATION:Adoration Chapel\, St. Louis de Montfort\, St. Louis de Montfort
  \, Fishers\, IN
 DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
@@ -368,11 +357,11 @@ DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-adoa15862-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Perpetual Adoration at St. Louis de Montfort
 DTSTART;TZID=America/New_York:20270102T220000
 DTEND;TZID=America/New_York:20270102T230000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
 LOCATION:Adoration Chapel\, St. Louis de Montfort\, St. Louis de Montfort
  \, Fishers\, IN
 DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
@@ -382,11 +371,11 @@ DESCRIPTION:Sign up bit.ly/sldmadoration.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-fel8ed5ec-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:St. Anne's Guild at St. Louis de Montfort
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270328
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270329
 LOCATION:Icon Room\, Lower Level\, St. Louis de Montfort\, St. Louis de M
  ontfort\, Fishers\, IN
 DESCRIPTION:After noon Mass\; January meets Jan 8.\nNo time printed.\nSou
@@ -396,11 +385,11 @@ DESCRIPTION:After noon Mass\; January meets Jan 8.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-42-you091aa4-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Fraternus and Fidelis at St. Louis de Montfort
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329
 LOCATION:St. Louis de Montfort\, St. Louis de Montfort\, Fishers\, IN
 DESCRIPTION:Grades 6-12\; registration open.\nNo time printed.\nSource: S
  t. Louis de Montfort family bulletin\, Dec 27\, 2026\, page 7. https://c

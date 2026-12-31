@@ -24,8 +24,88 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:COV-46-eveb648fe-20270103@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
+SUMMARY:Exodus 90 Info Session at St. Thomas
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Undercroft\, St. Thomas\, St. Thomas\, Fort Thomas\, KY
+DESCRIPTION:After 8:30 and 10:30 AM Masses.\nNo time printed.\nSource: St
+ . Thomas family bulletin\, Jan 3\, 2027\, page 12. https://bulletins.dis
+ covermass.com/download.php?bulletin=ndkXyCSFHvXmiLqgHWxj1syQQx2kg6Qy7%2B
+ c2JJxHV1ZwpokjoGpIEYt%2BTeIUa2OCyNEQNCSBlzpwc9GIV9vtRUf4uWRWdSB38qaKPLco
+ ztQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-46-deae81df0-20270105@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
+SUMMARY:2027-28 Priority Registration (Current School Families) at St. Th
+ omas
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, KY
+DESCRIPTION:Jan 5 through Jan 22\; forms and fees required.\nNo time prin
+ ted.\nSource: St. Thomas family bulletin\, Jan 3\, 2027\, page 12. https
+ ://bulletins.discovermass.com/download.php?bulletin=ndkXyCSFHvXmiLqgHWxj
+ 1syQQx2kg6Qy7%2Bc2JJxHV1ZwpokjoGpIEYt%2BTeIUa2OCyNEQNCSBlzpwc9GIV9vtRUf4
+ uWRWdSB38qaKPLcoztQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-46-eved0fc4a-20270110@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
+SUMMARY:Exodus 90 Pre-Launch Meeting at St. Thomas
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Providence Center\, St. Thomas\, St. Thomas\, Fort Thomas\, KY
+DESCRIPTION:After 10:30 AM Mass.\nNo time printed.\nSource: St. Thomas fa
+ mily bulletin\, Jan 3\, 2027\, page 12. https://bulletins.discovermass.c
+ om/download.php?bulletin=ndkXyCSFHvXmiLqgHWxj1syQQx2kg6Qy7%2Bc2JJxHV1Zwp
+ okjoGpIEYt%2BTeIUa2OCyNEQNCSBlzpwc9GIV9vtRUf4uWRWdSB38qaKPLcoztQ%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-46-eve334e02-20270111@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
+SUMMARY:Exodus 90 at St. Thomas
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, KY
+DESCRIPTION:Runs Jan 11 through Easter Sunday.\nNo time printed.\nSource:
+  St. Thomas family bulletin\, Jan 3\, 2027\, page 12. https://bulletins.
+ discovermass.com/download.php?bulletin=ndkXyCSFHvXmiLqgHWxj1syQQx2kg6Qy7
+ %2Bc2JJxHV1ZwpokjoGpIEYt%2BTeIUa2OCyNEQNCSBlzpwc9GIV9vtRUf4uWRWdSB38qaKP
+ LcoztQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-46-eve698de0-20270123@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
+SUMMARY:Parishioner Registration for 2027-28 at St. Thomas
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, KY
+DESCRIPTION:Through Feb 5\; for parishioners without current students.\nN
+ o time printed.\nSource: St. Thomas family bulletin\, Jan 3\, 2027\, pag
+ e 12. https://bulletins.discovermass.com/download.php?bulletin=ndkXyCSFH
+ vXmiLqgHWxj1syQQx2kg6Qy7%2Bc2JJxHV1ZwpokjoGpIEYt%2BTeIUa2OCyNEQNCSBlzpwc
+ 9GIV9vtRUf4uWRWdSB38qaKPLcoztQ%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-46-eve78fea2-20270207@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
+SUMMARY:Open House for Prospective Families at St. Thomas
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, KY
+DESCRIPTION:Open registration for the wider community.\nNo time printed.\
+ nSource: St. Thomas family bulletin\, Jan 3\, 2027\, page 12. https://bu
+ lletins.discovermass.com/download.php?bulletin=ndkXyCSFHvXmiLqgHWxj1syQQ
+ x2kg6Qy7%2Bc2JJxHV1ZwpokjoGpIEYt%2BTeIUa2OCyNEQNCSBlzpwc9GIV9vtRUf4uWRWd
+ SB38qaKPLcoztQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COV-46-lit621a75-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Thomas
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -39,7 +119,7 @@ DESCRIPTION:No 8:15 AM Mass Dec 31.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-lit53da6d-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Mass at St. Thomas
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -51,138 +131,17 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  yA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-46-eveb648fe-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Exodus 90 Info Session at St. Thomas
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-LOCATION:Undercroft\, St. Thomas\, St. Thomas\, Fort Thomas\, KY
-DESCRIPTION:After 8:30 and 10:30 AM Masses.\nNo time printed.\nSource: St
- . Thomas family bulletin\, Dec 27\, 2026\, page 12. https://bulletins.di
- scovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8qurI4nt8wdqEV6
- 5AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBvetayA0pmd1C9Cng
- 8jlI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-46-deae81df0-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Priority Registration Opens for Current School Families at St. Th
- omas
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, KY
-DESCRIPTION:Forms go home\; runs Jan 5 to Jan 22.\nNo time printed.\nSour
- ce: St. Thomas family bulletin\, Dec 27\, 2026\, page 12. https://bullet
- ins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8qurI4nt8
- wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBvetayA0pmd
- 1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-46-lit433df9-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:8:15 AM Communion Service at St. Thomas
-DTSTART;TZID=America/New_York:20270105T081500
-DTEND;TZID=America/New_York:20270105T091500
-LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, KY
-DESCRIPTION:Pastor out of town Jan 1 to 10.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 27\, 2026\,
-  page 11. https://bulletins.discovermass.com/download.php?bulletin=eB14K
- LiN6pP7icJo%2Fl8qurI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUb
- OybQrZT5N0RsTBvetayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-46-lit5870c2-20270106@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:6:15 AM Communion Service at St. Thomas
-DTSTART;TZID=America/New_York:20270106T061500
-DTEND;TZID=America/New_York:20270106T071500
-LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, KY
-DESCRIPTION:Deacon Charlie leads communion service.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 27\
- , 2026\, page 11. https://bulletins.discovermass.com/download.php?bullet
- in=eB14KLiN6pP7icJo%2Fl8qurI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKY
- it0rqDUbOybQrZT5N0RsTBvetayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-46-litaead3d-20270106@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Epiphany Mass at St. Thomas
-DTSTART;TZID=America/New_York:20270106T081500
-DTEND;TZID=America/New_York:20270106T091500
-LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, KY
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 11. https:/
- /bulletins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8q
- urI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBvet
- ayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-46-eved0fc4a-20270110@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Exodus 90 Pre-Launch Meeting at St. Thomas
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-LOCATION:Providence Center\, St. Thomas\, St. Thomas\, Fort Thomas\, KY
-DESCRIPTION:After 10:30 AM Mass\; program runs Jan 11 to Easter.\nNo time
-  printed.\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 12.
-  https://bulletins.discovermass.com/download.php?bulletin=eB14KLiN6pP7ic
- Jo%2Fl8qurI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N
- 0RsTBvetayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-46-dea08cd2b-20270122@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Priority Registration Ends at St. Thomas
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, KY
-DESCRIPTION:Forms and fees must both be turned in.\nNo time printed.\nSou
- rce: St. Thomas family bulletin\, Dec 27\, 2026\, page 12. https://bulle
- tins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8qurI4nt
- 8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBvetayA0pm
- d1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-46-dea134af8-20270205@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Parishioner Registration Ends at St. Thomas
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, KY
-DESCRIPTION:Non-school parishioners register Jan 23 to Feb 5.\nNo time pr
- inted.\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 12. ht
- tps://bulletins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%
- 2Fl8qurI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0Rs
- TBvetayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-46-eve78fea2-20270207@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Open House at St. Thomas
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
-LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, KY
-DESCRIPTION:For prospective families\; open registration.\nNo time printe
- d.\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 12. https:
- //bulletins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8
- qurI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBve
- tayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-46-cona625ae-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Thomas
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329
 LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, KY
-DESCRIPTION:Tuesday evening\, following the 6:30 PM Mass.\nNo time printe
- d.\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 2. https:/
- /bulletins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8q
- urI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBvet
- ayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Following the 6:30 PM Mass.\nNo time printed.\nSource: St. Th
+ omas family bulletin\, Jan 3\, 2027\, page 2. https://bulletins.discover
+ mass.com/download.php?bulletin=ndkXyCSFHvXmiLqgHWxj1syQQx2kg6Qy7%2Bc2JJx
+ HV1ZwpokjoGpIEYt%2BTeIUa2OCyNEQNCSBlzpwc9GIV9vtRUf4uWRWdSB38qaKPLcoztQ%3
+ D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

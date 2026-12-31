@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-96-lit043677-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:New Year's Eve Mass at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -40,7 +40,7 @@ DESCRIPTION:Liturgical ministry schedule.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-dea1ec06d-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Year-End Donations Deadline at St. Gabriel the Archangel
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -55,7 +55,7 @@ DESCRIPTION:Received or postmarked before Dec 31\, 2026.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-lit0d2e56-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Mass (English) at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -70,7 +70,7 @@ DESCRIPTION:Collective mass intentions.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-litf9d51e-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Mass (Spanish) at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -85,7 +85,7 @@ DESCRIPTION:Collective mass intentions.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-evee631af-20270114@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Marriage Preparation at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20270114T170000
 DTEND;TZID=America/New_York:20270114T180000
@@ -100,11 +100,11 @@ DESCRIPTION:Group class\; call office to register.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-cond2306c-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T093000
-RRULE:FREQ=WEEKLY;BYDAY=MO,FR;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,FR;UNTIL=20270330T045959Z
 LOCATION:St. Gabriel the Archangel\, St. Gabriel the Archangel\, Indianap
  olis\, IN
 DESCRIPTION:Regular confession time\; may be canceled.\nEnd time not prin
@@ -115,12 +115,12 @@ DESCRIPTION:Regular confession time\; may be canceled.\nEnd time not prin
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-96-con5cbc98-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+UID:IND-96-con5cbc98-20261231@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Gabriel the Archangel
-DTSTART;TZID=America/New_York:20261230T180000
-DTEND;TZID=America/New_York:20261230T183000
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270329T045959Z
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T183000
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270330T045959Z
 LOCATION:St. Gabriel the Archangel\, St. Gabriel the Archangel\, Indianap
  olis\, IN
 DESCRIPTION:Regular confession time\; may be canceled.\nEnd time not prin
@@ -132,11 +132,11 @@ DESCRIPTION:Regular confession time\; may be canceled.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-con672e0d-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20270102T180000
 DTEND;TZID=America/New_York:20270102T183000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
 LOCATION:St. Gabriel the Archangel\, St. Gabriel the Archangel\, Indianap
  olis\, IN
 DESCRIPTION:Regular confession time\; may be canceled.\nEnd time not prin

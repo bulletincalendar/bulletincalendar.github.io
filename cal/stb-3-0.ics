@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:STB-3-lit1e8c64-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Vigil Mass at Christ the King University Parish
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -39,7 +39,7 @@ DESCRIPTION:Vigil for Jan 1\, Solemnity of Mary.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-litd5f7b7-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:12:15 PM Mass Canceled at Christ the King University Parish
 DTSTART;TZID=America/New_York:20261231T121500
 DTEND;TZID=America/New_York:20261231T131500
@@ -53,7 +53,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-eve6e5681-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:St. Francis Society Meeting
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -65,7 +65,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Athen
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-fel287c52-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:World Day of Peace Party
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -77,7 +77,7 @@ DESCRIPTION:Potluck lunch\; bring a dish to share.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-felde223d-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Parish Game Night
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
@@ -89,7 +89,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Athen
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-lit716fde-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:12:15 PM Mass Canceled at Christ the King University Parish
 DTSTART;TZID=America/New_York:20270101T121500
 DTEND;TZID=America/New_York:20270101T131500
@@ -103,7 +103,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-eve50983d-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:CWC Meeting
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
@@ -115,7 +115,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Athen
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-you1fb665-20270106@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Frassati Fellowship
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -127,7 +127,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Athen
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-fel473374-20270108@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Parish Board Game Night
 DTSTART;TZID=America/New_York:20270108T180000
 DTEND;TZID=America/New_York:20270108T190000
@@ -139,7 +139,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Athen
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-eve1490b2-20270110@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Religious Education Returns
 DTSTART;TZID=America/New_York:20270110T110000
 DTEND;TZID=America/New_York:20270110T120000
@@ -151,11 +151,11 @@ DESCRIPTION:Religious education resumes after break.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-fel7dd82a-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Donut Hours at Christ the King University Parish
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
 LOCATION:Christ the King University Parish\, Christ the King University P
  arish\, Athens\, OH
 DESCRIPTION:Sunday donut hours at each parish.\nEnd time not printed\, so
@@ -165,11 +165,11 @@ DESCRIPTION:Sunday donut hours at each parish.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-cone624cd-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T113000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Also offered by appointment.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: Athens Catholic Community family bulletin\,
@@ -178,11 +178,11 @@ DESCRIPTION:Also offered by appointment.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-con44d9b1-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20270102T100000
 DTEND;TZID=America/New_York:20270102T110000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Source: Athens Catholic Community family bulletin\, Dec 27\, 
  2026\, page 1. https://files.ecatholic.com/2848/bulletins/20261227.pdf\n
@@ -190,11 +190,11 @@ DESCRIPTION:Source: Athens Catholic Community family bulletin\, Dec 27\,
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-conbc8eda-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Source: Athens Catholic Community family bulletin\, Dec 27\, 
  2026\, page 1. https://files.ecatholic.com/2848/bulletins/20261227.pdf\n
@@ -202,11 +202,11 @@ DESCRIPTION:Source: Athens Catholic Community family bulletin\, Dec 27\,
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-con93d256-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20270103T170000
 DTEND;TZID=America/New_York:20270103T174500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Cancelled until week of Jan 10.\nSource: Athens Catholic Comm
  unity family bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.
@@ -215,11 +215,11 @@ DESCRIPTION:Cancelled until week of Jan 10.\nSource: Athens Catholic Comm
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-ado096298-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261231T130000
 DTEND;TZID=America/New_York:20261231T171500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Source: Athens Catholic Community family bulletin\, Dec 27\, 
  2026\, page 1. https://files.ecatholic.com/2848/bulletins/20261227.pdf\n
@@ -227,11 +227,11 @@ DESCRIPTION:Source: Athens Catholic Community family bulletin\, Dec 27\,
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-3-ado260c92-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
 LOCATION:Athens Catholic Community Family of Parishes
 DESCRIPTION:Source: Athens Catholic Community family bulletin\, Dec 27\, 
  2026\, page 1. https://files.ecatholic.com/2848/bulletins/20261227.pdf\n

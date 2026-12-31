@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-49-lit839225-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:New Year's Day Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -38,11 +38,11 @@ DESCRIPTION:Friday January 1 Mass.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-con61da38-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Elizabeth Ann Seton
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270328
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
  V
 DESCRIPTION:After weekday Mass or call to schedule.\nNo time printed.\nSo
@@ -52,12 +52,12 @@ DESCRIPTION:After weekday Mass or call to schedule.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-lit380e69-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Blessing of Wedding Anniversary Couples at St. Elizabeth Ann Seto
  n
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270328
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270329
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
  V
 DESCRIPTION:Special blessing for couples celebrating anniversaries.\nNo t
@@ -67,11 +67,11 @@ DESCRIPTION:Special blessing for couples celebrating anniversaries.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-felbd65b5-20270117@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Birthday Sunday at St. Elizabeth Ann Seton
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270328
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270329
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
  V
 DESCRIPTION:Stay after service for dessert and conversation.\nNo time pri
@@ -81,11 +81,11 @@ DESCRIPTION:Stay after service for dessert and conversation.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-49-lit277c80-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T130000
-RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270329T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270330T045959Z
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Franklin\, W
  V
 DESCRIPTION:1st & 3rd Tue only.\nEnd time not printed\, so it is set to 1

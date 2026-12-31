@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-3-lit398829-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. John Fisher
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy Day vigil\; incense-free Mass.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Donation Deadline for 2026 Tax Year
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -53,7 +53,7 @@ DESCRIPTION:Postmarked or received by church office Dec 31.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-lit8f13c7-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Mass at St. John Fisher
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T180000
@@ -67,7 +67,7 @@ DESCRIPTION:Holy Day\; incense-free Mass.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-fel5566d3-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Catholic Men's Prayer Group at St. John Fisher
 DTSTART;TZID=America/New_York:20270101T074500
 DTEND;TZID=America/New_York:20270101T084500
@@ -81,7 +81,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-dea6744be-20270107@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Registration Deadline for Union Terminal Tour
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -94,7 +94,7 @@ DESCRIPTION:Call (513) 232-4009 by Jan 7.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-evee6b4b5-20270121@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Union Terminal Rotunda Tour
 DTSTART;TZID=America/New_York:20270121T110000
 DTEND;TZID=America/New_York:20270121T123000
@@ -107,7 +107,7 @@ DESCRIPTION:Free SGG 60+ tour\; limited to 40 people.\nSource: St. Gregor
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-lit770071-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Noon Mass Canceled at St. John Fisher
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T130000
@@ -121,11 +121,11 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-eve30841b-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Tuesday at 10 Bible Study at St. John Fisher
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T110000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
 LOCATION:Resurrection Room\, St. John Fisher\, 3227 Church St\, Cincinnat
  i\, OH 45244
 DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
@@ -136,12 +136,12 @@ DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
  ore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-3-conf08d78-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+UID:S-3-conf08d78-20270106@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. John Fisher
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270329T045959Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
 LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
 DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
  ily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.co
@@ -150,12 +150,12 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Gregory the Great fam
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-3-adof70b3f-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+UID:S-3-adof70b3f-20270106@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
 SUMMARY:Adoration at St. John Fisher
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270329T045959Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
 LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
 DESCRIPTION:Regular weekly adoration.\nSource: St. Gregory the Great fami
  ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
@@ -165,7 +165,7 @@ DESCRIPTION:Regular weekly adoration.\nSource: St. Gregory the Great fami
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-felf61bdc-20270104@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Monday Nights with the Chosen at St. John Fisher
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
@@ -181,11 +181,11 @@ DESCRIPTION:Starting Jan 4\; through Feb 22\; RSVP requested.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-eve4c5d1a-20270112@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Messiah Bible Study at St. John Fisher
 DTSTART;TZID=America/New_York:20270112T100000
 DTEND;TZID=America/New_York:20270112T113000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
 LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
 DESCRIPTION:Starting Jan 12\; eight sessions.\nSource: St. Gregory the Gr
  eat family bulletin\, Dec 27\, 2026\, page 8. https://bulletins.discover

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-102-dea5f0297-20261231@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Year-End Giving Deadline: Mailed and Online Contributions at St. 
  Thomas More
 DTSTART;VALUE=DATE:20261231
@@ -38,7 +38,7 @@ DESCRIPTION:Postmarked or submitted by Dec 31 for 2026 credit.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-102-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+DTSTAMP:20261231T140046Z
 SUMMARY:12Th Annual Catholic Men's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T153000
@@ -49,11 +49,11 @@ DESCRIPTION:Ages 13 and up\; new location.\nSource: St. Thomas More famil
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-102-con26032b-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+UID:IND-102-con26032b-20270101@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Thomas More
-DTSTART;TZID=America/New_York:20261230T090000
-DTEND;TZID=America/New_York:20261230T092500
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T092500
 RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270104T045959Z
 LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, IN
 DESCRIPTION:Regular weekly time\; office closed until Jan 3.\nSource: St.
@@ -62,11 +62,11 @@ DESCRIPTION:Regular weekly time\; office closed until Jan 3.\nSource: St.
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-102-con15db22-20261230@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
+UID:IND-102-con15db22-20270106@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Thomas More
-DTSTART;TZID=America/New_York:20261230T163000
-DTEND;TZID=America/New_York:20261230T172000
+DTSTART;TZID=America/New_York:20270106T163000
+DTEND;TZID=America/New_York:20270106T172000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270104T045959Z
 LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, IN
 DESCRIPTION:Regular weekly time\; office closed until Jan 3.\nSource: St.

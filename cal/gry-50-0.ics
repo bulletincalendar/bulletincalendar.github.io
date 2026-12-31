@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-50-eve394e57-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Adult Choir at Holy Spirit
-DTSTART;TZID=America/Chicago:20261230T173000
-DTEND;TZID=America/Chicago:20261230T183000
-LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, IN
-DESCRIPTION:Adult Choir.\nEnd time not printed\, so it is set to 1 hour.\
- nSource: Holy Spirit family bulletin\, Dec 27\, 2026\, page 4. https://b
- ulletins.discovermass.com/download.php?bulletin=u8vihzW2FIuH9CrgL9E%2FAj
- wOaT4BuWb%2FtXJTmg22sVmpgO2E4CUJhSM34FL0ghf3ANK5%2BxI5qMXi%2F2v6wsyXVsqj
- iBDAFpDKBPz%2FKMaX8%2Fk%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-50-litdce1ce-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Mass at Holy Spirit
 DTSTART;TZID=America/Chicago:20270101T190000
 DTEND;TZID=America/Chicago:20270101T200000
@@ -53,7 +39,7 @@ DESCRIPTION:Intention for Sue Ellen Dalton.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-eve3af289-20270105@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Explore Your Faith – OCIA Inquiry Session
 DTSTART;TZID=America/Chicago:20270105T183000
 DTEND;TZID=America/Chicago:20270105T193000
@@ -66,7 +52,7 @@ DESCRIPTION:Open inquiry session\; no pressure\, just questions.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-dea78b627-20270111@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:RSVP Deadline\, Ladies Night Out
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -79,7 +65,7 @@ DESCRIPTION:RSVP by Flocknotes or email.\nNo time printed.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-evefd440c-20270119@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Explore Your Faith – OCIA Inquiry Session
 DTSTART;TZID=America/Chicago:20270119T183000
 DTEND;TZID=America/Chicago:20270119T193000
@@ -92,7 +78,7 @@ DESCRIPTION:Open inquiry session\; no pressure\, just questions.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-eve5b66b2-20270202@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Explore Your Faith – OCIA Inquiry Session
 DTSTART;TZID=America/Chicago:20270202T183000
 DTEND;TZID=America/Chicago:20270202T193000
@@ -105,7 +91,7 @@ DESCRIPTION:Open inquiry session\; no pressure\, just questions.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-eve2c572d-20270216@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Explore Your Faith – OCIA Inquiry Session
 DTSTART;TZID=America/Chicago:20270216T183000
 DTEND;TZID=America/Chicago:20270216T193000
@@ -118,11 +104,11 @@ DESCRIPTION:Open inquiry session\; no pressure\, just questions.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-con63ae36-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at Holy Spirit
 DTSTART;TZID=America/Chicago:20261231T074500
 DTEND;TZID=America/Chicago:20261231T081500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270329T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T055959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, IN
 DESCRIPTION:Before Thursday 8:30 am Mass.\nStart time worked out from the
   Mass time printed.\nSource: Holy Spirit family bulletin\, Dec 27\, 2026
@@ -133,11 +119,11 @@ DESCRIPTION:Before Thursday 8:30 am Mass.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-ado42a328-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Adoration at Holy Spirit
 DTSTART;TZID=America/Chicago:20261231T073000
 DTEND;TZID=America/Chicago:20261231T082500
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270329T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270330T055959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, IN
 DESCRIPTION:Rosary 8:00 am\, Mass 8:30 am.\nSource: Holy Spirit family bu
  lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
@@ -147,11 +133,11 @@ DESCRIPTION:Rosary 8:00 am\, Mass 8:30 am.\nSource: Holy Spirit family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-adoc6b136-20270112@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Holy Hour at Holy Spirit
 DTSTART;TZID=America/Chicago:20270112T180000
 DTEND;TZID=America/Chicago:20270112T190000
-RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270329T055959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270330T055959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, IN
 DESCRIPTION:Holy Hour on 2nd and 4th Tuesdays.\nEnd time not printed\, so
   it is set to 1 hour.\nSource: Holy Spirit family bulletin\, Dec 27\, 20
@@ -162,11 +148,11 @@ DESCRIPTION:Holy Hour on 2nd and 4th Tuesdays.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-con655d59-20270112@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at Holy Spirit
 DTSTART;TZID=America/Chicago:20270112T181500
 DTEND;TZID=America/Chicago:20270112T184500
-RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270329T055959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270330T055959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, IN
 DESCRIPTION:During 6 pm Holy Hour.\nSource: Holy Spirit family bulletin\,
   Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php

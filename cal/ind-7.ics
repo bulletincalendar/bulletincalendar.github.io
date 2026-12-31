@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-7-lit4bc51e-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:New Year's Eve Mass
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -37,7 +37,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-litb4f54e-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:New Year's Day Mass at St. John the Baptist
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -50,7 +50,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-lit8a9ebf-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:New Year's Day Mass
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
@@ -62,7 +62,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:E6 Catholic Men's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T153000
@@ -74,11 +74,11 @@ DESCRIPTION:At the Lawrenceburg Event Center\; register at e6cmc.com.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-adoadda05-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
 LOCATION:St. Maurice\, Napoleon
 DESCRIPTION:Eucharistic adoration at St. Maurice.\nSource: St. John the B
  aptist family bulletin\, Dec 13\, 2026\, page 1. https://www.stjohncatho
@@ -87,11 +87,11 @@ DESCRIPTION:Eucharistic adoration at St. Maurice.\nSource: St. John the B
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-ado0c594e-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T150000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
 LOCATION:Immaculate Conception\, Greensburg
 DESCRIPTION:Eucharistic adoration at Immaculate Conception.\nSource: St. 
  John the Baptist family bulletin\, Dec 13\, 2026\, page 1. https://www.s
@@ -100,11 +100,11 @@ DESCRIPTION:Eucharistic adoration at Immaculate Conception.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-adofba473-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Adoration at St. John the Baptist
 DTSTART;TZID=America/New_York:20270101T150000
 DTEND;TZID=America/New_York:20270101T180000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
 LOCATION:St. John\, St. John the Baptist\, St. John the Baptist\, Osgood\
  , IN
 DESCRIPTION:Eucharistic adoration at St. John.\nSource: St. John the Bapt
@@ -114,11 +114,11 @@ DESCRIPTION:Eucharistic adoration at St. John.\nSource: St. John the Bapt
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-conad01de-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. John the Baptist
 DTSTART;TZID=America/New_York:20270101T150000
 DTEND;TZID=America/New_York:20270101T160000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
 LOCATION:St. John\, St. John the Baptist\, St. John the Baptist\, Osgood\
  , IN
 DESCRIPTION:Friday confession at St. John.\nSource: St. John the Baptist 
@@ -128,11 +128,11 @@ DESCRIPTION:Friday confession at St. John.\nSource: St. John the Baptist
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-conf9e812-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. John the Baptist
 DTSTART;TZID=America/New_York:20270102T164500
 DTEND;TZID=America/New_York:20270102T171500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
 LOCATION:St. John\, St. John the Baptist\, St. John the Baptist\, Osgood\
  , IN
 DESCRIPTION:Saturday confession at St. John.\nEnd time not printed\, so i
@@ -143,11 +143,11 @@ DESCRIPTION:Saturday confession at St. John.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-con676f26-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. John the Baptist
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270328
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329
 LOCATION:St. John\, St. John the Baptist\, St. John the Baptist\, Osgood\
  , IN
 DESCRIPTION:Confession after Sunday Mass.\nNo time printed.\nSource: St. 
@@ -157,11 +157,11 @@ DESCRIPTION:Confession after Sunday Mass.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-confc3b25-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261231T171000
 DTEND;TZID=America/New_York:20261231T172500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
 LOCATION:Immaculate Conception\, Greensburg
 DESCRIPTION:Thursday confession at Immaculate Conception.\nSource: St. Jo
  hn the Baptist family bulletin\, Dec 13\, 2026\, page 1. https://www.stj
@@ -170,11 +170,11 @@ DESCRIPTION:Thursday confession at Immaculate Conception.\nSource: St. Jo
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-eve3d3d1d-20270104@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Rosary
 DTSTART;TZID=America/New_York:20270104T103000
 DTEND;TZID=America/New_York:20270104T113000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
 LOCATION:Immaculate Conception\, Greensburg
 DESCRIPTION:Rosary at Immaculate Conception.\nEnd time not printed\, so i
  t is set to 1 hour.\nSource: St. John the Baptist family bulletin\, Dec 
@@ -184,11 +184,11 @@ DESCRIPTION:Rosary at Immaculate Conception.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-dea6b8050-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T181500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
 LOCATION:Immaculate Conception Office
 DESCRIPTION:Bulletin information due Thursday 6:00 PM.\nSource: St. John 
  the Baptist family bulletin\, Dec 13\, 2026\, page 1. https://www.stjohn
@@ -197,11 +197,11 @@ DESCRIPTION:Bulletin information due Thursday 6:00 PM.\nSource: St. John
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-7-eveacd755-20270125@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Knights of Columbus Meeting
 DTSTART;TZID=America/New_York:20270125T190000
 DTEND;TZID=America/New_York:20270125T200000
-RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270329T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270330T045959Z
 LOCATION:Batesville
 DESCRIPTION:Knights of Columbus meeting in Batesville.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: St. John the Baptist family bulle
@@ -210,12 +210,12 @@ DESCRIPTION:Knights of Columbus meeting in Batesville.\nEnd time not prin
  ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-7-ado6470a6-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+UID:IND-7-ado6470a6-20270101@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
 SUMMARY:Holy Hour at St. John the Baptist
-DTSTART;TZID=America/New_York:20261230T070000
-DTEND;TZID=America/New_York:20261230T080000
-RRULE:FREQ=WEEKLY;BYDAY=WE,FR,SA;UNTIL=20270329T045959Z
+DTSTART;TZID=America/New_York:20270101T070000
+DTEND;TZID=America/New_York:20270101T080000
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR,SA;UNTIL=20270330T045959Z
 LOCATION:St. John\, St. John the Baptist\, St. John the Baptist\, Osgood\
  , IN
 DESCRIPTION:Holy Hour one hour before Mass.\nSource: St. John the Baptist

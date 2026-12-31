@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-24-lit795c49-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Communion Service at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261230T083000
-DTEND;TZID=America/New_York:20261230T093000
-LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, WV
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
- rancis de Sales family bulletin\, Dec 27\, 2026\, page 2. https://stfran
- cis-wv.org/download/bulletin-december-25-2026/?wpdmdl=15370&refresh=6b2d
- c3815f26b1798161281\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-24-lit029b3f-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Evening Prayer/Benediction at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261230T174500
-DTEND;TZID=America/New_York:20261230T184500
-LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, WV
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
- rancis de Sales family bulletin\, Dec 27\, 2026\, page 2. https://stfran
- cis-wv.org/download/bulletin-december-25-2026/?wpdmdl=15370&refresh=6b2d
- c3815f26b1798161281\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-24-lit360d5d-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -62,7 +38,7 @@ DESCRIPTION:Mick & Pam Bates Wedding Anniversary.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-24-litc22f60-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Mary\, Mother of God Mass at St. Francis de Sales
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -75,7 +51,7 @@ DESCRIPTION:Intention: Mary Lou Jones.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-24-eve746698-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Ladies Decorate for Christmas Around the Globe at St. Francis de 
  Sales
 DTSTART;TZID=America/New_York:20270102T130000
@@ -89,7 +65,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-24-eve5ec1ee-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Food for Families (Jan 2-3) at St. Francis de Sales
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -101,7 +77,7 @@ DESCRIPTION:Benefit of Helping Hands.\nNo time printed.\nSource: St. Fran
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-24-eve887c29-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Christmas Around the Globe at St. Francis de Sales
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -114,7 +90,7 @@ DESCRIPTION:Heritage food\; contact Sr. Pat to volunteer.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-24-you0d07ea-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:No Christian Formation K-12 at St. Francis de Sales
 DTSTART;TZID=America/New_York:20270103T094500
 DTEND;TZID=America/New_York:20270103T104500
@@ -127,7 +103,7 @@ DESCRIPTION:No CF classes this Sunday.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-24-felebc008-20270110@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Ageless Wonders Pizza Party at St. Francis de Sales
 DTSTART;TZID=America/New_York:20270110T140000
 DTEND;TZID=America/New_York:20270110T150000
@@ -141,11 +117,11 @@ DESCRIPTION:$8 dinner\; bingo after\; age 55+.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-24-con110e30-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Francis de Sales
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
 LOCATION:Reconciliation Room in Church\, St. Francis de Sales\, St. Franc
  is de Sales\, Beckley\, WV
 DESCRIPTION:Also by appointment.\nSource: St. Francis de Sales family bul
@@ -154,12 +130,12 @@ DESCRIPTION:Also by appointment.\nSource: St. Francis de Sales family bul
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-24-cond91dbb-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+UID:WHC-24-cond91dbb-20270106@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
 SUMMARY:Confession at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261230T170000
-DTEND;TZID=America/New_York:20261230T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270329T045959Z
+DTSTART;TZID=America/New_York:20270106T170000
+DTEND;TZID=America/New_York:20270106T180000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
 LOCATION:Reconciliation Room in Church\, St. Francis de Sales\, St. Franc
  is de Sales\, Beckley\, WV
 DESCRIPTION:Or by appointment.\nSource: St. Francis de Sales family bulle
@@ -168,12 +144,12 @@ DESCRIPTION:Or by appointment.\nSource: St. Francis de Sales family bulle
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-24-ado866d0b-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+UID:WHC-24-ado866d0b-20270106@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
 SUMMARY:Adoration at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261230T090000
-DTEND;TZID=America/New_York:20261230T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270329T045959Z
+DTSTART;TZID=America/New_York:20270106T090000
+DTEND;TZID=America/New_York:20270106T180000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
 LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, WV
 DESCRIPTION:Ends with Benediction at 6:00 p.m.\nSource: St. Francis de Sa
  les family bulletin\, Dec 27\, 2026\, page 1. https://stfrancis-wv.org/d
@@ -181,12 +157,12 @@ DESCRIPTION:Ends with Benediction at 6:00 p.m.\nSource: St. Francis de Sa
  8161281\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-24-fel00d41c-20261230@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+UID:WHC-24-fel00d41c-20270104@bulletin-to-calendar
+DTSTAMP:20261231T140046Z
 SUMMARY:Seniors Exercise at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261230T090000
-DTEND;TZID=America/New_York:20261230T100000
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE;UNTIL=20270329T045959Z
+DTSTART;TZID=America/New_York:20270104T090000
+DTEND;TZID=America/New_York:20270104T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE;UNTIL=20270330T045959Z
 LOCATION:De Sales Hall\, St. Francis de Sales\, St. Francis de Sales\, Be
  ckley\, WV
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
