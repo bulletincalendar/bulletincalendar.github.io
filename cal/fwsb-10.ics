@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-10-evef78802-20270228@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Living Right with Dr. Ray Taping
 DTSTART;TZID=America/New_York:20270228T150000
 DTEND;TZID=America/New_York:20270228T160000
@@ -39,7 +39,7 @@ DESCRIPTION:Free audience tickets\; sign-ups after New Year.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-evefbe8d9-20270228@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Living Right with Dr. Ray Taping
 DTSTART;TZID=America/New_York:20270228T170000
 DTEND;TZID=America/New_York:20270228T180000
@@ -52,22 +52,8 @@ DESCRIPTION:Free audience tickets\; sign-ups after New Year.\nEnd time no
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-10-litecb252-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at Most Precious Blood
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, IN
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Most Precious Blood family bulletin\, Dec 27\, 2026\, page 2.
-  https://bulletins.discovermass.com/download.php?bulletin=fO%2B1tinKeXM7
- bTTMgX%2FhkD5TrCYjniKOGOQqgN8duPAjrv3cic8v%2FF%2FeRI3R2yL7BZ9QSsfxdv5tK8
- aXFczoWQZJzbmbMZXAnkhTqAw3m7k%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-10-lit066d42-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Most Precious Blood
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -80,26 +66,12 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-10-lit32f6ca-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:6:00 PM Mass Canceled at Most Precious Blood
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, IN
-DESCRIPTION:The bulletin says no Mass at this time.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Most Precious Blood family bulletin\
- , Dec 27\, 2026. https://bulletins.discovermass.com/download.php?bulleti
- n=fO%2B1tinKeXM7bTTMgX%2FhkD5TrCYjniKOGOQqgN8duPAjrv3cic8v%2FF%2FeRI3R2y
- L7BZ9QSsfxdv5tK8aXFczoWQZJzbmbMZXAnkhTqAw3m7k%3D\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-10-con73a593-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Most Precious Blood
 DTSTART;TZID=America/New_York:20270101T084500
 DTEND;TZID=America/New_York:20270101T091500
-RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270331T045959Z
 LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, IN
 DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: Most Precious Blood family bulletin\, Jan 3\, 2027\,
@@ -109,12 +81,12 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
  efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-10-con9d5b6c-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:FWSB-10-con9d5b6c-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Most Precious Blood
-DTSTART;TZID=America/New_York:20261231T183000
-DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T183000
+DTEND;TZID=America/New_York:20270107T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, IN
 DESCRIPTION:Regular confession\, Rosary before weekday Mass.\nEnd time no
  t printed\, so it is set to 30 minutes.\nSource: Most Precious Blood fam
@@ -125,11 +97,11 @@ DESCRIPTION:Regular confession\, Rosary before weekday Mass.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-con06c0c8-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Most Precious Blood
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, IN
 DESCRIPTION:Regular confession.\nSource: Most Precious Blood family bulle
  tin\, Jan 3\, 2027\, page 3. https://bulletins.discovermass.com/download
@@ -139,11 +111,11 @@ DESCRIPTION:Regular confession.\nSource: Most Precious Blood family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-ado5b48e9-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Most Precious Blood
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T210000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, IN
 DESCRIPTION:Resumes Jan 5.\nSource: Most Precious Blood family bulletin\,
   Jan 3\, 2027\, page 3. https://bulletins.discovermass.com/download.php?
@@ -153,11 +125,11 @@ DESCRIPTION:Resumes Jan 5.\nSource: Most Precious Blood family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-ado8332d5-20270108@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Most Precious Blood
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330
 LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, IN
 DESCRIPTION:Following 8:15am Mass\; resumes Jan 8.\nNo time printed.\nSou
  rce: Most Precious Blood family bulletin\, Jan 3\, 2027\, page 2. https:
@@ -167,11 +139,11 @@ DESCRIPTION:Following 8:15am Mass\; resumes Jan 8.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-eveccd6be-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Rosary at Most Precious Blood
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270331T045959Z
 LOCATION:Mohr Hall\, Most Precious Blood\, Most Precious Blood\, Fort Way
  ne\, IN
 DESCRIPTION:March thru June\, Sept thru Dec.\nEnd time not printed\, so i
@@ -183,11 +155,11 @@ DESCRIPTION:March thru June\, Sept thru Dec.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-felca35fd-20270112@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Spirit and Social Committee Prayer Group at Most Precious Blood
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270331T045959Z
 LOCATION:Church\, Most Precious Blood\, Most Precious Blood\, Fort Wayne\
  , IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most 
@@ -198,11 +170,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-eve0d6b60-20270120@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Parish Council at Most Precious Blood
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T190000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270331T045959Z
 LOCATION:Rectory\, Most Precious Blood\, Most Precious Blood\, Fort Wayne
  \, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most 
@@ -213,11 +185,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-fel876571-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Coffee and Donuts at Most Precious Blood
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-RRULE:FREQ=MONTHLY;BYDAY=2SU,4SU;UNTIL=20270329
+RRULE:FREQ=MONTHLY;BYDAY=2SU,4SU;UNTIL=20270330
 LOCATION:Gym\, Most Precious Blood\, Most Precious Blood\, Fort Wayne\, I
  N
 DESCRIPTION:Following Mass.\nNo time printed.\nSource: Most Precious Bloo
@@ -228,11 +200,11 @@ DESCRIPTION:Following Mass.\nNo time printed.\nSource: Most Precious Bloo
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-evec69401-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Scrip Store Hours at Most Precious Blood
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T140000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:Scrip Store\, Most Precious Blood\, Most Precious Blood\, Fort W
  ayne\, IN
 DESCRIPTION:Sales resume Jan 3.\nSource: Most Precious Blood family bulle
@@ -243,11 +215,11 @@ DESCRIPTION:Sales resume Jan 3.\nSource: Most Precious Blood family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-evec79288-20270108@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Scrip Store Hours at Most Precious Blood
 DTSTART;TZID=America/New_York:20270108T140000
 DTEND;TZID=America/New_York:20270108T150000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
 LOCATION:Scrip Store\, Most Precious Blood\, Most Precious Blood\, Fort W
  ayne\, IN
 DESCRIPTION:Sales resume Jan 3.\nSource: Most Precious Blood family bulle
@@ -258,11 +230,11 @@ DESCRIPTION:Sales resume Jan 3.\nSource: Most Precious Blood family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-eve9f0885-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Scrip Store Hours at Most Precious Blood
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330
 LOCATION:Scrip Store\, Most Precious Blood\, Most Precious Blood\, Fort W
  ayne\, IN
 DESCRIPTION:After 8:00am and 10:30am Masses\; sales resume Jan 3.\nNo tim

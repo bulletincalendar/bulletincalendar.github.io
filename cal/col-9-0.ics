@@ -24,20 +24,109 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-9-lit413fe3-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Joan of Arc
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
+UID:COL-9-eveb50250-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Exodus 90 Information Meeting at St. Joan of Arc
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+LOCATION:Social Hall\, St. Joan of Arc\, St. Joan of Arc\, Powell\, OH
+DESCRIPTION:90-day men's journey begins Jan 1\; questions exodus90@spsjoa
+ .org.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Peter
+  St. Joan of Arc family bulletin\, Jan 3\, 2027\, page 7. https://spsjoa
+ .org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Arc-1-3-English.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-9-fel38c216-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Knights of Columbus Women's Auxiliary Meeting at St. Joan of Arc
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:Rooms 1 & 2\, St. Joan of Arc\, St. Joan of Arc\, Powell\, OH
+DESCRIPTION:Guest Dottie Flanagan\; no RSVP required.\nSource: St. Peter 
+ St. Joan of Arc family bulletin\, Jan 3\, 2027\, page 3. https://spsjoa.
+ org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Arc-1-3-English.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-9-fel72e996-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Men's Club Meeting at St. Joan of Arc
+DTSTART;TZID=America/New_York:20270107T193000
+DTEND;TZID=America/New_York:20270107T203000
+LOCATION:Rooms 1 and 2\, St. Joan of Arc\, St. Joan of Arc\, Powell\, OH
+DESCRIPTION:Usually first Thursday of the month.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Peter St. Joan of Arc family bullet
+ in\, Jan 3\, 2027\, page 3. https://spsjoa.org/wp-content/uploads/2026/1
+ 2/St-Peter-St-Joan-of-Arc-1-3-English.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-9-eve5b892e-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Monthly Sandwich Collection at St. Joan of Arc
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
 LOCATION:St. Joan of Arc\, St. Joan of Arc\, Powell\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- eter St. Joan of Arc family bulletin\, Dec 20\, 2026\, page 4. https://s
- psjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Arc-12-20-ENGLI
- SH.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Before each Mass\; contact Robin Ruehlen.\nNo time printed.\n
+ Source: St. Peter St. Joan of Arc family bulletin\, Jan 3\, 2027\, page 
+ 3. https://spsjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Arc
+ -1-3-English.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-9-eve3fd20e-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Monthly Sandwich Collection at St. Joan of Arc
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Joan of Arc\, St. Joan of Arc\, Powell\, OH
+DESCRIPTION:Before each Mass\; contact Robin Ruehlen.\nNo time printed.\n
+ Source: St. Peter St. Joan of Arc family bulletin\, Jan 3\, 2027\, page 
+ 3. https://spsjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Arc
+ -1-3-English.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-9-feld40c70-20270114@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Women's Club January Meeting at St. Joan of Arc
+DTSTART;TZID=America/New_York:20270114T183000
+DTEND;TZID=America/New_York:20270114T193000
+LOCATION:Meeting Rooms 1 & 2\, St. Joan of Arc\, St. Joan of Arc\, Powell
+ \, OH
+DESCRIPTION:Social 6:30 pm\; meeting 7:00 pm\; speaker Alyce Elbert.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: St. Peter St. Joan 
+ of Arc family bulletin\, Jan 3\, 2027\, page 3. https://spsjoa.org/wp-co
+ ntent/uploads/2026/12/St-Peter-St-Joan-of-Arc-1-3-English.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-9-eve50d6c1-20270130@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Couples Mass Dinner
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:St. Peter St. Joan of Arc Family of Parishes
+DESCRIPTION:$125 per couple\; register today.\nNo time printed.\nSource: 
+ St. Peter St. Joan of Arc family bulletin\, Jan 3\, 2027\, page 6. https
+ ://spsjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Arc-1-3-Eng
+ lish.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-9-eve094c75-20270227@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic Men's Conference
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+LOCATION:St. Peter St. Joan of Arc Family of Parishes
+DESCRIPTION:NEW Ohio Ag Building\, Ohio Expo Center\; register online.\nN
+ o time printed.\nSource: St. Peter St. Joan of Arc family bulletin\, Jan
+  3\, 2027\, page 10. https://spsjoa.org/wp-content/uploads/2026/12/St-Pe
+ ter-St-Joan-of-Arc-1-3-English.pdf\nUnofficial. Check the bulletin befor
+ e you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-litf716d0-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Joan of Arc
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -48,80 +137,30 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
  SH.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-9-eveeae028-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Gifts of Warmth Collection
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-LOCATION:Gathering Space
-DESCRIPTION:Through Jan 9\; bins in gathering space.\nNo time printed.\nS
- ource: St. Peter St. Joan of Arc family bulletin\, Dec 20\, 2026\, page 
- 11. https://spsjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Ar
- c-12-20-ENGLISH.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-9-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Columbus Catholic Women's Conference
-DTSTART;TZID=America/New_York:20270220T080000
-DTEND;TZID=America/New_York:20270220T170000
-LOCATION:Ohio Expo Center
-DESCRIPTION:Diocesan event\; theme "Abide in Me and I in You".\nSource: S
- t. Peter St. Joan of Arc family bulletin\, Dec 20\, 2026\, page 8. https
- ://spsjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Arc-12-20-E
- NGLISH.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-9-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Women's Conference $5 Savings Deadline
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Online
-DESCRIPTION:Register before Jan 1 to save $5.\nNo time printed.\nSource: 
- St. Peter St. Joan of Arc family bulletin\, Dec 20\, 2026\, page 8. http
- s://spsjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Arc-12-20-
- ENGLISH.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-9-confffbd2-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COL-9-confffbd2-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Joan of Arc
-DTSTART;TZID=America/New_York:20261231T090000
-DTEND;TZID=America/New_York:20261231T093000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T093000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270331T045959Z
 LOCATION:St. Joan of Arc\, St. Joan of Arc\, Powell\, OH
 DESCRIPTION:Until all are heard.\nEnd time not printed\, so it is set to 
- 30 minutes.\nSource: St. Peter St. Joan of Arc family bulletin\, Dec 20\
- , 2026\, page 3. https://spsjoa.org/wp-content/uploads/2026/12/St-Peter-
- St-Joan-of-Arc-12-20-ENGLISH.pdf\nUnofficial. Check the bulletin before 
- you go.
+ 30 minutes.\nSource: St. Peter St. Joan of Arc family bulletin\, Jan 3\,
+  2027\, page 3. https://spsjoa.org/wp-content/uploads/2026/12/St-Peter-S
+ t-Joan-of-Arc-1-3-English.pdf\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-evea3e810-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Surviving Divorce at St. Joan of Arc
+DTSTAMP:20270101T093541Z
+SUMMARY:Surviving Divorce Series at St. Joan of Arc
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T210000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:Rooms 11 & 12\, St. Joan of Arc\, St. Joan of Arc\, Powell\, OH
-DESCRIPTION:Starts Jan 7\, 12 weeks\; email survivingdivorce@spsjoa.org.\
- nSource: St. Peter St. Joan of Arc family bulletin\, Dec 20\, 2026\, pag
- e 11. https://spsjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-
- Arc-12-20-ENGLISH.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-9-eve43800e-20270131@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Monthly Collection for the Poor
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-RRULE:FREQ=MONTHLY;BYDAY=-1SU;UNTIL=20270329
-LOCATION:Vestibule
-DESCRIPTION:Ushers in vestibule after Mass\; also donate online.\nNo time
-  printed.\nSource: St. Peter St. Joan of Arc family bulletin\, Dec 20\, 
- 2026\, page 3. https://spsjoa.org/wp-content/uploads/2026/12/St-Peter-St
- -Joan-of-Arc-12-20-ENGLISH.pdf\nUnofficial. Check the bulletin before yo
- u go.
+DESCRIPTION:Starting Jan 7 for 12 weeks\; register survivingdivorce@spsjo
+ a.org.\nSource: St. Peter St. Joan of Arc family bulletin\, Jan 3\, 2027
+ \, page 9. https://spsjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joa
+ n-of-Arc-1-3-English.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

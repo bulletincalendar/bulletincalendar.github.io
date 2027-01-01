@@ -24,33 +24,32 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-7-litdfc3e2-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Veronica
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 4. 
- https://files.ecatholic.com/22409/bulletins/20261227.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+UID:SE-7-youbba30c-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Knights of Columbus Competition
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Mary Magdalene Family of Parishes
+DESCRIPTION:SASEAS students\, during gym class week of Jan 4.\nNo time pr
+ inted.\nSource: St. Mary Magdalene family bulletin\, Jan 3\, 2027\, page
+  5. https://files.ecatholic.com/22409/bulletins/20270103.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-7-lit976dcc-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Noon Mass Canceled at St. Veronica
-DTSTART;TZID=America/New_York:20261231T120000
-DTEND;TZID=America/New_York:20261231T130000
-LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
-DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
- \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary Magda
- lene family bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.c
- om/22409/bulletins/20261227.pdf\nUnofficial. Check the bulletin before y
- ou go.
+UID:SE-7-dea357645-20270115@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:RSVP Deadline\, Simply Seniors Chili Lunch
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+LOCATION:St. Mary Magdalene Family of Parishes
+DESCRIPTION:RSVP to Jan McRoberts or Sue Burroughs.\nNo time printed.\nSo
+ urce: St. Mary Magdalene family bulletin\, Jan 3\, 2027\, page 4. https:
+ //files.ecatholic.com/22409/bulletins/20270103.pdf\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-litd3c9ad-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Veronica
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -61,67 +60,41 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-7-youd5a52b-20270111@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Knights of Columbus Contest at St. Veronica
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-LOCATION:Gym Class\, St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnat
- i\, OH 45244
-DESCRIPTION:Week of Jan 11\; ages 9-14\; during gym class.\nNo time print
- ed.\nSource: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 6
- . https://files.ecatholic.com/22409/bulletins/20261227.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-7-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:E6 Catholic Men's Conference
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-LOCATION:Lawrenceburg Event Center
-DESCRIPTION:With Mary as our guide\; new location.\nNo time printed.\nSou
- rce: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 7. https:
- //files.ecatholic.com/22409/bulletins/20261227.pdf\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-7-con851fe6-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Veronica
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
-DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is 
- set to 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 27\
- , 2026\, page 3. https://files.ecatholic.com/22409/bulletins/20261227.pd
+DESCRIPTION:Regular confession schedule.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Jan 3\
+ , 2027\, page 3. https://files.ecatholic.com/22409/bulletins/20270103.pd
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-ado55396d-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Veronica
 DTSTART;TZID=America/New_York:20270106T130000
 DTEND;TZID=America/New_York:20270106T170000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270331T045959Z
 LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
-DESCRIPTION:First Wednesday 1:00-5:00 p.m.\nSource: St. Mary Magdalene fa
- mily bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/2240
- 9/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:First Wednesday exposition.\nSource: St. Mary Magdalene famil
+ y bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/22409/bu
+ lletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-7-litf8fbe6-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Children's Liturgy of the Word at St. Veronica
-DTSTART;TZID=America/New_York:20270103T093000
-DTEND;TZID=America/New_York:20270103T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
-LOCATION:Chapel\, St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\,
-  OH 45244
-DESCRIPTION:Ages 3 through 4th grade\; during 9:30 a.m. Mass.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: St. Mary Magdalene family 
- bulletin\, Dec 27\, 2026\, page 5. https://files.ecatholic.com/22409/bul
- letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+UID:SE-7-lit4248ee-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Mass at St. Veronica
+DTSTART;TZID=America/New_York:20270101T073000
+DTEND;TZID=America/New_York:20270101T083000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
+DESCRIPTION:1st Fri only.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Mary Magdalene family bulletin\, Jan 3\, 2027. https://fil
+ es.ecatholic.com/22409/bulletins/20270103.pdf\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 END:VCALENDAR

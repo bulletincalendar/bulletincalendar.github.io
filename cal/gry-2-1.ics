@@ -24,27 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-2-lit6ad1ac-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at St. Ann of the Dunes
-DTSTART;TZID=America/Chicago:20261231T180000
-DTEND;TZID=America/Chicago:20261231T190000
-LOCATION:St. Ann of the Dunes\, St. Ann of the Dunes\, Beverly Shores\, I
- N
-DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day of obligation.\n
- End time not printed\, so it is set to 1 hour.\nSource: St. Patrick fami
- ly bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com
- /download.php?bulletin=%2FeJia7toj3Fql0lmcVleD1tV552X2PSj7CfO6BT2LEEvvnG
- DL28RYT3t833s5gg2KBw5tu7oTESXwRmhQxdBV1WyQj2jW0v8IXc%2FUoBP%2FAI%3D\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-2-con1f1e8b-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession
 DTSTART;TZID=America/Chicago:20270102T080000
 DTEND;TZID=America/Chicago:20270102T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T055959Z
 LOCATION:St. Patrick Family of Parishes
 DESCRIPTION:Saturday confessions.\nSource: St. Patrick family bulletin\, 
  Dec 27\, 2026\, page 6. https://bulletins.discovermass.com/download.php?
@@ -53,12 +38,12 @@ DESCRIPTION:Saturday confessions.\nSource: St. Patrick family bulletin\,
   the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-2-ado8ed9af-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:GRY-2-ado8ed9af-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270329
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270330
 LOCATION:Our Lady of Guadalupe/Divine Mercy Chapel
 DESCRIPTION:Daily\; times not printed.\nNo time printed.\nSource: St. Pat
  rick family bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discove

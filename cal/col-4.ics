@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-4-lite02a80-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Vigil Mass at St. John Neumann
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. John Neumann\, St. John Neumann\, Sunbury\, OH
-DESCRIPTION:Vigil for Mary\, Mother of God.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: St. John Neumann family bulletin\, Dec 20\, 
- 2026\, page 2. https://y3ikdq.nucleus.church/download/3287ffeb4c79a9ba01
- 3fbbbcb59fafac9e4ac057.pdf\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-4-lita41133-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. John Neumann
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -50,7 +37,7 @@ DESCRIPTION:Holy Day of Obligation\; times not printed.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-lit03b2d4-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Divine Mercy Chaplet at St. John Neumann
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -62,7 +49,7 @@ DESCRIPTION:After Mass on first Friday.\nNo time printed.\nSource: St. Jo
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-ado167305-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. John Neumann
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -75,7 +62,7 @@ DESCRIPTION:Reposed Dec 21 until this exposition.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-evedb5151-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:ROOT a First Communion Prep Session at St. John Neumann
 DTSTART;TZID=America/New_York:20270110T101500
 DTEND;TZID=America/New_York:20270110T111500
@@ -87,7 +74,7 @@ DESCRIPTION:First Communion prep\; two-year program.\nSource: St. John Ne
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-youe296b2-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confirmation Winter Session a at St. John Neumann
 DTSTART;TZID=America/New_York:20270110T123000
 DTEND;TZID=America/New_York:20270110T140000
@@ -99,7 +86,7 @@ DESCRIPTION:Winter session A\, Confirmation prep.\nSource: St. John Neuma
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-you80f1c2-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Teen Discipleship Christmas Season Party at St. John Neumann
 DTSTART;TZID=America/New_York:20270110T180000
 DTEND;TZID=America/New_York:20270110T200000
@@ -111,7 +98,7 @@ DESCRIPTION:Grades 8-12\; white elephant gift\; $10 limit.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-evefb6fe2-20270112@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:ROOT B First Communion Prep Session at St. John Neumann
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T193000
@@ -123,7 +110,7 @@ DESCRIPTION:Optional pizza at 6:15 pm.\nSource: St. John Neumann family b
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-youfd22e8-20270114@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confirmation Winter Session B at St. John Neumann
 DTSTART;TZID=America/New_York:20270114T183000
 DTEND;TZID=America/New_York:20270114T200000
@@ -135,7 +122,7 @@ DESCRIPTION:Winter session B\, Confirmation prep.\nSource: St. John Neuma
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-eveafb21c-20270117@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Run the Race Socks and Underwear Drive at St. John Neumann
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -147,7 +134,7 @@ DESCRIPTION:Collection Jan 17–27.\nNo time printed.\nSource: St. John Neu
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-evec6ac30-20270121@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Pro-Life Service Meeting at St. John Neumann
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -159,7 +146,7 @@ DESCRIPTION:Bring diapers for Pregnancy Resources of Delaware County.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-youcaa0ce-20270124@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Never Alone Holy Spirit Study at St. John Neumann
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -171,11 +158,11 @@ DESCRIPTION:Four-week small group study\; through Feb 14.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-cona4935f-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. John Neumann
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T105000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
 LOCATION:St. John Neumann\, St. John Neumann\, Sunbury\, OH
 DESCRIPTION:First Friday\; Jan 1 is a Holy Day.\nSource: St. John Neumann
   family bulletin\, Dec 20\, 2026\, page 10. https://y3ikdq.nucleus.churc
@@ -183,12 +170,12 @@ DESCRIPTION:First Friday\; Jan 1 is a Holy Day.\nSource: St. John Neumann
  ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-4-con51a426-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COL-4-con51a426-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. John Neumann
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T175000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T175000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270331T045959Z
 LOCATION:St. John Neumann\, St. John Neumann\, Sunbury\, OH
 DESCRIPTION:Tuesdays and Thursdays.\nSource: St. John Neumann family bull
  etin\, Dec 20\, 2026\, page 10. https://y3ikdq.nucleus.church/download/3
@@ -197,11 +184,11 @@ DESCRIPTION:Tuesdays and Thursdays.\nSource: St. John Neumann family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-cond9b410-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. John Neumann
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. John Neumann\, St. John Neumann\, Sunbury\, OH
 DESCRIPTION:Or by appointment.\nSource: St. John Neumann family bulletin\
  , Dec 20\, 2026\, page 10. https://y3ikdq.nucleus.church/download/3287ff
@@ -210,11 +197,11 @@ DESCRIPTION:Or by appointment.\nSource: St. John Neumann family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-conf4ebd0-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. John Neumann
 DTSTART;TZID=America/New_York:20270103T083000
 DTEND;TZID=America/New_York:20270103T085000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. John Neumann\, St. John Neumann\, Sunbury\, OH
 DESCRIPTION:Sunday confession window.\nSource: St. John Neumann family bu
  lletin\, Dec 20\, 2026\, page 10. https://y3ikdq.nucleus.church/download
@@ -223,11 +210,11 @@ DESCRIPTION:Sunday confession window.\nSource: St. John Neumann family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-con27f623-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. John Neumann
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T105000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. John Neumann\, St. John Neumann\, Sunbury\, OH
 DESCRIPTION:Sunday confession window.\nSource: St. John Neumann family bu
  lletin\, Dec 20\, 2026\, page 10. https://y3ikdq.nucleus.church/download
@@ -236,11 +223,11 @@ DESCRIPTION:Sunday confession window.\nSource: St. John Neumann family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-con05b402-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. John Neumann
 DTSTART;TZID=America/New_York:20270103T163000
 DTEND;TZID=America/New_York:20270103T165000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. John Neumann\, St. John Neumann\, Sunbury\, OH
 DESCRIPTION:Sunday confession window.\nSource: St. John Neumann family bu
  lletin\, Dec 20\, 2026\, page 10. https://y3ikdq.nucleus.church/download
@@ -248,12 +235,12 @@ DESCRIPTION:Sunday confession window.\nSource: St. John Neumann family bu
  letin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-4-adoec128e-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COL-4-adoec128e-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Perpetual Adoration at St. John Neumann
-DTSTART;TZID=America/New_York:20261231T070000
-DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270101T070000
+DTEND;TZID=America/New_York:20270101T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270331T045959Z
 LOCATION:Eucharistic Adoration Chapel\, St. John Neumann\, St. John Neuma
  nn\, Sunbury\, OH
 DESCRIPTION:Unlocked hours\; sign up online.\nSource: St. John Neumann fa
@@ -263,11 +250,11 @@ DESCRIPTION:Unlocked hours\; sign up online.\nSource: St. John Neumann fa
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-adob88c4a-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Eucharistic Adoration (Adorer Needed) at St. John Neumann
 DTSTART;TZID=America/New_York:20270104T150000
 DTEND;TZID=America/New_York:20270104T160000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
 LOCATION:Eucharistic Adoration Chapel\, St. John Neumann\, St. John Neuma
  nn\, Sunbury\, OH
 DESCRIPTION:Adorer urgently needed\; sign up online.\nSource: St. John Ne
@@ -277,11 +264,11 @@ DESCRIPTION:Adorer urgently needed\; sign up online.\nSource: St. John Ne
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-ado844607-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Eucharistic Adoration (Adorer Needed) at St. John Neumann
 DTSTART;TZID=America/New_York:20270101T000000
 DTEND;TZID=America/New_York:20270101T010000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
 LOCATION:Eucharistic Adoration Chapel\, St. John Neumann\, St. John Neuma
  nn\, Sunbury\, OH
 DESCRIPTION:Adorer urgently needed\; sign up online.\nSource: St. John Ne
@@ -291,11 +278,11 @@ DESCRIPTION:Adorer urgently needed\; sign up online.\nSource: St. John Ne
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-ado043ff6-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Eucharistic Adoration (Adorer Needed) at St. John Neumann
 DTSTART;TZID=America/New_York:20270102T190000
 DTEND;TZID=America/New_York:20270102T200000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:Eucharistic Adoration Chapel\, St. John Neumann\, St. John Neuma
  nn\, Sunbury\, OH
 DESCRIPTION:Adorer urgently needed\; sign up online.\nSource: St. John Ne
@@ -305,7 +292,7 @@ DESCRIPTION:Adorer urgently needed\; sign up online.\nSource: St. John Ne
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-eve2f7395-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:St. John Neumann Grief Support at St. John Neumann
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T200000
@@ -319,7 +306,7 @@ DESCRIPTION:Winter sessions Jan 5–Feb 9\; all welcome.\nSource: St. John
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-4-eve4e06ab-20270116@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Date Night Series at St. John Neumann
 DTSTART;TZID=America/New_York:20270116T171500
 DTEND;TZID=America/New_York:20270116T193000
@@ -331,12 +318,12 @@ DESCRIPTION:Jan 16–Feb 27\, 2027\; $70/couple\; childcare provided.\nSour
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-4-eve6fae54-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COL-4-eve6fae54-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:The Chosen Season 6 Viewing and Discussion at St. John Neumann
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270329
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330
 LOCATION:St. John Neumann\, St. John Neumann\, Sunbury\, OH
 DESCRIPTION:Thursdays Jan & Feb 2027\; finale in theaters Mar 12.\nNo tim
  e printed.\nSource: St. John Neumann family bulletin\, Dec 20\, 2026\, p

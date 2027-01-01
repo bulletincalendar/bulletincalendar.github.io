@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-78-litc96bf0-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Mass at St. John the Baptist
-DTSTART;TZID=America/New_York:20261231T173000
-DTEND;TZID=America/New_York:20261231T183000
-LOCATION:St. John the Baptist\, St. John the Baptist\, Continental\, OH
-DESCRIPTION:Solemnity of Mary\, New Year's Eve.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2
- 026\, page 2. https://www.stmichaelskalida.org/s/BULLETINDECEMBER272026.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-78-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Men's Welcome Retreat
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131

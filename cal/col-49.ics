@@ -24,63 +24,64 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-49-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Catholic Man of the Year Nominations Deadline
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Timothy Family of Parishes
-DESCRIPTION:Nominations accepted through Dec 31\, 2026.\nNo time printed.
- \nSource: St. Timothy family bulletin\, Dec 13\, 2026\, page 7. https://
- www.sttimchurch.org/s/Timothy-Cols-12-13.pdf\nUnofficial. Check the bull
- etin before you go.
+UID:COL-49-litfab12a-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:New Year's Day Mass at St. Timothy
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Timothy\, St. Timothy\, Columbus\, OH
+DESCRIPTION:Intention: Richard Lauber.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Timothy family bulletin\, Dec 27\, 2026\, pag
+ e 2. https://www.sttimchurch.org/s/Timothy-Cols-12-27.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-49-evefed522-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Open House
-DTSTART;TZID=America/New_York:20270110T120000
-DTEND;TZID=America/New_York:20270110T130000
-LOCATION:St. Timothy Family of Parishes
-DESCRIPTION:Visit atriums\, tour K-8 classrooms\, meet teachers.\nEnd tim
- e not printed\, so it is set to 1 hour.\nSource: St. Timothy family bull
- etin\, Dec 13\, 2026\, page 5. https://www.sttimchurch.org/s/Timothy-Col
- s-12-13.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-49-evee8293a-20270120@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Timothy Shawl Ministry at St. Timothy
+DTSTART;TZID=America/New_York:20270120T180000
+DTEND;TZID=America/New_York:20270120T193000
+LOCATION:Rectory Basement Meeting Room\, St. Timothy\, St. Timothy\, Colu
+ mbus\, OH
+DESCRIPTION:Contact Deb Rafferty\, 614-578-9668.\nSource: St. Timothy fam
+ ily bulletin\, Dec 27\, 2026\, page 5. https://www.sttimchurch.org/s/Tim
+ othy-Cols-12-27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-49-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:2027 Catholic Man of the Year Luncheon
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-LOCATION:St. Timothy Family of Parishes
-DESCRIPTION:Bishop Earl Fernandes awards the honor.\nNo time printed.\nSo
- urce: St. Timothy family bulletin\, Dec 13\, 2026\, page 7. https://www.
- sttimchurch.org/s/Timothy-Cols-12-13.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-49-con840948-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confession at St. Timothy
-DTSTART;TZID=America/New_York:20270102T160000
-DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
-LOCATION:St. Timothy\, St. Timothy\, Columbus\, OH
-DESCRIPTION:Anytime by appointment.\nSource: St. Timothy family bulletin\
- , Dec 13\, 2026\, page 1. https://www.sttimchurch.org/s/Timothy-Cols-12-
- 13.pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Patrick Church\, 280 N. Grant Ave\, Columbus
+DESCRIPTION:Bishop Earl Fernandes presents award.\nNo time printed.\nSour
+ ce: St. Timothy family bulletin\, Dec 27\, 2026\, page 5. https://www.st
+ timchurch.org/s/Timothy-Cols-12-27.pdf\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-49-adob1d086-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Timothy
 DTSTART;TZID=America/New_York:20270106T093000
 DTEND;TZID=America/New_York:20270106T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Timothy\, St. Timothy\, Columbus\, OH
 DESCRIPTION:Sign-up book in vestibule.\nSource: St. Timothy family bullet
- in\, Dec 13\, 2026\, page 1. https://www.sttimchurch.org/s/Timothy-Cols-
- 12-13.pdf\nUnofficial. Check the bulletin before you go.
+ in\, Dec 27\, 2026\, page 2. https://www.sttimchurch.org/s/Timothy-Cols-
+ 12-27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-49-eve5bb21c-20270111@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Spiritual Book Club at St. Timothy
+DTSTART;TZID=America/New_York:20270111T130000
+DTEND;TZID=America/New_York:20270111T150000
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270331T045959Z
+LOCATION:At Church\, St. Timothy\, St. Timothy\, Columbus\, OH
+DESCRIPTION:Jan 11 discussion: "Mystical Hope" by Cynthia Bourgeault.\nSo
+ urce: St. Timothy family bulletin\, Dec 27\, 2026\, page 2. https://www.
+ sttimchurch.org/s/Timothy-Cols-12-27.pdf\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 END:VCALENDAR

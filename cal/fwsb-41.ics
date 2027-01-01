@@ -24,21 +24,81 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-41-lit70390d-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
+UID:FWSB-41-lit499a06-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Epiphany Chalk Blessing and Distribution at St. Joseph
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
-DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Joseph\, Bluffton family bulletin\, D
- ec 27\, 2026\, page 2. https://www.stjosephchurchbluffton.org/bulletins/
- feast-of-the-holy-family-december-27-2026.pdf\nUnofficial. Check the bul
- letin before you go.
+DESCRIPTION:Blessed and passed out after all weekend Masses.\nNo time pri
+ nted.\nSource: St. Joseph\, Bluffton family bulletin\, Jan 3\, 2027\, pa
+ ge 2. https://www.stjosephchurchbluffton.org/bulletins/epiphany-of-the-l
+ ord-january-3-2026-.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-41-fele4960d-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Knights of Columbus January Meeting at St. Joseph
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:Parish Social Hall\, St. Joseph\, St. Joseph\, Bluffton\, IN
+DESCRIPTION:Rosary at 6:40 PM in the Church first.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Joseph\, Bluffton family bulletin
+ \, Jan 3\, 2027\, page 3. https://www.stjosephchurchbluffton.org/bulleti
+ ns/epiphany-of-the-lord-january-3-2026-.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-41-eved7b1c6-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Discover Catholicism at St. Joseph
+DTSTART;TZID=America/New_York:20270107T183000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:Parish Conference Room\, St. Joseph\, St. Joseph\, Bluffton\, IN
+DESCRIPTION:Source: St. Joseph\, Bluffton family bulletin\, Jan 3\, 2027\
+ , page 3. https://www.stjosephchurchbluffton.org/bulletins/epiphany-of-t
+ he-lord-january-3-2026-.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-41-evec5d532-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parish Registration Weekend and Ministry Fair at St. Joseph
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:Narthex\, St. Joseph\, St. Joseph\, Bluffton\, IN
+DESCRIPTION:Available after all weekend Masses.\nNo time printed.\nSource
+ : St. Joseph\, Bluffton family bulletin\, Jan 3\, 2027\, page 2. https:/
+ /www.stjosephchurchbluffton.org/bulletins/epiphany-of-the-lord-january-3
+ -2026-.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-41-eve46294f-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parish Registration Weekend and Ministry Fair at St. Joseph
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Narthex\, St. Joseph\, St. Joseph\, Bluffton\, IN
+DESCRIPTION:Available after all weekend Masses.\nNo time printed.\nSource
+ : St. Joseph\, Bluffton family bulletin\, Jan 3\, 2027\, page 2. https:/
+ /www.stjosephchurchbluffton.org/bulletins/epiphany-of-the-lord-january-3
+ -2026-.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-41-you5f47c5-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Religious Education Classes at St. Joseph
+DTSTART;TZID=America/New_York:20270110T083000
+DTEND;TZID=America/New_York:20270110T094500
+LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
+DESCRIPTION:Resume Jan 10\; no class Jan 3.\nSource: St. Joseph\, Bluffto
+ n family bulletin\, Jan 3\, 2027\, page 3. https://www.stjosephchurchblu
+ ffton.org/bulletins/epiphany-of-the-lord-january-3-2026-.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-lita384af-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T083000
@@ -51,7 +111,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-lit7cc5ae-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -63,123 +123,96 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
  e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-41-lite14099-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mass at St. Joseph
-DTSTART;TZID=America/New_York:20270107T080000
-DTEND;TZID=America/New_York:20270107T090000
-LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
-DESCRIPTION:Thursday morning Mass.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. Joseph\, Bluffton family bulletin\, Dec 27\, 2026
- \, page 3. https://www.stjosephchurchbluffton.org/bulletins/feast-of-the
- -holy-family-december-27-2026.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-41-eved7b1c6-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Discover Catholicism at St. Joseph
-DTSTART;TZID=America/New_York:20270107T183000
-DTEND;TZID=America/New_York:20270107T200000
-LOCATION:Parish Conference Room\, St. Joseph\, St. Joseph\, Bluffton\, IN
-DESCRIPTION:Source: St. Joseph\, Bluffton family bulletin\, Dec 27\, 2026
- \, page 3. https://www.stjosephchurchbluffton.org/bulletins/feast-of-the
- -holy-family-december-27-2026.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-41-litad6a0f-20270108@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mass at St. Joseph
-DTSTART;TZID=America/New_York:20270108T083000
-DTEND;TZID=America/New_York:20270108T093000
-LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
-DESCRIPTION:Friday morning Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Joseph\, Bluffton family bulletin\, Dec 27\, 2026\,
-  page 3. https://www.stjosephchurchbluffton.org/bulletins/feast-of-the-h
- oly-family-december-27-2026.pdf\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-41-con1e7e06-20270112@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270112T083000
 DTEND;TZID=America/New_York:20270112T090000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
-EXDATE;TZID=America/New_York:20261229T083000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 EXDATE;TZID=America/New_York:20270105T083000
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
-DESCRIPTION:No confession Dec 29 and Jan 5.\nSource: St. Joseph\, Bluffto
- n family bulletin\, Dec 27\, 2026\, page 1. https://www.stjosephchurchbl
- uffton.org/bulletins/feast-of-the-holy-family-december-27-2026.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-41-adoa425d6-20270112@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20270112T070000
-DTEND;TZID=America/New_York:20270112T080000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
-EXDATE;TZID=America/New_York:20261229T070000
-EXDATE;TZID=America/New_York:20270105T070000
-LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
-DESCRIPTION:No adoration Dec 29 and Jan 5.\nSource: St. Joseph\, Bluffton
-  family bulletin\, Dec 27\, 2026\, page 1. https://www.stjosephchurchblu
- ffton.org/bulletins/feast-of-the-holy-family-december-27-2026.pdf\nUnoff
- icial. Check the bulletin before you go.
+DESCRIPTION:No Confession Jan 5.\nSource: St. Joseph\, Bluffton family bu
+ lletin\, Jan 3\, 2027\, page 1. https://www.stjosephchurchbluffton.org/b
+ ulletins/epiphany-of-the-lord-january-3-2026-.pdf\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-con0d26be-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T184500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
-DESCRIPTION:Regular weekly confession.\nSource: St. Joseph\, Bluffton fam
- ily bulletin\, Dec 27\, 2026\, page 1. https://www.stjosephchurchbluffto
- n.org/bulletins/feast-of-the-holy-family-december-27-2026.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-41-adocd45f5-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20270106T180000
-DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
-DESCRIPTION:Regular weekly adoration.\nSource: St. Joseph\, Bluffton fami
- ly bulletin\, Dec 27\, 2026\, page 1. https://www.stjosephchurchbluffton
- .org/bulletins/feast-of-the-holy-family-december-27-2026.pdf\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:Source: St. Joseph\, Bluffton family bulletin\, Jan 3\, 2027\
+ , page 1. https://www.stjosephchurchbluffton.org/bulletins/epiphany-of-t
+ he-lord-january-3-2026-.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-con85d9ef-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
-DESCRIPTION:Regular Saturday confession.\nSource: St. Joseph\, Bluffton f
- amily bulletin\, Dec 27\, 2026\, page 1. https://www.stjosephchurchbluff
- ton.org/bulletins/feast-of-the-holy-family-december-27-2026.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Source: St. Joseph\, Bluffton family bulletin\, Jan 3\, 2027\
+ , page 1. https://www.stjosephchurchbluffton.org/bulletins/epiphany-of-t
+ he-lord-january-3-2026-.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-con52d73d-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
-DESCRIPTION:Regular Saturday confession.\nSource: St. Joseph\, Bluffton f
- amily bulletin\, Dec 27\, 2026\, page 1. https://www.stjosephchurchbluff
- ton.org/bulletins/feast-of-the-holy-family-december-27-2026.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Source: St. Joseph\, Bluffton family bulletin\, Jan 3\, 2027\
+ , page 1. https://www.stjosephchurchbluffton.org/bulletins/epiphany-of-t
+ he-lord-january-3-2026-.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-41-adoa425d6-20270112@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270112T070000
+DTEND;TZID=America/New_York:20270112T080000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20270105T070000
+LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
+DESCRIPTION:No Adoration Jan 5.\nSource: St. Joseph\, Bluffton family bul
+ letin\, Jan 3\, 2027\, page 1. https://www.stjosephchurchbluffton.org/bu
+ lletins/epiphany-of-the-lord-january-3-2026-.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-41-adocd45f5-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
+DESCRIPTION:Source: St. Joseph\, Bluffton family bulletin\, Jan 3\, 2027\
+ , page 1. https://www.stjosephchurchbluffton.org/bulletins/epiphany-of-t
+ he-lord-january-3-2026-.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-41-ado08cbb2-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T160000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Bluffton\, IN
+DESCRIPTION:First Friday adoration.\nSource: St. Joseph\, Bluffton family
+  bulletin\, Jan 3\, 2027\, page 1. https://www.stjosephchurchbluffton.or
+ g/bulletins/epiphany-of-the-lord-january-3-2026-.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

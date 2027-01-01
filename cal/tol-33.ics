@@ -24,33 +24,83 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-33-litfe99e2-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Mary\, Mother of God Vigil Mass
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
+UID:TOL-33-eve4f6731-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Right to Life Billboard Donations
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
 LOCATION:St. Paul's Chapel\, Hamler
-DESCRIPTION:For World Peace.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: Sacred Heart of Jesus family bulletin\, Dec 27\, 2026\, pag
- e 1. https://www.sacredheart1847.org/_files/ugd/df4819_aadf28aeade842a08
- ff6d5f0a7d586c1.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Collection at back of church for billboard campaign.\nNo time
+  printed.\nSource: Sacred Heart of Jesus family bulletin\, Jan 3\, 2027\
+ , page 1. https://www.sacredheart1847.org/_files/ugd/df4819_6bc03e3a7fee
+ 4f79b65f463ea56b1d24.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-33-litde573f-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart of Jesus
-DTSTART;TZID=America/New_York:20261231T190000
-DTEND;TZID=America/New_York:20261231T200000
-LOCATION:Sacred Heart\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, N
- ew Bavaria\, OH
-DESCRIPTION:For World Peace.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: Sacred Heart of Jesus family bulletin\, Dec 27\, 2026\, pag
- e 1. https://www.sacredheart1847.org/_files/ugd/df4819_aadf28aeade842a08
- ff6d5f0a7d586c1.pdf\nUnofficial. Check the bulletin before you go.
+UID:TOL-33-eve4f67ce-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:American Red Cross Blood Drive
+DTSTART;TZID=America/New_York:20270105T120000
+DTEND;TZID=America/New_York:20270105T180000
+LOCATION:Immaculate Conception Catholic Church\, Deshler
+DESCRIPTION:Schedule at RedCrossBlood.org\, sponsor code IMMACCONCEPDESHL
+ ER.\nSource: Sacred Heart of Jesus family bulletin\, Jan 3\, 2027\, page
+  1. https://www.sacredheart1847.org/_files/ugd/df4819_6bc03e3a7fee4f79b6
+ 5f463ea56b1d24.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-33-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+UID:TOL-33-fel2d9d71-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:NW Ohio Fellowship Breakfast
+DTSTART;TZID=America/New_York:20270109T073000
+DTEND;TZID=America/New_York:20270109T083000
+LOCATION:St. John Catholic Church\, Defiance
+DESCRIPTION:Coffee 7:30\; breakfast and speaker 8:00 a.m.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: Sacred Heart of Jesus family b
+ ulletin\, Jan 3\, 2027\, page 1. https://www.sacredheart1847.org/_files/
+ ugd/df4819_6bc03e3a7fee4f79b65f463ea56b1d24.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-33-eve354cbd-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Right to Life Billboard Donations
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Paul's Chapel\, Hamler
+DESCRIPTION:Collection at back of church for billboard campaign.\nNo time
+  printed.\nSource: Sacred Heart of Jesus family bulletin\, Jan 3\, 2027\
+ , page 1. https://www.sacredheart1847.org/_files/ugd/df4819_6bc03e3a7fee
+ 4f79b65f463ea56b1d24.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-33-lit1caa83-20270122@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:18Th Annual March for Life Mass
+DTSTART;TZID=America/New_York:20270122T090000
+DTEND;TZID=America/New_York:20270122T100000
+LOCATION:St. John Catholic Church\, Defiance
+DESCRIPTION:Mass\; exposition ends with Benediction 10:45 a.m.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: Sacred Heart of Jesus fam
+ ily bulletin\, Jan 3\, 2027\, page 1. https://www.sacredheart1847.org/_f
+ iles/ugd/df4819_6bc03e3a7fee4f79b65f463ea56b1d24.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-33-evec2f30c-20270122@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:18Th Annual March for Life
+DTSTART;TZID=America/New_York:20270122T120000
+DTEND;TZID=America/New_York:20270122T130000
+LOCATION:Triangle Park\, Defiance
+DESCRIPTION:Sponsored by Mother Teresa Respect for Life\; police escort.\
+ nEnd time not printed\, so it is set to 1 hour.\nSource: Sacred Heart of
+  Jesus family bulletin\, Jan 3\, 2027\, page 1. https://www.sacredheart1
+ 847.org/_files/ugd/df4819_6bc03e3a7fee4f79b65f463ea56b1d24.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-33-lit01b33f-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -61,15 +111,16 @@ DESCRIPTION:For World Peace.\nEnd time not printed\, so it is set to 1 ho
  ff6d5f0a7d586c1.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-33-eve4f67ce-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:American Red Cross Blood Drive
-DTSTART;TZID=America/New_York:20270105T120000
-DTEND;TZID=America/New_York:20270105T180000
-LOCATION:Immaculate Conception Catholic Church\, Deshler
-DESCRIPTION:Schedule at RedCrossBlood.org or 1-800-RED CROSS.\nSource: Sa
- cred Heart of Jesus family bulletin\, Dec 27\, 2026\, page 1. https://ww
- w.sacredheart1847.org/_files/ugd/df4819_aadf28aeade842a08ff6d5f0a7d586c1
- .pdf\nUnofficial. Check the bulletin before you go.
+UID:TOL-33-deac55143-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Bulletin Deadline at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T184500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:Sacred Heart of Jesus\, Sacred Heart of Jesus\, New Bavaria\, OH
+DESCRIPTION:Bulletin info: Jean Swary\, 419-438-1718.\nSource: Sacred Hea
+ rt of Jesus family bulletin\, Jan 3\, 2027\, page 1. https://www.sacredh
+ eart1847.org/_files/ugd/df4819_6bc03e3a7fee4f79b65f463ea56b1d24.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

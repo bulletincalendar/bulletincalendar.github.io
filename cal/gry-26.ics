@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-26-litb23a2d-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Bridget
-DTSTART;TZID=America/Chicago:20261231T180000
-DTEND;TZID=America/Chicago:20261231T190000
-LOCATION:Church\, St. Bridget\, St. Bridget\, Hobart\, IN
-DESCRIPTION:Holy Day Vigil Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Bridget family bulletin\, Dec 27\, 2026\, page 3. h
- ttps://bulletins.discovermass.com/download.php?bulletin=OqlwXY2wSx5U2I4%
- 2BQI8EShBXdJOx%2B4ggGOdTClbJ0ISKvG6j6v8N9xokcOTvgzeVARGRxZtRKVuo3NsgY6vK
- FInTtWA7ZGMqTqNQmYPsCKw%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-26-lit68ef23-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Devotion to the Sacred Heart of Jesus at St. Bridget
 DTSTART;TZID=America/Chicago:20270101T090000
 DTEND;TZID=America/Chicago:20270101T100000
@@ -53,7 +39,7 @@ DESCRIPTION:New Year's Day devotion.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-26-litf9c853-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Bridget
 DTSTART;TZID=America/Chicago:20270101T093000
 DTEND;TZID=America/Chicago:20270101T103000
@@ -67,7 +53,7 @@ DESCRIPTION:Holy Day Mass\, New Year's Day.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-26-liteb3f60-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:First Saturday Devotion Mass at St. Bridget
 DTSTART;TZID=America/Chicago:20270102T080000
 DTEND;TZID=America/Chicago:20270102T090000
@@ -81,7 +67,7 @@ DESCRIPTION:Followed by reflection and rosary.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-26-eve2b5882-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Reflection Followed by Rosary at St. Bridget
 DTSTART;TZID=America/Chicago:20270102T083000
 DTEND;TZID=America/Chicago:20270102T093000
@@ -95,7 +81,7 @@ DESCRIPTION:First Saturday devotion.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-26-felca6c12-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Annual Pierogi Sale Order Period at St. Bridget
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -109,7 +95,7 @@ DESCRIPTION:St. Anne Confraternity taking orders Jan 10 to Feb 2.\nNo tim
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-26-dea150e85-20270202@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Pierogi Sale Orders Due at St. Bridget
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
@@ -122,11 +108,11 @@ DESCRIPTION:Last day to place Pierogi sale orders.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-26-cone7bd09-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Bridget
 DTSTART;TZID=America/Chicago:20270104T163000
 DTEND;TZID=America/Chicago:20270104T173000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T055959Z
 LOCATION:St. Bridget\, St. Bridget\, Hobart\, IN
 DESCRIPTION:Regular Monday confessions.\nSource: St. Bridget family bulle
  tin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downloa
@@ -136,11 +122,11 @@ DESCRIPTION:Regular Monday confessions.\nSource: St. Bridget family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-26-conecbd8f-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Bridget
 DTSTART;TZID=America/Chicago:20270102T083000
 DTEND;TZID=America/Chicago:20270102T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T055959Z
 LOCATION:St. Bridget\, St. Bridget\, Hobart\, IN
 DESCRIPTION:Saturday morning confessions.\nSource: St. Bridget family bul
  letin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downl
@@ -150,11 +136,11 @@ DESCRIPTION:Saturday morning confessions.\nSource: St. Bridget family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-26-ado9f66ab-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Bridget
 DTSTART;TZID=America/Chicago:20270104T120000
 DTEND;TZID=America/Chicago:20270104T180000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T055959Z
 LOCATION:Church\, St. Bridget\, St. Bridget\, Hobart\, IN
 DESCRIPTION:Follows noon Mass until 6:00pm.\nSource: St. Bridget family b
  ulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/dow
@@ -164,11 +150,11 @@ DESCRIPTION:Follows noon Mass until 6:00pm.\nSource: St. Bridget family b
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-26-ado08f51b-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Bridget
 DTSTART;TZID=America/Chicago:20270102T083000
 DTEND;TZID=America/Chicago:20270102T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T055959Z
 LOCATION:St. Bridget\, St. Bridget\, Hobart\, IN
 DESCRIPTION:Saturday morning adoration with confessions.\nSource: St. Bri
  dget family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discove
@@ -177,12 +163,12 @@ DESCRIPTION:Saturday morning adoration with confessions.\nSource: St. Bri
  3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-26-adoabbccc-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:GRY-26-adoabbccc-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Bridget
-DTSTART;TZID=America/Chicago:20261231T073000
-DTEND;TZID=America/Chicago:20261231T090000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270330T055959Z
+DTSTART;TZID=America/Chicago:20270105T073000
+DTEND;TZID=America/Chicago:20270105T090000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270331T055959Z
 LOCATION:St. Bridget\, St. Bridget\, Hobart\, IN
 DESCRIPTION:Follows 7:30am Mass until 9:00am.\nSource: St. Bridget family
   bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/d
@@ -192,11 +178,11 @@ DESCRIPTION:Follows 7:30am Mass until 9:00am.\nSource: St. Bridget family
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-26-ado3d51fb-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Bridget
 DTSTART;TZID=America/Chicago:20270101T080000
 DTEND;TZID=America/Chicago:20270101T090000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T055959Z
 LOCATION:St. Bridget\, St. Bridget\, Hobart\, IN
 DESCRIPTION:Friday morning adoration.\nSource: St. Bridget family bulleti
  n\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.
@@ -206,11 +192,11 @@ DESCRIPTION:Friday morning adoration.\nSource: St. Bridget family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-26-eve540694-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Rosary at St. Bridget
 DTSTART;TZID=America/Chicago:20270103T093000
 DTEND;TZID=America/Chicago:20270103T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T055959Z
 LOCATION:Church\, St. Bridget\, St. Bridget\, Hobart\, IN
 DESCRIPTION:Sunday rosary before 10:30am Mass.\nEnd time not printed\, so
   it is set to 1 hour.\nSource: St. Bridget family bulletin\, Dec 27\, 20

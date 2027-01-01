@@ -24,41 +24,80 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:EVV-42-youc97658-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Religious Education Resumes
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
+UID:EVV-42-youd9ab99-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:No Children's Liturgy at St. Peter
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Peter\, St. Peter\, Montgomery\, IN
+DESCRIPTION:Children's Liturgy resumes Sun Jan 10.\nNo time printed.\nSou
+ rce: St. Peter family bulletin\, Jan 3\, 2027\, page 3. https://stpeterm
+ ontgomery.org/wp-content/uploads/2026/12/Official-Bulletin-Template-37.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-42-you343bcf-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:6Th-12th Grade Religious Ed
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
 LOCATION:St. Peter Family of Parishes
-DESCRIPTION:Returns after semester break.\nNo time printed.\nSource: St. 
- Peter family bulletin\, Dec 20\, 2026\, page 3. https://stpetermontgomer
- y.org/wp-content/uploads/2026/12/Official-Bulletin-Template-30.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Doors 6:30 for snacks and games\; class at 7.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Peter family bulletin\, Ja
+ n 3\, 2027\, page 3. https://stpetermontgomery.org/wp-content/uploads/20
+ 26/12/Official-Bulletin-Template-37.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-42-you5c392a-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Youth and Hospitality Sunday at St. Peter
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Cafeteria\, St. Peter\, St. Peter\, Montgomery\, IN
+DESCRIPTION:Donuts and refreshments after 9:30 Mass.\nNo time printed.\nS
+ ource: St. Peter family bulletin\, Jan 3\, 2027\, page 3. https://stpete
+ rmontgomery.org/wp-content/uploads/2026/12/Official-Bulletin-Template-37
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-42-adoe25203-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Hour of Adoration
+DTSTART;TZID=America/New_York:20270104T170000
+DTEND;TZID=America/New_York:20270104T180000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+LOCATION:St. Peter Family of Parishes
+DESCRIPTION:Printed in this week's calendar for Mon Jan 4.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Peter family bulletin\, J
+ an 3\, 2027\, page 1. https://stpetermontgomery.org/wp-content/uploads/2
+ 026/12/Official-Bulletin-Template-37.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-42-eve04fccc-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Women's Bible Study
+DTSTART;TZID=America/New_York:20270105T090000
+DTEND;TZID=America/New_York:20270105T110000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:Cafeteria
+DESCRIPTION:Tuesdays in cafeteria.\nSource: St. Peter family bulletin\, J
+ an 3\, 2027\, page 3. https://stpetermontgomery.org/wp-content/uploads/2
+ 026/12/Official-Bulletin-Template-37.pdf\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-42-fel77c404-20270112@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Soul Sisters' Women's Club
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270329
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270330
 LOCATION:St. Peter Family of Parishes
-DESCRIPTION:2nd Tuesday of the month.\nNo time printed.\nSource: St. Pete
- r family bulletin\, Dec 20\, 2026\, page 3. https://stpetermontgomery.or
- g/wp-content/uploads/2026/12/Official-Bulletin-Template-30.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-42-ado6574ee-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Hour of Adoration at St. Peter
-DTSTART;TZID=America/New_York:20270104T170000
-DTEND;TZID=America/New_York:20270104T180000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
-LOCATION:St. Peter\, St. Peter\, Montgomery\, IN
-DESCRIPTION:Monday hour of adoration.\nSource: St. Peter family bulletin\
- , Dec 20\, 2026\, page 1. https://stpetermontgomery.org/wp-content/uploa
- ds/2026/12/Official-Bulletin-Template-30.pdf\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Second Tuesday of the month.\nNo time printed.\nSource: St. P
+ eter family bulletin\, Jan 3\, 2027\, page 3. https://stpetermontgomery.
+ org/wp-content/uploads/2026/12/Official-Bulletin-Template-37.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

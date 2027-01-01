@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-70-lit01a933-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -38,95 +38,106 @@ DESCRIPTION:Celebrant's intentions\; New Year's Day.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-70-conf9b99c-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
-LOCATION:Church\, Sacred Heart\, Sacred Heart\, Huntington\, WV
-DESCRIPTION:Or anytime by appointment.\nSource: Sacred Heart family bulle
- tin\, Dec 27\, 2026\, page 1. https://shcchwv.com/download/27-december-2
- 026/?wpdmdl=1802&refresh=6b2d76c273da31798141634\nUnofficial. Check the 
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, WV
+DESCRIPTION:Also anytime by appointment.\nSource: Sacred Heart family bul
+ letin\, Jan 3\, 2027\, page 2. https://shcchwv.com/download/03-january-2
+ 027/?wpdmdl=1803&refresh=6b376f01768371798795009\nUnofficial. Check the 
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-70-ado8915d6-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at Sacred Heart
+DTSTAMP:20270101T093541Z
+SUMMARY:Benediction/Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270105T160000
 DTEND;TZID=America/New_York:20270105T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
-LOCATION:Church\, Sacred Heart\, Sacred Heart\, Huntington\, WV
-DESCRIPTION:Mass follows at 5pm.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 1. 
- https://shcchwv.com/download/27-december-2026/?wpdmdl=1802&refresh=6b2d7
- 6c273da31798141634\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, WV
+DESCRIPTION:Mass at 5:00pm follows.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Sacred Heart family bulletin\, Jan 3\, 2027\, page 2
+ . https://shcchwv.com/download/03-january-2027/?wpdmdl=1803&refresh=6b37
+ 6f01768371798795009\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-70-litcf4389-20270205@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:First Friday Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20270205T083000
+DTEND;TZID=America/New_York:20270205T093000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20270101T083000
+LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, WV
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart family bulletin\, Jan 3\, 2027\, page 2. https://shcchwv.com/dow
+ nload/03-january-2027/?wpdmdl=1803&refresh=6b376f01768371798795009\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-70-adod5c15d-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:First Friday Benediction/Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330T045959Z
-LOCATION:Church\, Sacred Heart\, Sacred Heart\, Huntington\, WV
-DESCRIPTION:After 8:30am Mass.\nStart time worked out from the Mass time 
- printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: Sacred
-  Heart family bulletin\, Dec 27\, 2026\, page 2. https://shcchwv.com/dow
- nload/27-december-2026/?wpdmdl=1802&refresh=6b2d76c273da31798141634\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-70-eve49fb6c-20270120@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Parish Council at Sacred Heart
-DTSTART;TZID=America/New_York:20270120T180000
-DTEND;TZID=America/New_York:20270120T190000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270330T045959Z
+DTEND;TZID=America/New_York:20270101T110000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, WV
-DESCRIPTION:Monthly parish council meeting.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026
- \, page 2. https://shcchwv.com/download/27-december-2026/?wpdmdl=1802&re
- fresh=6b2d76c273da31798141634\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-70-fel798ca8-20270118@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Men's Club at Sacred Heart
-DTSTART;TZID=America/New_York:20270118T180000
-DTEND;TZID=America/New_York:20270118T190000
-RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270330T045959Z
-LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, WV
-DESCRIPTION:September-June meetings.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page
-  2. https://shcchwv.com/download/27-december-2026/?wpdmdl=1802&refresh=6
- b2d76c273da31798141634\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-70-felbbdd99-20270112@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:St. Ann Circle at Sacred Heart
-DTSTART;TZID=America/New_York:20270112T130000
-DTEND;TZID=America/New_York:20270112T140000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270330T045959Z
-LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, WV
-DESCRIPTION:Grupo de Santa Ana.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 2. h
- ttps://shcchwv.com/download/27-december-2026/?wpdmdl=1802&refresh=6b2d76
- c273da31798141634\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Source: Sacred Heart family bulletin\, Jan 3\, 2027\, page 2.
+  https://shcchwv.com/download/03-january-2027/?wpdmdl=1803&refresh=6b376
+ f01768371798795009\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-70-eve1598e9-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:OCIA/RCIA at Sacred Heart
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, WV
-DESCRIPTION:September-May only.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 2. h
- ttps://shcchwv.com/download/27-december-2026/?wpdmdl=1802&refresh=6b2d76
- c273da31798141634\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:September-May.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Sacred Heart family bulletin\, Jan 3\, 2027\, page 2. https:/
+ /shcchwv.com/download/03-january-2027/?wpdmdl=1803&refresh=6b376f0176837
+ 1798795009\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-70-felbbdd99-20270112@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Ann Circle at Sacred Heart
+DTSTART;TZID=America/New_York:20270112T130000
+DTEND;TZID=America/New_York:20270112T140000
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270331T045959Z
+LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, WV
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart family bulletin\, Jan 3\, 2027\, page 2. https://shcchwv.com/dow
+ nload/03-january-2027/?wpdmdl=1803&refresh=6b376f01768371798795009\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-70-fel798ca8-20270118@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Men's Club at Sacred Heart
+DTSTART;TZID=America/New_York:20270118T180000
+DTEND;TZID=America/New_York:20270118T190000
+RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270331T045959Z
+LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, WV
+DESCRIPTION:Sept-June.\nEnd time not printed\, so it is set to 1 hour.\nS
+ ource: Sacred Heart family bulletin\, Jan 3\, 2027\, page 2. https://shc
+ chwv.com/download/03-january-2027/?wpdmdl=1803&refresh=6b376f01768371798
+ 795009\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-70-eve49fb6c-20270120@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parish Council at Sacred Heart
+DTSTART;TZID=America/New_York:20270120T180000
+DTEND;TZID=America/New_York:20270120T190000
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270331T045959Z
+LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, WV
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart family bulletin\, Jan 3\, 2027\, page 2. https://shcchwv.com/dow
+ nload/03-january-2027/?wpdmdl=1803&refresh=6b376f01768371798795009\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

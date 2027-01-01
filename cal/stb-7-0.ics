@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-7-lit1b72d7-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:New Year's Eve Mass at St. Francis of Assisi
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-LOCATION:St. Francis\, St. Francis of Assisi\, St. Francis of Assisi\, To
- ronto\, OH
-DESCRIPTION:New Year's Eve Mass schedule.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: Toronto Roman Catholic Parishes family bulleti
- n\, Dec 27\, 2026\, page 1. https://www.sfsjtoronto.com/wp-content/uploa
- ds/2026/12/December-27-2026-The-Holy-Family-of-Jesus-Mary-Joseph-.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:STB-7-eve2cbd32-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mardi Gras Planning Meeting
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
@@ -52,7 +38,7 @@ DESCRIPTION:Planning meeting in the rectory\; all welcome.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-7-eve77d849-20270109@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Nativity Scene Storage at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T110000
@@ -67,7 +53,7 @@ DESCRIPTION:Both parishes\; starts at St. Francis\; volunteers needed.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-7-eve63670c-20270130@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mardi Gras at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270130T180000
 DTEND;TZID=America/New_York:20270130T190000
@@ -81,7 +67,7 @@ DESCRIPTION:Mardi Gras party in church hall.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-7-fel6f2a7e-20270207@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Coffee and Donuts
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -94,7 +80,7 @@ DESCRIPTION:Monthly coffee and donuts resume after January pause.\nNo tim
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-7-eve1fbc1d-20270214@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Super Bowl LXI Pool
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215

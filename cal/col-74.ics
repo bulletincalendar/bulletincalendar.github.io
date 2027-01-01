@@ -24,32 +24,60 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-74-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Catholic Man of the Year Nominations Due
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Matthew Family of Parishes
-DESCRIPTION:Nominations accepted through December 31.\nNo time printed.\n
- Source: St. Matthew family bulletin\, Dec 27\, 2026\, page 8. https://fi
- les.ecatholic.com/22157/bulletins/20261227.pdf\nUnofficial. Check the bu
- lletin before you go.
+UID:COL-74-fel00deb2-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Donut Social at St. Matthew the Apostle
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Anthony Room\, St. Matthew the Apostle\, St. Matthew the Apo
+ stle\, Gahanna\, OH
+DESCRIPTION:Donuts\, coffee and juice after 10:00 a.m. Mass.\nNo time pri
+ nted.\nSource: St. Matthew family bulletin\, Jan 3\, 2027\, page 3. http
+ s://files.ecatholic.com/22157/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-74-lite421ea-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Matthew the Apostle
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-LOCATION:St. Matthew the Apostle\, St. Matthew the Apostle\, Gahanna\, OH
-DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, 
- page 2. https://files.ecatholic.com/22157/bulletins/20261227.pdf\nUnoffi
- cial. Check the bulletin before you go.
+UID:COL-74-adod52c31-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Call to Prayer for Our Nation at St. Matthew the Apostle
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T160000
+LOCATION:Adoration Chapel\, St. Matthew the Apostle\, St. Matthew the Apo
+ stle\, Gahanna\, OH
+DESCRIPTION:Hour of prayer for nation\, leaders\, journalists\, media.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: St. Matthew famil
+ y bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/22157/bu
+ lletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-74-feld2fa08-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Matthew Book Club
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:Jade Bowl\, 135 N. Stygler Road\, Gahanna
+DESCRIPTION:Discussing From Prodigal to Priest by Fr. Goyo Hidalgo.\nNo t
+ ime printed.\nSource: St. Matthew family bulletin\, Jan 3\, 2027\, page 
+ 3. https://files.ecatholic.com/22157/bulletins/20270103.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-74-felda4afe-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Be Still Fireside Chat: Appetizers & Adoration at St. Matthew the
+  Apostle
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T203000
+LOCATION:St. Anthony Room\, St. Matthew the Apostle\, St. Matthew the Apo
+ stle\, Gahanna\, OH
+DESCRIPTION:Potluck appetizers and adoration discussion\; sign up to brin
+ g food.\nSource: St. Matthew family bulletin\, Jan 3\, 2027\, page 5. ht
+ tps://files.ecatholic.com/22157/bulletins/20270103.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-74-lited7268-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Matthew the Apostle
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -60,106 +88,31 @@ DESCRIPTION:Holy Day\; 6:30 and 8:30 a.m. Masses cancelled.\nEnd time not
  261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-74-evef3bde2-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Five First Saturday Rosary at St. Matthew the Apostle
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-LOCATION:Church\, St. Matthew the Apostle\, St. Matthew the Apostle\, Gah
- anna\, OH
-DESCRIPTION:Act of Reparation to Immaculate Heart of Mary.\nNo time print
- ed.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, page 3. https
- ://files.ecatholic.com/22157/bulletins/20261227.pdf\nUnofficial. Check t
- he bulletin before you go.
+UID:COL-74-evee8611c-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Charitable Works Ministry Open Hours at St. Matthew the Apostle
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T120000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+LOCATION:PSC Building (Old Convent)\, St. Matthew the Apostle\, St. Matth
+ ew the Apostle\, Gahanna\, OH
+DESCRIPTION:Volunteers always needed\; sign up online.\nSource: St. Matth
+ ew family bulletin\, Jan 3\, 2027\, page 6. https://files.ecatholic.com/
+ 22157/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-74-fel00deb2-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Donut Social at St. Matthew the Apostle
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-LOCATION:St. Anthony Room\, St. Matthew the Apostle\, St. Matthew the Apo
- stle\, Gahanna\, OH
-DESCRIPTION:Immediately after 10:00 a.m. Mass.\nNo time printed.\nSource:
-  St. Matthew family bulletin\, Dec 27\, 2026\, page 3. https://files.eca
- tholic.com/22157/bulletins/20261227.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-74-adod52c31-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Call to Prayer for Our Nation at St. Matthew the Apostle
-DTSTART;TZID=America/New_York:20270103T150000
-DTEND;TZID=America/New_York:20270103T160000
-LOCATION:Adoration Chapel\, St. Matthew the Apostle\, St. Matthew the Apo
- stle\, Gahanna\, OH
-DESCRIPTION:Hour of prayer for nation\, leaders\, journalists\, media.\nE
- nd time not printed\, so it is set to 1 hour.\nSource: St. Matthew famil
- y bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/22157/b
- ulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-74-eveb1b7e4-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:St. Matthew Book Club
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-LOCATION:Jade Bowl\, 135 N. Stygler Road
-DESCRIPTION:All welcome\; discussing book by Fr. Goyo Hidalgo.\nNo time p
- rinted.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, page 4. h
- ttps://files.ecatholic.com/22157/bulletins/20261227.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-74-lit70dfa6-20270116@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Wedding of Joseph Ryals & Gemma Davison at St. Matthew the Apostl
- e
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-LOCATION:St. Matthew the Apostle\, St. Matthew the Apostle\, Gahanna\, OH
-DESCRIPTION:Banns announced\; report impediments to Fr. Walter Tuscano.\n
- No time printed.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, 
- page 3. https://files.ecatholic.com/22157/bulletins/20261227.pdf\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-74-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Catholic Men's Luncheon: 2027 Catholic Man of the Year
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-LOCATION:St. Matthew Family of Parishes
-DESCRIPTION:Bishop Earl Fernandes presents award.\nNo time printed.\nSour
- ce: St. Matthew family bulletin\, Dec 27\, 2026\, page 8. https://files.
- ecatholic.com/22157/bulletins/20261227.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-74-eve585446-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Soul Core Rosary at St. Matthew the Apostle
-DTSTART;TZID=America/New_York:20270103T193000
-DTEND;TZID=America/New_York:20270103T203000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
-LOCATION:St. Anthony\, St. Matthew the Apostle\, St. Matthew the Apostle\
- , Gahanna\, OH
-DESCRIPTION:Most Sundays\; space limited\; suggested $10 donation.\nEnd t
- ime not printed\, so it is set to 1 hour.\nSource: St. Matthew family bu
- lletin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/22157/bulle
- tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-74-ado8929ee-20270113@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Devotional Prayer for Mental Health (St. Dymphna)
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270329
-LOCATION:St. Joseph Cathedral\, 212 E. Broad Street
-DESCRIPTION:Follows 5:00 p.m. Exposition of Blessed Sacrament.\nNo time p
- rinted.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, page 8. h
- ttps://files.ecatholic.com/22157/bulletins/20261227.pdf\nUnofficial. Che
- ck the bulletin before you go.
+UID:COL-74-eve5209eb-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Charitable Works Ministry Open Hours at St. Matthew the Apostle
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+LOCATION:PSC Building (Old Convent)\, St. Matthew the Apostle\, St. Matth
+ ew the Apostle\, Gahanna\, OH
+DESCRIPTION:Evening hours\; volunteers always needed.\nSource: St. Matthe
+ w family bulletin\, Jan 3\, 2027\, page 6. https://files.ecatholic.com/2
+ 2157/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 END:VCALENDAR

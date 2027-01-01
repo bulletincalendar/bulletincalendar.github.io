@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-72-ado10635c-20270108@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20270108T180000
 DTEND;TZID=America/New_York:20270108T190000
@@ -37,7 +37,7 @@ DESCRIPTION:Foundation for Prayer for Priests.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-lit4925d5-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -49,7 +49,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-eveb7243c-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Faith Formation Class at St. Mary
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
@@ -61,7 +61,7 @@ DESCRIPTION:Sunday class.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-eved3a392-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Epiphany Carols\, Chanting\, and Cheer
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T160000
@@ -73,7 +73,7 @@ DESCRIPTION:Carol singalong\; Solemn Vespers at 4 PM.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-dea6744be-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:RSVP Deadline\, Sisters of Mercy Retreat
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -85,7 +85,7 @@ DESCRIPTION:Contact vocation@almamercy.org.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-evea3aaa0-20270115@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Come and See Retreat\, Religious Sisters of Mercy
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -97,7 +97,7 @@ DESCRIPTION:Through Jan 17\; women's retreat.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-eve245c21-20270217@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Church Directory Photos at St. Mary
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
@@ -109,11 +109,11 @@ DESCRIPTION:Photos Feb 17-18 at St. Mary.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-conbcf25b-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Mary
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330
 LOCATION:St. Mary\, St. Mary\, Millersville (Helena)\, OH
 DESCRIPTION:After Friday Mass.\nNo time printed.\nSource: St. Mary and St
  . Michael family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatho
@@ -122,11 +122,11 @@ DESCRIPTION:After Friday Mass.\nNo time printed.\nSource: St. Mary and St
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-con0e6a3f-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. Mary\, St. Mary\, Millersville (Helena)\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Mary and St. Michael family bulletin\, Dec 27\, 2026\, page 3. https:
@@ -134,12 +134,12 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-72-youb23980-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:TOL-72-youb23980-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Young Adults Group at St. Mary
-DTSTART;TZID=America/New_York:20261231T190000
-DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Mary's School Building\, St. Mary\, St. Mary\, Millersville 
  (Helena)\, OH
 DESCRIPTION:Next meeting Jan 7\; all welcome.\nEnd time not printed\, so 
@@ -149,7 +149,7 @@ DESCRIPTION:Next meeting Jan 7\; all welcome.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-eved0c8c0-20270124@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:The Seven Intentions of Mourning at St. Mary
 DTSTART;TZID=America/New_York:20270124T170000
 DTEND;TZID=America/New_York:20270124T180000

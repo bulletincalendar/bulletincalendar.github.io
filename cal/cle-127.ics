@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-127-dea9fe84c-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Charitable Contribution Deadline at St. Martin of Tours
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Parish Office\, St. Martin of Tours\, St. Martin of Tours\, Vall
- ey City\, OH
-DESCRIPTION:2026 contributions due in office.\nNo time printed.\nSource: 
- St. Martin of Tours\, Valley City family bulletin\, Dec 27\, 2026\, page
-  4. https://container.parishesonline.com/bulletins/14/1584/20261227B.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-127-lit09876d-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at St. Martin of Tours
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. Martin of Tours\, St. Martin of Tours\, Valley City\, OH
-DESCRIPTION:Parish office closed Dec 31 and Jan 1.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: St. Martin of Tours\, Valley City fam
- ily bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.
- com/bulletins/14/1584/20261227B.pdf\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-127-lit3686b4-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:New Year's Day Mass at St. Martin of Tours
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -64,7 +38,7 @@ DESCRIPTION:Mary\, the Holy Mother of God.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-127-evedfade3-20270111@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Theology on the Rocks West
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T200000
@@ -77,7 +51,7 @@ DESCRIPTION:Adults 40+\; $15\; register in advance.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-127-lit252acf-20270115@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Traveling Charismatic Healing Mass
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T200000
@@ -90,12 +64,12 @@ DESCRIPTION:Praise at 7:00\; Fr. Bob Franco\; social after.\nEnd time not
  etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-127-ado4e9f38-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:CLE-127-ado4e9f38-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Martin of Tours
-DTSTART;TZID=America/New_York:20261231T070000
-DTEND;TZID=America/New_York:20261231T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270101T070000
+DTEND;TZID=America/New_York:20270101T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
 LOCATION:St. Martin of Tours\, St. Martin of Tours\, Valley City\, OH
 DESCRIPTION:Regular schedule.\nSource: St. Martin of Tours\, Valley City 
  family bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonli
@@ -104,11 +78,11 @@ DESCRIPTION:Regular schedule.\nSource: St. Martin of Tours\, Valley City
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-127-adoec480e-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Martin of Tours
 DTSTART;TZID=America/New_York:20270102T070000
 DTEND;TZID=America/New_York:20270102T190000
-RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270331T045959Z
 LOCATION:St. Martin of Tours\, St. Martin of Tours\, Valley City\, OH
 DESCRIPTION:Regular schedule.\nSource: St. Martin of Tours\, Valley City 
  family bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonli
@@ -117,11 +91,11 @@ DESCRIPTION:Regular schedule.\nSource: St. Martin of Tours\, Valley City
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-127-cone9dc96-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Martin of Tours
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Martin of Tours\, St. Martin of Tours\, Valley City\, OH
 DESCRIPTION:Or by appointment.\nSource: St. Martin of Tours\, Valley City
   family bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonl
@@ -130,11 +104,11 @@ DESCRIPTION:Or by appointment.\nSource: St. Martin of Tours\, Valley City
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-127-eve4d5e9a-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adult Faith Formation (Afternoon) at St. Martin of Tours
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T140000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:Parish Meeting Room\, St. Martin of Tours\, St. Martin of Tours\
  , Valley City\, OH
 DESCRIPTION:Starting Jan 5\; watching The Chosen\, season 6.\nSource: St.
@@ -144,11 +118,11 @@ DESCRIPTION:Starting Jan 5\; watching The Chosen\, season 6.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-127-evebebd1a-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adult Faith Formation (Evening) at St. Martin of Tours
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:Parish Meeting Room\, St. Martin of Tours\, St. Martin of Tours\
  , Valley City\, OH
 DESCRIPTION:Starting Jan 5\; watching The Chosen\, season 6.\nSource: St.
@@ -158,11 +132,11 @@ DESCRIPTION:Starting Jan 5\; watching The Chosen\, season 6.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-127-eve8d5506-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Bereavement Ministry at St. Martin of Tours
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270329
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270330
 LOCATION:St. Martin of Tours\, St. Martin of Tours\, Valley City\, OH
 DESCRIPTION:Starting Jan 10\, 2027\; second Sunday\, not third.\nNo time 
  printed.\nSource: St. Martin of Tours\, Valley City family bulletin\, De

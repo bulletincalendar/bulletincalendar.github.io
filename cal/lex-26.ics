@@ -24,20 +24,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-26-litb31144-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at St. Andrew
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
+UID:LEX-26-eve3dad94-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Pastoral Council Meeting at St. Andrew
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
 LOCATION:St. Andrew\, St. Andrew\, Harrodsburg\, KY
-DESCRIPTION:Mass intention Wes Huffman.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Andrew family bulletin\, Dec 27\, 2026\, pag
- e 6. https://irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+12.27.
- 26.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Pastoral Council meeting.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Andrew family bulletin\, Jan 3\, 2027\, page 2
+ . https://irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+01.03.27.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-26-litd093a6-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:New Year Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T083000
@@ -49,7 +49,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-26-lit8a9683-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:New Year Mass at St. Andrew
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -60,53 +60,67 @@ DESCRIPTION:Bilingual Mass\, for the parish.\nEnd time not printed\, so i
  2.27.26.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-26-litec78f3-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Epiphany Mass at St. Andrew
-DTSTART;TZID=America/New_York:20270103T110000
-DTEND;TZID=America/New_York:20270103T120000
+UID:LEX-26-conf666a2-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Andrew
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Andrew\, St. Andrew\, Harrodsburg\, KY
-DESCRIPTION:Epiphany Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Andrew family bulletin\, Dec 27\, 2026\, page 7. https://
- irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+12.27.26.pdf\nUnoff
- icial. Check the bulletin before you go.
+DESCRIPTION:Or by appointment.\nSource: St. Andrew family bulletin\, Jan 
+ 3\, 2027\, page 7. https://irp.cdn-website.com/df3bd759/files/uploaded/B
+ ulletin+01.03.27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-26-eveaa0378-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Formation at St. Andrew
-DTSTART;TZID=America/New_York:20270103T093000
-DTEND;TZID=America/New_York:20270103T103000
-LOCATION:St. Andrew\, St. Andrew\, Harrodsburg\, KY
-DESCRIPTION:Sunday formation.\nEnd time not printed\, so it is set to 1 h
- our.\nSource: St. Andrew family bulletin\, Dec 27\, 2026\, page 2. https
- ://irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+12.27.26.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-26-ado2cc20c-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Personal Adoration at St. Andrew
-DTSTART;TZID=America/New_York:20261231T000000
-DTEND;TZID=America/New_York:20261231T235900
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270330T045959Z
+UID:LEX-26-ado2cc20c-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Andrew
+DTSTART;TZID=America/New_York:20270101T000000
+DTEND;TZID=America/New_York:20270101T235900
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270331T045959Z
 LOCATION:Eucharistic Chapel\, St. Andrew\, St. Andrew\, Harrodsburg\, KY
 DESCRIPTION:Open 24 hours for personal adoration.\nSource: St. Andrew fam
- ily bulletin\, Dec 27\, 2026\, page 8. https://irp.cdn-website.com/df3bd
- 759/files/uploaded/Bulletin+12.27.26.pdf\nUnofficial. Check the bulletin
-  before you go.
+ ily bulletin\, Jan 3\, 2027\, page 7. https://irp.cdn-website.com/df3bd7
+ 59/files/uploaded/Bulletin+01.03.27.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-26-eve3c9995-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Parish Council at St. Mary
+UID:LEX-26-eve909400-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Religious Formation at St. Andrew
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+LOCATION:St. Andrew\, St. Andrew\, Harrodsburg\, KY
+DESCRIPTION:Sunday religious formation.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Andrew family bulletin\, Jan 3\, 2027\, page
+  7. https://irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+01.03.2
+ 7.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-26-eved701a2-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parish Council Meeting at St. Andrew
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270330T045959Z
-LOCATION:St. Mary's Hall\, St. Mary\, St. Mary\, Perryville\, KY
-DESCRIPTION:Odd months only.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: St. Andrew family bulletin\, Dec 27\, 2026\, page 3. https:
- //irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+12.27.26.pdf\nUno
- fficial. Check the bulletin before you go.
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270331T045959Z
+LOCATION:St. Mary's Hall\, St. Andrew\, St. Andrew\, Harrodsburg\, KY
+DESCRIPTION:Odd months\, first Tuesday.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Andrew family bulletin\, Jan 3\, 2027\, page
+  6. https://irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+01.03.2
+ 7.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-26-eveeb75f8-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Finance Council Meeting at St. Andrew
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270331T045959Z
+LOCATION:St. Mary's Hall\, St. Andrew\, St. Andrew\, Harrodsburg\, KY
+DESCRIPTION:Even months\, first Tuesday.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Andrew family bulletin\, Jan 3\, 2027\, pag
+ e 6. https://irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+01.03.
+ 27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

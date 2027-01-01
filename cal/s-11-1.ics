@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-11-eve16d607-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Men's Basketball at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
@@ -39,7 +39,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-eve81e70b-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Worship Commission at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -53,7 +53,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-feld5366c-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Father's Team at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270109T080000
 DTEND;TZID=America/New_York:20270109T090000
@@ -67,7 +67,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-eve6fd477-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Women's Volleyball at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270110T190000
 DTEND;TZID=America/New_York:20270110T200000
@@ -81,7 +81,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-fel817c6c-20270129@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:SVF PTO Spaghetti Dinner at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270129T170000
 DTEND;TZID=America/New_York:20270129T200000
@@ -96,7 +96,7 @@ DESCRIPTION:Tickets include dinner\; raffle\; email svfspaghettidinner@gm
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-eve14fdea-20270131@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Catholic Schools Week
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -108,22 +108,8 @@ DESCRIPTION:Runs through Feb 6\; details to follow.\nNo time printed.\nSo
  TYT3ew5NksYwGRE3Mao%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-11-lit3d04b5-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mass at St. Vincent Ferrer
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-LOCATION:St. Vincent Ferrer\, 7754 Montgomery Rd\, Cincinnati\, OH 45236
-DESCRIPTION:Thursday evening Mass\, December 31.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Paul the Apostle family bulletin\, 
- Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
- bulletin=cPVzSKuuiBAewrugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlTuhwKsUVNZ7drH
- u%2BCmtZNmgdCSmRoG7SUvNNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-11-lit21f0ae-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -136,40 +122,12 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  o.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-11-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Donation Deadline for 2026 Tax Year
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Paul the Apostle Family of Parishes
-DESCRIPTION:Gifts received by December 31 count for 2026.\nNo time printe
- d.\nSource: St. Paul the Apostle family bulletin\, Dec 27\, 2026\, page 
- 4. https://bulletins.discovermass.com/download.php?bulletin=cPVzSKuuiBAe
- wrugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlTuhwKsUVNZ7drHu%2BCmtZNmgdCSmRoG7SU
- vNNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-11-dea6d1ce9-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:End-of-Year School Donations Deadline
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Paul the Apostle Family of Parishes
-DESCRIPTION:Donate by December 31 to count for 2026 taxes.\nNo time print
- ed.\nSource: St. Paul the Apostle family bulletin\, Dec 27\, 2026\, page
-  12. https://bulletins.discovermass.com/download.php?bulletin=cPVzSKuuiB
- Aewrugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlTuhwKsUVNZ7drHu%2BCmtZNmgdCSmRoG7
- SUvNNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-11-conb2a462-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Vincent Ferrer
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Vincent Ferrer\, 7754 Montgomery Rd\, Cincinnati\, OH 45236
 DESCRIPTION:Or by appointment.\nSource: St. Paul the Apostle family bulle
  tin\, Jan 3\, 2027\, page 3. https://bulletins.discovermass.com/download
@@ -178,12 +136,12 @@ DESCRIPTION:Or by appointment.\nSource: St. Paul the Apostle family bulle
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-11-ado1dd34a-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:S-11-ado1dd34a-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Vincent Ferrer
-DTSTART;TZID=America/New_York:20261231T090000
-DTEND;TZID=America/New_York:20261231T120000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T090000
+DTEND;TZID=America/New_York:20270107T120000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Vincent Ferrer\, 7754 Montgomery Rd\, Cincinnati\, OH 45236
 DESCRIPTION:Source: St. Paul the Apostle family bulletin\, Jan 3\, 2027\,
   page 3. https://bulletins.discovermass.com/download.php?bulletin=fPCbrD

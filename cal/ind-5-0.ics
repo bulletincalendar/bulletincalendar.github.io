@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-5-lit3a2951-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Catherine of Siena (St. John the
   Evangelist\, Enochsburg)
 DTSTART;TZID=America/New_York:20270101T090000
@@ -42,7 +42,7 @@ DESCRIPTION:Holy day Mass\; intention: World Peace.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Retrouvaille Weekend
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -54,7 +54,7 @@ DESCRIPTION:Marriage weekend Jan 8-10\; HelpOurMarriage.org.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-eve354cbd-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Preschool Classes
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -66,7 +66,7 @@ DESCRIPTION:Classes during 8 a.m. and 10 a.m. Masses.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-eveb09aee-20270219@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Women's Lenten Retreat
 DTSTART;TZID=America/New_York:20270219T080000
 DTEND;TZID=America/New_York:20270219T150000
@@ -77,28 +77,13 @@ DESCRIPTION:Save the date\; more details to come.\nSource: St. Catherine
   the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-5-lit59daac-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:10:00 AM Mass Canceled at St. Catherine of Siena (St. John the Ev
- angelist\, Enochsburg)
-DTSTART;TZID=America/New_York:20261231T100000
-DTEND;TZID=America/New_York:20261231T110000
-LOCATION:St. Catherine of Siena (St. John the Evangelist\, Enochsburg)\, 
- St. Catherine of Siena (St. John the Evangelist\, Enochsburg)\, Greensbu
- rg\, IN
-DESCRIPTION:The bulletin says no Mass at this time.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Catherine of Siena family bullet
- in\, Dec 27\, 2026. https://stcatherinegreensburg.com/wp-content/uploads
- /2026/12/20261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-5-adob3b860-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Catherine of Siena (St. John the Evangelist\, En
  ochsburg)
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
 LOCATION:Enochsburg\, St. Catherine of Siena (St. John the Evangelist\, E
  nochsburg)\, St. Catherine of Siena (St. John the Evangelist\, Enochsbur
  g)\, Greensburg\, IN
@@ -109,11 +94,11 @@ DESCRIPTION:Follows 8 a.m. Mass\; sign-up sheets in back of church.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-evec0e637-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Natural Family Planning Classes
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270331T045959Z
 LOCATION:St. Louis\, Batesville
 DESCRIPTION:$40 fee\; reserve by calling or texting Aly or Michael.\nSour
  ce: St. Catherine of Siena family bulletin\, Dec 27\, 2026\, page 4. htt
@@ -122,7 +107,7 @@ DESCRIPTION:$40 fee\; reserve by calling or texting Aly or Michael.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-eve3bdf70-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Bright Lights
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T220000
@@ -135,7 +120,7 @@ DESCRIPTION:Through Jan 3.\nSource: St. Catherine of Siena family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-eve32de68-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Bright Lights
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T210000
@@ -148,11 +133,11 @@ DESCRIPTION:Through Jan 3.\nSource: St. Catherine of Siena family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-dead804c2-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T121500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Catherine of Siena Family of Parishes
 DESCRIPTION:Call or text 812-934-2880 or email the parish office.\nSource
  : St. Catherine of Siena family bulletin\, Dec 27\, 2026\, page 4. https

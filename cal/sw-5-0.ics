@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SW-5-eveb2e30f-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Pilgrimage to Greece Information Meeting at St. Bernard
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
@@ -37,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-you5f4f05-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:After School Faith Study at St. Bernard
 DTSTART;TZID=America/New_York:20270106T153000
 DTEND;TZID=America/New_York:20270106T163000
@@ -51,7 +51,7 @@ DESCRIPTION:Special with refreshments\; RSVP to pbevington@stjameswhiteoa
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-fel4b96d3-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Second Sunday Social at St. Bernard
 DTSTART;TZID=America/New_York:20270110T093000
 DTEND;TZID=America/New_York:20270110T103000
@@ -63,7 +63,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-you4ffbb2-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Children's Liturgy of the Word at St. Bernard
 DTSTART;TZID=America/New_York:20270110T103000
 DTEND;TZID=America/New_York:20270110T113000
@@ -75,7 +75,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-felde1558-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Second Sunday Social at St. Bernard
 DTSTART;TZID=America/New_York:20270110T113000
 DTEND;TZID=America/New_York:20270110T123000
@@ -87,7 +87,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-litf75458-20270118@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mass for Martin Luther King Jr. Day at St. Bernard
 DTSTART;TZID=America/New_York:20270118T090000
 DTEND;TZID=America/New_York:20270118T100000
@@ -98,20 +98,8 @@ DESCRIPTION:One Mass for entire family\; other Masses cancelled.\nEnd tim
  84/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-5-litf32c43-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Bernard
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
-DESCRIPTION:Holy day vigil\; holy day of obligation Jan 1.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: Mary\, Queen of Heaven family
-  bulletin\, Dec 27\, 2026\, page 8. https://files.ecatholic.com/34184/bu
- lletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SW-5-litec1c24-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Noon Mass Canceled at St. Bernard
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -124,11 +112,11 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-cone72c43-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Bernard
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
 DESCRIPTION:Confessions.\nSource: Mary\, Queen of Heaven family bulletin\
  , Jan 3\, 2027\, page 3. https://files.ecatholic.com/34184/bulletins/202
@@ -136,11 +124,11 @@ DESCRIPTION:Confessions.\nSource: Mary\, Queen of Heaven family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-ado87f478-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Exposition at St. Bernard
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T130000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
 DESCRIPTION:Exposition\, benediction at 5:00 p.m.\nEnd time not printed\,
   so it is set to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin
@@ -149,11 +137,11 @@ DESCRIPTION:Exposition\, benediction at 5:00 p.m.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-ado698654-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Benediction at St. Bernard
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
 DESCRIPTION:Benediction after Exposition.\nEnd time not printed\, so it i
  s set to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Jan 3
@@ -162,11 +150,11 @@ DESCRIPTION:Benediction after Exposition.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-eve459035-20270218@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:The Holy Spirit: The Lord\, the Giver of Life at St. Bernard
 DTSTART;TZID=America/New_York:20270218T100000
 DTEND;TZID=America/New_York:20270218T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:Parish Office Conference Room\, St. Bernard\, 7130 Harrison Ave\
  , Cincinnati\, OH 45247
 DESCRIPTION:Starting Feb 18\; register by email to yoder@stbernardtc.org.

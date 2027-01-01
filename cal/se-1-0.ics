@@ -24,44 +24,45 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-1-deac5e4d0-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Year-End Contributions Deadline
-DTSTART;TZID=America/New_York:20261231T120000
-DTEND;TZID=America/New_York:20261231T121500
-LOCATION:Holy Saints of God Family of Parishes
-DESCRIPTION:Must be received by noon for 2026 tax deduction.\nSource: Hol
- y Saints of God family bulletin\, Dec 27\, 2026\, page 2. https://files.
- ecatholic.com/2873/bulletins/20261227.pdf\nUnofficial. Check the bulleti
- n before you go.
+UID:SE-1-evebfc58a-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Faith Formation and OCIA Resume at St. Augustine
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
+DESCRIPTION:Classes resume Sunday\, January 3.\nNo time printed.\nSource:
+  Holy Saints of God family bulletin\, Jan 3\, 2027\, page 6. https://fil
+ es.ecatholic.com/2873/bulletins/20270103.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-dea334556-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Online EFT Giving Ends at St. Augustine
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+UID:SE-1-deac37301-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Giving Tree Unwrapped Items Due at St. Augustine
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
 LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Deactivate automatic payments before Dec 31.\nNo time printed
- .\nSource: Holy Saints of God family bulletin\, Dec 27\, 2026\, page 4. 
- https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnofficial. Che
- ck the bulletin before you go.
+DESCRIPTION:Lebanon Pregnancy Center tags\; turn in unwrapped items by Ja
+ n 5.\nNo time printed.\nSource: Holy Saints of God family bulletin\, Jan
+  3\, 2027\, page 4. https://files.ecatholic.com/2873/bulletins/20270103.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-lit113cc6-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Augustine
-DTSTART;TZID=America/New_York:20261231T173000
-DTEND;TZID=America/New_York:20261231T183000
-LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Intention: Tom & LouAnn Manhan.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec 27\
- , 2026\, page 3. https://files.ecatholic.com/2873/bulletins/20261227.pdf
- \nUnofficial. Check the bulletin before you go.
+UID:SE-1-fel0189b9-20270128@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:K of C General Meeting at St. Augustine
+DTSTART;TZID=America/New_York:20270128T190000
+DTEND;TZID=America/New_York:20270128T200000
+LOCATION:St. Augustine Undercroft\, St. Augustine\, 5715 Lytle Rd\, Wayne
+ sville\, OH 45068
+DESCRIPTION:All brother Knights encouraged to attend.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Holy Saints of God family bulletin
+ \, Jan 3\, 2027\, page 6. https://files.ecatholic.com/2873/bulletins/202
+ 70103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-lit279a5f-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Augustine
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -72,92 +73,91 @@ DESCRIPTION:Intention: Bill & Glenna Craft.\nEnd time not printed\, so it
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-deac37301-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Elizabeth's New Life Center Gift Drop-Off at St. Augustine
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Drop unwrapped baby gifts with ornament attached.\nNo time pr
- inted.\nSource: Holy Saints of God family bulletin\, Dec 27\, 2026\, pag
- e 4. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-eve416150-20270111@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Monday AM Bible Study: The Chosen Season 6 at St. Augustine
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270329
-LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Begins Jan 11\; contact Cathy Moore.\nNo time printed.\nSourc
- e: Holy Saints of God family bulletin\, Dec 27\, 2026\, page 9. https://
- files.ecatholic.com/2873/bulletins/20261227.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-evee45eef-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Church History Class at St. Augustine
-DTSTART;TZID=America/New_York:20270104T190000
-DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
-LOCATION:Meeting Room\, St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 
- 45068
-DESCRIPTION:Questions: Parish Office.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec 27\, 2026
- \, page 9. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-ado12b135-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Augustine
-DTSTART;TZID=America/New_York:20270105T170000
-DTEND;TZID=America/New_York:20270105T184500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
-EXDATE;TZID=America/New_York:20270101T170000
-LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Not held Fri Jan 1.\nSource: Holy Saints of God family bullet
- in\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/2873/bulletins/
- 20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-1-con13bd77-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Augustine
 DTSTART;TZID=America/New_York:20270105T181500
 DTEND;TZID=America/New_York:20270105T184500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Source: Holy Saints of God family bulletin\, Dec 27\, 2026\, 
- page 7. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
+ \, Jan 3\, 2027\, page 5. https://files.ecatholic.com/2873/bulletins/202
+ 70103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-con892eb1-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Augustine
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T184500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Source: Holy Saints of God family bulletin\, Dec 27\, 2026\, 
- page 7. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
+ \, Jan 3\, 2027\, page 5. https://files.ecatholic.com/2873/bulletins/202
+ 70103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-adoa69f1b-20270108@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:SE-1-ado12b135-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Augustine
-DTSTART;TZID=America/New_York:20270108T091500
-DTEND;TZID=America/New_York:20270108T130000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
-EXDATE;TZID=America/New_York:20270101T091500
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T184500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:No exposition Fri Jan 1.\nSource: Holy Saints of God family b
- ulletin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/2873/bulle
- tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
+ \, Jan 3\, 2027\, page 5. https://files.ecatholic.com/2873/bulletins/202
+ 70103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-adoa69f1b-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Augustine
+DTSTART;TZID=America/New_York:20270101T091500
+DTEND;TZID=America/New_York:20270101T130000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
+DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
+ \, Jan 3\, 2027\, page 5. https://files.ecatholic.com/2873/bulletins/202
+ 70103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-eve9dd736-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Pietra Exercise Class at St. Augustine
+DTSTART;TZID=America/New_York:20270105T093000
+DTEND;TZID=America/New_York:20270105T103000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
+DESCRIPTION:Prayer\, exercise and fellowship.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Holy Saints of God family bulletin\, Jan 3
+ \, 2027\, page 4. https://files.ecatholic.com/2873/bulletins/20270103.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-eve416150-20270111@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Monday AM Bible Study at St. Augustine
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330
+LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
+DESCRIPTION:Begins Jan 11\; watching Season 6 of The Chosen.\nNo time pri
+ nted.\nSource: Holy Saints of God family bulletin\, Jan 3\, 2027\, page 
+ 7. https://files.ecatholic.com/2873/bulletins/20270103.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-evee45eef-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Church History Class at St. Augustine
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+LOCATION:Meeting Room\, St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 
+ 45068
+DESCRIPTION:Questions to Parish Office.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Holy Saints of God family bulletin\, Jan 3\, 202
+ 7\, page 7. https://files.ecatholic.com/2873/bulletins/20270103.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,32 +24,131 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:OWB-28-lit441e40-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at Sts. Joseph & Paul
-DTSTART;TZID=America/Chicago:20261231T173000
-DTEND;TZID=America/Chicago:20261231T183000
+UID:OWB-28-youd48c9b-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Faith Formation at Sts. Joseph & Paul
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, KY
-DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: Sts. Joseph & Paul family bulletin\, Dec 20\, 2026\, page 6. htt
- ps://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.pdf\nUnofficial. Che
- ck the bulletin before you go.
+DESCRIPTION:Faith formation and catequesis.\nNo time printed.\nSource: St
+ s. Joseph & Paul family bulletin\, Jan 3\, 2027\, page 3. https://stjpc.
+ org/wp-content/uploads/Joseph-Paul-1-3.pdf\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:OWB-28-ado022e09-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Prayer and Adoration at Sts. Joseph & Paul
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+UID:OWB-28-cond58029-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:1St Reconciliation Retreat at Sts. Joseph & Paul
+DTSTART;TZID=America/Chicago:20270116T090000
+DTEND;TZID=America/Chicago:20270116T093000
+LOCATION:Parish Hall\, Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensbor
+ o\, KY
+DESCRIPTION:Families invited.\nEnd time not printed\, so it is set to 30 
+ minutes.\nSource: Sts. Joseph & Paul family bulletin\, Jan 3\, 2027\, pa
+ ge 3. https://stjpc.org/wp-content/uploads/Joseph-Paul-1-3.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-conb96e65-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:1St Reconciliation Service at Sts. Joseph & Paul
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:Church\, Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, K
+ Y
+DESCRIPTION:All families invited for Reconciliation.\nNo time printed.\nS
+ ource: Sts. Joseph & Paul family bulletin\, Jan 3\, 2027\, page 3. https
+ ://stjpc.org/wp-content/uploads/Joseph-Paul-1-3.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-you4347af-20270117@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Faith Formation at Sts. Joseph & Paul
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, KY
-DESCRIPTION:Start time unclear in scan\; Blessed Sacrament.\nNo time prin
- ted.\nSource: Sts. Joseph & Paul family bulletin\, Dec 20\, 2026\, page 
- 6. https://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.pdf\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:Faith formation and catequesis.\nNo time printed.\nSource: St
+ s. Joseph & Paul family bulletin\, Jan 3\, 2027\, page 3. https://stjpc.
+ org/wp-content/uploads/Joseph-Paul-1-3.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-eve4c65f8-20270119@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Finance Committee Meeting at Sts. Joseph & Paul
+DTSTART;TZID=America/Chicago:20270119T130000
+DTEND;TZID=America/Chicago:20270119T140000
+LOCATION:OFC-CR\, Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, K
+ Y
+DESCRIPTION:Tuesday\, January 19.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Sts. Joseph & Paul family bulletin\, Jan 3\, 2027\, pa
+ ge 5. https://stjpc.org/wp-content/uploads/Joseph-Paul-1-3.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-yoube2360-20270124@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Faith Formation at Sts. Joseph & Paul
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, KY
+DESCRIPTION:Faith formation and catequesis.\nNo time printed.\nSource: St
+ s. Joseph & Paul family bulletin\, Jan 3\, 2027\, page 3. https://stjpc.
+ org/wp-content/uploads/Joseph-Paul-1-3.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-you6bbcb5-20270127@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Faith Formation at Sts. Joseph & Paul
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, KY
+DESCRIPTION:Faith formation and catequesis.\nNo time printed.\nSource: St
+ s. Joseph & Paul family bulletin\, Jan 3\, 2027\, page 3. https://stjpc.
+ org/wp-content/uploads/Joseph-Paul-1-3.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-evea2ae45-20270206@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Women's Retreat
+DTSTART;TZID=America/Chicago:20270206T090000
+DTEND;TZID=America/Chicago:20270206T143000
+LOCATION:St. Ann Parish Hall\, Morganfield\, KY
+DESCRIPTION:Pre-registration recommended\; $30 per person.\nSource: Sts. 
+ Joseph & Paul family bulletin\, Jan 3\, 2027\, page 7. https://stjpc.org
+ /wp-content/uploads/Joseph-Paul-1-3.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-evea8871c-20270206@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic Men's Conference
+DTSTART;TZID=America/Chicago:20270206T093000
+DTEND;TZID=America/Chicago:20270206T160000
+LOCATION:RiverPark\, Owensboro
+DESCRIPTION:Called to Witness\; doors 8:30am\; $40.\nSource: Sts. Joseph 
+ & Paul family bulletin\, Jan 3\, 2027\, page 7. https://stjpc.org/wp-con
+ tent/uploads/Joseph-Paul-1-3.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-lit0525c3-20270206@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Men's Conference Mass
+DTSTART;TZID=America/Chicago:20270206T163000
+DTEND;TZID=America/Chicago:20270206T173000
+LOCATION:St. Stephen Cathedral
+DESCRIPTION:Catholic Men's Conference Mass.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Sts. Joseph & Paul family bulletin\, Jan 3\,
+  2027\, page 7. https://stjpc.org/wp-content/uploads/Joseph-Paul-1-3.pdf
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-lit76f24e-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Sts. Joseph & Paul
 DTSTART;TZID=America/Chicago:20270101T090000
 DTEND;TZID=America/Chicago:20270101T100000
@@ -61,7 +160,7 @@ DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-lit8bd70e-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Sts. Joseph & Paul
 DTSTART;TZID=America/Chicago:20270101T120000
 DTEND;TZID=America/Chicago:20270101T130000
@@ -72,115 +171,16 @@ DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:OWB-28-you6c6f23-20270205@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Lazarus Retreat
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-LOCATION:Gasper River Youth Camp
-DESCRIPTION:High school grades 9-12\; through Feb 7.\nNo time printed.\nS
- ource: Sts. Joseph & Paul family bulletin\, Dec 20\, 2026\, page 3. http
- s://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.pdf\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-28-evea2ae45-20270206@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Laughter\, and Holiness Women's Retreat
-DTSTART;TZID=America/Chicago:20270206T090000
-DTEND;TZID=America/Chicago:20270206T143000
-LOCATION:St. Ann Parish Hall\, 304 S. Church St\, Morganfield
-DESCRIPTION:Cost $30\; pre-registration recommended.\nSource: Sts. Joseph
-  & Paul family bulletin\, Dec 20\, 2026\, page 7. https://stjpc.org/wp-c
- ontent/uploads/Joseph-Paul-12-20.pdf\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-28-evea8871c-20270206@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Catholic Men's Conference of Western Kentucky
-DTSTART;TZID=America/Chicago:20270206T093000
-DTEND;TZID=America/Chicago:20270206T160000
-LOCATION:RiverPark\, Owensboro
-DESCRIPTION:Doors 8:30am\; $40\, $15 student.\nSource: Sts. Joseph & Paul
-  family bulletin\, Dec 20\, 2026\, page 7. https://stjpc.org/wp-content/
- uploads/Joseph-Paul-12-20.pdf\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-28-felb013e4-20270216@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Trivia Night at Sts. Joseph & Paul
-DTSTART;TZID=America/Chicago:20270216T180000
-DTEND;TZID=America/Chicago:20270216T190000
-LOCATION:Parish Hall\, Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensbor
- o\, KY
-DESCRIPTION:Date partly unreadable in scan\; verify.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: Sts. Joseph & Paul family bulletin\
- , Dec 20\, 2026\, page 4. https://stjpc.org/wp-content/uploads/Joseph-Pa
- ul-12-20.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-28-ado96ce98-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at Sts. Joseph & Paul
-DTSTART;TZID=America/Chicago:20261231T070000
-DTEND;TZID=America/Chicago:20261231T171500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T055959Z
-LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, KY
-DESCRIPTION:Weekly Thursday adoration.\nSource: Sts. Joseph & Paul family
-  bulletin\, Dec 20\, 2026\, page 1. https://stjpc.org/wp-content/uploads
- /Joseph-Paul-12-20.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-28-conc87a48-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confession at Sts. Joseph & Paul
-DTSTART;TZID=America/Chicago:20261231T120000
-DTEND;TZID=America/Chicago:20261231T123000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T055959Z
-LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, KY
-DESCRIPTION:Weekly Thursday confession.\nEnd time not printed\, so it is 
- set to 30 minutes.\nSource: Sts. Joseph & Paul family bulletin\, Dec 20\
- , 2026\, page 1. https://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-28-conadc3f9-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confession at Sts. Joseph & Paul
-DTSTART;TZID=America/Chicago:20261231T180000
-DTEND;TZID=America/Chicago:20261231T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T055959Z
-LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, KY
-DESCRIPTION:Weekly Thursday confession.\nEnd time not printed\, so it is 
- set to 30 minutes.\nSource: Sts. Joseph & Paul family bulletin\, Dec 20\
- , 2026\, page 1. https://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-28-ado7e429e-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Holy Hour at Sts. Joseph & Paul
-DTSTART;TZID=America/Chicago:20261231T190000
-DTEND;TZID=America/Chicago:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T055959Z
-LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, KY
-DESCRIPTION:Spanish.\nSource: Sts. Joseph & Paul family bulletin\, Dec 20
- \, 2026\, page 1. https://stjpc.org/wp-content/uploads/Joseph-Paul-12-20
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:OWB-28-litc17cdf-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Nursing Home Mass
 DTSTART;TZID=America/Chicago:20270105T103000
 DTEND;TZID=America/Chicago:20270105T113000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270330T055959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270331T055959Z
 LOCATION:Chautauqua Health
-DESCRIPTION:Open to parishioners.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: Sts. Joseph & Paul family bulletin\, Dec 20\, 2026\, p
- age 2. https://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.pdf\nUnoff
- icial. Check the bulletin before you go.
+DESCRIPTION:Next Mass January 5.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Sts. Joseph & Paul family bulletin\, Jan 3\, 2027\, pag
+ e 2. https://stjpc.org/wp-content/uploads/Joseph-Paul-1-3.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

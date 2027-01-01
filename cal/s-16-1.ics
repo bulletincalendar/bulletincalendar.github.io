@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-16-ado7a71fa-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
-SUMMARY:Holy Hour at Old St. Mary's
-DTSTART;TZID=America/New_York:20261231T230000
-DTEND;TZID=America/New_York:20270101T000000
-LOCATION:Old St. Mary's\, Old St. Mary's\, 123 E 13th St\, Cincinnati\, O
- H 45202
-DESCRIPTION:New Year's Eve holy hour\; Runs past midnight\, until 00:00 t
- he next day.\nEnd time not printed\, so it is set to 1 hour.\nSource: St
- . Philip Neri family bulletin\, Dec 20\, 2026\, page 2. https://www.olds
- tmarys.org/wp-content/uploads/OSMSH12202026.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-16-lit457903-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20270101T093541Z
 SUMMARY:New Year's Day Mass (Low Latin) at Old St. Mary's
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -52,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-lit88a4a6-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20270101T093541Z
 SUMMARY:New Year's Day Mass (English) at Old St. Mary's
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000

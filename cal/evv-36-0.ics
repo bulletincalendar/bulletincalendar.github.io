@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:EVV-36-litf86815-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at St. Anthony of Padua
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, St. Anthony\, IN
-DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Divine Mercy family bulletin\, Dec 27\, 2026\, page 4. 
- https://container.parishesonline.com/bulletins/01/0093/20261227B.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-36-ado21ec68-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Anthony of Padua
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, St. Anthony\, IN
-DESCRIPTION:Follows 6:00pm Mass for one hour.\nNo time printed.\nSource: 
- Divine Mercy family bulletin\, Dec 27\, 2026\, page 4. https://container
- .parishesonline.com/bulletins/01/0093/20261227B.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-36-lit20333d-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Epiphany Mass at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T173000
@@ -61,7 +37,7 @@ DESCRIPTION:Epiphany of the Lord.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-you1fb665-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confirmation Meeting
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -73,7 +49,7 @@ DESCRIPTION:For candidates and sponsors\; grades 6-8.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-youc97658-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:High School Religious Education Begins
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -85,7 +61,7 @@ DESCRIPTION:High school classes begin Jan 6.\nNo time printed.\nSource: D
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-eveb138ac-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Women's Retreat
 DTSTART;TZID=America/New_York:20270109T083000
 DTEND;TZID=America/New_York:20270109T150000
@@ -97,7 +73,7 @@ DESCRIPTION:Free\; lunch served\; babysitting\; call 812-827-1273.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-you2fb2cc-20270112@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Religious Education K-8 Resumes
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
@@ -109,7 +85,7 @@ DESCRIPTION:Classes resume Jan 12 and 13.\nNo time printed.\nSource: Divi
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-you0e7587-20270113@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Religious Education K-8 Resumes
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -121,7 +97,7 @@ DESCRIPTION:Classes resume Jan 12 and 13.\nNo time printed.\nSource: Divi
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-eveb22c01-20270213@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Valentine's Day Dinner and Dance
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -132,26 +108,13 @@ DESCRIPTION:$60 per couple\; meal\, unlimited soft drinks\, dancing.\nNo
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-36-lit7413f1-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:8:00 AM Mass Canceled at St. Anthony of Padua
-DTSTART;TZID=America/New_York:20261231T080000
-DTEND;TZID=America/New_York:20261231T090000
-LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, St. Anthony\, IN
-DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
- \nEnd time not printed\, so it is set to 1 hour.\nSource: Divine Mercy f
- amily bulletin\, Dec 27\, 2026. https://container.parishesonline.com/bul
- letins/01/0093/20261227B.pdf\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-36-ado5b048d-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration\, Rosary\, Divine Mercy Chaplet\, Benediction at St. An
  thony of Padua
 DTSTART;TZID=America/New_York:20270105T171500
 DTEND;TZID=America/New_York:20270105T181500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, St. Anthony\, IN
 DESCRIPTION:Before 6:00pm Mass.\nStart time worked out from the Mass time
   printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: Divin
@@ -161,11 +124,11 @@ DESCRIPTION:Before 6:00pm Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-con42906f-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20270107T073000
 DTEND;TZID=America/New_York:20270107T080000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 EXDATE;TZID=America/New_York:20261231T073000
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, St. Anthony\, IN
 DESCRIPTION:Before 8:00am Mass.\nStart time worked out from the Mass time
@@ -176,11 +139,11 @@ DESCRIPTION:Before 8:00am Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-cone37744-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, St. Anthony\, IN
 DESCRIPTION:Before 4:30pm Mass.\nStart time worked out from the Mass time
   printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: D
@@ -190,11 +153,11 @@ DESCRIPTION:Before 4:30pm Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-adoadda05-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Perpetual Adoration
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
 LOCATION:Divine Providence Chapel\, Jasper
 DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 
@@ -203,11 +166,11 @@ DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-ado6a3d4f-20270116@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Perpetual Adoration
 DTSTART;TZID=America/New_York:20270116T230000
 DTEND;TZID=America/New_York:20270117T000000
-RRULE:FREQ=MONTHLY;BYDAY=3SA,4SA,5SA;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3SA,4SA,5SA;UNTIL=20270331T045959Z
 LOCATION:Divine Providence Chapel\, Jasper
 DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 
@@ -216,11 +179,11 @@ DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-adod892c7-20270111@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Perpetual Adoration
 DTSTART;TZID=America/New_York:20270111T140000
 DTEND;TZID=America/New_York:20270111T150000
-RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO,5MO;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO,5MO;UNTIL=20270331T045959Z
 LOCATION:Divine Providence Chapel\, Jasper
 DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 
@@ -229,11 +192,11 @@ DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-ado479649-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Perpetual Adoration
 DTSTART;TZID=America/New_York:20270105T030000
 DTEND;TZID=America/New_York:20270105T040000
-RRULE:FREQ=MONTHLY;BYDAY=1TU,2TU,3TU;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU,2TU,3TU;UNTIL=20270331T045959Z
 LOCATION:Divine Providence Chapel\, Jasper
 DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 
@@ -242,11 +205,11 @@ DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-adod90715-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Perpetual Adoration
 DTSTART;TZID=America/New_York:20270105T090000
 DTEND;TZID=America/New_York:20270105T100000
-RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU,5TU;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU,5TU;UNTIL=20270331T045959Z
 LOCATION:Divine Providence Chapel\, Jasper
 DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 
@@ -255,11 +218,11 @@ DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-ado983cb8-20270127@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Perpetual Adoration
 DTSTART;TZID=America/New_York:20270127T100000
 DTEND;TZID=America/New_York:20270127T110000
-RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270331T045959Z
 LOCATION:Divine Providence Chapel\, Jasper
 DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 
@@ -268,11 +231,11 @@ DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-ado13eb9e-20270121@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Perpetual Adoration
 DTSTART;TZID=America/New_York:20270121T150000
 DTEND;TZID=America/New_York:20270121T160000
-RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270331T045959Z
 LOCATION:Divine Providence Chapel\, Jasper
 DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 
@@ -281,11 +244,11 @@ DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-ado1554f1-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Perpetual Adoration
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270331T045959Z
 LOCATION:Divine Providence Chapel\, Jasper
 DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 
@@ -294,11 +257,11 @@ DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-36-adoa04484-20270115@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Perpetual Adoration
 DTSTART;TZID=America/New_York:20270115T130000
 DTEND;TZID=America/New_York:20270115T140000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270331T045959Z
 LOCATION:Divine Providence Chapel\, Jasper
 DESCRIPTION:Open hour\; Sherry Fischer 812-827-1273.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 

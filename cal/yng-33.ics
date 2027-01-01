@@ -24,22 +24,155 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-33-litd0dd20-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. John Neumann Parish
-DTSTART;TZID=America/New_York:20261231T163000
-DTEND;TZID=America/New_York:20261231T173000
-LOCATION:St. Joseph Church\, St. John Neumann Parish\, St. John Neumann P
- arish\, Mogadore\, OH
-DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. John Neumann Parish family bulletin\, Dec 20\
- , 2026\, page 3. https://files.ecatholic.com/2736/documents/2026/12/Bull
- etins%202027%20-%204%20Sun%20Advent.pdf?t=1797541318000\nUnofficial. Che
- ck the bulletin before you go.
+UID:YNG-33-felb04eef-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Joseph K of C Meeting at St. John Neumann Parish
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:K of C Hall\, St. John Neumann Parish\, St. John Neumann Parish\
+ , Mogadore\, OH
+DESCRIPTION:Knights of Columbus meeting.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. John Neumann Parish family bulletin\, Jan 3
+ \, 2027\, page 2. https://files.ecatholic.com/2736/documents/2026/12/Bul
+ letins%202027%20-%2013%20-%20Epiphany.pdf?t=1798491317000\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-33-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:YNG-33-eve03c349-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Kolbe Ministry
+DTSTART;TZID=America/New_York:20270106T093000
+DTEND;TZID=America/New_York:20270106T103000
+LOCATION:St. Peter Hall
+DESCRIPTION:Ministry meeting.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. John Neumann Parish family bulletin\, Jan 3\, 2027\, p
+ age 2. https://files.ecatholic.com/2736/documents/2026/12/Bulletins%2020
+ 27%20-%2013%20-%20Epiphany.pdf?t=1798491317000\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-33-eve013b60-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:SJS Little Christmas Program at St. John Neumann Parish
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+LOCATION:St. Joseph Church\, St. John Neumann Parish\, St. John Neumann P
+ arish\, Mogadore\, OH
+DESCRIPTION:St. Joseph School Little Christmas program.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. John Neumann Parish family b
+ ulletin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/2736/docume
+ nts/2026/12/Bulletins%202027%20-%2013%20-%20Epiphany.pdf?t=1798491317000
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-33-you818479-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confirmation Session #4
+DTSTART;TZID=America/New_York:20270110T133000
+DTEND;TZID=America/New_York:20270110T143000
+LOCATION:Immaculate Conception - Tobin Hall
+DESCRIPTION:Confirmation session.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. John Neumann Parish family bulletin\, Jan 3\, 2027
+ \, page 2. https://files.ecatholic.com/2736/documents/2026/12/Bulletins%
+ 202027%20-%2013%20-%20Epiphany.pdf?t=1798491317000\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-33-fel4833eb-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Epiphany Party
+DTSTART;TZID=America/New_York:20270110T180000
+DTEND;TZID=America/New_York:20270110T190000
+LOCATION:Kent State Ballroom
+DESCRIPTION:Epiphany party.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. John Neumann Parish family bulletin\, Jan 3\, 2027\, pag
+ e 2. https://files.ecatholic.com/2736/documents/2026/12/Bulletins%202027
+ %20-%2013%20-%20Epiphany.pdf?t=1798491317000\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-33-you922646-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Youth Ministry Movie Night
+DTSTART;TZID=America/New_York:20270110T180000
+DTEND;TZID=America/New_York:20270110T190000
+LOCATION:Newman Center (Kent)
+DESCRIPTION:Feature movie\, snacks\, fellowship.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. John Neumann Parish family bulletin
+ \, Jan 3\, 2027\, page 4. https://files.ecatholic.com/2736/documents/202
+ 6/12/Bulletins%202027%20-%2013%20-%20Epiphany.pdf?t=1798491317000\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-33-eve74c350-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Christmas De-Decorating at St. John Neumann Parish
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Joseph and St. Peter Churches\, St. John Neumann Parish\, St
+ . John Neumann Parish\, Mogadore\, OH
+DESCRIPTION:After Jan 10 Masses\; all help welcome.\nNo time printed.\nSo
+ urce: St. John Neumann Parish family bulletin\, Jan 3\, 2027\, page 5. h
+ ttps://files.ecatholic.com/2736/documents/2026/12/Bulletins%202027%20-%2
+ 013%20-%20Epiphany.pdf?t=1798491317000\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-33-youa15635-20270117@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Youth Ministry with Deacon Chris
+DTSTART;TZID=America/New_York:20270117T180000
+DTEND;TZID=America/New_York:20270117T190000
+LOCATION:Newman Center (Kent)
+DESCRIPTION:Faith questions and discussion.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. John Neumann Parish family bulletin\, Ja
+ n 3\, 2027\, page 4. https://files.ecatholic.com/2736/documents/2026/12/
+ Bulletins%202027%20-%2013%20-%20Epiphany.pdf?t=1798491317000\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-33-you713b4e-20270124@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Miracle in the World Documentary
+DTSTART;TZID=America/New_York:20270124T180000
+DTEND;TZID=America/New_York:20270124T190000
+LOCATION:Newman Center (Kent)
+DESCRIPTION:Short documentary screening.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. John Neumann Parish family bulletin\, Jan 3
+ \, 2027\, page 4. https://files.ecatholic.com/2736/documents/2026/12/Bul
+ letins%202027%20-%2013%20-%20Epiphany.pdf?t=1798491317000\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-33-you2a747e-20270131@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Youth Ministry Confirmandi Evening
+DTSTART;TZID=America/New_York:20270131T180000
+DTEND;TZID=America/New_York:20270131T190000
+LOCATION:Newman Center (Kent)
+DESCRIPTION:Evening with 8th grade confirmandi\; Sr Joanne leads.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. John Neumann Paris
+ h family bulletin\, Jan 3\, 2027\, page 4. https://files.ecatholic.com/2
+ 736/documents/2026/12/Bulletins%202027%20-%2013%20-%20Epiphany.pdf?t=179
+ 8491317000\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-33-dea217d4a-20270131@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Old Palms Deadline at St. John Neumann Parish
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:St. John Neumann Parish\, St. John Neumann Parish\, Mogadore\, O
+ H
+DESCRIPTION:Bring old palms to churches by this date.\nNo time printed.\n
+ Source: St. John Neumann Parish family bulletin\, Jan 3\, 2027\, page 4.
+  https://files.ecatholic.com/2736/documents/2026/12/Bulletins%202027%20-
+ %2013%20-%20Epiphany.pdf?t=1798491317000\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-33-litc370a2-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -51,113 +184,74 @@ DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-33-adoae4a5c-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Family Adoration with PSR
-DTSTART;TZID=America/New_York:20270103T091500
-DTEND;TZID=America/New_York:20270103T101500
-LOCATION:St. Peter Church
-DESCRIPTION:Presided by Fr Kevin\; all parishioners invited.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: St. John Neumann Parish fam
- ily bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/2736/
- documents/2026/12/Bulletins%202027%20-%204%20Sun%20Advent.pdf?t=17975413
- 18000\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-33-fel5fa6a3-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Epiphany Party
-DTSTART;TZID=America/New_York:20270109T180000
-DTEND;TZID=America/New_York:20270109T220000
-LOCATION:Kent State Ballroom
-DESCRIPTION:Semi-formal\, 21+\, buffet\, live band\; $50.\nSource: St. Jo
- hn Neumann Parish family bulletin\, Dec 20\, 2026\, page 5. https://file
- s.ecatholic.com/2736/documents/2026/12/Bulletins%202027%20-%204%20Sun%20
- Advent.pdf?t=1797541318000\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-33-you2a747e-20270131@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:YM & Confirmation Session
-DTSTART;TZID=America/New_York:20270131T180000
-DTEND;TZID=America/New_York:20270131T190000
-LOCATION:NC
-DESCRIPTION:Youth ministry and confirmation session.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. John Neumann Parish family bull
- etin\, Dec 20\, 2026\, page 9. https://files.ecatholic.com/2736/document
- s/2026/12/Bulletins%202027%20-%204%20Sun%20Advent.pdf?t=1797541318000\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-33-conba60fa-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20270106T083000
 DTEND;TZID=America/New_York:20270106T090000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:St. Peter Church
-DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: St. John Neumann Parish family bulletin\, Dec
-  20\, 2026\, page 1. https://files.ecatholic.com/2736/documents/2026/12/
- Bulletins%202027%20-%204%20Sun%20Advent.pdf?t=1797541318000\nUnofficial.
-  Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Peter of the Fields Church
+DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
+ 0 minutes.\nSource: St. John Neumann Parish family bulletin\, Jan 3\, 20
+ 27\, page 1. https://files.ecatholic.com/2736/documents/2026/12/Bulletin
+ s%202027%20-%2013%20-%20Epiphany.pdf?t=1798491317000\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-conb644ac-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. John Neumann Parish
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Joseph Church\, St. John Neumann Parish\, St. John Neumann P
  arish\, Mogadore\, OH
-DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: St. John Neumann Parish family bulletin\, Dec
-  20\, 2026\, page 1. https://files.ecatholic.com/2736/documents/2026/12/
- Bulletins%202027%20-%204%20Sun%20Advent.pdf?t=1797541318000\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-33-adoa5ba07-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. John Neumann Parish
-DTSTART;TZID=America/New_York:20270107T183000
-DTEND;TZID=America/New_York:20270107T193000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270330T045959Z
-LOCATION:St. Joseph Church\, St. John Neumann Parish\, St. John Neumann P
- arish\, Mogadore\, OH
-DESCRIPTION:First Thursday adoration.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. John Neumann Parish family bulletin\, Dec 20\,
-  2026\, page 1. https://files.ecatholic.com/2736/documents/2026/12/Bulle
- tins%202027%20-%204%20Sun%20Advent.pdf?t=1797541318000\nUnofficial. Chec
- k the bulletin before you go.
+DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
+ 0 minutes.\nSource: St. John Neumann Parish family bulletin\, Jan 3\, 20
+ 27\, page 1. https://files.ecatholic.com/2736/documents/2026/12/Bulletin
+ s%202027%20-%2013%20-%20Epiphany.pdf?t=1798491317000\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-33-ado9b64d8-20270120@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270120T093000
 DTEND;TZID=America/New_York:20270120T103000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270330T045959Z
-LOCATION:St. Peter Church
-DESCRIPTION:Third Wednesday adoration.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. John Neumann Parish family bulletin\, Dec 20\
- , 2026\, page 1. https://files.ecatholic.com/2736/documents/2026/12/Bull
- etins%202027%20-%204%20Sun%20Advent.pdf?t=1797541318000\nUnofficial. Che
- ck the bulletin before you go.
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270331T045959Z
+LOCATION:St. Peter of the Fields Church
+DESCRIPTION:Regular third Wednesday exposition.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. John Neumann Parish family bulletin\
+ , Jan 3\, 2027\, page 1. https://files.ecatholic.com/2736/documents/2026
+ /12/Bulletins%202027%20-%2013%20-%20Epiphany.pdf?t=1798491317000\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-33-eve39615b-20270125@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Community Hot Meal
-DTSTART;TZID=America/New_York:20270125T170000
-DTEND;TZID=America/New_York:20270125T180000
-RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270330T045959Z
-LOCATION:Drive Thru in Front of School
-DESCRIPTION:Drive-thru community hot meal.\nSource: St. John Neumann Pari
- sh family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com
- /2736/documents/2026/12/Bulletins%202027%20-%204%20Sun%20Advent.pdf?t=17
- 97541318000\nUnofficial. Check the bulletin before you go.
+UID:YNG-33-adoa5ba07-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. John Neumann Parish
+DTSTART;TZID=America/New_York:20270107T183000
+DTEND;TZID=America/New_York:20270107T193000
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270331T045959Z
+LOCATION:St. Joseph Church\, St. John Neumann Parish\, St. John Neumann P
+ arish\, Mogadore\, OH
+DESCRIPTION:Regular first Thursday adoration.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. John Neumann Parish family bulletin\, 
+ Jan 3\, 2027\, page 1. https://files.ecatholic.com/2736/documents/2026/1
+ 2/Bulletins%202027%20-%2013%20-%20Epiphany.pdf?t=1798491317000\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-33-you5a2259-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Portage South Youth Ministry
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T193000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+LOCATION:Newman Center at Kent State (1424 Horning Rd.\, Kent)
+DESCRIPTION:Sept through Apr\; no weekly commitment.\nSource: St. John Ne
+ umann Parish family bulletin\, Jan 3\, 2027\, page 3. https://files.ecat
+ holic.com/2736/documents/2026/12/Bulletins%202027%20-%2013%20-%20Epiphan
+ y.pdf?t=1798491317000\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

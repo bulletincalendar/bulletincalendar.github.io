@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-102-dea5f0297-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Year-End Giving Deadline: Mailed and Online Contributions at St. 
- Thomas More
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, IN
-DESCRIPTION:Postmarked or submitted by Dec 31 for 2026 credit.\nNo time p
- rinted.\nSource: St. Thomas More family bulletin\, Dec 20\, 2026\, page 
- 3. https://www.stm-church.org/uploads/1/5/0/0/150063966/2026-12-20-bulle
- tin.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-102-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:12Th Annual Catholic Men's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T153000
@@ -50,7 +37,7 @@ DESCRIPTION:Ages 13 and up\; new location.\nSource: St. Thomas More famil
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-102-con26032b-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Thomas More
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T092500
@@ -63,7 +50,7 @@ DESCRIPTION:Regular weekly time\; office closed until Jan 3.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-102-con15db22-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Thomas More
 DTSTART;TZID=America/New_York:20270106T163000
 DTEND;TZID=America/New_York:20270106T172000

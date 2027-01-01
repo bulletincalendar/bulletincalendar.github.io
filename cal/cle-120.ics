@@ -25,60 +25,109 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-120-lite6cd07-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Peter
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Peter\, St. Peter\, North Ridgeville\, OH
-DESCRIPTION:Vigil Mass for Solemnity of Mary.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Julie Billiart and St. Peter\, North R
- idgeville family bulletin\, Dec 27\, 2026\, page 6. https://files.ecatho
- lic.com/40512/bulletins/20261227.pdf\nUnofficial. Check the bulletin bef
- ore you go.
+UID:CLE-120-feled5882-20270108@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Gentle Woman Fellowship
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:St. Julie Billiart and St. Peter\, North Ridgeville Family of Pa
+ rishes
+DESCRIPTION:No time printed.\nSource: St. Julie Billiart and St. Peter\, 
+ North Ridgeville family bulletin\, Jan 3\, 2027. https://files.ecatholic
+ .com/40512/bulletins/20270103.pdf\nUnofficial. Check the bulletin before
+  you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-120-litb08d54-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Julie Billiart
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
+UID:CLE-120-fel5cf231-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Women's Fellowship Breakfast at St. Julie Billiart
+DTSTART;TZID=America/New_York:20270109T083000
+DTEND;TZID=America/New_York:20270109T100000
 LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
-DESCRIPTION:Solemnity of Mary Mass.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Julie Billiart and St. Peter\, North Ridgeville 
- family bulletin\, Dec 27\, 2026\, page 6. https://files.ecatholic.com/40
- 512/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go
- .
+DESCRIPTION:Talk by Fr. Bob Franco\; RSVP via website or office.\nSource:
+  St. Julie Billiart and St. Peter\, North Ridgeville family bulletin\, J
+ an 3\, 2027\, page 6. https://files.ecatholic.com/40512/bulletins/202701
+ 03.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-120-eve1ca8b8-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Parish Offices Close Early
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Julie Billiart and St. Peter\, North Ridgeville Family of Pa
- rishes
-DESCRIPTION:Offices reopen Mon Jan 4.\nNo time printed.\nSource: St. Juli
- e Billiart and St. Peter\, North Ridgeville family bulletin\, Dec 27\, 2
- 026\, page 6. https://files.ecatholic.com/40512/bulletins/20261227.pdf\n
- Unofficial. Check the bulletin before you go.
+UID:CLE-120-deaef3065-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:RSVP Deadline\, Women's Fellowship Breakfast at St. Julie Billiar
+ t
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
+DESCRIPTION:RSVP via website or parish office.\nNo time printed.\nSource:
+  St. Julie Billiart and St. Peter\, North Ridgeville family bulletin\, J
+ an 3\, 2027\, page 6. https://files.ecatholic.com/40512/bulletins/202701
+ 03.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-120-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Parish Contribution Cutoff for 2026
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+UID:CLE-120-fel350c47-20270113@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:The Chosen Watch Party & Fellowship at St. Peter
+DTSTART;TZID=America/New_York:20270113T183000
+DTEND;TZID=America/New_York:20270113T200000
+LOCATION:Galilee Room\, St. Peter\, St. Peter\, North Ridgeville\, OH
+DESCRIPTION:Monthly episode watch\; register online.\nSource: St. Julie B
+ illiart and St. Peter\, North Ridgeville family bulletin\, Jan 3\, 2027\
+ , page 6. https://files.ecatholic.com/40512/bulletins/20270103.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-lita9ac9c-20270115@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Charismatic Healing Mass at St. Julie Billiart
+DTSTART;TZID=America/New_York:20270115T190000
+DTEND;TZID=America/New_York:20270115T200000
+LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
+DESCRIPTION:Praise 7:00pm\, liturgy 7:30pm\; healing prayer after Mass.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. Julie Billia
+ rt and St. Peter\, North Ridgeville family bulletin\, Jan 3\, 2027\, pag
+ e 6. https://files.ecatholic.com/40512/bulletins/20270103.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-feld76f49-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Men's Fellowship Breakfast at St. Julie Billiart
+DTSTART;TZID=America/New_York:20270116T082000
+DTEND;TZID=America/New_York:20270116T094500
+LOCATION:Church\, St. Julie Billiart\, St. Julie Billiart\, North Ridgevi
+ lle\, OH
+DESCRIPTION:Open to men of any parish\; RSVP by Jan 11.\nSource: St. Juli
+ e Billiart and St. Peter\, North Ridgeville family bulletin\, Jan 3\, 20
+ 27\, page 6. https://files.ecatholic.com/40512/bulletins/20270103.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-dea4f0370-20270111@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:RSVP Deadline\, Men's Fellowship Breakfast at St. Julie Billiart
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
+DESCRIPTION:Email sjspbreakfast@gmail.com if first time.\nNo time printed
+ .\nSource: St. Julie Billiart and St. Peter\, North Ridgeville family bu
+ lletin\, Jan 3\, 2027\, page 6. https://files.ecatholic.com/40512/bullet
+ ins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-eve433aeb-20270131@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:New Family Event
+DTSTART;TZID=America/New_York:20270131T100000
+DTEND;TZID=America/New_York:20270131T120000
 LOCATION:St. Julie Billiart and St. Peter\, North Ridgeville Family of Pa
  rishes
-DESCRIPTION:Postmarked on or before Dec 31 counts for 2026.\nNo time prin
- ted.\nSource: St. Julie Billiart and St. Peter\, North Ridgeville family
-  bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/40512/bu
- lletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:New Family in a faith-filled community.\nSource: St. Julie Bi
+ lliart and St. Peter\, North Ridgeville family bulletin\, Jan 3\, 2027\,
+  page 6. https://files.ecatholic.com/40512/bulletins/20270103.pdf\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-litd6352e-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -91,7 +140,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-lite53b61-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -104,7 +153,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-litabff96-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -116,106 +165,81 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
  ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-120-fel5cf231-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Women's Fellowship Breakfast at St. Julie Billiart
-DTSTART;TZID=America/New_York:20270109T083000
-DTEND;TZID=America/New_York:20270109T100000
-LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
-DESCRIPTION:Talk by Fr. Bob on St. Carlo Acutis\; RSVP by Jan 4.\nSource:
-  St. Julie Billiart and St. Peter\, North Ridgeville family bulletin\, D
- ec 27\, 2026\, page 6. https://files.ecatholic.com/40512/bulletins/20261
- 227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-120-lita9ac9c-20270115@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Charismatic Healing Mass at St. Julie Billiart
-DTSTART;TZID=America/New_York:20270115T190000
-DTEND;TZID=America/New_York:20270115T200000
-LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
-DESCRIPTION:Praise 7:00pm\, liturgy 7:30pm\, healing prayer after.\nEnd t
- ime not printed\, so it is set to 1 hour.\nSource: St. Julie Billiart an
- d St. Peter\, North Ridgeville family bulletin\, Dec 27\, 2026\, page 6.
-  https://files.ecatholic.com/40512/bulletins/20261227.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-120-feld76f49-20270116@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Men's Fellowship Breakfast at St. Julie Billiart
-DTSTART;TZID=America/New_York:20270116T082000
-DTEND;TZID=America/New_York:20270116T094500
-LOCATION:Church\, St. Julie Billiart\, St. Julie Billiart\, North Ridgevi
- lle\, OH
-DESCRIPTION:Open to men of any parish\; RSVP by Jan 11.\nSource: St. Juli
- e Billiart and St. Peter\, North Ridgeville family bulletin\, Dec 27\, 2
- 026\, page 6. https://files.ecatholic.com/40512/bulletins/20261227.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-120-adoe8f9de-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Peter
-DTSTART;TZID=America/New_York:20270105T090000
-DTEND;TZID=America/New_York:20270105T181500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
-LOCATION:St. Peter\, St. Peter\, North Ridgeville\, OH
-DESCRIPTION:Evening Prayer begins 6:00pm.\nSource: St. Julie Billiart and
-  St. Peter\, North Ridgeville family bulletin\, Dec 27\, 2026\, page 3. 
- https://files.ecatholic.com/40512/bulletins/20261227.pdf\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-120-adoaee4e5-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Julie Billiart
-DTSTART;TZID=America/New_York:20270106T140000
-DTEND;TZID=America/New_York:20270106T170000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
-DESCRIPTION:Evening Prayer begins 4:45pm.\nSource: St. Julie Billiart and
-  St. Peter\, North Ridgeville family bulletin\, Dec 27\, 2026\, page 3. 
- https://files.ecatholic.com/40512/bulletins/20261227.pdf\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-120-con5a2981-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20270106T090000
 DTEND;TZID=America/New_York:20270106T093000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Peter\, St. Peter\, North Ridgeville\, OH
 DESCRIPTION:After 8:15am Mass.\nStart time worked out from the Mass time 
  printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St
- . Julie Billiart and St. Peter\, North Ridgeville family bulletin\, Dec 
- 27\, 2026\, page 3. https://files.ecatholic.com/40512/bulletins/20261227
- .pdf\nUnofficial. Check the bulletin before you go.
+ . Julie Billiart and St. Peter\, North Ridgeville family bulletin\, Jan 
+ 3\, 2027\, page 3. https://files.ecatholic.com/40512/bulletins/20270103.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-con5d1923-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Peter\, St. Peter\, North Ridgeville\, OH
 DESCRIPTION:Source: St. Julie Billiart and St. Peter\, North Ridgeville f
- amily bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/405
- 12/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+ amily bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/4051
+ 2/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-con071f67-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
-LOCATION:Library (by the PSR Office)\, St. Julie Billiart\, St. Julie Bil
- liart\, North Ridgeville\, OH
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+LOCATION:Library by PSR Office\, St. Julie Billiart\, St. Julie Billiart\
+ , North Ridgeville\, OH
 DESCRIPTION:Source: St. Julie Billiart and St. Peter\, North Ridgeville f
- amily bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/405
- 12/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+ amily bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/4051
+ 2/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-adoe8f9de-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Peter
+DTSTART;TZID=America/New_York:20270105T090000
+DTEND;TZID=America/New_York:20270105T181500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:St. Peter\, St. Peter\, North Ridgeville\, OH
+DESCRIPTION:Evening Prayer begins 6:00pm.\nSource: St. Julie Billiart and
+  St. Peter\, North Ridgeville family bulletin\, Jan 3\, 2027\, page 3. h
+ ttps://files.ecatholic.com/40512/bulletins/20270103.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-adoaee4e5-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Julie Billiart
+DTSTART;TZID=America/New_York:20270106T140000
+DTEND;TZID=America/New_York:20270106T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
+DESCRIPTION:Evening Prayer begins 4:45pm.\nSource: St. Julie Billiart and
+  St. Peter\, North Ridgeville family bulletin\, Jan 3\, 2027\, page 3. h
+ ttps://files.ecatholic.com/40512/bulletins/20270103.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-eve380541-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Miraculous Medal Novena at St. Peter
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330
+LOCATION:St. Peter\, St. Peter\, North Ridgeville\, OH
+DESCRIPTION:After the 8:15am Mass.\nNo time printed.\nSource: St. Julie B
+ illiart and St. Peter\, North Ridgeville family bulletin\, Jan 3\, 2027\
+ , page 3. https://files.ecatholic.com/40512/bulletins/20270103.pdf\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

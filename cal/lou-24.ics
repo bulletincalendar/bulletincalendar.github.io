@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-24-litfb886f-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:New Year's Day Mass at Epiphany
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -38,7 +38,7 @@ DESCRIPTION:Parish Intentions (LS)\; weekday Masses canceled Dec 29-31.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-24-dea89ea6d-20270125@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Annual Grant Applications Due at Epiphany
 DTSTART;TZID=America/New_York:20270125T170000
 DTEND;TZID=America/New_York:20270125T171500
@@ -50,11 +50,11 @@ DESCRIPTION:Epiphany 2027 Annual Grant applications due.\nSource: Epiphan
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-24-con5e8208-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Epiphany
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:Blessed Sacrament Chapel\, Epiphany\, Epiphany\, Louisville\, KY
 DESCRIPTION:Also by appointment with Fr. Toan.\nEnd time not printed\, so
   it is set to 30 minutes.\nSource: Epiphany family bulletin\, Dec 27\, 2
@@ -62,12 +62,12 @@ DESCRIPTION:Also by appointment with Fr. Toan.\nEnd time not printed\, so
  61227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-24-conf3d138-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:LOU-24-conf3d138-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confessions (Hora Santa) at Epiphany
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:Epiphany\, Epiphany\, Louisville\, KY
 DESCRIPTION:Spanish\; with Hora Santa adoration.\nEnd time not printed\, 
  so it is set to 30 minutes.\nSource: Epiphany family bulletin\, Dec 27\,
@@ -75,12 +75,12 @@ DESCRIPTION:Spanish\; with Hora Santa adoration.\nEnd time not printed\,
  0261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-24-ado116ba9-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:LOU-24-ado116ba9-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Hora Santa de Adoración at Epiphany
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:Epiphany\, Epiphany\, Louisville\, KY
 DESCRIPTION:Spanish\; follows 5:30 pm Mass.\nEnd time not printed\, so it
   is set to 1 hour.\nSource: Epiphany family bulletin\, Dec 27\, 2026\, p

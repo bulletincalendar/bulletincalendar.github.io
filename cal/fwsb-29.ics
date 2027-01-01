@@ -24,111 +24,187 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:FWSB-29-evebef450-20270111@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Online Pre-K4 and Kindergarten Registration Opens at St. Charles 
+ Borromeo
+DTSTART;TZID=America/New_York:20270111T090000
+DTEND;TZID=America/New_York:20270111T100000
+LOCATION:School Website\, St. Charles Borromeo\, St. Charles Borromeo\, F
+ ort Wayne\, IN
+DESCRIPTION:Online link goes live on school website.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bulleti
+ n\, Jan 3\, 2027\, page 4. https://www.stcharlesfortwayne.org/Data/01032
+ 027.pdf?Revision=wJy&Timestamp=dVHmGk\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-29-eve33af0b-20270113@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:In-Person Pre-K4 and Kindergarten Registration at St. Charles Bor
+ romeo
+DTSTART;TZID=America/New_York:20270113T131500
+DTEND;TZID=America/New_York:20270113T143000
+LOCATION:Hession Center Rooms C & D\, St. Charles Borromeo\, St. Charles 
+ Borromeo\, Fort Wayne\, IN
+DESCRIPTION:Park behind school\; enter door #3.\nSource: St. Charles Borr
+ omeo family bulletin\, Jan 3\, 2027\, page 4. https://www.stcharlesfortw
+ ayne.org/Data/01032027.pdf?Revision=wJy&Timestamp=dVHmGk\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-29-eve607c30-20270113@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Evening Pre-K4 and Kindergarten Registration at St. Charles Borro
+ meo
+DTSTART;TZID=America/New_York:20270113T180000
+DTEND;TZID=America/New_York:20270113T190000
+LOCATION:Hession Center Rooms C & D\, St. Charles Borromeo\, St. Charles 
+ Borromeo\, Fort Wayne\, IN
+DESCRIPTION:Pre-K4 $50 non-refundable fee.\nSource: St. Charles Borromeo 
+ family bulletin\, Jan 3\, 2027\, page 4. https://www.stcharlesfortwayne.
+ org/Data/01032027.pdf?Revision=wJy&Timestamp=dVHmGk\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:FWSB-29-eve4e93de-20270113@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Baptism Class for Parents at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T200000
 LOCATION:Parish Office Basement\, St. Charles Borromeo\, St. Charles Borr
  omeo\, Fort Wayne\, IN
-DESCRIPTION:Next class Wednesday\, March 10.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 
- 13\, 2026\, page 5. https://www.stcharlesfortwayne.org/Data/1213042.pdf?
- Revision=RJy&Timestamp=TsKwGk\nUnofficial. Check the bulletin before you
-  go.
+DESCRIPTION:Call parish office to register\; next class Mar 10.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Charles Borromeo fam
+ ily bulletin\, Jan 3\, 2027\, page 3. https://www.stcharlesfortwayne.org
+ /Data/01032027.pdf?Revision=wJy&Timestamp=dVHmGk\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-29-conafeba7-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confession at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261231T073000
-DTEND;TZID=America/New_York:20261231T080000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270330T045959Z
+UID:FWSB-29-evef6a371-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Baby Bottle Distribution
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:St. Charles Borromeo Family of Parishes
+DESCRIPTION:Christ Child Society fundraiser\; pick up bottles.\nNo time p
+ rinted.\nSource: St. Charles Borromeo family bulletin\, Jan 3\, 2027\, p
+ age 6. https://www.stcharlesfortwayne.org/Data/01032027.pdf?Revision=wJy
+ &Timestamp=dVHmGk\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-29-evee6832e-20270117@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Baby Bottle Distribution
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:St. Charles Borromeo Family of Parishes
+DESCRIPTION:Christ Child Society fundraiser\; pick up bottles.\nNo time p
+ rinted.\nSource: St. Charles Borromeo family bulletin\, Jan 3\, 2027\, p
+ age 6. https://www.stcharlesfortwayne.org/Data/01032027.pdf?Revision=wJy
+ &Timestamp=dVHmGk\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-29-deac91d08-20270122@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Pre-K4 and Kindergarten Registration Deadline at St. Charles Borr
+ omeo
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:School Office\, St. Charles Borromeo\, St. Charles Borromeo\, Fo
+ rt Wayne\, IN
+DESCRIPTION:Admissions decided under admission policy after deadline.\nNo
+  time printed.\nSource: St. Charles Borromeo family bulletin\, Jan 3\, 2
+ 027\, page 4. https://www.stcharlesfortwayne.org/Data/01032027.pdf?Revis
+ ion=wJy&Timestamp=dVHmGk\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-29-dead51489-20270130@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:ECCE Young Adult Choir Final Audition Day at St. Charles Borromeo
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Fort Wayne\, IN
-DESCRIPTION:Listed as this week's times.\nSource: St. Charles Borromeo fa
- mily bulletin\, Dec 13\, 2026\, page 4. https://www.stcharlesfortwayne.o
- rg/Data/1213042.pdf?Revision=RJy&Timestamp=TsKwGk\nUnofficial. Check the
-  bulletin before you go.
+DESCRIPTION:Ages 19-33\; email Jessica Schuster to audition.\nNo time pri
+ nted.\nSource: St. Charles Borromeo family bulletin\, Jan 3\, 2027\, pag
+ e 2. https://www.stcharlesfortwayne.org/Data/01032027.pdf?Revision=wJy&T
+ imestamp=dVHmGk\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-29-con9a264d-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:FWSB-29-eve41367e-20270206@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Return Filled Baby Bottles
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:St. Charles Borromeo Family of Parishes
+DESCRIPTION:Christ Child Society\; also Feb 7 return option.\nNo time pri
+ nted.\nSource: St. Charles Borromeo family bulletin\, Jan 3\, 2027\, pag
+ e 6. https://www.stcharlesfortwayne.org/Data/01032027.pdf?Revision=wJy&T
+ imestamp=dVHmGk\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-29-eveb22c01-20270213@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Return Filled Baby Bottles
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+LOCATION:St. Charles Borromeo Family of Parishes
+DESCRIPTION:Christ Child Society\; also Feb 14 return option.\nNo time pr
+ inted.\nSource: St. Charles Borromeo family bulletin\, Jan 3\, 2027\, pa
+ ge 6. https://www.stcharlesfortwayne.org/Data/01032027.pdf?Revision=wJy&
+ Timestamp=dVHmGk\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-29-conafeba7-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20270102T143000
-DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270101T073000
+DTEND;TZID=America/New_York:20270101T080000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Fort Wayne\, IN
-DESCRIPTION:Listed as this week's times.\nSource: St. Charles Borromeo fa
- mily bulletin\, Dec 13\, 2026\, page 4. https://www.stcharlesfortwayne.o
- rg/Data/1213042.pdf?Revision=RJy&Timestamp=TsKwGk\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-29-evedd789d-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Nazi Holocaust Course (7 Weeks)
-DTSTART;TZID=America/New_York:20270105T190000
-DTEND;TZID=America/New_York:20270105T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
-LOCATION:Stillwater Hospice\, 4920 Homestead Road
-DESCRIPTION:Begins Jan 5\; $5 materials.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 13\,
-  2026\, page 6. https://www.stcharlesfortwayne.org/Data/1213042.pdf?Revi
- sion=RJy&Timestamp=TsKwGk\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-29-eve1c132f-20270111@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Alzheimer's and Dementia Caregiver Support Group at St. Charles B
- orromeo
-DTSTART;TZID=America/New_York:20270111T180000
-DTEND;TZID=America/New_York:20270111T190000
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270330T045959Z
-LOCATION:Community Room\, St. Charles Borromeo\, St. Charles Borromeo\, F
- ort Wayne\, IN
-DESCRIPTION:Meets 2nd Monday of each month.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 1
- 3\, 2026\, page 6. https://www.stcharlesfortwayne.org/Data/1213042.pdf?R
- evision=RJy&Timestamp=TsKwGk\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-29-eve311458-20270118@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Supporting Mental Health Through Faith\, Hope\, and Healing
-DTSTART;TZID=America/New_York:20270118T190000
-DTEND;TZID=America/New_York:20270118T200000
-RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270330T045959Z
-LOCATION:Church Gathering Space\, 2304 Lower Huntington Rd
-DESCRIPTION:New meeting begins Dec 21\, 2026.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec
-  13\, 2026\, page 3. https://www.stcharlesfortwayne.org/Data/1213042.pdf
- ?Revision=RJy&Timestamp=TsKwGk\nUnofficial. Check the bulletin before yo
- u go.
+DESCRIPTION:Before morning Mass.\nStart time worked out from the Mass tim
+ e printed.\nSource: St. Charles Borromeo family bulletin\, Jan 3\, 2027\
+ , page 2. https://www.stcharlesfortwayne.org/Data/01032027.pdf?Revision=
+ wJy&Timestamp=dVHmGk\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-29-con53237c-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270102T073000
 DTEND;TZID=America/New_York:20270102T080000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Fort Wayne\, IN
-DESCRIPTION:Source: St. Charles Borromeo family bulletin\, Dec 13\, 2026\
- , page 2. https://www.stcharlesfortwayne.org/Data/1213042.pdf?Revision=R
- Jy&Timestamp=TsKwGk\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Before Saturday morning Mass.\nStart time worked out from the
+  Mass time printed.\nSource: St. Charles Borromeo family bulletin\, Jan 
+ 3\, 2027\, page 2. https://www.stcharlesfortwayne.org/Data/01032027.pdf?
+ Revision=wJy&Timestamp=dVHmGk\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-29-adoed47a3-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration and Benediction at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20270101T190000
-DTEND;TZID=America/New_York:20270101T200000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
+UID:FWSB-29-con9a264d-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270102T143000
+DTEND;TZID=America/New_York:20270102T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Fort Wayne\, IN
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
- harles Borromeo family bulletin\, Dec 13\, 2026\, page 2. https://www.st
- charlesfortwayne.org/Data/1213042.pdf?Revision=RJy&Timestamp=TsKwGk\nUno
- fficial. Check the bulletin before you go.
+DESCRIPTION:Saturday afternoon confessions.\nSource: St. Charles Borromeo
+  family bulletin\, Jan 3\, 2027\, page 2. https://www.stcharlesfortwayne
+ .org/Data/01032027.pdf?Revision=wJy&Timestamp=dVHmGk\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-29-eve4186ed-20270118@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Program Hosted at St. Vincent de Paul Parish (Title Not Printed)
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270413T045959Z
+LOCATION:St. Vincent de Paul Parish
+DESCRIPTION:Starting Jan 18\; through Apr 12.\nSource: St. Charles Borrom
+ eo family bulletin\, Jan 3\, 2027\, page 3. https://www.stcharlesfortway
+ ne.org/Data/01032027.pdf?Revision=wJy&Timestamp=dVHmGk\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

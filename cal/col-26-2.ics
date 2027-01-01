@@ -24,8 +24,68 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:COL-26-fela413e4-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Waverly Men's Group
+DTSTART;TZID=America/New_York:20270102T083000
+DTEND;TZID=America/New_York:20270102T093000
+LOCATION:McDonald's in Waverly
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady\, Queen of the Apostles family bulletin\, Jan 3\, 2027\, page 4. htt
+ ps://files.ecatholic.com/2414/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-lit53a4b7-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:All-School Mass
+DTSTART;TZID=America/New_York:20270105T081500
+DTEND;TZID=America/New_York:20270105T091500
+LOCATION:Bishop Flaget
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady\, Queen of the Apostles family bulletin\, Jan 3\, 2027\, page 4. htt
+ ps://files.ecatholic.com/2414/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-evec2f30c-20270122@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Let's Gather to Remember: National Sanctity of Human Life Day
+DTSTART;TZID=America/New_York:20270122T120000
+DTEND;TZID=America/New_York:20270122T130000
+LOCATION:Water St.\, Chillicothe
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady\, Queen of the Apostles family bulletin\, Jan 3\, 2027\, page 7. htt
+ ps://files.ecatholic.com/2414/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-fel029fc4-20270129@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Clergy Who Cook
+DTSTART;TZID=America/New_York:20270129T180000
+DTEND;TZID=America/New_York:20270129T190000
+LOCATION:Walter Commons\, St. Charles Preparatory School\, Columbus
+DESCRIPTION:Tickets at cwc27.givesmart.com.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Our Lady\, Queen of the Apostles family bull
+ etin\, Jan 3\, 2027\, page 6. https://files.ecatholic.com/2414/bulletins
+ /20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Columbus Catholic Women's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:Ohio Expo Center\, Columbus
+DESCRIPTION:Early bird registration open\; bus available.\nNo time printe
+ d.\nSource: Our Lady\, Queen of the Apostles family bulletin\, Jan 3\, 2
+ 027\, page 6. https://files.ecatholic.com/2414/bulletins/20270103.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-26-lit1f4296-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -36,116 +96,106 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-26-fela413e4-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Waverly Men's Group
-DTSTART;TZID=America/New_York:20270102T083000
-DTEND;TZID=America/New_York:20270102T093000
-LOCATION:McDonald's in Waverly
-DESCRIPTION:Men's group meeting.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Our Lady\, Queen of the Apostles family bulletin\, Dec 
- 27\, 2026\, page 4. https://files.ecatholic.com/2414/bulletins/20261227.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-26-eve9a98d0-20270113@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Relic of St. Francis Pilgrimage
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-LOCATION:St. Anthony Shrine\, Cincinnati
-DESCRIPTION:Through Jan 18\; time not printed.\nNo time printed.\nSource:
-  Our Lady\, Queen of the Apostles family bulletin\, Dec 27\, 2026\, page
-  9. https://files.ecatholic.com/2414/bulletins/20261227.pdf\nUnofficial.
+UID:COL-26-conb9e1be-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20270106T164500
+DTEND;TZID=America/New_York:20270106T171500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Mary\, St. Mary\, Waverly\, OH
+DESCRIPTION:Before 5:30 p.m. Mass.\nStart time worked out from the Mass t
+ ime printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource
+ : Our Lady\, Queen of the Apostles family bulletin\, Jan 3\, 2027\, page
+  4. https://files.ecatholic.com/2414/bulletins/20270103.pdf\nUnofficial.
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-26-eve94428c-20270129@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Clergy Who Cook
-DTSTART;TZID=America/New_York:20270129T180000
-DTEND;TZID=America/New_York:20270129T190000
-LOCATION:Walter Commons\, St. Charles Preparatory School
-DESCRIPTION:Fundraiser for Josephinum seminarians.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: Our Lady\, Queen of the Apostles fami
- ly bulletin\, Dec 27\, 2026\, page 9. https://files.ecatholic.com/2414/b
- ulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-26-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Catholic Man of the Year Luncheon
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-LOCATION:Columbus St. Patrick Church
-DESCRIPTION:Bishop Fernandes presents award\; time not printed.\nNo time 
- printed.\nSource: Our Lady\, Queen of the Apostles family bulletin\, Dec
-  27\, 2026\, page 9. https://files.ecatholic.com/2414/bulletins/20261227
+UID:COL-26-adoe58baa-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20270105T060000
+DTEND;TZID=America/New_York:20270105T115900
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:Adoration Chapel
+DESCRIPTION:Source: Our Lady\, Queen of the Apostles family bulletin\, Ja
+ n 3\, 2027\, page 4. https://files.ecatholic.com/2414/bulletins/20270103
  .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-26-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Catholic Man of the Year Nominations Close
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Our Lady\, Queen of the Apostles Family of Parishes
-DESCRIPTION:Nominations accepted through Dec 31\, 2026.\nNo time printed.
- \nSource: Our Lady\, Queen of the Apostles family bulletin\, Dec 27\, 20
- 26\, page 9. https://files.ecatholic.com/2414/bulletins/20261227.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-26-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Columbus Catholic Women's Conference
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-LOCATION:Ohio Expo Center\, Columbus
-DESCRIPTION:Early bird registration open\; bus available.\nNo time printe
- d.\nSource: Our Lady\, Queen of the Apostles family bulletin\, Dec 27\, 
- 2026\, page 9. https://files.ecatholic.com/2414/bulletins/20261227.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-26-lit5748d6-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rosary at St. Mary
-DTSTART;TZID=America/New_York:20270103T093000
-DTEND;TZID=America/New_York:20270103T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
-LOCATION:St. Mary\, St. Mary\, Waverly\, OH
-DESCRIPTION:Before 10:00 Mass.\nStart time worked out from the Mass time 
- printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: Our La
- dy\, Queen of the Apostles family bulletin\, Dec 27\, 2026\, page 4. htt
- ps://files.ecatholic.com/2414/bulletins/20261227.pdf\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-26-eve4c962e-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Breakfast & Bible in a Year at St. Mary
-DTSTART;TZID=America/New_York:20270103T110000
-DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
-LOCATION:Parish Hall\, St. Mary\, St. Mary\, Waverly\, OH
-DESCRIPTION:Sunday Bible study and breakfast.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Our Lady\, Queen of the Apostles family bu
- lletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/2414/bullet
- ins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-26-ado724fed-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20270106T000000
+DTEND;TZID=America/New_York:20270106T120000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:Adoration Chapel
+DESCRIPTION:Source: Our Lady\, Queen of the Apostles family bulletin\, Ja
+ n 3\, 2027\, page 4. https://files.ecatholic.com/2414/bulletins/20270103
+ .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-26-adob0720b-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Mary\, St. Mary\, Waverly\, OH
-DESCRIPTION:Wednesday adoration hour.\nListed on this weekday in more tha
- n one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: Our Lady\, Queen of the Apostles family bulletin\, Dec 27
- \, 2026\, page 4. https://files.ecatholic.com/2414/bulletins/20261227.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady\, Queen of the Apostles family bulletin\, Jan 3\, 2027\, page 4. htt
+ ps://files.ecatholic.com/2414/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-ado8859af-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20270107T000000
+DTEND;TZID=America/New_York:20270107T170000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+LOCATION:Adoration Chapel
+DESCRIPTION:Source: Our Lady\, Queen of the Apostles family bulletin\, Ja
+ n 3\, 2027\, page 4. https://files.ecatholic.com/2414/bulletins/20270103
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-adoadda05-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T170000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+LOCATION:Adoration Chapel
+DESCRIPTION:Source: Our Lady\, Queen of the Apostles family bulletin\, Ja
+ n 3\, 2027\, page 4. https://files.ecatholic.com/2414/bulletins/20270103
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-eve6c9d88-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Rosary at St. Mary
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+LOCATION:St. Mary\, St. Mary\, Waverly\, OH
+DESCRIPTION:Before 10:00 a.m. Mass.\nStart time worked out from the Mass 
+ time printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: O
+ ur Lady\, Queen of the Apostles family bulletin\, Jan 3\, 2027\, page 4.
+  https://files.ecatholic.com/2414/bulletins/20270103.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-fel739c2e-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Breakfast & Bible in a Year at St. Mary
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+LOCATION:Parish Hall\, St. Mary\, St. Mary\, Waverly\, OH
+DESCRIPTION:After 10:00 a.m. Mass.\nStart time worked out from the Mass t
+ ime printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: Ou
+ r Lady\, Queen of the Apostles family bulletin\, Jan 3\, 2027\, page 4. 
+ https://files.ecatholic.com/2414/bulletins/20270103.pdf\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

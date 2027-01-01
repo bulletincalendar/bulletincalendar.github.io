@@ -24,8 +24,115 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:SW-7-eve365614-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Regional St. Vincent de Paul Spiritual Advisor Meeting
+DTSTART;TZID=America/New_York:20270106T110000
+DTEND;TZID=America/New_York:20270106T130000
+LOCATION:FMHE Small Conference Rm
+DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Jan 3\, 2027\, 
+ page 7. https://files.ecatholic.com/34200/bulletins/20270103.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-liteb4626-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Choir Practice at St. Aloysius Gonzaga
+DTSTART;TZID=America/New_York:20270107T193000
+DTEND;TZID=America/New_York:20270107T210000
+LOCATION:Church\, St. Aloysius Gonzaga\, 4366 Bridgetown Rd\, Cincinnati\
+ , OH 45211
+DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Jan 3\, 2027\, 
+ page 7. https://files.ecatholic.com/34200/bulletins/20270103.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-evef6a371-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:9 Days for Life Novena
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Through Jan 24.\nNo time printed.\nSource: Most Holy Eucharis
+ t family bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/3
+ 4200/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-fel20f2b9-20270118@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Tender Mercies Dinner
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Captained by Lou and JoAnn Schapker.\nNo time printed.\nSourc
+ e: Most Holy Eucharist family bulletin\, Jan 3\, 2027\, page 7. https://
+ files.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-dea0ff3aa-20270118@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:ISPD School Planning Survey Deadline
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Paper copies in pews from Jan 4.\nNo time printed.\nSource: M
+ ost Holy Eucharist family bulletin\, Jan 3\, 2027\, page 9. https://file
+ s.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-evedbe15f-20270122@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Day of Prayer for the Legal Protection of Unborn Children
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Pray for protection of all human life.\nNo time printed.\nSou
+ rce: Most Holy Eucharist family bulletin\, Jan 3\, 2027\, page 3. https:
+ //files.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-eved1f691-20270123@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic Ministries Appeal Announcement Weekend
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Video/audio announcement\; Jan 23-24.\nNo time printed.\nSour
+ ce: Most Holy Eucharist family bulletin\, Jan 3\, 2027\, page 4. https:/
+ /files.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-eve77648d-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:A Biblical Walk Through the Mass (Hallow Challenge)
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Starts Jan 4 on parish Hallow page.\nNo time printed.\nSource
+ : Most Holy Eucharist family bulletin\, Jan 3\, 2027\, page 5. https://f
+ iles.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-you01b12b-20270212@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Westside Catholic Youth Retreat
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Feb 12-14 in West Harrison\, IN.\nNo time printed.\nSource: M
+ ost Holy Eucharist family bulletin\, Jan 3\, 2027\, page 10. https://fil
+ es.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SW-7-litaea09d-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Aloysius Gonzaga
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -37,105 +144,29 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-fel20f2b9-20270118@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Tender Mercies Dinner
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
-LOCATION:Most Holy Eucharist Family of Parishes
-DESCRIPTION:Captained by Lou and JoAnn Schapker family.\nNo time printed.
- \nSource: Most Holy Eucharist family bulletin\, Dec 27\, 2026\, page 9. 
- https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-eve80e4d0-20270211@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Reboot with Chris Stefanick
-DTSTART;TZID=America/New_York:20270211T190000
-DTEND;TZID=America/New_York:20270211T200000
-LOCATION:St. Ignatius Church\, Monfort Heights
-DESCRIPTION:Two-hour event\; tickets on sale now.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: Most Holy Eucharist family bulletin\, 
- Dec 27\, 2026\, page 10. https://files.ecatholic.com/34200/bulletins/202
- 61227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-you01b12b-20270212@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Westside Catholic Youth Retreat
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-LOCATION:West Harrison\, IN
-DESCRIPTION:Registration open\; Feb 12-14 high school retreat.\nNo time p
- rinted.\nSource: Most Holy Eucharist family bulletin\, Dec 27\, 2026\, p
- age 10. https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Year-End Giving Deadline
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Most Holy Eucharist Family of Parishes
-DESCRIPTION:Donations must be received by Dec 31 for 2026.\nNo time print
- ed.\nSource: Most Holy Eucharist family bulletin\, Dec 27\, 2026\, page 
- 7. https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-lit052fa2-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Morning Mass at St. Aloysius Gonzaga
-DTSTART;TZID=America/New_York:20261231T080000
-DTEND;TZID=America/New_York:20261231T090000
+UID:SW-7-con8e7f44-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Aloysius Gonzaga
+DTSTART;TZID=America/New_York:20270102T140000
+DTEND;TZID=America/New_York:20270102T150000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Aloysius Gonzaga\, 4366 Bridgetown Rd\, Cincinnati\, OH 4521
  1
-DESCRIPTION:Printed in the week's Mass list.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Most Holy Eucharist family bulletin\, Dec 2
- 7\, 2026\, page 4. https://files.ecatholic.com/34200/bulletins/20261227.
- pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Listed Jan 2 and Jan 9.\nSource: Most Holy Eucharist family b
+ ulletin\, Jan 3\, 2027\, page 7. https://files.ecatholic.com/34200/bulle
+ tins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-ado4e9312-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:SW-7-ado4e9312-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Aloysius Gonzaga
-DTSTART;TZID=America/New_York:20261231T083000
-DTEND;TZID=America/New_York:20261231T093000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T083000
+DTEND;TZID=America/New_York:20270107T093000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Aloysius Gonzaga\, 4366 Bridgetown Rd\, Cincinnati\, OH 4521
  1
-DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 27\, 2026\,
-  page 3. https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-eve405f4c-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rosary at St. Aloysius Gonzaga
-DTSTART;TZID=America/New_York:20261231T073000
-DTEND;TZID=America/New_York:20261231T083000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270330T045959Z
-LOCATION:Church\, St. Aloysius Gonzaga\, 4366 Bridgetown Rd\, Cincinnati\
- , OH 45211
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most 
- Holy Eucharist family bulletin\, Dec 27\, 2026\, page 3. https://files.e
- catholic.com/34200/bulletins/20261227.pdf\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-eve1b65de-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rosary at St. Aloysius Gonzaga
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270329
-LOCATION:Church\, St. Aloysius Gonzaga\, 4366 Bridgetown Rd\, Cincinnati\
- , OH 45211
-DESCRIPTION:Before 3:30 p.m. Mass.\nNo time printed.\nSource: Most Holy E
- ucharist family bulletin\, Dec 27\, 2026\, page 3. https://files.ecathol
- ic.com/34200/bulletins/20261227.pdf\nUnofficial. Check the bulletin befo
- re you go.
+DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Jan 3\, 2027\, 
+ page 3. https://files.ecatholic.com/34200/bulletins/20270103.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

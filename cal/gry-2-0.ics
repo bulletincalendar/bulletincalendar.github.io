@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-2-lit35c508-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at St. Patrick
-DTSTART;TZID=America/Chicago:20261231T160000
-DTEND;TZID=America/Chicago:20261231T170000
-LOCATION:St. Patrick\, St. Patrick\, Chesterton\, IN
-DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day of obligation.\n
- End time not printed\, so it is set to 1 hour.\nSource: St. Patrick fami
- ly bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com
- /download.php?bulletin=%2FeJia7toj3Fql0lmcVleD1tV552X2PSj7CfO6BT2LEEvvnG
- DL28RYT3t833s5gg2KBw5tu7oTESXwRmhQxdBV1WyQj2jW0v8IXc%2FUoBP%2FAI%3D\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-2-lite0a737-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:New Year's Day Mass at St. Patrick
 DTSTART;TZID=America/Chicago:20270101T080000
 DTEND;TZID=America/Chicago:20270101T090000
@@ -53,7 +39,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day of obligation.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-litd3d3f7-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:New Year's Day Mass at St. Patrick
 DTSTART;TZID=America/Chicago:20270101T100000
 DTEND;TZID=America/Chicago:20270101T110000
@@ -67,7 +53,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day of obligation.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-fel20a7a6-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Knights of Columbus Social Meeting at St. Patrick
 DTSTART;TZID=America/Chicago:20270106T180000
 DTEND;TZID=America/Chicago:20270106T190000
@@ -81,7 +67,7 @@ DESCRIPTION:Cards\, trivia\, food\, refreshments\; families welcome.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-eve323848-20270120@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Knights of Columbus Business Meeting at St. Patrick
 DTSTART;TZID=America/Chicago:20270120T190000
 DTEND;TZID=America/Chicago:20270120T200000
@@ -95,11 +81,11 @@ DESCRIPTION:Council #5929 business meeting.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-evee689cd-20270108@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Table of Plenty at St. Patrick
 DTSTART;TZID=America/Chicago:20270108T160000
 DTEND;TZID=America/Chicago:20270108T170000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T055959Z
 EXDATE;TZID=America/Chicago:20270101T160000
 LOCATION:Chapel Hall\, St. Patrick\, St. Patrick\, Chesterton\, IN
 DESCRIPTION:Free meals open to all\; no meal Jan 1\, resumes Jan 8.\nEnd 
@@ -111,11 +97,11 @@ DESCRIPTION:Free meals open to all\; no meal Jan 1\, resumes Jan 8.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-eve585253-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Rosary for Vocations at St. Patrick
 DTSTART;TZID=America/Chicago:20270103T101500
 DTEND;TZID=America/Chicago:20270103T111500
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270330T055959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270331T055959Z
 LOCATION:St. Patrick's Church\, St. Patrick\, St. Patrick\, Chesterton\, 
  IN
 DESCRIPTION:Knights of Columbus\; prays for religious vocations.\nEnd tim
@@ -127,11 +113,11 @@ DESCRIPTION:Knights of Columbus\; prays for religious vocations.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-con1f1e8b-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession
 DTSTART;TZID=America/Chicago:20270102T080000
 DTEND;TZID=America/Chicago:20270102T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T055959Z
 LOCATION:St. Patrick Family of Parishes
 DESCRIPTION:Saturday confessions.\nSource: St. Patrick family bulletin\, 
  Dec 27\, 2026\, page 6. https://bulletins.discovermass.com/download.php?
@@ -140,12 +126,12 @@ DESCRIPTION:Saturday confessions.\nSource: St. Patrick family bulletin\,
   the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-2-ado8ed9af-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:GRY-2-ado8ed9af-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270329
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270330
 LOCATION:Our Lady of Guadalupe/Divine Mercy Chapel
 DESCRIPTION:Daily\; times not printed.\nNo time printed.\nSource: St. Pat
  rick family bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discove

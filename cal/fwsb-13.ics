@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-13-lit5b779a-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at Our Lady of Hungary
-DTSTART;TZID=America/New_York:20261231T083000
-DTEND;TZID=America/New_York:20261231T093000
-LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, IN
-DESCRIPTION:English Mass\, intention open.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: Our Lady of Hungary family bulletin\, Dec 27\
- , 2026\, page 4. https://bulletins.discovermass.com/download.php?bulleti
- n=UkjKoz6R%2BSOqLm6Z9ia3u7sjhfNpXH%2Bafa9qzM%2Be3vKi3rFTHYuYZLR2OR%2FtQh
- UaR2PF4I%2F5mGNLGOS0mYsyYMdkfAnEsTA6mlxmdy%2FZ4Tg%3D\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-13-lite76e28-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at Our Lady of Hungary
-DTSTART;TZID=America/New_York:20261231T173000
-DTEND;TZID=America/New_York:20261231T183000
-LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, IN
-DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Our Lady of Hungary family bulletin\, Dec 27\, 2026\, page 4. 
- https://bulletins.discovermass.com/download.php?bulletin=UkjKoz6R%2BSOqL
- m6Z9ia3u7sjhfNpXH%2Bafa9qzM%2Be3vKi3rFTHYuYZLR2OR%2FtQhUaR2PF4I%2F5mGNLG
- OS0mYsyYMdkfAnEsTA6mlxmdy%2FZ4Tg%3D\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-13-lit970b53-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -67,7 +39,7 @@ DESCRIPTION:English Mass\, for the parish.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-13-litda5824-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20270101T173000
 DTEND;TZID=America/New_York:20270101T183000
@@ -81,11 +53,11 @@ DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-13-con664d69-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20270105T181500
 DTEND;TZID=America/New_York:20270105T191500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, IN
 DESCRIPTION:Spanish confessions per schedule table.\nSource: Our Lady of 
  Hungary family bulletin\, Jan 3\, 2027\, page 1. https://bulletins.disco
@@ -95,11 +67,11 @@ DESCRIPTION:Spanish confessions per schedule table.\nSource: Our Lady of
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-13-con4c5ad8-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, IN
 DESCRIPTION:Source: Our Lady of Hungary family bulletin\, Jan 3\, 2027\, 
  page 1. https://bulletins.discovermass.com/download.php?bulletin=FS26Cu8
@@ -109,11 +81,11 @@ DESCRIPTION:Source: Our Lady of Hungary family bulletin\, Jan 3\, 2027\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-13-ado84fb5f-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20270105T181500
 DTEND;TZID=America/New_York:20270105T191500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, IN
 DESCRIPTION:Spanish choir music and Spanish rosary.\nSource: Our Lady of 
  Hungary family bulletin\, Jan 3\, 2027\, page 2. https://bulletins.disco
@@ -122,12 +94,12 @@ DESCRIPTION:Spanish choir music and Spanish rosary.\nSource: Our Lady of
  Y%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-13-ado893d0a-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:FWSB-13-ado893d0a-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Our Lady of Hungary
-DTSTART;TZID=America/New_York:20261231T150000
-DTEND;TZID=America/New_York:20261231T173000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T150000
+DTEND;TZID=America/New_York:20270107T173000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, IN
 DESCRIPTION:Source: Our Lady of Hungary family bulletin\, Jan 3\, 2027\, 
  page 2. https://bulletins.discovermass.com/download.php?bulletin=FS26Cu8
@@ -137,11 +109,11 @@ DESCRIPTION:Source: Our Lady of Hungary family bulletin\, Jan 3\, 2027\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-13-ado4a4b57-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:First Friday Adoration at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
 LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, IN
 DESCRIPTION:Ends 5am next day\; column says 6pm-5am\; Runs past midnight\
  , until 05:00 the next day.\nEnd time not printed\, so it is set to 1 ho
@@ -153,11 +125,11 @@ DESCRIPTION:Ends 5am next day\; column says 6pm-5am\; Runs past midnight\
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-13-evedf959b-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Grupo de Apariciones at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
 LOCATION:Church\, Our Lady of Hungary\, Our Lady of Hungary\, South Bend\
  , IN
 DESCRIPTION:Meets at the church.\nEnd time not printed\, so it is set to 
@@ -169,12 +141,12 @@ DESCRIPTION:Meets at the church.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-13-evedd7e8f-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Lectores y Ministros Extraordinarios de Comunión at Our Lady of H
  ungary
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, IN
 DESCRIPTION:More help needed for 6pm Mass.\nEnd time not printed\, so it 
  is set to 1 hour.\nSource: Our Lady of Hungary family bulletin\, Jan 3\,
@@ -185,11 +157,11 @@ DESCRIPTION:More help needed for 6pm Mass.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-13-eve8d7538-20270127@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Ministerio de los Enfermos at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20270127T170000
 DTEND;TZID=America/New_York:20270127T180000
-RRULE:FREQ=MONTHLY;BYDAY=-1WE;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=-1WE;UNTIL=20270331T045959Z
 LOCATION:Basement of the Church\, Our Lady of Hungary\, Our Lady of Hunga
  ry\, South Bend\, IN
 DESCRIPTION:Monthly ministry meeting.\nEnd time not printed\, so it is se
@@ -200,12 +172,12 @@ DESCRIPTION:Monthly ministry meeting.\nEnd time not printed\, so it is se
  efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-13-con804578-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:FWSB-13-con804578-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Our Lady of Hungary
-DTSTART;TZID=America/New_York:20261231T150000
-DTEND;TZID=America/New_York:20261231T173000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T150000
+DTEND;TZID=America/New_York:20270107T173000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, IN
 DESCRIPTION:Source: Our Lady of Hungary family bulletin\, Jan 3\, 2027\, 
  page 1. https://bulletins.discovermass.com/download.php?bulletin=FS26Cu8

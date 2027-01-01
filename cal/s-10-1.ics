@@ -24,82 +24,83 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:S-10-you50bb4f-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:SEEK
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Greater Columbus Convention Center
+DESCRIPTION:Jan 1-5\; register at seek.focus.org.\nNo time printed.\nSour
+ ce: Uptown Catholic family bulletin\, Jan 3\, 2027\, page 3. https://fil
+ es.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%201-3%20.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:S-10-eved23595-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Good Shepherd & the Child Book Study at Annunciation
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 LOCATION:Klug Center\, Annunciation\, 3547 Clifton Ave\, Cincinnati\, OH 
  45220
-DESCRIPTION:Following 9am Mass\; books provided\; childcare available.\nN
- o time printed.\nSource: Uptown Catholic family bulletin\, Dec 27\, 2026
- \, page 4. https://files.ecatholic.com/29515/documents/2026/12/Uptown%20
- Catholic%2012-27%20.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Follows 9am Mass\; register via brief form\; childcare availa
+ ble.\nNo time printed.\nSource: Uptown Catholic family bulletin\, Jan 3\
+ , 2027\, page 4. https://files.ecatholic.com/29515/documents/2026/12/Upt
+ own%20Catholic%201-3%20.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-eve00b602-20270207@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Good Shepherd & the Child Book Study at Annunciation
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 LOCATION:Klug Center\, Annunciation\, 3547 Clifton Ave\, Cincinnati\, OH 
  45220
-DESCRIPTION:Following 9am Mass\; books provided\; childcare available.\nN
- o time printed.\nSource: Uptown Catholic family bulletin\, Dec 27\, 2026
- \, page 4. https://files.ecatholic.com/29515/documents/2026/12/Uptown%20
- Catholic%2012-27%20.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-10-you50bb4f-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:SEEK 2027
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-LOCATION:Greater Columbus Convention Center
-DESCRIPTION:Jan 1-5\; register at seek.focus.org.\nNo time printed.\nSour
- ce: Uptown Catholic family bulletin\, Dec 27\, 2026\, page 3. https://fi
- les.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%2012-27%20.p
- df\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Follows 9am Mass\; childcare available.\nNo time printed.\nSo
+ urce: Uptown Catholic family bulletin\, Jan 3\, 2027\, page 4. https://f
+ iles.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%201-3%20.pd
+ f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-conbbfff8-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Annunciation
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:Annunciation\, 3547 Clifton Ave\, Cincinnati\, OH 45220
-DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: Uptown Catholic family bulletin\, Dec 27\, 20
- 26\, page 1. https://files.ecatholic.com/29515/documents/2026/12/Uptown%
- 20Catholic%2012-27%20.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Regular schedule.\nEnd time not printed\, so it is set to 30 
+ minutes.\nSource: Uptown Catholic family bulletin\, Jan 3\, 2027\, page 
+ 1. https://files.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic
+ %201-3%20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-10-eve379cf5-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:S-10-lit06c80c-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Rosary at Annunciation
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:Annunciation Church\, Annunciation\, 3547 Clifton Ave\, Cincinna
  ti\, OH 45220
-DESCRIPTION:Pray for Church\, community\, and world.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: Uptown Catholic family bulletin\, D
- ec 27\, 2026\, page 4. https://files.ecatholic.com/29515/documents/2026/
- 12/Uptown%20Catholic%2012-27%20.pdf\nUnofficial. Check the bulletin befo
- re you go.
+DESCRIPTION:For Church\, community\, and world.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Uptown Catholic family bulletin\, Jan 3\
+ , 2027\, page 4. https://files.ecatholic.com/29515/documents/2026/12/Upt
+ own%20Catholic%201-3%20.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-10-eved91ac9-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:S-10-eved91ac9-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:ICC Foundations
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270318
 LOCATION:Zoom
-DESCRIPTION:Live on Zoom\; 10 weeks through March 18.\nNo time printed.\n
- Source: Uptown Catholic family bulletin\, Dec 27\, 2026\, page 4. https:
- //files.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%2012-27%
- 20.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Starting Jan 7\; Through Mar 18\; 30-min live Zoom sessions.\
+ nNo time printed.\nSource: Uptown Catholic family bulletin\, Jan 3\, 202
+ 7\, page 4. https://files.ecatholic.com/29515/documents/2026/12/Uptown%2
+ 0Catholic%201-3%20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

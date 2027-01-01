@@ -25,24 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-97-litc8faf6-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at St. Frances Xavier Cabrini
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. Frances Xavier Cabrini\, St. Frances Xavier Cabrini\, Lorain
- \, OH
-DESCRIPTION:Vigil Mass\, Solemnity of Mary Mother of God.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: St. Frances Xavier Cabrini\, S
- t. Vincent De Paul\, Elyria Township family bulletin\, Dec 27\, 2026\, p
- age 3. https://bulletins.discovermass.com/download.php?bulletin=ZNkPGtZG
- GA0qICriusQVtAvfrj4ADxFjFWVUn%2FY%2BH7xh6OHaAjcFhgUoUexVMWH4G2R%2FI2kz2v
- UfTT5ZQLt1OnoOfLEyYqsLF5PFgyWlaWE%3D\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-97-lit1099bb-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:New Year's Day Mass at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -55,39 +39,8 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
  noOfLEyYqsLF5PFgyWlaWE%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-97-eve1ca8b8-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Epiphany Kits Available
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Townsh
- ip Family of Parishes
-DESCRIPTION:Pick up in church vestibules through Jan 12.\nNo time printed
- .\nSource: St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Tow
- nship family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discov
- ermass.com/download.php?bulletin=ZNkPGtZGGA0qICriusQVtAvfrj4ADxFjFWVUn%2
- FY%2BH7xh6OHaAjcFhgUoUexVMWH4G2R%2FI2kz2vUfTT5ZQLt1OnoOfLEyYqsLF5PFgyWla
- WE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-97-lit590a88-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:9:00 AM Mass Canceled at St. Frances Xavier Cabrini
-DTSTART;TZID=America/New_York:20261231T090000
-DTEND;TZID=America/New_York:20261231T100000
-LOCATION:St. Frances Xavier Cabrini\, St. Frances Xavier Cabrini\, Lorain
- \, OH
-DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
- \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Frances Xa
- vier Cabrini\, St. Vincent De Paul\, Elyria Township family bulletin\, D
- ec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
- ulletin=ZNkPGtZGGA0qICriusQVtAvfrj4ADxFjFWVUn%2FY%2BH7xh6OHaAjcFhgUoUexV
- MWH4G2R%2FI2kz2vUfTT5ZQLt1OnoOfLEyYqsLF5PFgyWlaWE%3D\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-97-lit3d0756-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:9:00 AM Mass Canceled at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -103,7 +56,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve943425-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Parish Health Series: Men's Health & Screenings at St. Vincent De
   Paul
 DTSTART;TZID=America/New_York:20270107T190000
@@ -120,7 +73,7 @@ DESCRIPTION:With Dr. Zolli\; no registration needed.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-deafb0182-20270108@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Living Angel Award Nominations Due
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -135,7 +88,7 @@ DESCRIPTION:Digital or mailed nominations due by this date.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-dea7a55bf-20270210@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Liturgical Minister Policy Forms Due
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -150,11 +103,11 @@ DESCRIPTION:Signed forms returned to sacristies.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-ado020f6e-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270105T080000
 DTEND;TZID=America/New_York:20270105T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Elyria Township\, OH
 DESCRIPTION:Tuesdays 8 AM to 5 PM.\nSource: St. Frances Xavier Cabrini\, 
  St. Vincent De Paul\, Elyria Township family bulletin\, Dec 27\, 2026\, 
@@ -165,11 +118,11 @@ DESCRIPTION:Tuesdays 8 AM to 5 PM.\nSource: St. Frances Xavier Cabrini\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-cone86812-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Frances Xavier Cabrini\, St. Frances Xavier Cabrini\, Lorain
  \, OH
 DESCRIPTION:Before Saturday 4 PM Mass.\nStart time worked out from the Ma
@@ -181,11 +134,11 @@ DESCRIPTION:Before Saturday 4 PM Mass.\nStart time worked out from the Ma
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-cone5d6a3-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Vincent De Paul
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330
 LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Elyria Township\, OH
 DESCRIPTION:Only after 8 AM Mass starting Jan 1.\nNo time printed.\nSourc
  e: St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Township fa
@@ -196,11 +149,11 @@ DESCRIPTION:Only after 8 AM Mass starting Jan 1.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve8e8ac8-20270113@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:The Chosen Season 4 Bible Study at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:Social Hall\, St. Vincent De Paul\, St. Vincent De Paul\, Elyria
   Township\, OH
 DESCRIPTION:8 weeks\, begins Jan 13\; hospitality provided.\nEnd time not
@@ -213,11 +166,11 @@ DESCRIPTION:8 weeks\, begins Jan 13\; hospitality provided.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve6e463a-20270114@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:The Chosen Season 4 Bible Study at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270114T093000
 DTEND;TZID=America/New_York:20270114T103000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:Social Hall\, St. Vincent De Paul\, St. Vincent De Paul\, Elyria
   Township\, OH
 DESCRIPTION:8 weeks\, begins Jan 14\; hospitality provided.\nEnd time not

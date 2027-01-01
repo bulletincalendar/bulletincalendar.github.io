@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-120-lit12b8d8-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass (English) at Holy Trinity
-DTSTART;TZID=America/New_York:20261231T183000
-DTEND;TZID=America/New_York:20261231T193000
-LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, IN
-DESCRIPTION:Intention: Alyssa Neider.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 27\, 2026\, pag
- e 3. https://img1.wsimg.com/blobby/go/aeed1487-b550-4c28-9c39-aaaf0c6bd5
- d3/122726_Bulletin_.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-120-litb200f7-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass (English) at Holy Trinity
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -49,7 +37,7 @@ DESCRIPTION:Intention: Parishioners.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-litf79fd4-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass (Spanish) at Holy Trinity
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -61,7 +49,7 @@ DESCRIPTION:Intention: Parishioners.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-fel0766d4-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Coffee and Donuts at Holy Trinity
 DTSTART;TZID=America/New_York:20270103T101500
 DTEND;TZID=America/New_York:20270103T111500
@@ -73,7 +61,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-eve355109-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Faith Formation\, OCIA and Confirmation Class in English at Holy 
  Trinity
 DTSTART;TZID=America/New_York:20270103T104500
@@ -85,7 +73,7 @@ DESCRIPTION:Source: Holy Trinity family bulletin\, Dec 27\, 2026\, page 3
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-eve4d3699-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Faith Formation for All and OCIA Class in Spanish at Holy Trinity
 DTSTART;TZID=America/New_York:20270103T131500
 DTEND;TZID=America/New_York:20270103T141500
@@ -96,7 +84,7 @@ DESCRIPTION:Source: Holy Trinity family bulletin\, Dec 27\, 2026\, page 3
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-eve4ebe6c-20270116@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Family Game Night at Holy Trinity
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -108,11 +96,11 @@ DESCRIPTION:Volunteers needed\; contact Dcn Jorge or Amalia.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-con793f3a-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20270102T180000
 DTEND;TZID=America/New_York:20270102T183000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, IN
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
  oly Trinity family bulletin\, Dec 27\, 2026\, page 3. https://img1.wsimg
@@ -121,11 +109,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-con3f768b-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T093000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, IN
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
  oly Trinity family bulletin\, Dec 27\, 2026\, page 3. https://img1.wsimg
@@ -134,11 +122,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-cona9ec48-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20270103T113000
 DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, IN
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
  oly Trinity family bulletin\, Dec 27\, 2026\, page 3. https://img1.wsimg
@@ -146,12 +134,12 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-120-adof76104-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:IND-120-adof76104-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Church Open for Personal Prayer at Holy Trinity
-DTSTART;TZID=America/New_York:20261231T120000
-DTEND;TZID=America/New_York:20261231T170000
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE,TH,FR;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T170000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,TH,FR;UNTIL=20270331T045959Z
 LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, IN
 DESCRIPTION:Office hours\; church open for individual prayer.\nSource: Ho
  ly Trinity family bulletin\, Dec 27\, 2026\, page 4. https://img1.wsimg.

@@ -24,58 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-59-lit75f6ab-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Michael
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:Holy day Vigil with music and incense.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\
- , 2026\, page 3. https://www.saintmichael-cd.org/wp-content/uploads/2026
- /12/church-bulletin-12-27-2026.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-59-you78aed7-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Cub Scouts at St. Michael
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-LOCATION:Undercroft/Cafeteria\, St. Michael\, St. Michael\, Worthington\,
-  OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ichael family bulletin\, Dec 27\, 2026\, page 3. https://www.saintmichae
- l-cd.org/wp-content/uploads/2026/12/church-bulletin-12-27-2026.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-59-liteac928-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Holy Hour at St. Michael
-DTSTART;TZID=America/New_York:20261231T223000
-DTEND;TZID=America/New_York:20261231T233000
-LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:Holy Hour before New Year Mass.\nSource: St. Michael family b
- ulletin\, Dec 27\, 2026\, page 3. https://www.saintmichael-cd.org/wp-con
- tent/uploads/2026/12/church-bulletin-12-27-2026.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-59-litc82d55-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Michael
-DTSTART;TZID=America/New_York:20261231T233000
-DTEND;TZID=America/New_York:20270101T003000
-LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:Mass with music and incense.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, p
- age 3. https://www.saintmichael-cd.org/wp-content/uploads/2026/12/church
- -bulletin-12-27-2026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-59-litbf36f6-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Michael
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -87,7 +37,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-litaadeb1-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Michael
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -99,7 +49,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-eve5567ee-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:OCIA at St. Michael
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -112,7 +62,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-fel4c5c68-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Women's Faith and Fellowship Planning Meeting at St. Michael
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
@@ -125,7 +75,7 @@ DESCRIPTION:New and old members welcome.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-eve39ecbb-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Chili Night at St. Michael
 DTSTART;TZID=America/New_York:20270109T173000
 DTEND;TZID=America/New_York:20270109T183000
@@ -139,7 +89,7 @@ DESCRIPTION:Pre-register $35 per player\; $40 at door.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-eve15da57-20270112@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Women's Bible Study at St. Michael
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
@@ -152,7 +102,7 @@ DESCRIPTION:10-session series\; series through Apr 20.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-eve3a0a43-20270119@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Women's Bible Study at St. Michael
 DTSTART;TZID=America/New_York:20270119T190000
 DTEND;TZID=America/New_York:20270119T200000
@@ -165,7 +115,7 @@ DESCRIPTION:10-session series\; series through Apr 20.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-evefa5423-20270209@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Women's Bible Study at St. Michael
 DTSTART;TZID=America/New_York:20270209T190000
 DTEND;TZID=America/New_York:20270209T200000
@@ -178,7 +128,7 @@ DESCRIPTION:10-session series\; series through Apr 20.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-evecd72b1-20270216@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Women's Bible Study at St. Michael
 DTSTART;TZID=America/New_York:20270216T190000
 DTEND;TZID=America/New_York:20270216T200000
@@ -191,7 +141,7 @@ DESCRIPTION:10-session series\; series through Apr 20.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Retrouvaille Weekend
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -203,11 +153,11 @@ DESCRIPTION:Jan 8-10\; 513-286-3013.\nNo time printed.\nSource: St. Micha
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-ado0896be-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Michael
 DTSTART;TZID=America/New_York:20270103T050000
 DTEND;TZID=America/New_York:20270103T220000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:Adoration Chapel\, St. Michael\, St. Michael\, Worthington\, OH
 DESCRIPTION:Sign up at StMichael.WeAdoreHim.com\; second adorer needed.\n
  Source: St. Michael family bulletin\, Dec 27\, 2026\, page 4. https://ww
@@ -216,11 +166,11 @@ DESCRIPTION:Sign up at StMichael.WeAdoreHim.com\; second adorer needed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-adoc88caa-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Michael
 DTSTART;TZID=America/New_York:20270104T080000
 DTEND;TZID=America/New_York:20270104T230000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
 LOCATION:Adoration Chapel\, St. Michael\, St. Michael\, Worthington\, OH
 DESCRIPTION:Sign up at StMichael.WeAdoreHim.com\; second adorer needed.\n
  Source: St. Michael family bulletin\, Dec 27\, 2026\, page 4. https://ww
@@ -228,12 +178,12 @@ DESCRIPTION:Sign up at StMichael.WeAdoreHim.com\; second adorer needed.\n
  026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-59-ado15e26a-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COL-59-ado15e26a-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Michael
-DTSTART;TZID=America/New_York:20261231T060000
-DTEND;TZID=America/New_York:20261231T210000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270101T060000
+DTEND;TZID=America/New_York:20270101T210000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270331T045959Z
 LOCATION:Adoration Chapel\, St. Michael\, St. Michael\, Worthington\, OH
 DESCRIPTION:Sign up at StMichael.WeAdoreHim.com\; second adorer needed.\n
  Source: St. Michael family bulletin\, Dec 27\, 2026\, page 4. https://ww
@@ -242,11 +192,11 @@ DESCRIPTION:Sign up at StMichael.WeAdoreHim.com\; second adorer needed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-con708d4f-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Michael family bulletin\, Dec 27\, 2026\, page 2. https://www.saintmi
@@ -255,11 +205,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-conf93d54-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Michael
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330
 LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
 DESCRIPTION:Before 8:30\, 10:30 a.m. and 12:30 p.m. Masses.\nNo time prin
  ted.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 2. http
@@ -268,11 +218,11 @@ DESCRIPTION:Before 8:30\, 10:30 a.m. and 12:30 p.m. Masses.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-con6fa649-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Michael
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330
 LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
 DESCRIPTION:After the 6:00 p.m. Wednesday Mass.\nNo time printed.\nSource
  : St. Michael family bulletin\, Dec 27\, 2026\, page 2. https://www.sain
@@ -281,11 +231,11 @@ DESCRIPTION:After the 6:00 p.m. Wednesday Mass.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-dea0c6069-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Bulletin Request Deadline at St. Michael
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
 LOCATION:Parish Office\, St. Michael\, St. Michael\, Worthington\, OH
 DESCRIPTION:Early submission required around holidays.\nSource: St. Micha
  el family bulletin\, Dec 27\, 2026\, page 2. https://www.saintmichael-cd
@@ -294,11 +244,11 @@ DESCRIPTION:Early submission required around holidays.\nSource: St. Micha
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-eve1a1684-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Pre-Baptism Classes at St. Michael
 DTSTART;TZID=America/New_York:20270110T140000
 DTEND;TZID=America/New_York:20270110T150000
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270331T045959Z
 LOCATION:St. Michael\, St. Michael\, Worthington\, OH
 DESCRIPTION:Preregistration required\; sponsors need pastor letter.\nEnd 
  time not printed\, so it is set to 1 hour.\nSource: St. Michael family b

@@ -23,16 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:COL-65-ado645be8-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Adoration
-DTSTART;TZID=America/New_York:20261231T090000
-DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. Mary Magdalene Family of Parishes
-DESCRIPTION:Adoración eucarística.\nSource: St. Mary Magdalene family bul
- letin\, Dec 13\, 2026\, page 5. https://irp.cdn-website.com/53b45990/fil
- es/uploaded/Mary+Mag+Columbus+12-13.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
 END:VCALENDAR

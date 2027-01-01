@@ -24,32 +24,68 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:OWB-36-lit355956-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rosario y Comunión at St. Joseph
-DTSTART;TZID=America/Chicago:20261231T180000
-DTEND;TZID=America/Chicago:20261231T190000
+UID:OWB-36-litca8fd6-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Epiphany Mass at St. Joseph
+DTSTART;TZID=America/Chicago:20270102T163000
+DTEND;TZID=America/Chicago:20270102T173000
 LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Weekday evening Rosary and Communion.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 
- 2026\, page 1. https://www.stjosephmayfield.com/bulletins/122726-applica
- tion/\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Epiphany of the Lord Mass.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Joseph family bulletin\, Jan 3\, 2027\, page 
+ 1. https://www.stjosephmayfield.com/bulletins/010327-application/\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:OWB-36-dead7cd8d-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Parish Self-Study Sign-Up Deadline at St. Joseph
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+UID:OWB-36-lite5afe7-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Epiphany Mass at St. Joseph
+DTSTART;TZID=America/Chicago:20270103T090000
+DTEND;TZID=America/Chicago:20270103T100000
 LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Email Fr. Riley to join self-study.\nNo time printed.\nSource
- : St. Joseph family bulletin\, Dec 27\, 2026\, page 2. https://www.stjos
- ephmayfield.com/bulletins/122726-application/\nUnofficial. Check the bul
- letin before you go.
+DESCRIPTION:Epiphany of the Lord Mass.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Joseph family bulletin\, Jan 3\, 2027\, page 
+ 1. https://www.stjosephmayfield.com/bulletins/010327-application/\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-lit95340c-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Epiphany Mass (Spanish) at St. Joseph
+DTSTART;TZID=America/Chicago:20270103T110000
+DTEND;TZID=America/Chicago:20270103T120000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
+DESCRIPTION:Epifanía del Señor Mass.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Joseph family bulletin\, Jan 3\, 2027\, page 1.
+  https://www.stjosephmayfield.com/bulletins/010327-application/\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-eve8750c4-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Readers Formation at St. Joseph
+DTSTART;TZID=America/Chicago:20270109T173000
+DTEND;TZID=America/Chicago:20270109T183000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
+DESCRIPTION:Must be present to be commissioned.\nSource: St. Joseph famil
+ y bulletin\, Jan 3\, 2027\, page 1. https://www.stjosephmayfield.com/bul
+ letins/010327-application/\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-eve75d413-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Extraordinary Ministers of Holy Communion Formation at St. Joseph
+DTSTART;TZID=America/Chicago:20270110T163000
+DTEND;TZID=America/Chicago:20270110T173000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
+DESCRIPTION:Must be present to be commissioned.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Joseph family bulletin\, Jan 3\, 202
+ 7\, page 1. https://www.stjosephmayfield.com/bulletins/010327-applicatio
+ n/\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-36-lit482797-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/Chicago:20270101T090000
 DTEND;TZID=America/Chicago:20270101T100000
@@ -60,188 +96,106 @@ DESCRIPTION:Bilingual Holy Day Mass\; no Rosario y Comunión.\nEnd time no
  726-application/\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:OWB-36-litca8fd6-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Epiphany Mass at St. Joseph
-DTSTART;TZID=America/Chicago:20270102T163000
-DTEND;TZID=America/Chicago:20270102T173000
-LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https:/
- /www.stjosephmayfield.com/bulletins/122726-application/\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-36-eveaab9fb-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Extraordinary Ministers of Holy Communion Formation at St. Joseph
-DTSTART;TZID=America/Chicago:20270102T173000
-DTEND;TZID=America/Chicago:20270102T183000
-LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Alternate Jan 10\; must attend to be commissioned.\nSource: S
- t. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://www.stjoseph
- mayfield.com/bulletins/122726-application/\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-36-eveff84af-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Spiritual Adoption Gifts Received at St. Joseph
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Newborn and baby items for Hope Center.\nNo time printed.\nSo
- urce: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://www.s
- tjosephmayfield.com/bulletins/122726-application/\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-36-lite5afe7-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Epiphany Mass at St. Joseph
-DTSTART;TZID=America/Chicago:20270103T090000
-DTEND;TZID=America/Chicago:20270103T100000
-LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https:/
- /www.stjosephmayfield.com/bulletins/122726-application/\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-36-lit95340c-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Epifanía del Señor Mass at St. Joseph
-DTSTART;TZID=America/Chicago:20270103T110000
-DTEND;TZID=America/Chicago:20270103T120000
-LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https:/
- /www.stjosephmayfield.com/bulletins/122726-application/\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-36-eve5fde70-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Readers Ministry Formation at St. Joseph
-DTSTART;TZID=America/Chicago:20270103T163000
-DTEND;TZID=America/Chicago:20270103T173000
-LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Alternate Jan 9\; must attend to be commissioned.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: St. Joseph family bulletin
- \, Dec 27\, 2026\, page 1. https://www.stjosephmayfield.com/bulletins/12
- 2726-application/\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-36-evee7c710-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Spiritual Adoption Gifts Received at St. Joseph
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Newborn and baby items for Hope Center.\nNo time printed.\nSo
- urce: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://www.s
- tjosephmayfield.com/bulletins/122726-application/\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-36-eve8750c4-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Readers Ministry Formation at St. Joseph
-DTSTART;TZID=America/Chicago:20270109T173000
-DTEND;TZID=America/Chicago:20270109T183000
-LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Alternate session\; must attend to be commissioned.\nSource: 
- St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://www.stjosep
- hmayfield.com/bulletins/122726-application/\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-36-eve75d413-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Extraordinary Ministers of Holy Communion Formation at St. Joseph
-DTSTART;TZID=America/Chicago:20270110T163000
-DTEND;TZID=America/Chicago:20270110T173000
-LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Alternate session\; must attend to be commissioned.\nEnd time
-  not printed\, so it is set to 1 hour.\nSource: St. Joseph family bullet
- in\, Dec 27\, 2026\, page 1. https://www.stjosephmayfield.com/bulletins/
- 122726-application/\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-36-eveb74b5b-20270119@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adult Vatican II Classes at St. Joseph
-DTSTART;TZID=America/Chicago:20270119T103000
-DTEND;TZID=America/Chicago:20270119T113000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T055959Z
-LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Resume Jan 19.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://
- www.stjosephmayfield.com/bulletins/122726-application/\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-36-eved467e7-20270119@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adult Vatican II Classes at St. Joseph
-DTSTART;TZID=America/Chicago:20270119T183500
-DTEND;TZID=America/Chicago:20270119T193500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T055959Z
-LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Resume Jan 19.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://
- www.stjosephmayfield.com/bulletins/122726-application/\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-36-ado29b607-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Joseph
-DTSTART;TZID=America/Chicago:20270101T083000
-DTEND;TZID=America/Chicago:20270101T180000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T055959Z
-LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Adoration Fridays.\nSource: St. Joseph family bulletin\, Dec 
- 27\, 2026\, page 1. https://www.stjosephmayfield.com/bulletins/122726-ap
- plication/\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:OWB-36-con916363-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/Chicago:20270102T160000
 DTEND;TZID=America/Chicago:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T055959Z
 LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
-  30 minutes.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 
- 1. https://www.stjosephmayfield.com/bulletins/122726-application/\nUnoff
- icial. Check the bulletin before you go.
+DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: St. Joseph family bulletin\, Jan 3\, 2027\,
+  page 1. https://www.stjosephmayfield.com/bulletins/010327-application/\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-36-confa87b2-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/Chicago:20270103T083000
 DTEND;TZID=America/Chicago:20270103T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T055959Z
 LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
- 0 minutes.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1.
-  https://www.stjosephmayfield.com/bulletins/122726-application/\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Regular Sunday confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Joseph family bulletin\, Jan 3\, 2027\, p
+ age 1. https://www.stjosephmayfield.com/bulletins/010327-application/\nU
+ nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-36-con02098d-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/Chicago:20270103T103000
 DTEND;TZID=America/Chicago:20270103T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T055959Z
 LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
-DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
- 0 minutes.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1.
-  https://www.stjosephmayfield.com/bulletins/122726-application/\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Regular Sunday confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Joseph family bulletin\, Jan 3\, 2027\, p
+ age 1. https://www.stjosephmayfield.com/bulletins/010327-application/\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-ado29b607-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/Chicago:20270101T083000
+DTEND;TZID=America/Chicago:20270101T180000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T055959Z
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
+DESCRIPTION:Regular Friday adoration.\nSource: St. Joseph family bulletin
+ \, Jan 3\, 2027\, page 1. https://www.stjosephmayfield.com/bulletins/010
+ 327-application/\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-eveb74b5b-20270119@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adult Classes at St. Joseph
+DTSTART;TZID=America/Chicago:20270119T103000
+DTEND;TZID=America/Chicago:20270119T113000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T055959Z
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
+DESCRIPTION:Starting Jan 19\; Dogmatic Teachings of the Church.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Joseph family bullet
+ in\, Jan 3\, 2027\, page 1. https://www.stjosephmayfield.com/bulletins/0
+ 10327-application/\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-eved467e7-20270119@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adult Classes at St. Joseph
+DTSTART;TZID=America/Chicago:20270119T183500
+DTEND;TZID=America/Chicago:20270119T193500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T055959Z
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
+DESCRIPTION:Starting Jan 19\; Dogmatic Teachings of the Church.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Joseph family bullet
+ in\, Jan 3\, 2027\, page 1. https://www.stjosephmayfield.com/bulletins/0
+ 10327-application/\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-youdb306d-20270113@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confirmation\, Middle and High School Classes at St. Joseph
+DTSTART;TZID=America/Chicago:20270113T183000
+DTEND;TZID=America/Chicago:20270113T193000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T055959Z
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, KY
+DESCRIPTION:Starting Jan 13.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Joseph family bulletin\, Jan 3\, 2027\, page 1. https:/
+ /www.stjosephmayfield.com/bulletins/010327-application/\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-eve72bdd7-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Saint Vincent de Paul Office Hours at St. Joseph
+DTSTART;TZID=America/Chicago:20270101T130000
+DTEND;TZID=America/Chicago:20270101T153000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T055959Z
+LOCATION:Parish Center\, St. Joseph\, St. Joseph\, Mayfield\, KY
+DESCRIPTION:Office hours\; accepting winter clothes\, household items.\nS
+ ource: St. Joseph family bulletin\, Jan 3\, 2027\, page 2. https://www.s
+ tjosephmayfield.com/bulletins/010327-application/\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 END:VCALENDAR

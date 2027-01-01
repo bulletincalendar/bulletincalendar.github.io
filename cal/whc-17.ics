@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-17-lit922e5e-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Catherine of Siena
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ronceverte\, W
- V
-DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 27\, 2026
- \, page 1. http://stcharlesborromeowv.org/download/bulletin-12-27-26/?wp
- dmdl=563&refresh=6b2d8b923bd431798146962\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-17-litee90d5-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -53,7 +39,7 @@ DESCRIPTION:Holy day of obligation\, New Year's Day.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-felc1df48-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Knights of Columbus Officer Meeting
 DTSTART;TZID=America/New_York:20270110T150000
 DTEND;TZID=America/New_York:20270110T160000
@@ -66,7 +52,7 @@ DESCRIPTION:Next officer meeting.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-fel360406-20270124@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Knights of Columbus Regular Meeting
 DTSTART;TZID=America/New_York:20270124T150000
 DTEND;TZID=America/New_York:20270124T160000
@@ -78,23 +64,8 @@ DESCRIPTION:Next regular meeting.\nEnd time not printed\, so it is set to
  efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-17-adof66bd9-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration and Benediction at St. Catherine of Siena
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ronceverte\, W
- V
-DESCRIPTION:Before New Year's Eve Vigil Mass.\nStart time worked out from
-  the Mass time printed.\nEnd time not printed\, so it is set to 1 hour.\
- nSource: St. Charles Borromeo family bulletin\, Dec 27\, 2026\, page 3. 
- http://stcharlesborromeowv.org/download/bulletin-12-27-26/?wpdmdl=563&re
- fresh=6b2d8b923bd431798146962\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-17-lit8ffaf2-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:First Friday Devotions at St. Charles Borromeo
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -107,7 +78,7 @@ DESCRIPTION:Follows 8:30am Mass.\nNo time printed.\nSource: St. Charles B
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-lit602798-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Epiphany Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -121,7 +92,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-lit9788b3-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Epiphany Mass at St. Catherine of Siena
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T120000
@@ -135,11 +106,11 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-feldc24a2-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:That Man Is You at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270109T091500
 DTEND;TZID=America/New_York:20270109T101500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 EXDATE;TZID=America/New_York:20261226T091500
 EXDATE;TZID=America/New_York:20270102T091500
 LOCATION:Parish Hall\, St. Charles Borromeo\, St. Charles Borromeo\, Whit
@@ -152,7 +123,7 @@ DESCRIPTION:No meeting Dec 26 or Jan 2\; resumes Jan 9 2027.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-con19129b-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
@@ -168,7 +139,7 @@ DESCRIPTION:Before Saturday anticipated Mass.\nStart time worked out from
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-con772fae-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270103T083000
 DTEND;TZID=America/New_York:20270103T090000
@@ -184,7 +155,7 @@ DESCRIPTION:Before 9:00am Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-con48c49b-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Catherine of Siena
 DTSTART;TZID=America/New_York:20270103T121500
 DTEND;TZID=America/New_York:20270103T124500

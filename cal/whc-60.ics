@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-60-lit03ee12-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Our Lady of the Hills
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -38,28 +38,42 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-60-concca2ee-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Our Lady of the Hills
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T171500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:Our Lady of the Hills\, Our Lady of the Hills\, Elkview\, WV
-DESCRIPTION:Weekly confession\, Tuesdays.\nSource: Our Lady of the Hills 
- family bulletin\, Dec 27\, 2026\, page 1. https://ourladyofthehills.com/
- download/bulletin-december-27-2026/?wpdmdl=2344&refresh=6b2d76bad1973179
- 8141626\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Regular Tuesday confession.\nSource: Our Lady of the Hills fa
+ mily bulletin\, Jan 3\, 2027\, page 1. https://ourladyofthehills.com/dow
+ nload/bulletin-january-3-2027/?wpdmdl=2373&refresh=6b376efc4485717987950
+ 04\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-60-adoaf26b5-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Our Lady of the Hills
 DTSTART;TZID=America/New_York:20270105T163000
 DTEND;TZID=America/New_York:20270105T173000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270331T045959Z
 LOCATION:Our Lady of the Hills\, Our Lady of the Hills\, Elkview\, WV
-DESCRIPTION:First Tuesday of each month.\nSource: Our Lady of the Hills f
- amily bulletin\, Dec 27\, 2026\, page 1. https://ourladyofthehills.com/d
- ownload/bulletin-december-27-2026/?wpdmdl=2344&refresh=6b2d76bad19731798
- 141626\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:First Tuesday adoration\; Jan 5 listed.\nSource: Our Lady of 
+ the Hills family bulletin\, Jan 3\, 2027\, page 1. https://ourladyoftheh
+ ills.com/download/bulletin-january-3-2027/?wpdmdl=2373&refresh=6b376efc4
+ 48571798795004\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-60-lit3c3303-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Mass at Our Lady of the Hills
+DTSTART;TZID=America/New_York:20270105T173000
+DTEND;TZID=America/New_York:20270105T183000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270331T045959Z
+LOCATION:Our Lady of the Hills\, Our Lady of the Hills\, Elkview\, WV
+DESCRIPTION:1st Tue only.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Our Lady of the Hills family bulletin\, Jan 3\, 2027. https://
+ ourladyofthehills.com/download/bulletin-january-3-2027/?wpdmdl=2373&refr
+ esh=6b376efc448571798795004\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 END:VCALENDAR

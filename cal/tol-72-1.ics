@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-72-lit1f694e-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Michael
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-LOCATION:St. Michael\, St. Michael\, Gibsonburg\, OH
-DESCRIPTION:Octave Day of the Nativity.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Mary and St. Michael family bulletin\, Dec 2
- 7\, 2026\, page 1. https://files.ecatholic.com/20209/bulletins/20261227.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-72-eved3a392-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Epiphany Carols\, Chanting\, and Cheer
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T160000
@@ -49,7 +37,7 @@ DESCRIPTION:Carol singalong\; Solemn Vespers at 4 PM.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-eve34500d-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Faith Formation Class at St. Michael
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -61,7 +49,7 @@ DESCRIPTION:Wednesday class.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-dea6744be-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:RSVP Deadline\, Sisters of Mercy Retreat
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -73,7 +61,7 @@ DESCRIPTION:Contact vocation@almamercy.org.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-fel9e9e0e-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:First Monthly Potluck at St. Michael
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -85,7 +73,7 @@ DESCRIPTION:After 11:00 Mass\; bring a dish to share.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-eve1feb37-20270115@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Monthly Raffle Drawing at St. Michael
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -97,7 +85,7 @@ DESCRIPTION:$200 prize\; tickets $20 or 3 for $50.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-evea3aaa0-20270115@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Come and See Retreat\, Religious Sisters of Mercy
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -109,7 +97,7 @@ DESCRIPTION:Through Jan 17\; women's retreat.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-eve76de7e-20270117@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Baptism Preparation Class at St. Michael
 DTSTART;TZID=America/New_York:20270117T123000
 DTEND;TZID=America/New_York:20270117T133000
@@ -122,7 +110,7 @@ DESCRIPTION:Parents and godparents required.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-eve423ad2-20270215@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Monthly Raffle Drawing at St. Michael
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
@@ -134,7 +122,7 @@ DESCRIPTION:$200 prize\; tickets $20 or 3 for $50.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-eve1124f1-20270219@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Church Directory Photos at St. Michael
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -146,11 +134,11 @@ DESCRIPTION:Photos Feb 19-20 at St. Michael.\nNo time printed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-conb2cd7e-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Michael
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330
 LOCATION:St. Michael\, St. Michael\, Gibsonburg\, OH
 DESCRIPTION:After Tuesday Mass.\nNo time printed.\nSource: St. Mary and S
  t. Michael family bulletin\, Dec 27\, 2026\, page 3. https://files.ecath
@@ -159,11 +147,11 @@ DESCRIPTION:After Tuesday Mass.\nNo time printed.\nSource: St. Mary and S
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-conc31ce7-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Michael\, St. Michael\, Gibsonburg\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Mary and St. Michael family bulletin\, Dec 27\, 2026\, page 3. https:
@@ -172,11 +160,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-evedfd7b4-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Millions of Monicas Prayer Group at St. Michael
 DTSTART;TZID=America/New_York:20270105T174500
 DTEND;TZID=America/New_York:20270105T184500
-RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270331T045959Z
 LOCATION:St. Michael\, St. Michael\, Gibsonburg\, OH
 DESCRIPTION:Mothers praying for children.\nEnd time not printed\, so it i
  s set to 1 hour.\nSource: St. Mary and St. Michael family bulletin\, Dec
@@ -185,11 +173,11 @@ DESCRIPTION:Mothers praying for children.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-72-evea97263-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:OCIA at St. Michael
 DTSTART;TZID=America/New_York:20270103T123000
 DTEND;TZID=America/New_York:20270103T143000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:Parish Center\, St. Michael\, St. Michael\, Gibsonburg\, OH
 DESCRIPTION:Hosted in January\; food donations welcome.\nSource: St. Mary
   and St. Michael family bulletin\, Dec 27\, 2026\, page 3. https://files

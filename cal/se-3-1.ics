@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-3-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:A Knight to Remember St. Michael School Gala
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -38,7 +38,7 @@ DESCRIPTION:School gala\; register online or call school.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-eve41367e-20270206@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Fasching Dinner
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -51,7 +51,7 @@ DESCRIPTION:Dinner\; time and location not printed.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-lit33acdb-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Michael
 DTSTART;TZID=America/New_York:20270101T091500
 DTEND;TZID=America/New_York:20270101T101500
@@ -64,11 +64,11 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con41e2d6-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
 LOCATION:St. Michael\, 220 S High St\, Mt Orab\, OH 45154
 DESCRIPTION:Regular Monday confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Sacred Heart family bulletin\, Jan 3\, 2027\,
@@ -79,11 +79,11 @@ DESCRIPTION:Regular Monday confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con96c968-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20270106T113000
 DTEND;TZID=America/New_York:20270106T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Michael\, 220 S High St\, Mt Orab\, OH 45154
 DESCRIPTION:Regular Wednesday midday confession.\nEnd time not printed\, 
  so it is set to 30 minutes.\nSource: Sacred Heart family bulletin\, Jan 
@@ -94,11 +94,11 @@ DESCRIPTION:Regular Wednesday midday confession.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-fel63b039-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:N.A. Meeting at St. Michael
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Michael\, 220 S High St\, Mt Orab\, OH 45154
 DESCRIPTION:Weekly N.A. meeting.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: Sacred Heart family bulletin\, Jan 3\, 2027\, page 3. h
@@ -108,12 +108,12 @@ DESCRIPTION:Weekly N.A. meeting.\nEnd time not printed\, so it is set to
  u go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-3-fel5db1cc-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:SE-3-fel5db1cc-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:AA Meeting at St. Michael
-DTSTART;TZID=America/New_York:20261231T200000
-DTEND;TZID=America/New_York:20261231T210000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T200000
+DTEND;TZID=America/New_York:20270107T210000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:Hall\, St. Michael\, 220 S High St\, Mt Orab\, OH 45154
 DESCRIPTION:Weekly A.A. meeting.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: Sacred Heart family bulletin\, Jan 3\, 2027\, page 3. h

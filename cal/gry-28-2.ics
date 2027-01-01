@@ -24,53 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-28-litcd26fb-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
-DTSTART;TZID=America/Chicago:20261231T160000
-DTEND;TZID=America/Chicago:20261231T170000
-LOCATION:St. Mary\, St. Mary\, Otis\, IN
-DESCRIPTION:World Peace intention\; no 8:00am Mass this day.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: Sacred Heart family bulleti
- n\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.
- php?bulletin=b%2FEqS3AERFv8pZrrkdSXvnPutXZxON2ODeYNuU4QbyBHLvlUwz%2FwjYY
- UkrOVG%2BBfZur9M9v%2F4fYsCN5h5TMJ9SpM4ROXFtuR4GuAmtC5ayU%3D\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-28-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Catholic Service Appeal Payment Deadline
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Sacred Heart Family of Parishes
-DESCRIPTION:All CSA payments due before Dec 31\, 2026.\nNo time printed.\
- nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 4. https://
- bulletins.discovermass.com/download.php?bulletin=b%2FEqS3AERFv8pZrrkdSXv
- nPutXZxON2ODeYNuU4QbyBHLvlUwz%2FwjYYUkrOVG%2BBfZur9M9v%2F4fYsCN5h5TMJ9Sp
- M4ROXFtuR4GuAmtC5ayU%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-28-lite92bde-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:8:00 AM Mass Canceled at St. Mary
-DTSTART;TZID=America/Chicago:20261231T080000
-DTEND;TZID=America/Chicago:20261231T090000
-LOCATION:St. Mary\, St. Mary\, Otis\, IN
-DESCRIPTION:The bulletin says no Mass at this time.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 2
- 7\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bulle
- tin=b%2FEqS3AERFv8pZrrkdSXvnPutXZxON2ODeYNuU4QbyBHLvlUwz%2FwjYYUkrOVG%2B
- BfZur9M9v%2F4fYsCN5h5TMJ9SpM4ROXFtuR4GuAmtC5ayU%3D\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-28-conab27d1-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/Chicago:20270102T151500
 DTEND;TZID=America/Chicago:20270102T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T055959Z
 LOCATION:St. Mary\, St. Mary\, Otis\, IN
 DESCRIPTION:When priest is available or by appointment.\nSource: Sacred H
  eart family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discove
@@ -80,11 +39,11 @@ DESCRIPTION:When priest is available or by appointment.\nSource: Sacred H
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-eve35ec35-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Book Club/Bible Study at St. Mary
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330
 LOCATION:St. Mary Hall\, St. Mary\, St. Mary\, Otis\, IN
 DESCRIPTION:Tuesday mornings after the 8am Mass.\nNo time printed.\nSourc
  e: Sacred Heart family bulletin\, Dec 27\, 2026\, page 5. https://bullet
@@ -94,11 +53,11 @@ DESCRIPTION:Tuesday mornings after the 8am Mass.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-eve4580cf-20270119@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Bowls of Plenty
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270329
+RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270330
 LOCATION:Sacred Heart Family of Parishes
 DESCRIPTION:No meal January or February.\nNo time printed.\nSource: Sacre
  d Heart family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.disc
@@ -108,11 +67,11 @@ DESCRIPTION:No meal January or February.\nNo time printed.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-dea1537c7-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/Chicago:20270104T120000
 DTEND;TZID=America/Chicago:20270104T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T055959Z
 LOCATION:Sacred Heart Family of Parishes
 DESCRIPTION:Bulletin information due Monday noon.\nSource: Sacred Heart f
  amily bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.

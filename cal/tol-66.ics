@@ -24,42 +24,184 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-66-litbd9a2a-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at St. Martin de Porres
-DTSTART;TZID=America/New_York:20261231T173000
-DTEND;TZID=America/New_York:20261231T183000
+UID:TOL-66-eve190e54-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Vincent de Paul at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270104T090000
+DTEND;TZID=America/New_York:20270104T133000
 LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
-DESCRIPTION:Solemnity of Mary\, Holy Day of Obligation.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Martin de Porres family bull
- etin\, Dec 27\, 2026\, page 2. https://www.saintmartindeporres.com/bulle
- tins/2026-12-27\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Source: St. Martin de Porres family bulletin\, Jan 3\, 2027\,
+  page 4. https://www.saintmartindeporres.com/bulletins/2027-01-03\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-66-evecc825e-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:TOL-66-eveb3d95f-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Liturgy Committee at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270104T170000
+DTEND;TZID=America/New_York:20270104T180000
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ artin de Porres family bulletin\, Jan 3\, 2027\, page 4. https://www.sai
+ ntmartindeporres.com/bulletins/2027-01-03\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-eve8e94c0-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:CommunityCare Clinic at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270105T070000
+DTEND;TZID=America/New_York:20270105T090000
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:Source: St. Martin de Porres family bulletin\, Jan 3\, 2027\,
+  page 4. https://www.saintmartindeporres.com/bulletins/2027-01-03\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-eve3c70fa-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Vincent de Paul at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270105T090000
+DTEND;TZID=America/New_York:20270105T133000
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:Source: St. Martin de Porres family bulletin\, Jan 3\, 2027\,
+  page 4. https://www.saintmartindeporres.com/bulletins/2027-01-03\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-evebe8eed-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Evangelization Meeting at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T180000
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ artin de Porres family bulletin\, Jan 3\, 2027\, page 4. https://www.sai
+ ntmartindeporres.com/bulletins/2027-01-03\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-eveba21e6-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Vincent de Paul at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270106T090000
+DTEND;TZID=America/New_York:20270106T133000
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:Source: St. Martin de Porres family bulletin\, Jan 3\, 2027\,
+  page 4. https://www.saintmartindeporres.com/bulletins/2027-01-03\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-evee22c35-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Symphony Meeting at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270106T173000
+DTEND;TZID=America/New_York:20270106T183000
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ artin de Porres family bulletin\, Jan 3\, 2027\, page 4. https://www.sai
+ ntmartindeporres.com/bulletins/2027-01-03\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-eve14eff5-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Bible Study at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T190000
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ artin de Porres family bulletin\, Jan 3\, 2027\, page 4. https://www.sai
+ ntmartindeporres.com/bulletins/2027-01-03\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-litc688d5-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:OCIA Mass at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270109T160000
+DTEND;TZID=America/New_York:20270109T170000
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ artin de Porres family bulletin\, Jan 3\, 2027\, page 4. https://www.sai
+ ntmartindeporres.com/bulletins/2027-01-03\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-eve050ff1-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:RAS Meeting at St. Martin de Porres
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:After 10:30 am Mass.\nNo time printed.\nSource: St. Martin de
+  Porres family bulletin\, Jan 3\, 2027\, page 4. https://www.saintmartin
+ deporres.com/bulletins/2027-01-03\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-eved275eb-20270228@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:37Th Annual Toledo Symphony Concert at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270228T170000
+DTEND;TZID=America/New_York:20270228T180000
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:Echoes of Faith\, Freedom and Family\; tickets on sale.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: St. Martin de Porres
+  family bulletin\, Jan 3\, 2027\, page 3. https://www.saintmartindeporre
+ s.com/bulletins/2027-01-03\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-cone5397b-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270102T154500
+DTEND;TZID=America/New_York:20270102T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:15 minutes before 4:00 pm Mass.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Martin de Porres family bulletin\, J
+ an 3\, 2027\, page 1. https://www.saintmartindeporres.com/bulletins/2027
+ -01-03\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-con2347c7-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270103T101500
+DTEND;TZID=America/New_York:20270103T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:15 minutes before 10:30 am Mass.\nEnd time not printed\, so i
+ t is set to 30 minutes.\nSource: St. Martin de Porres family bulletin\, 
+ Jan 3\, 2027\, page 1. https://www.saintmartindeporres.com/bulletins/202
+ 7-01-03\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-litef18bb-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Rosary at St. Martin de Porres
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270131
 LOCATION:Conference Room\, St. Martin de Porres\, St. Martin de Porres\, 
  Toledo\, OH
-DESCRIPTION:Before 10:30 am Mass\; every Sunday in January.\nNo time prin
- ted.\nSource: St. Martin de Porres family bulletin\, Dec 27\, 2026\, pag
- e 3. https://www.saintmartindeporres.com/bulletins/2026-12-27\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:Before 10:30 am Mass\; Sundays in January\; Through Jan 31.\n
+ No time printed.\nSource: St. Martin de Porres family bulletin\, Jan 3\,
+  2027\, page 3. https://www.saintmartindeporres.com/bulletins/2027-01-03
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-66-con7408ad-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confession at St. Martin de Porres
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270329
+UID:TOL-66-dead8c1f5-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Bulletin Deadline at St. Martin de Porres
+DTSTART;TZID=America/New_York:20270105T090000
+DTEND;TZID=America/New_York:20270105T091500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
-DESCRIPTION:15 minutes before Mass.\nNo time printed.\nSource: St. Martin
-  de Porres family bulletin\, Dec 27\, 2026\, page 1. https://www.saintma
- rtindeporres.com/bulletins/2026-12-27\nUnofficial. Check the bulletin be
- fore you go.
+DESCRIPTION:Bulletin submissions by email.\nSource: St. Martin de Porres 
+ family bulletin\, Jan 3\, 2027\, page 1. https://www.saintmartindeporres
+ .com/bulletins/2027-01-03\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

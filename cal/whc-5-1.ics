@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-5-lit67e2af-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mass at St. Anthony
-DTSTART;TZID=America/New_York:20261231T183000
-DTEND;TZID=America/New_York:20261231T193000
-LOCATION:St. Anthony\, St. Anthony\, Ridgeley\, WV
-DESCRIPTION:St. Sylvester I\; Larry Wolfe intention.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: Annunciation of Our Lord family bul
- letin\, Jan 3\, 2027\, page 2. https://aoolsa.org/download/december-27-2
- 026/?wpdmdl=1260&refresh=6b2d76220d0fa1798141474\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-5-litcbed1d-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mass at St. Anthony
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -50,12 +37,12 @@ DESCRIPTION:Holy Day of Obligation\; Victor W. Ryan Jr.\nEnd time not pri
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-5-adof09af7-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:WHC-5-adof09af7-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Anthony
-DTSTART;TZID=America/New_York:20261231T173000
-DTEND;TZID=America/New_York:20261231T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T173000
+DTEND;TZID=America/New_York:20270107T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Ridgeley\, WV
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Annun
  ciation of Our Lord family bulletin\, Jan 3\, 2027\, page 1. https://aoo
@@ -63,12 +50,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Annun
  141474\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-5-con13c372-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:WHC-5-con13c372-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Anthony
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T181500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T181500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Ridgeley\, WV
 DESCRIPTION:Or by appointment.\nSource: Annunciation of Our Lord family b
  ulletin\, Jan 3\, 2027\, page 1. https://aoolsa.org/download/december-27

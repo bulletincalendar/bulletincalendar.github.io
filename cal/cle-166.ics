@@ -24,125 +24,176 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-166-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Anthony of Padua\, Lorain
-DESCRIPTION:Solemnity of Mary vigil.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Teresa of Avila family bulletin\, Dec 27\, 2026
- \, page 3. https://stteresasv.wpenginepowered.com/wp-content/uploads/202
- 6/12/Dec-25.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-166-lit940e8f-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at St. Teresa of Avila
-DTSTART;TZID=America/New_York:20261231T163000
-DTEND;TZID=America/New_York:20261231T173000
-LOCATION:St. Teresa of Avila\, St. Teresa of Avila\, Sheffield\, OH
-DESCRIPTION:Solemnity of Mary vigil.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Teresa of Avila family bulletin\, Dec 27\, 2026
- \, page 4. https://stteresasv.wpenginepowered.com/wp-content/uploads/202
- 6/12/Dec-25.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-166-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Day Mass
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Anthony of Padua\, Lorain
-DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Teresa of Avila family bulletin\, Dec 27\, 2026\, pag
- e 3. https://stteresasv.wpenginepowered.com/wp-content/uploads/2026/12/D
- ec-25.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-166-litce5384-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Day Mass at St. Teresa of Avila
+DTSTAMP:20270101T093541Z
+SUMMARY:Mary\, Mother of God Mass at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:St. Teresa of Avila\, St. Teresa of Avila\, Sheffield\, OH
-DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Teresa of Avila family bulletin\, Dec 27\, 2026\, pag
- e 4. https://stteresasv.wpenginepowered.com/wp-content/uploads/2026/12/D
- ec-25.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Happy New Year.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Teresa of Avila family bulletin\, Jan 3\, 2027\, page 4.
+  https://stteresasv.wpenginepowered.com/wp-content/uploads/2026/12/Jan-3
+ .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-166-lit8bbbcb-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Day Mass at St. Teresa of Avila
+DTSTAMP:20270101T093541Z
+SUMMARY:Mary\, Mother of God Mass at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Teresa of Avila\, St. Teresa of Avila\, Sheffield\, OH
-DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Teresa of Avila family bulletin\, Dec 27\, 2026\, pag
- e 4. https://stteresasv.wpenginepowered.com/wp-content/uploads/2026/12/D
- ec-25.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Happy New Year.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Teresa of Avila family bulletin\, Jan 3\, 2027\, page 4.
+  https://stteresasv.wpenginepowered.com/wp-content/uploads/2026/12/Jan-3
+ .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-166-evedb3d1e-20270117@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Ladies' Retreat: Eucharistic Adoration at St. Teresa of Avila
-DTSTART;TZID=America/New_York:20270117T120000
-DTEND;TZID=America/New_York:20270117T130000
+UID:CLE-166-lit607b76-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Anthony of Padua
+DESCRIPTION:Holy Day Mass at St. Anthony.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Teresa of Avila family bulletin\, Jan 3\, 
+ 2027\, page 7. https://stteresasv.wpenginepowered.com/wp-content/uploads
+ /2026/12/Jan-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-166-ado795bb3-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:13:00 at St. Teresa of Avila
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
 LOCATION:St. Teresa of Avila\, St. Teresa of Avila\, Sheffield\, OH
-DESCRIPTION:RSVP to parish office by Jan 11.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Teresa of Avila family bulletin\, Dec 2
- 7\, 2026\, page 6. https://stteresasv.wpenginepowered.com/wp-content/upl
- oads/2026/12/Dec-25.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Location not stated in bulletin.\nNo time printed.\nSource: S
+ t. Teresa of Avila family bulletin\, Jan 3\, 2027\, page 7. https://stte
+ resasv.wpenginepowered.com/wp-content/uploads/2026/12/Jan-3.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-166-eve41367e-20270206@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:CLE-166-eved2ca6d-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Bible Study at St. Teresa of Avila
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:St. Teresa of Avila\, St. Teresa of Avila\, Sheffield\, OH
+DESCRIPTION:Join us at 7 pm.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Teresa of Avila family bulletin\, Jan 3\, 2027\, page 6
+ . https://stteresasv.wpenginepowered.com/wp-content/uploads/2026/12/Jan-
+ 3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-166-eve5ae025-20270121@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Bible Study at St. Teresa of Avila
+DTSTART;TZID=America/New_York:20270121T190000
+DTEND;TZID=America/New_York:20270121T200000
+LOCATION:St. Teresa of Avila\, St. Teresa of Avila\, Sheffield\, OH
+DESCRIPTION:Join us at 7 pm.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Teresa of Avila family bulletin\, Jan 3\, 2027\, page 6
+ . https://stteresasv.wpenginepowered.com/wp-content/uploads/2026/12/Jan-
+ 3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-166-litbd3a60-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Altar & Rosary Society Monthly Mass at St. Teresa of Avila
+DTSTART;TZID=America/New_York:20270110T083000
+DTEND;TZID=America/New_York:20270110T093000
+LOCATION:St. Teresa of Avila\, St. Teresa of Avila\, Sheffield\, OH
+DESCRIPTION:Rosary at 8 am before Mass.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Teresa of Avila family bulletin\, Jan 3\, 20
+ 27\, page 6. https://stteresasv.wpenginepowered.com/wp-content/uploads/2
+ 026/12/Jan-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-166-dea8bb638-20270111@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Ladies' Retreat RSVP Deadline at St. Teresa of Avila
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+LOCATION:St. Teresa Parish Office\, St. Teresa of Avila\, St. Teresa of A
+ vila\, Sheffield\, OH
+DESCRIPTION:RSVP 440-934-4227 for Eucharistic Adoration retreat.\nNo time
+  printed.\nSource: St. Teresa of Avila family bulletin\, Jan 3\, 2027\, 
+ page 6. https://stteresasv.wpenginepowered.com/wp-content/uploads/2026/1
+ 2/Jan-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-166-lit656fe4-20270115@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic Renewal Ministries Traveling Healing Mass
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+LOCATION:St. Julie Billiart Parish
+DESCRIPTION:Healing prayer teams available after Mass.\nNo time printed.\
+ nSource: St. Teresa of Avila family bulletin\, Jan 3\, 2027\, page 6. ht
+ tps://stteresasv.wpenginepowered.com/wp-content/uploads/2026/12/Jan-3.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-166-eve13cd06-20270117@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:CCA Grief Support Group\, in Person
+DTSTART;TZID=America/New_York:20270117T150000
+DTEND;TZID=America/New_York:20270117T160000
+LOCATION:St. Teresa of Avila Family of Parishes
+DESCRIPTION:Monthly\, third Sunday\; no charge.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Teresa of Avila family bulletin\, Ja
+ n 3\, 2027\, page 6. https://stteresasv.wpenginepowered.com/wp-content/u
+ ploads/2026/12/Jan-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-166-eve025b8a-20270117@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:CCA Grief Support Group\, Virtual
+DTSTART;TZID=America/New_York:20270117T170000
+DTEND;TZID=America/New_York:20270117T180000
+LOCATION:St. Teresa of Avila Family of Parishes
+DESCRIPTION:Monthly\, third Sunday\; no charge.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Teresa of Avila family bulletin\, Ja
+ n 3\, 2027\, page 6. https://stteresasv.wpenginepowered.com/wp-content/u
+ ploads/2026/12/Jan-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-166-fel7d7a77-20270206@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Mardi Gras Dinner & Raffle
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-LOCATION:St. Anthony of Padua\, Lorain
-DESCRIPTION:Dinner and raffle after Mass.\nNo time printed.\nSource: St. 
- Teresa of Avila family bulletin\, Dec 27\, 2026\, page 7. https://sttere
- sasv.wpenginepowered.com/wp-content/uploads/2026/12/Dec-25.pdf\nUnoffici
- al. Check the bulletin before you go.
+LOCATION:St. Anthony of Padua
+DESCRIPTION:After Mass\; please join us.\nNo time printed.\nSource: St. T
+ eresa of Avila family bulletin\, Jan 3\, 2027\, page 7. https://stteresa
+ sv.wpenginepowered.com/wp-content/uploads/2026/12/Jan-3.pdf\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-166-adod3deda-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Teresa of Avila
-DTSTART;TZID=America/New_York:20270106T090000
-DTEND;TZID=America/New_York:20270106T130000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:St. Teresa of Avila\, St. Teresa of Avila\, Sheffield\, OH
-DESCRIPTION:Or by appointment.\nSource: St. Teresa of Avila family bullet
- in\, Dec 27\, 2026\, page 4. https://stteresasv.wpenginepowered.com/wp-c
- ontent/uploads/2026/12/Dec-25.pdf\nUnofficial. Check the bulletin before
-  you go.
+UID:CLE-166-evec616ab-20270113@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:The Chosen\, Season 4 Study
+DTSTART;TZID=America/New_York:20270113T183000
+DTEND;TZID=America/New_York:20270113T193000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Vincent de Paul Social Hall\, Elyria
+DESCRIPTION:Begins Jan 13\; 8 weeks\; hospitality provided.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Teresa of Avila family b
+ ulletin\, Jan 3\, 2027\, page 6. https://stteresasv.wpenginepowered.com/
+ wp-content/uploads/2026/12/Jan-3.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-166-con564d44-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confession at St. Teresa of Avila
-DTSTART;TZID=America/New_York:20270102T153000
-DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
-LOCATION:St. Teresa of Avila\, St. Teresa of Avila\, Sheffield\, OH
-DESCRIPTION:Source: St. Teresa of Avila family bulletin\, Dec 27\, 2026\,
-  page 4. https://stteresasv.wpenginepowered.com/wp-content/uploads/2026/
- 12/Dec-25.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-166-adoe41e2a-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration Chapel
-DTSTART;TZID=America/New_York:20261231T090000
-DTEND;TZID=America/New_York:20261231T140000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270330T045959Z
-LOCATION:St. Anthony of Padua Adoration Chapel
-DESCRIPTION:Open weekdays.\nSource: St. Teresa of Avila family bulletin\,
-  Dec 27\, 2026\, page 5. https://stteresasv.wpenginepowered.com/wp-conte
- nt/uploads/2026/12/Dec-25.pdf\nUnofficial. Check the bulletin before you
-  go.
+UID:CLE-166-eve60fc39-20270114@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:The Chosen\, Season 4 Study
+DTSTART;TZID=America/New_York:20270114T093000
+DTEND;TZID=America/New_York:20270114T103000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+LOCATION:St. Vincent de Paul Social Hall\, Elyria
+DESCRIPTION:Begins Jan 14\; 8 weeks\; hospitality provided.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Teresa of Avila family b
+ ulletin\, Jan 3\, 2027\, page 6. https://stteresasv.wpenginepowered.com/
+ wp-content/uploads/2026/12/Jan-3.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-26-lit7c75c9-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Francis of Assisi
-DTSTART;TZID=America/New_York:20261231T173000
-DTEND;TZID=America/New_York:20261231T183000
-LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Louisville\, KY
-DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Francis of Assisi family bulletin\, Dec 27\, 2026\,
-  page 3. https://container.parishesonline.com/bulletins/01/2060/20261227
- B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-26-eve06c24d-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Women's Bible Study at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -49,7 +37,7 @@ DESCRIPTION:Cancelled Jan 1.\nSource: St. Francis of Assisi family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-26-lit91469d-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -61,7 +49,7 @@ DESCRIPTION:New Year's Day\; Our Lady & St. John.\nSource: St. Francis of
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-26-lit1df7b3-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Epiphany Lessons & Carols at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -74,7 +62,7 @@ DESCRIPTION:Adult choirs\, Scripture readings\, carols.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-26-fel0e53d3-20270122@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Parish Trivia Night at St. Francis of Assisi
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -86,11 +74,11 @@ DESCRIPTION:Sponsored by Club 60\; open to all adults.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-26-con552251-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Louisville\, KY
 DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: St. Francis of Assisi family bulletin\, Dec
@@ -99,11 +87,11 @@ DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-26-cond5198d-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270106T161500
 DTEND;TZID=America/New_York:20270106T164500
-RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270331T045959Z
 EXDATE;TZID=America/New_York:20270101T161500
 LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Louisville\, KY
 DESCRIPTION:No confession Jan 1.\nEnd time not printed\, so it is set to 
@@ -112,12 +100,12 @@ DESCRIPTION:No confession Jan 1.\nEnd time not printed\, so it is set to
  1227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-26-adob09fc3-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:LOU-26-adob09fc3-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Francis of Assisi
-DTSTART;TZID=America/New_York:20261231T161500
-DTEND;TZID=America/New_York:20261231T171500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T161500
+DTEND;TZID=America/New_York:20270107T171500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Louisville\, KY
 DESCRIPTION:Regular Thursday adoration.\nEnd time not printed\, so it is 
  set to 1 hour.\nSource: St. Francis of Assisi family bulletin\, Dec 27\,
@@ -125,12 +113,12 @@ DESCRIPTION:Regular Thursday adoration.\nEnd time not printed\, so it is
  0261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-26-litf84c7d-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:LOU-26-litf84c7d-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Vespers at St. Francis of Assisi
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270331T045959Z
 LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Louisville\, KY
 DESCRIPTION:Regular evening prayer.\nEnd time not printed\, so it is set 
  to 1 hour.\nSource: St. Francis of Assisi family bulletin\, Dec 27\, 202
@@ -139,11 +127,11 @@ DESCRIPTION:Regular evening prayer.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-26-lite54075-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Evening Prayer at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270331T045959Z
 LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Louisville\, KY
 DESCRIPTION:Our Lady & St. John.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. Francis of Assisi family bulletin\, Dec 27\, 2026\,
@@ -152,11 +140,11 @@ DESCRIPTION:Our Lady & St. John.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-26-litb16403-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Evensong at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T160000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Louisville\, KY
 DESCRIPTION:Our Lady & St. John.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. Francis of Assisi family bulletin\, Dec 27\, 2026\,
@@ -165,11 +153,11 @@ DESCRIPTION:Our Lady & St. John.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-26-eve505efa-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Men's Basketball at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270103T193000
 DTEND;TZID=America/New_York:20270103T213000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:Gym\, St. Francis of Assisi\, St. Francis of Assisi\, Louisville
  \, KY
 DESCRIPTION:Regular Sunday session.\nSource: St. Francis of Assisi family
@@ -179,11 +167,11 @@ DESCRIPTION:Regular Sunday session.\nSource: St. Francis of Assisi family
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-26-evee9ec79-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Men's Bible Study at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270106T100000
 DTEND;TZID=America/New_York:20270106T110000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 EXDATE;TZID=America/New_York:20261230T100000
 LOCATION:Rectory\, St. Francis of Assisi\, St. Francis of Assisi\, Louisv
  ille\, KY

@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-58-lita996f9-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mass at St. Raphael
-DTSTART;TZID=America/New_York:20261231T120000
-DTEND;TZID=America/New_York:20261231T130000
-LOCATION:Church\, St. Raphael\, St. Raphael\, Louisville\, KY
-DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Raphael family bulletin\, Dec 27\, 2026\, page 2. h
- ttps://container.parishesonline.com/bulletins/01/1614/20261227B.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-58-lit291e89-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mass at St. Raphael
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -49,7 +37,7 @@ DESCRIPTION:Holy Day\, Mary Mother of God.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-58-eve2e180a-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:2027 Stewardship Campaign Begins Online at St. Raphael
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -61,7 +49,7 @@ DESCRIPTION:Check your email address\; update commitments.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-58-dea805867-20270111@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Food Tasting & Silent Auction Early-Bird Deadline at St. Raphael
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -73,11 +61,11 @@ DESCRIPTION:$70 early bird\; $80 from Jan 12.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-58-con1d2829-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Raphael
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:Church\, St. Raphael\, St. Raphael\, Louisville\, KY
 DESCRIPTION:Regular Saturday confession.\nSource: St. Raphael family bull
  etin\, Dec 27\, 2026\, page 1. https://container.parishesonline.com/bull
@@ -86,11 +74,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Raphael family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-58-ado558d39-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Raphael
 DTSTART;TZID=America/New_York:20270106T123000
 DTEND;TZID=America/New_York:20270106T143000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 EXDATE;TZID=America/New_York:20261230T123000
 LOCATION:Church\, St. Raphael\, St. Raphael\, Louisville\, KY
 DESCRIPTION:No adoration Dec 30\; resumes Jan 6.\nSource: St. Raphael fam
@@ -100,11 +88,11 @@ DESCRIPTION:No adoration Dec 30\; resumes Jan 6.\nSource: St. Raphael fam
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-58-ado390e13-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Raphael
 DTSTART;TZID=America/New_York:20270106T163000
 DTEND;TZID=America/New_York:20270106T183000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 EXDATE;TZID=America/New_York:20261230T163000
 LOCATION:Church\, St. Raphael\, St. Raphael\, Louisville\, KY
 DESCRIPTION:No adoration Dec 30\; resumes Jan 6.\nSource: St. Raphael fam
@@ -114,11 +102,11 @@ DESCRIPTION:No adoration Dec 30\; resumes Jan 6.\nSource: St. Raphael fam
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-58-eveff501f-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:SHE Season Two at St. Raphael
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
 LOCATION:St. Raphael\, St. Raphael\, Louisville\, KY
 DESCRIPTION:Starts January 2027\; registration open.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Raphael family bulletin\, Dec 2
@@ -127,11 +115,11 @@ DESCRIPTION:Starts January 2027\; registration open.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-58-eveeb96aa-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:SHE Season Two at St. Raphael
 DTSTART;TZID=America/New_York:20270106T123000
 DTEND;TZID=America/New_York:20270106T133000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Raphael\, St. Raphael\, Louisville\, KY
 DESCRIPTION:Starts January 2027\; registration open.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Raphael family bulletin\, Dec 2
@@ -140,11 +128,11 @@ DESCRIPTION:Starts January 2027\; registration open.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-58-eve4935e1-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:The Chosen Season 4 Small Group at St. Raphael
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330
 LOCATION:St. Raphael\, St. Raphael\, Louisville\, KY
 DESCRIPTION:Begins January\; sign up.\nNo time printed.\nSource: St. Raph
  ael family bulletin\, Dec 27\, 2026\, page 7. https://container.parishes

@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-19-lit47fde1-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:Mary\, Mother of God Vigil Mass at Regina Coeli
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:Regina Coeli\, Regina Coeli\, Alliance\, OH
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Catholic Community Serving Alliance\, Maximo and Seb
- ring family bulletin\, Dec 27\, 2026\, page 9. https://bulletins.discove
- rmass.com/download.php?bulletin=3DBMRju2EYMCiOXyM380HAz31vFy7twkDiFbM3KP
- fdvvxzyadiv0t1JviPJGSnMjsqnsIBzUTQ2HaL4%2BvWFb%2FOnwc4KMGKkK9zi6SE6XWrM%
- 3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-19-eve26f9da-20270105@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Respect Life Meeting at Regina Coeli
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T110000
@@ -54,7 +40,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Catho
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-eve0cad2a-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Parish Merger Town Hall Meeting at Regina Coeli
 DTSTART;TZID=America/New_York:20270110T150000
 DTEND;TZID=America/New_York:20270110T160000
@@ -69,7 +55,7 @@ DESCRIPTION:Plan to unite four parishes into one.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-eve3efd57-20270115@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Pasta Dinner and Magic Show at Regina Coeli
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T190000
@@ -83,7 +69,7 @@ DESCRIPTION:Supports Catholic Community School.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-eve97141d-20270130@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Chili Cook-Off at Regina Coeli
 DTSTART;TZID=America/New_York:20270130T180000
 DTEND;TZID=America/New_York:20270130T190000
@@ -94,19 +80,5 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Catho
  lletin=3DBMRju2EYMCiOXyM380HAz31vFy7twkDiFbM3KPfdvvxzyadiv0t1JviPJGSnMjs
  qnsIBzUTQ2HaL4%2BvWFb%2FOnwc4KMGKkK9zi6SE6XWrM%3D\nUnofficial. Check the
   bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-19-lit89ac0a-20261231@bulletin-to-calendar
-DTSTAMP:20261229T041905Z
-SUMMARY:8:30 AM Mass Canceled at Regina Coeli
-DTSTART;TZID=America/New_York:20261231T083000
-DTEND;TZID=America/New_York:20261231T093000
-LOCATION:Regina Coeli\, Regina Coeli\, Alliance\, OH
-DESCRIPTION:The bulletin says no Mass at this time.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Catholic Community Serving Alliance\
- , Maximo and Sebring family bulletin\, Dec 27\, 2026. https://bulletins.
- discovermass.com/download.php?bulletin=3DBMRju2EYMCiOXyM380HAz31vFy7twkD
- iFbM3KPfdvvxzyadiv0t1JviPJGSnMjsqnsIBzUTQ2HaL4%2BvWFb%2FOnwc4KMGKkK9zi6S
- E6XWrM%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

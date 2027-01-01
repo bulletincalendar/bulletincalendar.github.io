@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-8-litb58467-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Holy Day Vigil Mass at St. Benedict
-DTSTART;TZID=America/New_York:20261231T163000
-DTEND;TZID=America/New_York:20261231T173000
-LOCATION:St. Benedict\, St. Benedict\, Covington\, KY
-DESCRIPTION:Vigil for Solemnity of Mary\; no 8am Mass.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: St. Benedict family bulletin\, De
- c 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bu
- lletin=uEBvtWHqnz2l00IOC7eLbbabM9THwAVqUEOQW2ClRZ1JOMB5QaOlXvbmD3TaMDJ6l
- tQSLB6uBkFx4VZONQs5oOOgd6GyCkSYWxOCM1SI%2FLA%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-8-lit507afd-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Benedict
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -52,21 +38,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-8-dea711c7f-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:2026 Charitable Gifts Postmark Deadline at St. Benedict
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Benedict\, St. Benedict\, Covington\, KY
-DESCRIPTION:Gifts must be postmarked by 12/31.\nNo time printed.\nSource:
-  St. Benedict family bulletin\, Dec 27\, 2026\, page 3. https://bulletin
- s.discovermass.com/download.php?bulletin=uEBvtWHqnz2l00IOC7eLbbabM9THwAV
- qUEOQW2ClRZ1JOMB5QaOlXvbmD3TaMDJ6ltQSLB6uBkFx4VZONQs5oOOgd6GyCkSYWxOCM1S
- I%2FLA%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-8-felcf6000-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Holy Name Raffle & Party at St. Benedict
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
@@ -80,7 +53,7 @@ DESCRIPTION:Raffle at 8:00pm\; for ticket sellers and buyers.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-dea497fd0-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Stewardship Forms Due at St. Benedict
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -93,7 +66,7 @@ DESCRIPTION:Mailed reminder sent if not received.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-eved1b129-20270130@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Gaming Night Fundraiser at St. Benedict
 DTSTART;TZID=America/New_York:20270130T183000
 DTEND;TZID=America/New_York:20270130T233000
@@ -105,26 +78,12 @@ DESCRIPTION:18+ fundraiser for summer storm repairs.\nSource: St. Benedic
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-8-lit51b91e-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:8:00 AM Mass Canceled at St. Benedict
-DTSTART;TZID=America/New_York:20261231T080000
-DTEND;TZID=America/New_York:20261231T090000
-LOCATION:St. Benedict\, St. Benedict\, Covington\, KY
-DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: St. Benedict family bulleti
- n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
- php?bulletin=uEBvtWHqnz2l00IOC7eLbbabM9THwAVqUEOQW2ClRZ1JOMB5QaOlXvbmD3T
- aMDJ6ltQSLB6uBkFx4VZONQs5oOOgd6GyCkSYWxOCM1SI%2FLA%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-8-adoe16524-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Quiet Time in Church at St. Benedict
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330
 EXDATE;VALUE=DATE:20261224
 EXDATE;VALUE=DATE:20261231
 LOCATION:St. Benedict\, St. Benedict\, Covington\, KY
@@ -135,12 +94,12 @@ DESCRIPTION:Continues\; no adoration Dec 24 and 31.\nNo time printed.\nSo
  OCM1SI%2FLA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-8-ado5dd76b-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COV-8-ado5dd76b-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Benedict
-DTSTART;TZID=America/New_York:20261231T083000
-DTEND;TZID=America/New_York:20261231T153000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T083000
+DTEND;TZID=America/New_York:20270107T153000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 EXDATE;TZID=America/New_York:20261224T083000
 LOCATION:St. Benedict\, St. Benedict\, Covington\, KY
 DESCRIPTION:Not held Dec 24 per bulletin.\nSource: St. Benedict family bu
@@ -151,11 +110,11 @@ DESCRIPTION:Not held Dec 24 per bulletin.\nSource: St. Benedict family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-con839ce8-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Benedict
 DTSTART;TZID=America/New_York:20270102T154500
 DTEND;TZID=America/New_York:20270102T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Benedict\, St. Benedict\, Covington\, KY
 DESCRIPTION:Before Saturday Vigil Mass.\nStart time worked out from the M
  ass time printed.\nEnd time not printed\, so it is set to 30 minutes.\nS
@@ -166,11 +125,11 @@ DESCRIPTION:Before Saturday Vigil Mass.\nStart time worked out from the M
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-cond02497-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Benedict
 DTSTART;TZID=America/New_York:20270103T091500
 DTEND;TZID=America/New_York:20270103T094500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. Benedict\, St. Benedict\, Covington\, KY
 DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
   printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: S
@@ -180,12 +139,12 @@ DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
  2FLA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-8-dea163249-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COV-8-dea163249-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Bulletin Deadline at St. Benedict
-DTSTART;TZID=America/New_York:20261231T120000
-DTEND;TZID=America/New_York:20261231T121500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T120000
+DTEND;TZID=America/New_York:20270107T121500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Benedict\, St. Benedict\, Covington\, KY
 DESCRIPTION:Submit bulletin items by Thursday noon.\nSource: St. Benedict
   family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermas

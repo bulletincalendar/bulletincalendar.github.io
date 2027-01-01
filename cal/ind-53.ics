@@ -24,20 +24,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-53-lit2afca6-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:No Weekday Mass at St. Anne
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Anne\, St. Anne\, New Castle\, IN
-DESCRIPTION:No weekday Mass.\nNo time printed.\nSource: St. Anne family b
- ulletin\, Dec 27\, 2026\, page 2. https://www.sa-se.org/_files/ugd/9a5ef
- a_5969de9bca3b4c9a9c5b2d2292258770.pdf\nUnofficial. Check the bulletin b
- efore you go.
+UID:IND-53-dea321c3c-20270131@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Return Respect Life Baby Bottles at St. Anne
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Place Bottles on the Altar\, St. Anne\, St. Anne\, New Castle\, 
+ IN
+DESCRIPTION:Funds for Henry Co. Pregnancy Care Center\; checks payable to
+  center.\nNo time printed.\nSource: St. Anne family bulletin\, Jan 3\, 2
+ 027\, page 2. https://www.sa-se.org/_files/ugd/9a5efa_902f35d2ad104e61ab
+ fda4473b8c369d.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-53-lit6ce0fd-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:IND-53-lit0d3ba6-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -49,7 +50,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-53-litf5d688-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Anne
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -60,67 +61,66 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
  pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-53-eve0f6b47-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Saturday Lessons
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-LOCATION:St. Elizabeth Church
-DESCRIPTION:Beginning Jan 9\; with Bible & Beer for Men.\nNo time printed
- .\nSource: St. Anne family bulletin\, Dec 27\, 2026\, page 3. https://ww
- w.sa-se.org/_files/ugd/9a5efa_5969de9bca3b4c9a9c5b2d2292258770.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-53-con00a307-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Holy Hour and Confession
 DTSTART;TZID=America/New_York:20270105T163000
 DTEND;TZID=America/New_York:20270105T171500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
-LOCATION:St. Elizabeth Church
-DESCRIPTION:Also available by appointment.\nSource: St. Anne family bulle
- tin\, Dec 27\, 2026\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_59
- 69de9bca3b4c9a9c5b2d2292258770.pdf\nUnofficial. Check the bulletin befor
- e you go.
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:St. Elizabeth\, Cambridge City
+DESCRIPTION:Regular weekly time.\nSource: St. Anne family bulletin\, Jan 
+ 3\, 2027\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_902f35d2ad104
+ e61abfda4473b8c369d.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-53-con4f3001-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Holy Hour and Confession at St. Anne
 DTSTART;TZID=America/New_York:20270106T163000
 DTEND;TZID=America/New_York:20270106T171500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:St. Anne\, St. Anne\, New Castle\, IN
-DESCRIPTION:Also available by appointment.\nSource: St. Anne family bulle
- tin\, Dec 27\, 2026\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_59
- 69de9bca3b4c9a9c5b2d2292258770.pdf\nUnofficial. Check the bulletin befor
- e you go.
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Anne\, St. Anne\, St. Anne\, New Castle\, IN
+DESCRIPTION:Regular weekly time.\nSource: St. Anne family bulletin\, Jan 
+ 3\, 2027\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_902f35d2ad104
+ e61abfda4473b8c369d.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-53-con7d8b67-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:IND-53-ado8123c6-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Holy Hour and Confession at St. Anne
 DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T113000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330T045959Z
-LOCATION:St. Anne\, St. Anne\, New Castle\, IN
-DESCRIPTION:First Fridays\; Sacred Heart devotion.\nEnd time not printed\
- , so it is set to 30 minutes.\nSource: St. Anne family bulletin\, Dec 27
- \, 2026\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_5969de9bca3b4c
- 9a9c5b2d2292258770.pdf\nUnofficial. Check the bulletin before you go.
+DTEND;TZID=America/New_York:20270101T120000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+LOCATION:St. Anne\, St. Anne\, St. Anne\, New Castle\, IN
+DESCRIPTION:Sacred Heart devotion\; Mass follows at 12:00.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Anne family bulletin\, Ja
+ n 3\, 2027\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_902f35d2ad1
+ 04e61abfda4473b8c369d.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-53-litd03f63-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Holy Mass and Devotion at St. Anne
+DTSTAMP:20270101T093541Z
+SUMMARY:Holy Mass and Devotion to the Sacred Heart at St. Anne
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+LOCATION:St. Anne\, St. Anne\, St. Anne\, New Castle\, IN
+DESCRIPTION:Follows Confession and Holy Hour at 11:00.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Anne family bulletin\, Jan 3\
+ , 2027\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_902f35d2ad104e6
+ 1abfda4473b8c369d.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-53-con7d8b67-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Holy Hour and Confession at St. Anne
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T113000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
 LOCATION:St. Anne\, St. Anne\, New Castle\, IN
 DESCRIPTION:First Fridays\; Sacred Heart devotion.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: St. Anne family bulletin\, Dec 27\, 2
- 026\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_5969de9bca3b4c9a9c
- 5b2d2292258770.pdf\nUnofficial. Check the bulletin before you go.
+ , so it is set to 30 minutes.\nSource: St. Anne family bulletin\, Jan 3\
+ , 2027\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_902f35d2ad104e6
+ 1abfda4473b8c369d.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

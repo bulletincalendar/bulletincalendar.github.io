@@ -24,46 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-47-lit03b99b-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Solemnity of Mary\, Mother of God Vigil Mass (New Year's Eve) at 
- SS. Robert & William
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:SS. Robert & William\, SS. Robert & William\, Euclid\, OH
-DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: SS. Robert & William family bulletin\, Dec 27\, 2026\, page 4. h
- ttps://container.parishesonline.com/bulletins/14/1806/20261227B.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-47-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Solemnity of Mary\, Mother of God Vigil Mass (New Year's Eve)
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. John of the Cross\, 140 Richmond Road\, Euclid
-DESCRIPTION:Vigil Mass at St. John of the Cross.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: SS. Robert & William family bulletin\, 
- Dec 27\, 2026\, page 4. https://container.parishesonline.com/bulletins/1
- 4/1806/20261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-47-lit84b246-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:8:30 AM Mass Canceled at SS. Robert & William
-DTSTART;TZID=America/New_York:20261231T083000
-DTEND;TZID=America/New_York:20261231T093000
-LOCATION:SS. Robert & William\, SS. Robert & William\, Euclid\, OH
-DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
- \nEnd time not printed\, so it is set to 1 hour.\nSource: SS. Robert & W
- illiam family bulletin\, Dec 27\, 2026\, page 4. https://container.paris
- hesonline.com/bulletins/14/1806/20261227B.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-47-lit8aa581-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass (New Year's Day) at SS. Ro
  bert & William
 DTSTART;TZID=America/New_York:20270101T100000
@@ -76,7 +38,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass (New Year's Day)
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -88,7 +50,7 @@ DESCRIPTION:Holy day Mass at St. John of the Cross.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-litaceff2-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:11:30 AM Mass Canceled at SS. Robert & William
 DTSTART;TZID=America/New_York:20270101T113000
 DTEND;TZID=America/New_York:20270101T123000
@@ -101,7 +63,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eve5f071b-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Nurturing the Catholic Marriage Covenant: Recommitting to the Fai
  th at SS. Robert & William
 DTSTART;TZID=America/New_York:20270107T180000
@@ -115,7 +77,7 @@ DESCRIPTION:Series for engaged and married couples.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eve61ca98-20270121@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Nurturing the Catholic Marriage Covenant: Communication & Conflic
  t Management at SS. Robert & William
 DTSTART;TZID=America/New_York:20270121T180000
@@ -129,7 +91,7 @@ DESCRIPTION:Series for engaged and married couples.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eved17d34-20270129@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Retrouvaille Program
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -141,7 +103,7 @@ DESCRIPTION:Jan 29-31\, 2027\; call 216.509.0301.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eve13cd06-20270117@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Catholic Cemeteries Grief Support Group (in Person)
 DTSTART;TZID=America/New_York:20270117T150000
 DTEND;TZID=America/New_York:20270117T160000
@@ -154,7 +116,7 @@ DESCRIPTION:Third Sunday monthly\; free\; call Suzi Richter 216-930-4866.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eve025b8a-20270117@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Catholic Cemeteries Grief Support Group (Virtual)
 DTSTART;TZID=America/New_York:20270117T170000
 DTEND;TZID=America/New_York:20270117T180000
@@ -167,11 +129,11 @@ DESCRIPTION:Third Sunday monthly\; free\; call Suzi Richter 216-930-4866.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eve7f1a3a-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Loaves and Fishes Food Pantry Walk-Ins
 DTSTART;TZID=America/New_York:20270105T173000
 DTEND;TZID=America/New_York:20270105T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:SS. Robert & William Family of Parishes
 DESCRIPTION:Residents of Euclid\, Richmond Heights\, Willoughby Hills.\nS
  ource: SS. Robert & William family bulletin\, Dec 27\, 2026\, page 4. ht
@@ -179,12 +141,12 @@ DESCRIPTION:Residents of Euclid\, Richmond Heights\, Willoughby Hills.\nS
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-47-eve864467-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:CLE-47-eve864467-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Loaves and Fishes Food Pantry Walk-Ins
-DTSTART;TZID=America/New_York:20261231T120000
-DTEND;TZID=America/New_York:20261231T140000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T120000
+DTEND;TZID=America/New_York:20270107T140000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:SS. Robert & William Family of Parishes
 DESCRIPTION:Residents of Euclid\, Richmond Heights\, Willoughby Hills.\nS
  ource: SS. Robert & William family bulletin\, Dec 27\, 2026\, page 4. ht
@@ -193,11 +155,11 @@ DESCRIPTION:Residents of Euclid\, Richmond Heights\, Willoughby Hills.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eveb6a090-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Loaves and Fishes Food Pantry Walk-Ins
 DTSTART;TZID=America/New_York:20270102T120000
 DTEND;TZID=America/New_York:20270102T140000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:SS. Robert & William Family of Parishes
 DESCRIPTION:Residents of Euclid\, Richmond Heights\, Willoughby Hills.\nS
  ource: SS. Robert & William family bulletin\, Dec 27\, 2026\, page 4. ht
@@ -205,12 +167,12 @@ DESCRIPTION:Residents of Euclid\, Richmond Heights\, Willoughby Hills.\nS
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-47-eved02f97-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:CLE-47-eved02f97-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Community Meal
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T170000
+DTEND;TZID=America/New_York:20270107T180000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:SS. Robert & William Family of Parishes
 DESCRIPTION:Free hot meals for SRW and SJC.\nEnd time not printed\, so it
   is set to 1 hour.\nSource: SS. Robert & William family bulletin\, Dec 2
@@ -219,11 +181,11 @@ DESCRIPTION:Free hot meals for SRW and SJC.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-con08e38e-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at SS. Robert & William
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:SS. Robert & William\, SS. Robert & William\, Euclid\, OH
 DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: SS. Robert & William family bulletin\, Dec 

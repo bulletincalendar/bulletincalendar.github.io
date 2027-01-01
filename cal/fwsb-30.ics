@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-30-lit5f2460-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Vigil\, Solemnity of Mary\, Mother of God at St. Dominic
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Dominic\, St. Dominic\, Bremen\, IN
-DESCRIPTION:St. Dominic parishioners.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Dominic family bulletin\, Dec 27\, 2026\, page
-  2. https://files.ecatholic.com/38260/bulletins/20261227.pdf\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-30-litae4645-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:7:30 AM Mass Canceled at St. Dominic
-DTSTART;TZID=America/New_York:20261231T073000
-DTEND;TZID=America/New_York:20261231T083000
-LOCATION:St. Dominic\, St. Dominic\, Bremen\, IN
-DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
- \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Dominic fa
- mily bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/3826
- 0/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-30-litcef5b3-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass (English) at St. Dominic
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -61,7 +37,7 @@ DESCRIPTION:Obligatory holy day\; repose of June Brioli.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-lita1bf4f-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Misa\, Solemnidad de Santa María\, Madre de Dios (Español) at St.
   Dominic
 DTSTART;TZID=America/New_York:20270101T110000
@@ -74,7 +50,7 @@ DESCRIPTION:Obligatory holy day\; Spanish Mass.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-litf5a7d5-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:7:30 AM Mass Canceled at St. Dominic
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T083000
@@ -86,7 +62,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-litac0831-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:5:30 PM Mass Canceled at St. Dominic
 DTSTART;TZID=America/New_York:20270101T173000
 DTEND;TZID=America/New_York:20270101T183000
@@ -98,7 +74,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-lit8fcc82-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Vigil\, Epiphany at St. Dominic
 DTSTART;TZID=America/New_York:20270102T170000
 DTEND;TZID=America/New_York:20270102T180000
@@ -110,7 +86,7 @@ DESCRIPTION:St. Dominic parishioners.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-lit675751-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Epiphany at St. Dominic
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T090000
@@ -122,7 +98,7 @@ DESCRIPTION:Repose of Joan Seach.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-lit814cac-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Epiphany at St. Dominic
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T103000
@@ -134,7 +110,7 @@ DESCRIPTION:Repose of Joan Seach by Patrick Davenport.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-lit9c3d0a-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Epiphany (en Español) at St. Dominic
 DTSTART;TZID=America/New_York:20270103T120000
 DTEND;TZID=America/New_York:20270103T130000
@@ -146,7 +122,7 @@ DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-fela48ffb-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Parish Breakfast at St. Dominic
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -158,7 +134,7 @@ DESCRIPTION:After morning Masses\; no catechism until Jan 10.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-lita07bc4-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:No Mass\, St. Elizabeth Ann Seton at St. Dominic
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -170,7 +146,7 @@ DESCRIPTION:No Mass on this feast.\nNo time printed.\nSource: St. Dominic
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-eve9254c9-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Altar & Rosary Society Informational Gathering at St. Dominic
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -182,7 +158,7 @@ DESCRIPTION:Learn about Altar Rosary Society.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-evee965ff-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Lectura: La Práctica de la Presencia de Dios\, Sesión I at St. Do
  minic
 DTSTART;TZID=America/New_York:20270105T170000
@@ -194,7 +170,7 @@ DESCRIPTION:Session 1 of 3\; read introduction.\nSource: St. Dominic fami
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-evef9b4e0-20270115@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Formación en Salud Mental y Fe at St. Dominic
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T190000
@@ -206,7 +182,7 @@ DESCRIPTION:Talk with Dr. Alejandro Corona Espinosa\; all invited.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-eve7d97ad-20270202@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Lectura: La Práctica de la Presencia de Dios\, Sesión II at St. D
  ominic
 DTSTART;TZID=America/New_York:20270202T170000
@@ -218,11 +194,11 @@ DESCRIPTION:Session 2 of 3\; read Part I.\nSource: St. Dominic family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-con8b147d-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Dominic
 DTSTART;TZID=America/New_York:20270105T070000
 DTEND;TZID=America/New_York:20270105T072500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, IN
 DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
   https://files.ecatholic.com/38260/bulletins/20261227.pdf\nUnofficial. C
@@ -230,11 +206,11 @@ DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-con76df68-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Dominic
 DTSTART;TZID=America/New_York:20270105T184500
 DTEND;TZID=America/New_York:20270105T191500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, IN
 DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
   https://files.ecatholic.com/38260/bulletins/20261227.pdf\nUnofficial. C
@@ -242,23 +218,23 @@ DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-con375e68-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Dominic
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T172500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, IN
 DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
   https://files.ecatholic.com/38260/bulletins/20261227.pdf\nUnofficial. C
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-30-cond5ccfc-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:FWSB-30-cond5ccfc-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Dominic
-DTSTART;TZID=America/New_York:20261231T070000
-DTEND;TZID=America/New_York:20261231T072500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T070000
+DTEND;TZID=America/New_York:20270107T072500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, IN
 DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
   https://files.ecatholic.com/38260/bulletins/20261227.pdf\nUnofficial. C
@@ -266,11 +242,11 @@ DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-con4f2185-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Dominic
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T072500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, IN
 DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
   https://files.ecatholic.com/38260/bulletins/20261227.pdf\nUnofficial. C
@@ -278,11 +254,11 @@ DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-cond8dd56-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Dominic
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, IN
 DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
   https://files.ecatholic.com/38260/bulletins/20261227.pdf\nUnofficial. C
@@ -290,11 +266,11 @@ DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-adoe57669-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoración (Español) at St. Dominic
 DTSTART;TZID=America/New_York:20270105T184500
 DTEND;TZID=America/New_York:20270105T191500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, IN
 DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
   https://files.ecatholic.com/38260/bulletins/20261227.pdf\nUnofficial. C
@@ -302,11 +278,11 @@ DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-adoe5c075-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Dominic
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, IN
 DESCRIPTION:Follows 5:30 PM Mass.\nSource: St. Dominic family bulletin\, 
  Dec 27\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/2026
@@ -314,11 +290,11 @@ DESCRIPTION:Follows 5:30 PM Mass.\nSource: St. Dominic family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-adoa1da70-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Dominic
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T173000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
 LOCATION:St. Dominic\, St. Dominic\, Bremen\, IN
 DESCRIPTION:First Friday exposition.\nSource: St. Dominic family bulletin
  \, Dec 27\, 2026\, page 1. https://files.ecatholic.com/38260/bulletins/2
@@ -326,7 +302,7 @@ DESCRIPTION:First Friday exposition.\nSource: St. Dominic family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-30-evecdb241-20270122@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Curso Para Parejas at St. Dominic
 DTSTART;TZID=America/New_York:20270122T183000
 DTEND;TZID=America/New_York:20270122T203000

@@ -24,32 +24,55 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-47-adodf59ab-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Divine Mercy Holy Hour at St. Christopher
-DTSTART;TZID=America/New_York:20261231T150000
-DTEND;TZID=America/New_York:20261231T160000
+UID:COL-47-lit0b6c13-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Zahurones Baptism at St. Christopher
+DTSTART;TZID=America/New_York:20270109T130000
+DTEND;TZID=America/New_York:20270109T140000
 LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
-DESCRIPTION:Christmas break weekday holy hour.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Christopher family bulletin\, Dec 27\
- , 2026\, page 2. https://files.ecatholic.com/2795/bulletins/20261227.pdf
- \nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Baptism.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Christopher family bulletin\, Jan 3\, 2027\, page 2. https://fi
+ les.ecatholic.com/2795/bulletins/20270103.pdf\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-47-lit51ff99-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Christopher
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
+UID:COL-47-you09acc3-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catechesis of the Good Shepherd/PSR at St. Christopher
+DTSTART;TZID=America/New_York:20270110T081500
+DTEND;TZID=America/New_York:20270110T094500
+LOCATION:Cafeteria/Basement\, St. Christopher\, St. Christopher\, Columbu
+ s (Grandview)\, OH
+DESCRIPTION:Religious formation session.\nSource: St. Christopher family 
+ bulletin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/2795/bulle
+ tins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-47-deace73fd-20270117@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Rescue Project Sign-Up Deadline at St. Christopher
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
-DESCRIPTION:No additional adoration or confession.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: St. Christopher family bulletin\, Dec
-  27\, 2026\, page 2. https://files.ecatholic.com/2795/bulletins/20261227
- .pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Spots are limited.\nNo time printed.\nSource: St. Christopher
+  family bulletin\, Jan 3\, 2027\, page 7. https://files.ecatholic.com/27
+ 95/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-47-eve094c75-20270227@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic Men's Conference
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+LOCATION:Ohio Ag Building\, Ohio Expo Center\, Columbus
+DESCRIPTION:Mass with Bishop\, reconciliation\, adoration\; register onli
+ ne.\nNo time printed.\nSource: St. Christopher family bulletin\, Jan 3\,
+  2027\, page 6. https://files.ecatholic.com/2795/bulletins/20270103.pdf\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-47-lit7801f7-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mass\, Holy Day of Obligation at St. Christopher
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -60,109 +83,67 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; office closed.\nEnd time
  ins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-47-deace1ca2-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:2026 Year-End Giving Deadline at St. Christopher
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
-DESCRIPTION:Donations must be received for 2026 tax year.\nNo time printe
- d.\nSource: St. Christopher family bulletin\, Dec 27\, 2026\, page 2. ht
- tps://files.ecatholic.com/2795/bulletins/20261227.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-47-ado5897be-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COL-47-adoba0774-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Christopher
 DTSTART;TZID=America/New_York:20270107T163000
 DTEND;TZID=America/New_York:20270107T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
-DESCRIPTION:Source: St. Christopher family bulletin\, Dec 27\, 2026\, pag
- e 2. https://files.ecatholic.com/2795/bulletins/20261227.pdf\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:Listed for Jan 7 only.\nSource: St. Christopher family bullet
+ in\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/2795/bulletins/2
+ 0270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-47-concb6fd1-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COL-47-con72b8a9-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Christopher
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
-DESCRIPTION:Source: St. Christopher family bulletin\, Dec 27\, 2026\, pag
- e 2. https://files.ecatholic.com/2795/bulletins/20261227.pdf\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:Listed for Jan 7 only.\nSource: St. Christopher family bullet
+ in\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/2795/bulletins/2
+ 0270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-47-eveafa931-20270124@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rescue Project at St. Christopher
+UID:COL-47-eve4938c8-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Divine Mercy Holy Hour at St. Christopher
+DTSTART;TZID=America/New_York:20270101T150000
+DTEND;TZID=America/New_York:20270101T160000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
+DESCRIPTION:Listed Jan 4-8 only\; 4:00 Mass follows.\nSource: St. Christo
+ pher family bulletin\, Jan 3\, 2027\, page 2. https://files.ecatholic.co
+ m/2795/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-47-fel8426c1-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic Men's Group (COR) at St. Christopher
+DTSTART;TZID=America/New_York:20270109T073000
+DTEND;TZID=America/New_York:20270109T090000
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270331T045959Z
+LOCATION:St. Christopher School Cafeteria\, St. Christopher\, St. Christo
+ pher\, Columbus (Grandview)\, OH
+DESCRIPTION:Jan 9 listed\; formation\, prayer\, fraternity\; Doug Taylor 
+ 614-315-5766.\nSource: St. Christopher family bulletin\, Jan 3\, 2027\, 
+ page 8. https://files.ecatholic.com/2795/bulletins/20270103.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-47-eve9de48b-20270124@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:The Rescue Project at St. Christopher
 DTSTART;TZID=America/New_York:20270124T191500
 DTEND;TZID=America/New_York:20270124T213000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270315T045959Z
 LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
-DESCRIPTION:Sunday evenings Jan 24 through Mar 14\; catered dinner\, vide
- o\, discussion.\nSource: St. Christopher family bulletin\, Dec 27\, 2026
- \, page 7. https://files.ecatholic.com/2795/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-47-deace73fd-20270117@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rescue Project Sign-Up Deadline at St. Christopher
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
-DESCRIPTION:Spots are limited.\nNo time printed.\nSource: St. Christopher
-  family bulletin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/2
- 795/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-47-evefebfbc-20270131@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rescue Project at St. Christopher
-DTSTART;TZID=America/New_York:20270131T191500
-DTEND;TZID=America/New_York:20270131T213000
-LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
-DESCRIPTION:Sunday evenings Jan 24 through Mar 14\; catered dinner\, vide
- o\, discussion.\nSource: St. Christopher family bulletin\, Dec 27\, 2026
- \, page 7. https://files.ecatholic.com/2795/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-47-eve2a0dc1-20270207@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rescue Project at St. Christopher
-DTSTART;TZID=America/New_York:20270207T191500
-DTEND;TZID=America/New_York:20270207T213000
-LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
-DESCRIPTION:Sunday evenings Jan 24 through Mar 14\; catered dinner\, vide
- o\, discussion.\nSource: St. Christopher family bulletin\, Dec 27\, 2026
- \, page 7. https://files.ecatholic.com/2795/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-47-eve2664cc-20270214@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rescue Project at St. Christopher
-DTSTART;TZID=America/New_York:20270214T191500
-DTEND;TZID=America/New_York:20270214T213000
-LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
-DESCRIPTION:Sunday evenings Jan 24 through Mar 14\; catered dinner\, vide
- o\, discussion.\nSource: St. Christopher family bulletin\, Dec 27\, 2026
- \, page 7. https://files.ecatholic.com/2795/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-47-evef3fb59-20270221@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rescue Project at St. Christopher
-DTSTART;TZID=America/New_York:20270221T191500
-DTEND;TZID=America/New_York:20270221T213000
-LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
-DESCRIPTION:Sunday evenings Jan 24 through Mar 14\; catered dinner\, vide
- o\, discussion.\nSource: St. Christopher family bulletin\, Dec 27\, 2026
- \, page 7. https://files.ecatholic.com/2795/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Starting Jan 24\, through Mar 14\; catered dinner\, video\, d
+ iscussion.\nSource: St. Christopher family bulletin\, Jan 3\, 2027\, pag
+ e 7. https://files.ecatholic.com/2795/bulletins/20270103.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

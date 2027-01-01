@@ -24,20 +24,84 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-7-lit32f55f-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Elizabeth Ann Seton
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 4. 
- https://files.ecatholic.com/22409/bulletins/20261227.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+UID:SE-7-youbba30c-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Knights of Columbus Competition
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Mary Magdalene Family of Parishes
+DESCRIPTION:SASEAS students\, during gym class week of Jan 4.\nNo time pr
+ inted.\nSource: St. Mary Magdalene family bulletin\, Jan 3\, 2027\, page
+  5. https://files.ecatholic.com/22409/bulletins/20270103.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-fel77c024-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:White Elephant Sale at St. Elizabeth Ann Seton
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:School Building\, First Classroom on Left\, St. Elizabeth Ann Se
+ ton\, 5890 Buckwheat Rd\, Milford\, OH 45150
+DESCRIPTION:Tickets 10 for $1.00\; donations welcome.\nNo time printed.\n
+ Source: St. Mary Magdalene family bulletin\, Jan 3\, 2027\, page 6. http
+ s://files.ecatholic.com/22409/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-youbd56a9-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Knights of Columbus Competition at St. Elizabeth Ann Seton
+DTSTART;TZID=America/New_York:20270110T153000
+DTEND;TZID=America/New_York:20270110T163000
+LOCATION:Seton Gym\, St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milfor
+ d\, OH 45150
+DESCRIPTION:Ages 9-14 contestants not from school gym classes.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Mary Magdalene family
+  bulletin\, Jan 3\, 2027\, page 5. https://files.ecatholic.com/22409/bul
+ letins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-dea357645-20270115@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:RSVP Deadline\, Simply Seniors Chili Lunch
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+LOCATION:St. Mary Magdalene Family of Parishes
+DESCRIPTION:RSVP to Jan McRoberts or Sue Burroughs.\nNo time printed.\nSo
+ urce: St. Mary Magdalene family bulletin\, Jan 3\, 2027\, page 4. https:
+ //files.ecatholic.com/22409/bulletins/20270103.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-felb911b1-20270118@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Simply Seniors Chili Lunch at St. Elizabeth Ann Seton
+DTSTART;TZID=America/New_York:20270118T113000
+DTEND;TZID=America/New_York:20270118T123000
+LOCATION:Cafeteria\, St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milfor
+ d\, OH 45150
+DESCRIPTION:Chili lunch\; police chief talk on senior safety.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Mary Magdalene family 
+ bulletin\, Jan 3\, 2027\, page 4. https://files.ecatholic.com/22409/bull
+ etins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-eveaac683-20270130@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Family Unity Reflect Synod Event at St. Elizabeth Ann Seton
+DTSTART;TZID=America/New_York:20270130T090000
+DTEND;TZID=America/New_York:20270130T153000
+LOCATION:Cafeteria\, St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milfor
+ d\, OH 45150
+DESCRIPTION:Register by scanning code\; contact Jon Soellner.\nSource: St
+ . Mary Magdalene family bulletin\, Jan 3\, 2027\, page 6. https://files.
+ ecatholic.com/22409/bulletins/20270103.pdf\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-lit407449-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -48,94 +112,43 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-7-eveaac683-20270130@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Join Us for Our Reflect Synod Event at St. Elizabeth Ann Seton
-DTSTART;TZID=America/New_York:20270130T090000
-DTEND;TZID=America/New_York:20270130T153000
-LOCATION:Cafeteria\, St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milfor
- d\, OH 45150
-DESCRIPTION:Have a voice in parish future\; register by scanning.\nSource
- : St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 5. https://f
- iles.ecatholic.com/22409/bulletins/20261227.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-7-you888201-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Knights of Columbus Contest at St. Elizabeth Ann Seton
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-LOCATION:Gym Class\, St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milfor
- d\, OH 45150
-DESCRIPTION:Week of Jan 4\; ages 9-14\; during gym class.\nNo time printe
- d.\nSource: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 6.
-  https://files.ecatholic.com/22409/bulletins/20261227.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-7-youbd56a9-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Knights of Columbus Contest at St. Elizabeth Ann Seton
-DTSTART;TZID=America/New_York:20270110T153000
-DTEND;TZID=America/New_York:20270110T163000
-LOCATION:Seton Gym\, St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milfor
- d\, OH 45150
-DESCRIPTION:Other contestants\, ages 9-14.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 27\,
-  2026\, page 6. https://files.ecatholic.com/22409/bulletins/20261227.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-7-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:E6 Catholic Men's Conference
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-LOCATION:Lawrenceburg Event Center
-DESCRIPTION:With Mary as our guide\; new location.\nNo time printed.\nSou
- rce: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 7. https:
- //files.ecatholic.com/22409/bulletins/20261227.pdf\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-7-con733225-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
-DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is 
- set to 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 27\
- , 2026\, page 3. https://files.ecatholic.com/22409/bulletins/20261227.pd
+DESCRIPTION:Regular confession schedule.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Jan 3\
+ , 2027\, page 3. https://files.ecatholic.com/22409/bulletins/20270103.pd
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-ado07b6ba-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Elizabeth Ann Seton
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330
 LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
 DESCRIPTION:After 8:00 a.m. Mass until 1:00 p.m.\nNo time printed.\nSourc
- e: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 3. https://
- files.ecatholic.com/22409/bulletins/20261227.pdf\nUnofficial. Check the 
- bulletin before you go.
+ e: St. Mary Magdalene family bulletin\, Jan 3\, 2027\, page 3. https://f
+ iles.ecatholic.com/22409/bulletins/20270103.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-ado42f0e4-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
 LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
-DESCRIPTION:First Friday 6:00 p.m. to midnight\; Runs past midnight\, unt
- il 00:00 the next day.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 3. htt
- ps://files.ecatholic.com/22409/bulletins/20261227.pdf\nUnofficial. Check
-  the bulletin before you go.
+DESCRIPTION:First Friday\, 6:00 p.m. to midnight\; Runs past midnight\, u
+ ntil 00:00 the next day.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Mary Magdalene family bulletin\, Jan 3\, 2027\, page 3. ht
+ tps://files.ecatholic.com/22409/bulletins/20270103.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

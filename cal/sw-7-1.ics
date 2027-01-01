@@ -24,105 +24,159 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-7-litc8ef32-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Martin of Tours
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
+UID:SW-7-eve40ef1a-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Westside Catholic Men's Adult Group at St. Martin of Tours
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T203000
+LOCATION:St. Martin Rectory Meeting Room 1\, St. Martin of Tours\, 3720 S
+ t Martins Pl\, Cincinnati\, OH 45211
+DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Jan 3\, 2027\, 
+ page 7. https://files.ecatholic.com/34200/bulletins/20270103.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-eve365614-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Regional St. Vincent de Paul Spiritual Advisor Meeting
+DTSTART;TZID=America/New_York:20270106T110000
+DTEND;TZID=America/New_York:20270106T130000
+LOCATION:FMHE Small Conference Rm
+DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Jan 3\, 2027\, 
+ page 7. https://files.ecatholic.com/34200/bulletins/20270103.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-evef19007-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Bingo at St. Martin of Tours
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T220000
 LOCATION:St. Martin of Tours\, 3720 St Martins Pl\, Cincinnati\, OH 45211
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most 
- Holy Eucharist family bulletin\, Dec 27\, 2026\, page 4. https://files.e
- catholic.com/34200/bulletins/20261227.pdf\nUnofficial. Check the bulleti
- n before you go.
+DESCRIPTION:Fr. Mick Hall.\nSource: Most Holy Eucharist family bulletin\,
+  Jan 3\, 2027\, page 7. https://files.ecatholic.com/34200/bulletins/2027
+ 0103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-evef6a371-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:9 Days for Life Novena
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Through Jan 24.\nNo time printed.\nSource: Most Holy Eucharis
+ t family bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/3
+ 4200/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-fel20f2b9-20270118@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Tender Mercies Dinner
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 LOCATION:Most Holy Eucharist Family of Parishes
-DESCRIPTION:Captained by Lou and JoAnn Schapker family.\nNo time printed.
- \nSource: Most Holy Eucharist family bulletin\, Dec 27\, 2026\, page 9. 
- https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:Captained by Lou and JoAnn Schapker.\nNo time printed.\nSourc
+ e: Most Holy Eucharist family bulletin\, Jan 3\, 2027\, page 7. https://
+ files.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-eve80e4d0-20270211@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Reboot with Chris Stefanick
-DTSTART;TZID=America/New_York:20270211T190000
-DTEND;TZID=America/New_York:20270211T200000
-LOCATION:St. Ignatius Church\, Monfort Heights
-DESCRIPTION:Two-hour event\; tickets on sale now.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: Most Holy Eucharist family bulletin\, 
- Dec 27\, 2026\, page 10. https://files.ecatholic.com/34200/bulletins/202
- 61227.pdf\nUnofficial. Check the bulletin before you go.
+UID:SW-7-dea0ff3aa-20270118@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:ISPD School Planning Survey Deadline
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Paper copies in pews from Jan 4.\nNo time printed.\nSource: M
+ ost Holy Eucharist family bulletin\, Jan 3\, 2027\, page 9. https://file
+ s.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-evedbe15f-20270122@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Day of Prayer for the Legal Protection of Unborn Children
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Pray for protection of all human life.\nNo time printed.\nSou
+ rce: Most Holy Eucharist family bulletin\, Jan 3\, 2027\, page 3. https:
+ //files.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-eved1f691-20270123@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic Ministries Appeal Announcement Weekend
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Video/audio announcement\; Jan 23-24.\nNo time printed.\nSour
+ ce: Most Holy Eucharist family bulletin\, Jan 3\, 2027\, page 4. https:/
+ /files.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-eve77648d-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:A Biblical Walk Through the Mass (Hallow Challenge)
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Starts Jan 4 on parish Hallow page.\nNo time printed.\nSource
+ : Most Holy Eucharist family bulletin\, Jan 3\, 2027\, page 5. https://f
+ iles.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-you01b12b-20270212@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Westside Catholic Youth Retreat
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-LOCATION:West Harrison\, IN
-DESCRIPTION:Registration open\; Feb 12-14 high school retreat.\nNo time p
- rinted.\nSource: Most Holy Eucharist family bulletin\, Dec 27\, 2026\, p
- age 10. https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Year-End Giving Deadline
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
 LOCATION:Most Holy Eucharist Family of Parishes
-DESCRIPTION:Donations must be received by Dec 31 for 2026.\nNo time print
- ed.\nSource: Most Holy Eucharist family bulletin\, Dec 27\, 2026\, page 
- 7. https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnofficial.
-  Check the bulletin before you go.
+DESCRIPTION:Feb 12-14 in West Harrison\, IN.\nNo time printed.\nSource: M
+ ost Holy Eucharist family bulletin\, Jan 3\, 2027\, page 10. https://fil
+ es.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-eve61b19c-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rosary at St. Martin of Tours
-DTSTART;TZID=America/New_York:20270104T073000
-DTEND;TZID=America/New_York:20270104T083000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
-LOCATION:Church\, St. Martin of Tours\, 3720 St Martins Pl\, Cincinnati\,
-  OH 45211
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most 
- Holy Eucharist family bulletin\, Dec 27\, 2026\, page 3. https://files.e
- catholic.com/34200/bulletins/20261227.pdf\nUnofficial. Check the bulleti
- n before you go.
+UID:SW-7-conbfe9a3-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Martin of Tours
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T083000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+LOCATION:St. Martin of Tours\, 3720 St Martins Pl\, Cincinnati\, OH 45211
+DESCRIPTION:Listed Jan 3 and Jan 10.\nSource: Most Holy Eucharist family 
+ bulletin\, Jan 3\, 2027\, page 7. https://files.ecatholic.com/34200/bull
+ etins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-eve0c8a20-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Divine Mercy Chaplet at St. Martin of Tours
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270329
-LOCATION:Church\, St. Martin of Tours\, 3720 St Martins Pl\, Cincinnati\,
-  OH 45211
-DESCRIPTION:After 8:00 a.m. Mass.\nNo time printed.\nSource: Most Holy Eu
- charist family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholi
- c.com/34200/bulletins/20261227.pdf\nUnofficial. Check the bulletin befor
- e you go.
+UID:SW-7-con3f5917-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Martin of Tours
+DTSTART;TZID=America/New_York:20270104T071500
+DTEND;TZID=America/New_York:20270104T074500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+LOCATION:St. Martin of Tours\, 3720 St Martins Pl\, Cincinnati\, OH 45211
+DESCRIPTION:Listed Jan 4.\nSource: Most Holy Eucharist family bulletin\, 
+ Jan 3\, 2027\, page 7. https://files.ecatholic.com/34200/bulletins/20270
+ 103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-eve6df32c-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rosary at St. Martin of Tours
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270329
-LOCATION:Church\, St. Martin of Tours\, 3720 St Martins Pl\, Cincinnati\,
-  OH 45211
-DESCRIPTION:After 9:00 a.m. Mass.\nNo time printed.\nSource: Most Holy Eu
- charist family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholi
- c.com/34200/bulletins/20261227.pdf\nUnofficial. Check the bulletin befor
- e you go.
+UID:SW-7-fel380a34-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Breakfast at Tender Mercies at St. Martin of Tours
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270330
+LOCATION:Tender Mercies\, St. Martin of Tours\, 3720 St Martins Pl\, Cinc
+ innati\, OH 45211
+DESCRIPTION:Next visit Jan 9\; donate breakfast items.\nNo time printed.\
+ nSource: Most Holy Eucharist family bulletin\, Jan 3\, 2027\, page 7. ht
+ tps://files.ecatholic.com/34200/bulletins/20270103.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

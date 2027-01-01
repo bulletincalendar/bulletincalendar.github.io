@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-44-lit8dbc3f-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass (Spanish) at St. Mary\, Anderson
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, IN
-DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Mary\, Alexandria family bulletin\, Dec 27\, 2026\, page 3
- . https://files.ecatholic.com/17092/bulletins/20261227.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-44-lit382054-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary\, Anderson
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -48,87 +36,39 @@ DESCRIPTION:Intention: All Souls' Day intentions.\nEnd time not printed\,
  261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-44-lit9de68c-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Epiphany Mass at St. Mary\, Anderson
-DTSTART;TZID=America/New_York:20270103T073000
-DTEND;TZID=America/New_York:20270103T083000
-LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, IN
-DESCRIPTION:Intention: +Dennis Williamson.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Mary\, Alexandria family bulletin\, Dec 2
- 7\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261227.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-44-dea5f7498-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Deadline for 2026 Contributions
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-LOCATION:St. Mary\, Alexandria Family of Parishes
-DESCRIPTION:Must reach the parish office to count for 2026.\nNo time prin
- ted.\nSource: St. Mary\, Alexandria family bulletin\, Dec 27\, 2026\, pa
- ge 8. https://files.ecatholic.com/17092/bulletins/20261227.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-44-evebc3e17-20270118@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Knights of Columbus Council Meeting
-DTSTART;TZID=America/New_York:20270118T190000
-DTEND;TZID=America/New_York:20270118T200000
-LOCATION:Ambrosion Hall
-DESCRIPTION:Important council and assembly business.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. Mary\, Alexandria family bullet
- in\, Dec 27\, 2026\, page 8. https://files.ecatholic.com/17092/bulletins
- /20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-44-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:E6 Catholic Men's Conference
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-LOCATION:Lawrenceburg Event Center\, Lawrenceburg\, IN
-DESCRIPTION:Registration open.\nNo time printed.\nSource: St. Mary\, Alex
- andria family bulletin\, Dec 27\, 2026\, page 8. https://files.ecatholic
- .com/17092/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-44-con79f529-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:LAF-44-con79f529-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Mary\, Anderson
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T184500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T184500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, IN
-DESCRIPTION:Thursdays.\nSource: St. Mary\, Alexandria family bulletin\, D
- ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
- 227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Regular Thursday confessions.\nSource: St. Mary\, Alexandria 
+ family bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/170
+ 92/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-conae69dd-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Mary\, Anderson
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, IN
-DESCRIPTION:Saturdays.\nSource: St. Mary\, Alexandria family bulletin\, D
- ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
- 227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Regular Saturday confessions.\nSource: St. Mary\, Alexandria 
+ family bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/170
+ 92/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-44-adob4a944-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:LAF-44-adob4a944-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Mary\, Anderson
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T184500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T184500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, IN
-DESCRIPTION:Thursdays.\nSource: St. Mary\, Alexandria family bulletin\, D
- ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
- 227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Thursdays.\nSource: St. Mary\, Alexandria family bulletin\, J
+ an 3\, 2027\, page 3. https://files.ecatholic.com/17092/bulletins/202701
+ 03.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

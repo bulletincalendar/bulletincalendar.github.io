@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-22-lit7f1cbf-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Vigil Mass at St. Dominic Parish
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
-DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: St. Dominic Parish family bull
- etin\, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/downlo
- ad.php?bulletin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqa
- fZ9LykKWVYPuw38bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-22-litb09895-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mass at St. Dominic Parish
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -53,7 +39,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-22-lit304b3f-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mass at St. Dominic Parish
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -67,7 +53,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-22-lit6ff7d3-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Misa en Español at St. Dominic Parish
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -81,7 +67,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-22-you50bb4f-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:FOCUS SEEK Conference
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -95,7 +81,7 @@ DESCRIPTION:January 1-5\, 2027\; see seek.focus.org/mmd.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-22-litd17de8-20270124@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mass for Life
 DTSTART;TZID=America/New_York:20270124T103000
 DTEND;TZID=America/New_York:20270124T113000
@@ -109,11 +95,11 @@ DESCRIPTION:Bishop David J. Bonnar presides\; all welcome.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-22-adofe6840-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Dominic Parish
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T164500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
 DESCRIPTION:Benediction at 4:45 p.m.\nSource: St. Dominic Parish family b
  ulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/dow
@@ -123,11 +109,11 @@ DESCRIPTION:Benediction at 4:45 p.m.\nSource: St. Dominic Parish family b
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-22-ado81b476-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Family Adoration at St. Dominic Parish
 DTSTART;TZID=America/New_York:20270105T163000
 DTEND;TZID=America/New_York:20270105T164500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
 DESCRIPTION:Families with small children welcome.\nSource: St. Dominic Pa
  rish family bulletin\, Dec 20\, 2026\, page 8. https://bulletins.discove
@@ -137,11 +123,11 @@ DESCRIPTION:Families with small children welcome.\nSource: St. Dominic Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-22-adoa44dff-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Hora Santa at St. Dominic Parish
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
 DESCRIPTION:Short Spanish preaching\; confessions from 7:15.\nSource: St.
   Dominic Parish family bulletin\, Dec 20\, 2026\, page 8. https://bullet
@@ -151,11 +137,11 @@ DESCRIPTION:Short Spanish preaching\; confessions from 7:15.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-22-con83a9e0-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Dominic Parish
 DTSTART;TZID=America/New_York:20270105T192000
 DTEND;TZID=America/New_York:20270105T195000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
 DESCRIPTION:Tuesday confessions until done.\nEnd time not printed\, so it
   is set to 30 minutes.\nSource: St. Dominic Parish family bulletin\, Dec
@@ -166,11 +152,11 @@ DESCRIPTION:Tuesday confessions until done.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-22-con9ef032-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Dominic Parish
 DTSTART;TZID=America/New_York:20270101T111500
 DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270331T045959Z
 LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
 DESCRIPTION:Source: St. Dominic Parish family bulletin\, Dec 20\, 2026\, 
  page 2. https://bulletins.discovermass.com/download.php?bulletin=QCKMXOG
@@ -180,11 +166,11 @@ DESCRIPTION:Source: St. Dominic Parish family bulletin\, Dec 20\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-22-conbab01f-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Dominic Parish
 DTSTART;TZID=America/New_York:20270102T111500
 DTEND;TZID=America/New_York:20270102T120000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
 DESCRIPTION:Source: St. Dominic Parish family bulletin\, Dec 20\, 2026\, 
  page 2. https://bulletins.discovermass.com/download.php?bulletin=QCKMXOG
@@ -194,11 +180,11 @@ DESCRIPTION:Source: St. Dominic Parish family bulletin\, Dec 20\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-22-conb25108-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Dominic Parish
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
 DESCRIPTION:Source: St. Dominic Parish family bulletin\, Dec 20\, 2026\, 
  page 2. https://bulletins.discovermass.com/download.php?bulletin=QCKMXOG
@@ -208,11 +194,11 @@ DESCRIPTION:Source: St. Dominic Parish family bulletin\, Dec 20\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-22-con62f84b-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Dominic Parish
 DTSTART;TZID=America/New_York:20270103T120000
 DTEND;TZID=America/New_York:20270103T123000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
 DESCRIPTION:Spanish confessions not specified.\nSource: St. Dominic Paris
  h family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discoverma
@@ -221,12 +207,12 @@ DESCRIPTION:Spanish confessions not specified.\nSource: St. Dominic Paris
  D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-22-evebb8b56-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:YNG-22-evebb8b56-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:10 a.m. Choir Rehearsal at St. Dominic Parish
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T160000
+DTEND;TZID=America/New_York:20270107T170000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
 DESCRIPTION:Contact director Alec Ring for details.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: St. Dominic Parish family bulletin\,

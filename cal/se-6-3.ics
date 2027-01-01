@@ -24,8 +24,44 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:SE-6-eve4eb85f-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Mary Fish Fry Planning Meeting at St. Mary
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Fr. Lewis Center\, St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:Lasts one hour\; all interested welcome.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Stella Maris family bulletin\, Jan 
+ 3\, 2027\, page 8. https://files.ecatholic.com/30362/bulletins/20270103.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-dea6744be-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Bulletin Deadline
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:Stella Maris Family of Parishes
+DESCRIPTION:Submit to rwilliams@stellamarisfamily.org.\nNo time printed.\
+ nSource: Stella Maris family bulletin\, Jan 3\, 2027\, page 10. https://
+ files.ecatholic.com/30362/bulletins/20270103.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-eved93f55-20270206@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Stella Maris Men's Conference at St. Mary
+DTSTART;TZID=America/New_York:20270206T080000
+DTEND;TZID=America/New_York:20270206T150000
+LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:St. Joseph: The Protector\; doors open 7 am\; register online
+ .\nSource: Stella Maris family bulletin\, Jan 3\, 2027\, page 8. https:/
+ /files.ecatholic.com/30362/bulletins/20270103.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-6-lit6f4713-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -36,39 +72,27 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-6-eved93f55-20270206@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Stella Maris Men's Conference at St. Mary
-DTSTART;TZID=America/New_York:20270206T080000
-DTEND;TZID=America/New_York:20270206T150000
-LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
-DESCRIPTION:Fr. Wade Menezes speaks\; early registration recommended.\nSo
- urce: Stella Maris family bulletin\, Dec 27\, 2026\, page 8. https://fil
- es.ecatholic.com/30362/bulletins/20261227.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-6-con83f95c-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
-LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
-DESCRIPTION:Also available by appointment.\nSource: Stella Maris family b
- ulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/30362/bull
- etins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-6-ado6febd3-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:SE-6-ado6febd3-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Mary
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T190000
+DTSTART;TZID=America/New_York:20270107T170000
+DTEND;TZID=America/New_York:20270107T190000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270105T045959Z
 LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
-DESCRIPTION:Holiday break through Jan 4\, 2027.\nSource: Stella Maris fam
- ily bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/30362
- /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holiday break through Jan 4.\nSource: Stella Maris family bul
+ letin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/30362/bulleti
+ ns/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-con83f95c-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:Source: Stella Maris family bulletin\, Jan 3\, 2027\, page 2.
+  https://files.ecatholic.com/30362/bulletins/20270103.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

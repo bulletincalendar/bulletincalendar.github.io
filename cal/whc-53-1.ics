@@ -24,22 +24,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-53-lit29fb36-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart Mission
-DTSTART;TZID=America/New_York:20261231T173000
-DTEND;TZID=America/New_York:20261231T183000
+UID:WHC-53-lit518257-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:The Epiphany of the Lord at Sacred Heart Mission
+DTSTART;TZID=America/New_York:20270103T111500
+DTEND;TZID=America/New_York:20270103T121500
 LOCATION:Sacred Heart Mission\, Sacred Heart Mission\, Point Pleasant\, W
  V
-DESCRIPTION:Holy Day vigil\; intention: seeing Mary as a model.\nEnd time
-  not printed\, so it is set to 1 hour.\nSource: St. Matthew family bulle
- tin\, Dec 27\, 2026\, page 4. https://stmatthewswv.org/download/december
- -7th-2026-the-holy-family-of-jesus-mary-and-joseph-b/?wpdmdl=1297&refres
- h=6b2d76b6d17f61798141622\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day Mass\, solemnity of the Epiphany.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Matthew family bulletin\, Jan
+  3\, 2027\, page 4. https://stmatthewswv.org/download/january-3rd-2027-e
+ piphany-of-the-lord-b/?wpdmdl=1314&refresh=6b376efa4ee7f1798795002\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-53-litc3c1bc-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Sacred Heart Mission
 DTSTART;TZID=America/New_York:20270101T111500
 DTEND;TZID=America/New_York:20270101T121500
@@ -53,47 +53,47 @@ DESCRIPTION:Holy Day Mass\; req. for Charlie Towner.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-53-con29490d-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Sacred Heart Mission
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:Sacred Heart Mission\, Sacred Heart Mission\, Point Pleasant\, W
  V
 DESCRIPTION:Regular Wednesday confession.\nEnd time not printed\, so it i
- s set to 30 minutes.\nSource: St. Matthew family bulletin\, Dec 27\, 202
- 6\, page 3. https://stmatthewswv.org/download/december-7th-2026-the-holy
- -family-of-jesus-mary-and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d17f6179
- 8141622\nUnofficial. Check the bulletin before you go.
+ s set to 30 minutes.\nSource: St. Matthew family bulletin\, Jan 3\, 2027
+ \, page 3. https://stmatthewswv.org/download/january-3rd-2027-epiphany-o
+ f-the-lord-b/?wpdmdl=1314&refresh=6b376efa4ee7f1798795002\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-53-adoc342e6-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Sacred Heart Mission
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270331T045959Z
 LOCATION:Sacred Heart Mission\, Sacred Heart Mission\, Point Pleasant\, W
  V
-DESCRIPTION:First Wednesday of the month.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, 
- page 3. https://stmatthewswv.org/download/december-7th-2026-the-holy-fam
- ily-of-jesus-mary-and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d17f61798141
- 622\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Followed by Mass.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Matthew family bulletin\, Jan 3\, 2027\, page 3. https
+ ://stmatthewswv.org/download/january-3rd-2027-epiphany-of-the-lord-b/?wp
+ dmdl=1314&refresh=6b376efa4ee7f1798795002\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-53-you9b839a-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Youth Faith Formation at Sacred Heart Mission
-DTSTART;TZID=America/New_York:20270103T100000
-DTEND;TZID=America/New_York:20270103T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+UID:WHC-53-lit4121d1-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Mass at Sacred Heart Mission
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270331T045959Z
 LOCATION:Sacred Heart Mission\, Sacred Heart Mission\, Point Pleasant\, W
  V
-DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
- d.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, page 5. https:
- //stmatthewswv.org/download/december-7th-2026-the-holy-family-of-jesus-m
- ary-and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d17f61798141622\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:1st Wed only.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Matthew family bulletin\, Jan 3\, 2027. https://stmatthews
+ wv.org/download/january-3rd-2027-epiphany-of-the-lord-b/?wpdmdl=1314&ref
+ resh=6b376efa4ee7f1798795002\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 END:VCALENDAR

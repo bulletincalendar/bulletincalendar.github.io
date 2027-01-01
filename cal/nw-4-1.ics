@@ -24,8 +24,82 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:NW-4-cond31e2e-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. John
+DTSTART;TZID=America/New_York:20270107T084000
+DTEND;TZID=America/New_York:20270107T091000
+LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
+ oly Face of Jesus Parish family bulletin\, Jan 3\, 2027\, page 4. https:
+ //holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-1-3.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-evea15be3-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Chelsea Lukey Memorial Blood Drive
+DTSTART;TZID=America/New_York:20270105T123000
+DTEND;TZID=America/New_York:20270105T183000
+LOCATION:The Palazzo\, Botkins
+DESCRIPTION:Community Blood Center\; appointments preferred.\nSource: Hol
+ y Face of Jesus Parish family bulletin\, Jan 3\, 2027\, page 6. https://
+ holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-1-3.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-eve354cbd-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Christmas Decoration Tear Down
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Holy Face of Jesus Parish Family of Parishes
+DESCRIPTION:Help requested after Mass\; take a flower.\nNo time printed.\
+ nSource: Holy Face of Jesus Parish family bulletin\, Jan 3\, 2027\, page
+  5. https://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-J
+ esus-1-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-evef6a371-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Christ Renews His Parish Men's Retreat
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:Holy Face of Jesus Parish Family of Parishes
+DESCRIPTION:Jan 16–17 at St. Joseph Hall\; men 21+.\nNo time printed.\nSo
+ urce: Holy Face of Jesus Parish family bulletin\, Jan 3\, 2027\, page 5.
+  https://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesu
+ s-1-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-eve35dbce-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Ministry for Infertility or Pregnancy Loss
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:Holy Face of Jesus Parish Family of Parishes
+DESCRIPTION:First meeting in New Carlisle\; contact Christen and Sydney.\
+ nNo time printed.\nSource: Holy Face of Jesus Parish family bulletin\, J
+ an 3\, 2027\, page 9. https://holyfaceparish.org/wp-content/uploads/2026
+ /12/Holy-Face-of-Jesus-1-3.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-eve8b2ac2-20270213@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:A Date with Fr. Nate: A Celebration of Marriage
+DTSTART;TZID=America/New_York:20270213T183000
+DTEND;TZID=America/New_York:20270213T193000
+LOCATION:Holy Face of Jesus Parish Family of Parishes
+DESCRIPTION:Doors 6:30pm\; $85/couple.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Jan 3
+ \, 2027\, page 8. https://holyfaceparish.org/wp-content/uploads/2026/12/
+ Holy-Face-of-Jesus-1-3.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
 UID:NW-4-lite8a3c1-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. John
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -37,131 +111,85 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
  .
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-lit5a01a4-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:First Saturday Devotion at St. John
-DTSTART;TZID=America/New_York:20270102T073000
-DTEND;TZID=America/New_York:20270102T083000
-LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Face of Jesus Parish family bulletin\, Dec 27\, 2026\, page 4. https://h
- olyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-27.pd
- f\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-4-lita2fe68-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Divine Mercy Chaplet at St. John
-DTSTART;TZID=America/New_York:20270102T084000
-DTEND;TZID=America/New_York:20270102T094000
-LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Face of Jesus Parish family bulletin\, Dec 27\, 2026\, page 4. https://h
- olyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-27.pd
- f\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-4-evea15be3-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Chelsea Lukey Memorial Blood Drive
-DTSTART;TZID=America/New_York:20270105T123000
-DTEND;TZID=America/New_York:20270105T183000
-LOCATION:The Palazzo\, 309 S. Main St.\, Botkins
-DESCRIPTION:Appointments preferred\; walk-ins as space allows.\nSource: H
- oly Face of Jesus Parish family bulletin\, Dec 27\, 2026\, page 9. https
- ://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-2
- 7.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-4-evef6a371-20270116@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Pregnancy Loss and Infertility Small Group
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-LOCATION:New Carlisle
-DESCRIPTION:First meeting\; contact Christen and Sydney.\nNo time printed
- .\nSource: Holy Face of Jesus Parish family bulletin\, Dec 27\, 2026\, p
- age 8. https://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-o
- f-Jesus-12-27.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-4-eve8b2ac2-20270213@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:A Date with Fr. Nate: A Celebration of Marriage
-DTSTART;TZID=America/New_York:20270213T183000
-DTEND;TZID=America/New_York:20270213T193000
-LOCATION:The Palazzo\, 309 S. Main St.\, Botkins
-DESCRIPTION:$85/couple\; doors open 6:30pm.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, 
- Dec 27\, 2026\, page 8. https://holyfaceparish.org/wp-content/uploads/20
- 26/12/Holy-Face-of-Jesus-12-27.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-4-evec378d9-20270219@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Worldwide Marriage Encounter Weekend
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
-LOCATION:Holy Spirit Center\, Norwood\, OH
-DESCRIPTION:Feb 19–21\; apply early\, weekends fill quickly.\nNo time pri
- nted.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 27\, 2026
- \, page 7. https://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Fa
- ce-of-Jesus-12-27.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-4-conf5d9e6-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20270103T071500
 DTEND;TZID=America/New_York:20270103T074500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20270110T071500
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
-DESCRIPTION:Regular weekly confession.\nSource: Holy Face of Jesus Parish
-  family bulletin\, Dec 27\, 2026\, page 3. https://holyfaceparish.org/wp
- -content/uploads/2026/12/Holy-Face-of-Jesus-12-27.pdf\nUnofficial. Check
-  the bulletin before you go.
+DESCRIPTION:No confession Sun Jan 10.\nSource: Holy Face of Jesus Parish 
+ family bulletin\, Jan 3\, 2027\, page 3. https://holyfaceparish.org/wp-c
+ ontent/uploads/2026/12/Holy-Face-of-Jesus-1-3.pdf\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-con5f044f-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:NW-4-con5f044f-20270112@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. John
-DTSTART;TZID=America/New_York:20270105T170000
-DTEND;TZID=America/New_York:20270105T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270112T170000
+DTEND;TZID=America/New_York:20270112T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20270105T170000
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
-DESCRIPTION:Regular weekly confession.\nSource: Holy Face of Jesus Parish
-  family bulletin\, Dec 27\, 2026\, page 3. https://holyfaceparish.org/wp
- -content/uploads/2026/12/Holy-Face-of-Jesus-12-27.pdf\nUnofficial. Check
-  the bulletin before you go.
+DESCRIPTION:No confession Jan 5.\nSource: Holy Face of Jesus Parish famil
+ y bulletin\, Jan 3\, 2027\, page 3. https://holyfaceparish.org/wp-conten
+ t/uploads/2026/12/Holy-Face-of-Jesus-1-3.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-adoeba199-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:NW-4-ado852f28-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Holy Hour & Morning Prayer at St. John
-DTSTART;TZID=America/New_York:20261231T063000
-DTEND;TZID=America/New_York:20261231T073000
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE,TH,FR,SA;UNTIL=20270330T045959Z
-EXDATE;TZID=America/New_York:20270101T063000
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
-DESCRIPTION:Not held Jan 1\; Tue Dec 29 printed as 6:30 pm.\nEnd time not
-  printed\, so it is set to 1 hour.\nSource: Holy Face of Jesus Parish fa
- mily bulletin\, Dec 27\, 2026\, page 4. https://holyfaceparish.org/wp-co
- ntent/uploads/2026/12/Holy-Face-of-Jesus-12-27.pdf\nUnofficial. Check th
- e bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Face of Jesus Parish family bulletin\, Jan 3\, 2027\, page 4. https://ho
+ lyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-1-3.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-conddde59-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:NW-4-adof6a981-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Holy Hour & Morning Prayer at St. John
+DTSTART;TZID=America/New_York:20270101T063000
+DTEND;TZID=America/New_York:20270101T073000
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR,SA;UNTIL=20270331T045959Z
+LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Face of Jesus Parish family bulletin\, Jan 3\, 2027\, page 4. https://ho
+ lyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-1-3.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-felaa45c0-20270201@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Alpha Dinner and Conversation
+DTSTART;TZID=America/New_York:20270201T183000
+DTEND;TZID=America/New_York:20270201T193000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+LOCATION:Holy Face of Jesus Parish Family of Parishes
+DESCRIPTION:Starting Feb 1 at St. Joseph Hall\; register online.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: Holy Face of Jesus Pari
+ sh family bulletin\, Jan 3\, 2027\, page 6. https://holyfaceparish.org/w
+ p-content/uploads/2026/12/Holy-Face-of-Jesus-1-3.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-con2d4c17-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20270102T084000
 DTEND;TZID=America/New_York:20270102T091000
-RRULE:FREQ=WEEKLY;BYDAY=WE,SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
 DESCRIPTION:After daily Mass.\nStart time worked out from the Mass time p
  rinted.\nEnd time not printed\, so it is set to 30 minutes.\nSource: Hol
- y Face of Jesus Parish family bulletin\, Dec 27\, 2026\, page 3. https:/
- /holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-27.
- pdf\nUnofficial. Check the bulletin before you go.
+ y Face of Jesus Parish family bulletin\, Jan 3\, 2027\, page 4. https://
+ holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-1-3.pdf
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

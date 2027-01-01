@@ -24,21 +24,190 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-27-dea67dfa4-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Parish Office Closed at St. Colman of Cloyne
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+UID:COL-27-lit6de658-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Vigil of the Solemnity of the Epiphany at St. Colman of Cloyne
+DTSTART;TZID=America/New_York:20270102T170000
+DTEND;TZID=America/New_York:20270102T180000
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
-DESCRIPTION:Parish office closed for the day.\nNo time printed.\nSource: 
- St. Colman of Cloyne family bulletin\, Dec 27\, 2026\, page 2. https://f
- iles.ecatholic.com/11983/bulletins/20261227.pdf\nUnofficial. Check the b
- ulletin before you go.
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Colman of Cloyne family bulletin\, Jan 3\, 2027\, page 2. ht
+ tps://files.ecatholic.com/11983/bulletins/20270103.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-litfb2424-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Epiphany Mass at St. Colman of Cloyne
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
+ ouse\, OH
+DESCRIPTION:Pro populo\, with incense.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Colman of Cloyne family bulletin\, Jan 3\, 20
+ 27\, page 2. https://files.ecatholic.com/11983/bulletins/20270103.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-litaa3b6c-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Epiphany Mass at St. Colman of Cloyne
+DTSTART;TZID=America/New_York:20270103T113500
+DTEND;TZID=America/New_York:20270103T123500
+LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
+ ouse\, OH
+DESCRIPTION:Solemnity of the Epiphany.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Colman of Cloyne family bulletin\, Jan 3\, 20
+ 27\, page 2. https://files.ecatholic.com/11983/bulletins/20270103.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-fel81438a-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Coffee and Donuts at St. Colman of Cloyne
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:PH\, St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Co
+ urt House\, OH
+DESCRIPTION:Sunday fellowship.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Colman of Cloyne family bulletin\, Jan 3\, 2027\, pag
+ e 2. https://files.ecatholic.com/11983/bulletins/20270103.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-eve932cb4-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parent Meeting at St. Colman of Cloyne
+DTSTART;TZID=America/New_York:20270103T101500
+DTEND;TZID=America/New_York:20270103T111500
+LOCATION:CR\, St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Co
+ urt House\, OH
+DESCRIPTION:Sunday parent meeting.\nSource: St. Colman of Cloyne family b
+ ulletin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/11983/bulle
+ tins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-evef28af3-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parish School of Religion (PSR) at St. Colman of Cloyne
+DTSTART;TZID=America/New_York:20270103T101500
+DTEND;TZID=America/New_York:20270103T111500
+LOCATION:All Classrooms\, St. Colman of Cloyne\, St. Colman of Cloyne\, W
+ ashington Court House\, OH
+DESCRIPTION:End time unclear in bulletin.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Colman of Cloyne family bulletin\, Jan 3\,
+  2027\, page 2. https://files.ecatholic.com/11983/bulletins/20270103.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-fel1cb699-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Euchre Tournament & Chili Cookoff at St. Colman of Cloyne
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T190000
+LOCATION:PH\, St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Co
+ urt House\, OH
+DESCRIPTION:Chili voting\; euchre entry fee\; spectators must RSVP by Jan
+  4.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Colman 
+ of Cloyne family bulletin\, Jan 3\, 2027\, page 2. https://files.ecathol
+ ic.com/11983/bulletins/20270103.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-deade4b43-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Euchre and Chili Cookoff Reservations and Payment Due at St. Colm
+ an of Cloyne
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Parish Office\, St. Colman of Cloyne\, St. Colman of Cloyne\, Wa
+ shington Court House\, OH
+DESCRIPTION:Reservations with payment due.\nNo time printed.\nSource: St.
+  Colman of Cloyne family bulletin\, Jan 3\, 2027\, page 4. https://files
+ .ecatholic.com/11983/bulletins/20270103.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-dea050388-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Euchre and Chili Cookoff Sign-Up Deadline at St. Colman of Cloyne
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Parish Office\, St. Colman of Cloyne\, St. Colman of Cloyne\, Wa
+ shington Court House\, OH
+DESCRIPTION:Sign up and return forms by Monday.\nNo time printed.\nSource
+ : St. Colman of Cloyne family bulletin\, Jan 3\, 2027\, page 4. https://
+ files.ecatholic.com/11983/bulletins/20270103.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-eved5abb7-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Vincent de Paul Meeting at St. Colman of Cloyne
+DTSTART;TZID=America/New_York:20270105T093000
+DTEND;TZID=America/New_York:20270105T103000
+LOCATION:CR\, St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Co
+ urt House\, OH
+DESCRIPTION:Meeting.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Colman of Cloyne family bulletin\, Jan 3\, 2027\, page 2. https
+ ://files.ecatholic.com/11983/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-eve903417-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Knights of Columbus Meeting at St. Colman of Cloyne
+DTSTART;TZID=America/New_York:20270107T183000
+DTEND;TZID=America/New_York:20270107T193000
+LOCATION:CR\, St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Co
+ urt House\, OH
+DESCRIPTION:Meets first Thursday.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Colman of Cloyne family bulletin\, Jan 3\, 2027\, 
+ page 2. https://files.ecatholic.com/11983/bulletins/20270103.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-litac10f0-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Vigil of the Baptism of the Lord at St. Colman of Cloyne
+DTSTART;TZID=America/New_York:20270109T170000
+DTEND;TZID=America/New_York:20270109T180000
+LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
+ ouse\, OH
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Colman of Cloyne family bulletin\, Jan 3\, 2027\, page 2. ht
+ tps://files.ecatholic.com/11983/bulletins/20270103.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-eveeb5246-20270115@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Life Line Screening at St. Colman of Cloyne
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+LOCATION:Parish Hall\, St. Colman of Cloyne\, St. Colman of Cloyne\, Wash
+ ington Court House\, OH
+DESCRIPTION:Special screening\; call to schedule an appointment.\nNo time
+  printed.\nSource: St. Colman of Cloyne family bulletin\, Jan 3\, 2027\,
+  page 4. https://files.ecatholic.com/11983/bulletins/20270103.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-27-evedf02e8-20270123@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Mary's Meals Fundraiser
+DTSTART;TZID=America/New_York:20270123T140000
+DTEND;TZID=America/New_York:20270123T160000
+LOCATION:Scotty's 22 Brew\, 153 S. Main Street\, Washington Court House
+DESCRIPTION:Suggested $25 donation\; hosted by Jeff and Bridget Sollars.\
+ nSource: St. Colman of Cloyne family bulletin\, Jan 3\, 2027\, page 3. h
+ ttps://files.ecatholic.com/11983/bulletins/20270103.pdf\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-litdf450c-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -51,7 +220,7 @@ DESCRIPTION:Holy Day of Obligation\; Pro Populo.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-lit94f63c-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -63,198 +232,82 @@ DESCRIPTION:Holy Day of Obligation\; intention Martha Garland.\nEnd time
  bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-27-fel81438a-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Coffee and Donuts at St. Colman of Cloyne
-DTSTART;TZID=America/New_York:20270103T100000
-DTEND;TZID=America/New_York:20270103T110000
-LOCATION:PH\, St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Co
- urt House\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
- olman of Cloyne family bulletin\, Dec 27\, 2026\, page 2. https://files.
- ecatholic.com/11983/bulletins/20261227.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-27-eve932cb4-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:PSR at St. Colman of Cloyne
-DTSTART;TZID=America/New_York:20270103T101500
-DTEND;TZID=America/New_York:20270103T111500
-LOCATION:All Classrooms\, St. Colman of Cloyne\, St. Colman of Cloyne\, W
- ashington Court House\, OH
-DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
- , page 2. https://files.ecatholic.com/11983/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-27-evef2924a-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Parent Meeting at St. Colman of Cloyne
-DTSTART;TZID=America/New_York:20270103T101500
-DTEND;TZID=America/New_York:20270103T111500
-LOCATION:CR\, St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Co
- urt House\, OH
-DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
- , page 2. https://files.ecatholic.com/11983/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-27-deade4b43-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Euchre Entry Payment Deadline at St. Colman of Cloyne
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-LOCATION:Parish Office\, St. Colman of Cloyne\, St. Colman of Cloyne\, Wa
- shington Court House\, OH
-DESCRIPTION:Reservations with payment due.\nNo time printed.\nSource: St.
-  Colman of Cloyne family bulletin\, Dec 27\, 2026\, page 4. https://file
- s.ecatholic.com/11983/bulletins/20261227.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-27-dea050388-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Euchre & Chili Cookoff Sign-Up Deadline at St. Colman of Cloyne
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-LOCATION:Parish Office\, St. Colman of Cloyne\, St. Colman of Cloyne\, Wa
- shington Court House\, OH
-DESCRIPTION:Entry forms and payment due.\nNo time printed.\nSource: St. C
- olman of Cloyne family bulletin\, Dec 27\, 2026\, page 4. https://files.
- ecatholic.com/11983/bulletins/20261227.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-27-eve6f30e8-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Saint Gabriel Café: Ask-A-Priest
-DTSTART;TZID=America/New_York:20270105T080000
-DTEND;TZID=America/New_York:20270105T090000
-LOCATION:St. Gabriel Catholic Radio AM 820
-DESCRIPTION:Listener questions\; listen live or stream online.\nSource: S
- t. Colman of Cloyne family bulletin\, Dec 27\, 2026\, page 4. https://fi
- les.ecatholic.com/11983/bulletins/20261227.pdf\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-27-eveeb5246-20270115@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Special Screening Package at St. Colman of Cloyne
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-LOCATION:Parish Hall\, St. Colman of Cloyne\, St. Colman of Cloyne\, Wash
- ington Court House\, OH
-DESCRIPTION:Call (800)324-9458\, code HABC@127\; special parish pricing.\
- nNo time printed.\nSource: St. Colman of Cloyne family bulletin\, Dec 27
- \, 2026\, page 4. https://files.ecatholic.com/11983/bulletins/20261227.p
- df\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-27-lit5b1c36-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rosary Before Mass at St. Colman of Cloyne
-DTSTART;TZID=America/New_York:20270102T163000
-DTEND;TZID=America/New_York:20270102T173000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
-LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
- ouse\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
- olman of Cloyne family bulletin\, Dec 27\, 2026\, page 2. https://files.
- ecatholic.com/11983/bulletins/20261227.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-27-lit873dc2-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rosary Before Mass at St. Colman of Cloyne
-DTSTART;TZID=America/New_York:20270103T083000
-DTEND;TZID=America/New_York:20270103T093000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
-LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
- ouse\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
- olman of Cloyne family bulletin\, Dec 27\, 2026\, page 2. https://files.
- ecatholic.com/11983/bulletins/20261227.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-27-con2c6bbf-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T165000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
-DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
- , page 2. https://files.ecatholic.com/11983/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Regular Saturday confession.\nSource: St. Colman of Cloyne fa
+ mily bulletin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/11983
+ /bulletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-conbc6c7c-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T172000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
-DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
- , page 2. https://files.ecatholic.com/11983/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Regular Tuesday confession\; page 1 prints 5:00-5:15 p.m.\nSo
+ urce: St. Colman of Cloyne family bulletin\, Jan 3\, 2027\, page 2. http
+ s://files.ecatholic.com/11983/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-adoe0941c-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T084500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
-DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
- , page 2. https://files.ecatholic.com/11983/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Exposition schedule.\nSource: St. Colman of Cloyne family bul
+ letin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/11983/bulleti
+ ns/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-ado3390cc-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
-DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
- , page 2. https://files.ecatholic.com/11983/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Exposition schedule.\nSource: St. Colman of Cloyne family bul
+ letin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/11983/bulleti
+ ns/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-27-adoaa6e8f-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COL-27-adoaa6e8f-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Colman of Cloyne
-DTSTART;TZID=America/New_York:20261231T071500
-DTEND;TZID=America/New_York:20261231T081500
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270106T071500
+DTEND;TZID=America/New_York:20270106T081500
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270331T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
-DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
- , page 2. https://files.ecatholic.com/11983/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Exposition schedule.\nSource: St. Colman of Cloyne family bul
+ letin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/11983/bulleti
+ ns/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-27-ado57665d-20270108@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COL-27-ado57665d-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Colman of Cloyne
-DTSTART;TZID=America/New_York:20270108T110000
-DTEND;TZID=America/New_York:20270108T115000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
-EXDATE;TZID=America/New_York:20270101T110000
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T115000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
-DESCRIPTION:No adoration Fri Jan 1.\nSource: St. Colman of Cloyne family 
- bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/11983/bul
- letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Exposition schedule.\nSource: St. Colman of Cloyne family bul
+ letin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/11983/bulleti
+ ns/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

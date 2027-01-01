@@ -24,8 +24,33 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:WHC-19-eved3a392-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Cathedral Schola and St. Michael Handbell Choir Concert
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T160000
+LOCATION:Cathedral of Saint Joseph\, 1300 Eoff Street
+DESCRIPTION:Free admission\; donations to Catholic Charities Neighborhood
+  Center.\nEnd time not printed\, so it is set to 1 hour.\nSource: Corpus
+  Christi family bulletin\, Jan 3\, 2027\, page 6. https://corpuschristiw
+ heeling.org/download/january-3-2027/?wpdmdl=2899&refresh=6b376ed666dd917
+ 98794966\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-19-fel08dc6a-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Ladies Guild Meeting at Corpus Christi
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Cafeteria\, Corpus Christi\, Corpus Christi\, Wheeling\, WV
+DESCRIPTION:After 10:30 Mass.\nNo time printed.\nSource: Corpus Christi f
+ amily bulletin\, Jan 3\, 2027\, page 5. https://corpuschristiwheeling.or
+ g/download/january-3-2027/?wpdmdl=2899&refresh=6b376ed666dd91798794966\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-19-lit7e6377-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Corpus Christi
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -37,55 +62,56 @@ DESCRIPTION:Holy day Mass\; no Mass Thursday Dec 31.\nEnd time not printe
  . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-19-eved3a392-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Concert
-DTSTART;TZID=America/New_York:20270103T150000
-DTEND;TZID=America/New_York:20270103T160000
-LOCATION:Cathedral of Saint Joseph\, 1300 Eoff Street\, Wheeling\, WV
-DESCRIPTION:Corpus Christi Food Pantry needs listed items.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: Corpus Christi family bulleti
- n\, Dec 27\, 2026\, page 6. https://corpuschristiwheeling.org/download/d
- ecember-25th-and-27th/?wpdmdl=2898&refresh=6b2d857355afc1798145395\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-19-fel08dc6a-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Ladies Guild Meeting at Corpus Christi
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-LOCATION:Cafeteria\, Corpus Christi\, Corpus Christi\, Wheeling\, WV
-DESCRIPTION:After 10:30 Mass.\nNo time printed.\nSource: Corpus Christi f
- amily bulletin\, Dec 27\, 2026\, page 5. https://corpuschristiwheeling.o
- rg/download/december-25th-and-27th/?wpdmdl=2898&refresh=6b2d857355afc179
- 8145395\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-19-ado79b29d-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at Corpus Christi
-DTSTART;TZID=America/New_York:20270105T090000
-DTEND;TZID=America/New_York:20270105T093000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
-LOCATION:Corpus Christi\, Corpus Christi\, Wheeling\, WV
-DESCRIPTION:Weekly adoration.\nSource: Corpus Christi family bulletin\, D
- ec 27\, 2026\, page 1. https://corpuschristiwheeling.org/download/decemb
- er-25th-and-27th/?wpdmdl=2898&refresh=6b2d857355afc1798145395\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-19-con1e72f4-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Corpus Christi
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:Corpus Christi\, Corpus Christi\, Wheeling\, WV
 DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: Corpus Christi family bulletin\, Dec 27\, 2026\, page
-  1. https://corpuschristiwheeling.org/download/december-25th-and-27th/?w
- pdmdl=2898&refresh=6b2d857355afc1798145395\nUnofficial. Check the bullet
- in before you go.
+  minutes.\nSource: Corpus Christi family bulletin\, Jan 3\, 2027\, page 
+ 1. https://corpuschristiwheeling.org/download/january-3-2027/?wpdmdl=289
+ 9&refresh=6b376ed666dd91798794966\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-19-ado79b29d-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at Corpus Christi
+DTSTART;TZID=America/New_York:20270105T090000
+DTEND;TZID=America/New_York:20270105T093000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:Corpus Christi\, Corpus Christi\, Wheeling\, WV
+DESCRIPTION:Source: Corpus Christi family bulletin\, Jan 3\, 2027\, page 
+ 1. https://corpuschristiwheeling.org/download/january-3-2027/?wpdmdl=289
+ 9&refresh=6b376ed666dd91798794966\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-19-eve51d8b9-20270126@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic in Recovery Meeting
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+RRULE:FREQ=MONTHLY;BYDAY=-1TU;UNTIL=20270330
+LOCATION:Wheeling Area
+DESCRIPTION:Call 304-312-1595 for time and location.\nNo time printed.\nS
+ ource: Corpus Christi family bulletin\, Jan 3\, 2027\, page 5. https://c
+ orpuschristiwheeling.org/download/january-3-2027/?wpdmdl=2899&refresh=6b
+ 376ed666dd91798794966\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-19-lit0172d5-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Mass at Corpus Christi
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331T045959Z
+LOCATION:Corpus Christi\, Corpus Christi\, Wheeling\, WV
+DESCRIPTION:1st Sat only.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Corpus Christi family bulletin\, Jan 3\, 2027. https://corpusc
+ hristiwheeling.org/download/january-3-2027/?wpdmdl=2899&refresh=6b376ed6
+ 66dd91798794966\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

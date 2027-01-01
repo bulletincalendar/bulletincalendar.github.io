@@ -24,50 +24,60 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-53-lit29fb36-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart Mission
-DTSTART;TZID=America/New_York:20261231T173000
-DTEND;TZID=America/New_York:20261231T183000
+UID:WHC-53-lit38375a-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:The Epiphany of the Lord at St. Matthew
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
+DESCRIPTION:Holy day Mass\, solemnity of the Epiphany.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Matthew family bulletin\, Jan
+  3\, 2027\, page 4. https://stmatthewswv.org/download/january-3rd-2027-e
+ piphany-of-the-lord-b/?wpdmdl=1314&refresh=6b376efa4ee7f1798795002\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-lit518257-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:The Epiphany of the Lord at Sacred Heart Mission
+DTSTART;TZID=America/New_York:20270103T111500
+DTEND;TZID=America/New_York:20270103T121500
 LOCATION:Sacred Heart Mission\, Sacred Heart Mission\, Point Pleasant\, W
  V
-DESCRIPTION:Holy Day vigil\; intention: seeing Mary as a model.\nEnd time
-  not printed\, so it is set to 1 hour.\nSource: St. Matthew family bulle
- tin\, Dec 27\, 2026\, page 4. https://stmatthewswv.org/download/december
- -7th-2026-the-holy-family-of-jesus-mary-and-joseph-b/?wpdmdl=1297&refres
- h=6b2d76b6d17f61798141622\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day Mass\, solemnity of the Epiphany.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Matthew family bulletin\, Jan
+  3\, 2027\, page 4. https://stmatthewswv.org/download/january-3rd-2027-e
+ piphany-of-the-lord-b/?wpdmdl=1314&refresh=6b376efa4ee7f1798795002\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-53-lit515f55-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Matthew
-DTSTART;TZID=America/New_York:20261231T200000
-DTEND;TZID=America/New_York:20261231T210000
+UID:WHC-53-eve829397-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Knights of Columbus Session at St. Matthew
+DTSTART;TZID=America/New_York:20270109T184500
+DTEND;TZID=America/New_York:20270109T194500
 LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
-DESCRIPTION:Holy Day vigil\; intention: children loved and cared for.\nEn
- d time not printed\, so it is set to 1 hour.\nSource: St. Matthew family
-  bulletin\, Dec 27\, 2026\, page 4. https://stmatthewswv.org/download/de
- cember-7th-2026-the-holy-family-of-jesus-mary-and-joseph-b/?wpdmdl=1297&
- refresh=6b2d76b6d17f61798141622\nUnofficial. Check the bulletin before y
- ou go.
+DESCRIPTION:Rosary 5:00\, Mass 5:30\, then session.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Matthew family bulletin\, Jan 3\
+ , 2027\, page 6. https://stmatthewswv.org/download/january-3rd-2027-epip
+ hany-of-the-lord-b/?wpdmdl=1314&refresh=6b376efa4ee7f1798795002\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-53-lit538bf1-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:9:00 AM Mass Canceled at St. Matthew
-DTSTART;TZID=America/New_York:20261231T090000
-DTEND;TZID=America/New_York:20261231T100000
+UID:WHC-53-fel4aa44a-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Ladies Guild Meeting at St. Matthew
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
-DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
- \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Matthew fa
- mily bulletin\, Dec 27\, 2026\, page 4. https://stmatthewswv.org/downloa
- d/december-7th-2026-the-holy-family-of-jesus-mary-and-joseph-b/?wpdmdl=1
- 297&refresh=6b2d76b6d17f61798141622\nUnofficial. Check the bulletin befo
- re you go.
+DESCRIPTION:After 9:00AM Mass.\nNo time printed.\nSource: St. Matthew fam
+ ily bulletin\, Jan 3\, 2027\, page 8. https://stmatthewswv.org/download/
+ january-3rd-2027-epiphany-of-the-lord-b/?wpdmdl=1314&refresh=6b376efa4ee
+ 7f1798795002\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-53-litd57294-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Matthew
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -80,7 +90,7 @@ DESCRIPTION:Holy Day Mass\; req. for Nathan Kennedy.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-53-litc3c1bc-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Sacred Heart Mission
 DTSTART;TZID=America/New_York:20270101T111500
 DTEND;TZID=America/New_York:20270101T121500
@@ -93,172 +103,117 @@ DESCRIPTION:Holy Day Mass\; req. for Charlie Towner.\nEnd time not printe
  17f61798141622\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-53-eve829397-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Knights of Columbus Session at St. Matthew
-DTSTART;TZID=America/New_York:20270109T184500
-DTEND;TZID=America/New_York:20270109T194500
-LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
-DESCRIPTION:Session follows Mass.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, page 8. 
- https://stmatthewswv.org/download/december-7th-2026-the-holy-family-of-j
- esus-mary-and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d17f61798141622\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-53-fel4aa44a-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Ladies Guild Meeting at St. Matthew
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
-DESCRIPTION:Meets after 9:00AM Mass.\nNo time printed.\nSource: St. Matth
- ew family bulletin\, Dec 27\, 2026\, page 8. https://stmatthewswv.org/do
- wnload/december-7th-2026-the-holy-family-of-jesus-mary-and-joseph-b/?wpd
- mdl=1297&refresh=6b2d76b6d17f61798141622\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-53-cone0a401-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Matthew
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T171500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
 DESCRIPTION:Regular Saturday confession.\nSource: St. Matthew family bull
- etin\, Dec 27\, 2026\, page 3. https://stmatthewswv.org/download/decembe
- r-7th-2026-the-holy-family-of-jesus-mary-and-joseph-b/?wpdmdl=1297&refre
- sh=6b2d76b6d17f61798141622\nUnofficial. Check the bulletin before you go
- .
+ etin\, Jan 3\, 2027\, page 3. https://stmatthewswv.org/download/january-
+ 3rd-2027-epiphany-of-the-lord-b/?wpdmdl=1314&refresh=6b376efa4ee7f179879
+ 5002\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-53-con29490d-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Sacred Heart Mission
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:Sacred Heart Mission\, Sacred Heart Mission\, Point Pleasant\, W
  V
 DESCRIPTION:Regular Wednesday confession.\nEnd time not printed\, so it i
- s set to 30 minutes.\nSource: St. Matthew family bulletin\, Dec 27\, 202
- 6\, page 3. https://stmatthewswv.org/download/december-7th-2026-the-holy
- -family-of-jesus-mary-and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d17f6179
- 8141622\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-53-adofadd84-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Matthew
-DTSTART;TZID=America/New_York:20270101T083000
-DTEND;TZID=America/New_York:20270101T093000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
-LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
-DESCRIPTION:Friday morning adoration.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, page
-  3. https://stmatthewswv.org/download/december-7th-2026-the-holy-family-
- of-jesus-mary-and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d17f61798141622\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-53-adoc342e6-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at Sacred Heart Mission
-DTSTART;TZID=America/New_York:20270106T183000
-DTEND;TZID=America/New_York:20270106T193000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270330T045959Z
-LOCATION:Sacred Heart Mission\, Sacred Heart Mission\, Point Pleasant\, W
- V
-DESCRIPTION:First Wednesday of the month.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, 
- page 3. https://stmatthewswv.org/download/december-7th-2026-the-holy-fam
- ily-of-jesus-mary-and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d17f61798141
- 622\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-53-adocb4127-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:First Friday Benediction at St. Matthew
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330T045959Z
-LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
-DESCRIPTION:First Friday of the month.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, pag
- e 3. https://stmatthewswv.org/download/december-7th-2026-the-holy-family
- -of-jesus-mary-and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d17f61798141622
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-53-evea2ca0c-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rosary at St. Matthew
-DTSTART;TZID=America/New_York:20270106T180000
-DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
-DESCRIPTION:Led by Knights and Ladies Guild.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 27\, 2026
- \, page 7. https://stmatthewswv.org/download/december-7th-2026-the-holy-
- family-of-jesus-mary-and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d17f61798
- 141622\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-53-eve79ff8e-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:OCIA Sessions at St. Matthew
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329
-LOCATION:Parish Hall\, St. Matthew\, St. Matthew\, Ravenswood\, WV
-DESCRIPTION:After 9:00AM Mass\; year-round formation.\nNo time printed.\n
- Source: St. Matthew family bulletin\, Dec 27\, 2026\, page 5. https://st
- matthewswv.org/download/december-7th-2026-the-holy-family-of-jesus-mary-
- and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d17f61798141622\nUnofficial. C
+ s set to 30 minutes.\nSource: St. Matthew family bulletin\, Jan 3\, 2027
+ \, page 3. https://stmatthewswv.org/download/january-3rd-2027-epiphany-o
+ f-the-lord-b/?wpdmdl=1314&refresh=6b376efa4ee7f1798795002\nUnofficial. C
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-53-you3d221f-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Youth Faith Formation at St. Matthew
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270329
+UID:WHC-53-adofadd84-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Matthew
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
 LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
-DESCRIPTION:After 9:00AM Mass\; formerly CCD.\nNo time printed.\nSource: 
- St. Matthew family bulletin\, Dec 27\, 2026\, page 5. https://stmatthews
- wv.org/download/december-7th-2026-the-holy-family-of-jesus-mary-and-jose
- ph-b/?wpdmdl=1297&refresh=6b2d76b6d17f61798141622\nUnofficial. Check the
+DESCRIPTION:Friday morning adoration.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Matthew family bulletin\, Jan 3\, 2027\, page 
+ 3. https://stmatthewswv.org/download/january-3rd-2027-epiphany-of-the-lo
+ rd-b/?wpdmdl=1314&refresh=6b376efa4ee7f1798795002\nUnofficial. Check the
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-53-you9b839a-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Youth Faith Formation at Sacred Heart Mission
-DTSTART;TZID=America/New_York:20270103T100000
-DTEND;TZID=America/New_York:20270103T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+UID:WHC-53-adoc342e6-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at Sacred Heart Mission
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270331T045959Z
 LOCATION:Sacred Heart Mission\, Sacred Heart Mission\, Point Pleasant\, W
  V
-DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
- d.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, page 5. https:
- //stmatthewswv.org/download/december-7th-2026-the-holy-family-of-jesus-m
- ary-and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d17f61798141622\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:Followed by Mass.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Matthew family bulletin\, Jan 3\, 2027\, page 3. https
+ ://stmatthewswv.org/download/january-3rd-2027-epiphany-of-the-lord-b/?wp
+ dmdl=1314&refresh=6b376efa4ee7f1798795002\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-53-youb1a854-20270117@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Teenagers Meeting at St. Matthew
-DTSTART;TZID=America/New_York:20270117T180000
-DTEND;TZID=America/New_York:20270117T190000
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270330T045959Z
+UID:WHC-53-adocb4127-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:First Friday Benediction at St. Matthew
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
 LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
-DESCRIPTION:Usually meets\; no meeting in December.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 27
- \, 2026\, page 5. https://stmatthewswv.org/download/december-7th-2026-th
- e-holy-family-of-jesus-mary-and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d1
- 7f61798141622\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:First Friday Benediction.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Matthew family bulletin\, Jan 3\, 2027\, page 
+ 3. https://stmatthewswv.org/download/january-3rd-2027-epiphany-of-the-lo
+ rd-b/?wpdmdl=1314&refresh=6b376efa4ee7f1798795002\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-lit20a063-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Rosary at St. Matthew
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
+DESCRIPTION:Knights and Ladies Guild\; all welcome.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Matthew family bulletin\, Jan 3\
+ , 2027\, page 7. https://stmatthewswv.org/download/january-3rd-2027-epip
+ hany-of-the-lord-b/?wpdmdl=1314&refresh=6b376efa4ee7f1798795002\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-eve79ff8e-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:OCIA Sessions at St. Matthew
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330
+LOCATION:Parish Hall\, St. Matthew\, St. Matthew\, Ravenswood\, WV
+DESCRIPTION:After 9:00AM Mass\; year-round formation.\nNo time printed.\n
+ Source: St. Matthew family bulletin\, Jan 3\, 2027\, page 6. https://stm
+ atthewswv.org/download/january-3rd-2027-epiphany-of-the-lord-b/?wpdmdl=1
+ 314&refresh=6b376efa4ee7f1798795002\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-lit4121d1-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Mass at Sacred Heart Mission
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270331T045959Z
+LOCATION:Sacred Heart Mission\, Sacred Heart Mission\, Point Pleasant\, W
+ V
+DESCRIPTION:1st Wed only.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Matthew family bulletin\, Jan 3\, 2027. https://stmatthews
+ wv.org/download/january-3rd-2027-epiphany-of-the-lord-b/?wpdmdl=1314&ref
+ resh=6b376efa4ee7f1798795002\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 END:VCALENDAR

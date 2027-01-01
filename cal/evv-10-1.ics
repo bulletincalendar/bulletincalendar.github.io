@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:EVV-10-lit1d4b24-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Sacred Heart
 DTSTART;TZID=America/Chicago:20270101T073000
 DTEND;TZID=America/Chicago:20270101T083000
@@ -37,7 +37,7 @@ DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-fel32bb94-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:AA Meeting at Sacred Heart
 DTSTART;TZID=America/Chicago:20270102T090000
 DTEND;TZID=America/Chicago:20270102T100000
@@ -49,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-ado0db3c3-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -61,7 +61,7 @@ DESCRIPTION:30 minutes before all weekend Masses.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-ado11591f-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/Chicago:20270103T070000
 DTEND;TZID=America/Chicago:20270103T080000
@@ -73,7 +73,7 @@ DESCRIPTION:Epiphany weekend.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-adodf33ef-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -85,7 +85,7 @@ DESCRIPTION:30 minutes before all weekend Masses.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-eve0f6b47-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Saint Meinrad Seminary Presentation
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -97,23 +97,23 @@ DESCRIPTION:Fr. Ray Brenner speaks\; weekend of Jan 9 & 10.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-ado23fb50-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/Chicago:20270104T183000
 DTEND;TZID=America/Chicago:20270104T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T055959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Sacred Heart\, Evansville\, IN
 DESCRIPTION:Source: St. Boniface family bulletin\, Dec 27\, 2026\, page 1
  . https://container.parishesonline.com/bulletins/01/0408/20261227B.pdf\n
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-10-conbf69c7-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:EVV-10-conbf69c7-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-RRULE:FREQ=WEEKLY;BYDAY=SA,SU,MO,TU,WE,TH,FR;UNTIL=20270329
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU,MO,TU,WE,TH,FR;UNTIL=20270330
 LOCATION:St. Boniface Family of Parishes
 DESCRIPTION:30 minutes before each Mass.\nNo time printed.\nSource: St. B
  oniface family bulletin\, Dec 27\, 2026\, page 1. https://container.pari
@@ -122,11 +122,11 @@ DESCRIPTION:30 minutes before each Mass.\nNo time printed.\nSource: St. B
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-10-adoca1ed4-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/Chicago:20270101T080000
 DTEND;TZID=America/Chicago:20270101T170000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330T055959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T055959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Sacred Heart\, Evansville\, IN
 DESCRIPTION:First Friday of the month.\nSource: St. Boniface family bulle
  tin\, Dec 27\, 2026\, page 1. https://container.parishesonline.com/bulle

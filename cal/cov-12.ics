@@ -24,22 +24,33 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-12-lit02f92e-20261231@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Catherine of Siena
-DTSTART;TZID=America/New_York:20261231T163000
-DTEND;TZID=America/New_York:20261231T173000
+UID:COV-12-fel7beaaa-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Second Sunday Donut Breakfast at St. Catherine of Siena
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, K
  Y
-DESCRIPTION:Holy day Mass\; no 8:00 a.m. Mass Thursday.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Catherine of Siena family bu
- lletin\, Dec 27\, 2026\, page 2. https://www.stcky.org/_files/ugd/b0bde5
- _294f7cf71bb94b318c5aedc73996866a.pdf\nUnofficial. Check the bulletin be
- fore you go.
+DESCRIPTION:Following 10:00 a.m. Mass.\nNo time printed.\nSource: St. Cat
+ herine of Siena family bulletin\, Jan 3\, 2027\, page 2. https://www.stc
+ ky.org/_files/ugd/b0bde5_e76ef4a3eb05400d8acdb43149d70771.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-evec378d9-20270219@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Worldwide Marriage Encounter Weekend
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:Holy Spirit Center\, Norwood\, OH
+DESCRIPTION:Feb 19-21\; apply early.\nNo time printed.\nSource: St. Cathe
+ rine of Siena family bulletin\, Jan 3\, 2027\, page 4. https://www.stcky
+ .org/_files/ugd/b0bde5_e76ef4a3eb05400d8acdb43149d70771.pdf\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-12-lit2455c6-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Catherine of Siena
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -53,7 +64,7 @@ DESCRIPTION:Holy day Mass\; no 8:00 a.m. Mass Friday.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-12-dea9f8412-20270101@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Preschool Registration Opens at St. Catherine of Siena
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -65,41 +76,86 @@ DESCRIPTION:Full day preschool 2027/28\; aftercare until 5:30 p.m.\nNo ti
  5aedc73996866a.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-12-con9c7725-20270102@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+UID:COV-12-ado399955-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Catherine of Siena
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, K
+ Y
+DESCRIPTION:Following 8:00 a.m. Mass.\nNo time printed.\nSource: St. Cath
+ erine of Siena family bulletin\, Jan 3\, 2027\, page 2. https://www.stck
+ y.org/_files/ugd/b0bde5_e76ef4a3eb05400d8acdb43149d70771.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-con542b90-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20270105T173000
+DTEND;TZID=America/New_York:20270105T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, K
+ Y
+DESCRIPTION:Regular Tuesday confession.\nEnd time not printed\, so it is 
+ set to 30 minutes.\nSource: St. Catherine of Siena family bulletin\, Jan
+  3\, 2027\, page 2. https://www.stcky.org/_files/ugd/b0bde5_e76ef4a3eb05
+ 400d8acdb43149d70771.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-adodb92a9-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Benediction at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20270105T184500
+DTEND;TZID=America/New_York:20270105T194500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, K
+ Y
+DESCRIPTION:Regular Tuesday Benediction.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Catherine of Siena family bulletin\, Jan 3\
+ , 2027\, page 2. https://www.stcky.org/_files/ugd/b0bde5_e76ef4a3eb05400
+ d8acdb43149d70771.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-eve6e43fa-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Rosary at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, K
+ Y
+DESCRIPTION:Regular Tuesday Rosary.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Catherine of Siena family bulletin\, Jan 3\, 202
+ 7\, page 2. https://www.stcky.org/_files/ugd/b0bde5_e76ef4a3eb05400d8acd
+ b43149d70771.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-cond9296c-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Catherine of Siena
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330
 LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, K
  Y
 DESCRIPTION:Immediately following 8:00 a.m. Mass.\nNo time printed.\nSour
- ce: St. Catherine of Siena family bulletin\, Dec 27\, 2026\, page 2. htt
- ps://www.stcky.org/_files/ugd/b0bde5_294f7cf71bb94b318c5aedc73996866a.pd
- f\nUnofficial. Check the bulletin before you go.
+ ce: St. Catherine of Siena family bulletin\, Jan 3\, 2027\, page 2. http
+ s://www.stcky.org/_files/ugd/b0bde5_e76ef4a3eb05400d8acdb43149d70771.pdf
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-12-lit2acdb4-20270103@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:Epiphany Mass at St. Catherine of Siena
-DTSTART;TZID=America/New_York:20270103T100000
-DTEND;TZID=America/New_York:20270103T110000
-LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, K
- Y
-DESCRIPTION:Solemnity of the Epiphany.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Catherine of Siena family bulletin\, Dec 27\,
-  2026\, page 2. https://www.stcky.org/_files/ugd/b0bde5_294f7cf71bb94b31
- 8c5aedc73996866a.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-12-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:E6 Catholic Men's Conference
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-LOCATION:St. Catherine of Siena Family of Parishes
-DESCRIPTION:Theme: Broken to Blessed\; tickets at e6cmc.com.\nNo time pri
- nted.\nSource: St. Catherine of Siena family bulletin\, Dec 27\, 2026\, 
- page 3. https://www.stcky.org/_files/ugd/b0bde5_294f7cf71bb94b318c5aedc7
- 3996866a.pdf\nUnofficial. Check the bulletin before you go.
+UID:COV-12-eve8a17f9-20270121@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:New Beginnings Support Group
+DTSTART;TZID=America/New_York:20270121T190000
+DTEND;TZID=America/New_York:20270121T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270319T045959Z
+LOCATION:Catholic Charities\, Covington
+DESCRIPTION:Jan 21 through Mar 18\; registration required.\nSource: St. C
+ atherine of Siena family bulletin\, Jan 3\, 2027\, page 4. https://www.s
+ tcky.org/_files/ugd/b0bde5_e76ef4a3eb05400d8acdb43149d70771.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,8 +24,44 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:GRY-30-eveb03e4e-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Vocations Evening at Sacred Heart
+DTSTART;TZID=America/Chicago:20270104T180000
+DTEND;TZID=America/Chicago:20270104T190000
+LOCATION:Church\, Sacred Heart\, Sacred Heart\, LaPorte\, IN
+DESCRIPTION:Rosary\, vocation talk\, refreshments in parish hall.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: Holy Family family bul
+ letin\, Jan 3\, 2027\, page 6. https://irp.cdn-website.com/c10989a8/file
+ s/uploaded/0103241.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-eve825b19-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Pray for All Human Life
+DTSTART;TZID=America/Chicago:20270116T120000
+DTEND;TZID=America/Chicago:20270116T130000
+LOCATION:LaPorte County Courthouse\, 809 State St.
+DESCRIPTION:Right 2 Life prayer\; one week before March for Life.\nSource
+ : Holy Family family bulletin\, Jan 3\, 2027\, page 7. https://irp.cdn-w
+ ebsite.com/c10989a8/files/uploaded/0103241.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-eve9523ff-20270120@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Mass & March for Life
+DTSTART;TZID=America/Chicago:20270120T070000
+DTEND;TZID=America/Chicago:20270120T173000
+LOCATION:Indianapolis Convention Center
+DESCRIPTION:Cost $40\; register at dcgary.org.\nSource: Holy Family famil
+ y bulletin\, Jan 3\, 2027\, page 7. https://irp.cdn-website.com/c10989a8
+ /files/uploaded/0103241.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
 UID:GRY-30-litb957ef-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Sacred Heart
 DTSTART;TZID=America/Chicago:20270101T080000
 DTEND;TZID=America/Chicago:20270101T090000
@@ -36,82 +72,95 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
  fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-30-lit6aec48-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Blessing of Homes Chalk Pickup
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-LOCATION:Holy Family Family of Parishes
-DESCRIPTION:Pick up blessed chalk Jan 2-3 weekend.\nNo time printed.\nSou
- rce: Holy Family family bulletin\, Dec 27\, 2026\, page 6. https://irp.c
- dn-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-30-ado346353-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Spend Time with Our Lord\; Meet Our Seminarians at Sacred Heart
-DTSTART;TZID=America/Chicago:20270104T180900
-DTEND;TZID=America/Chicago:20270104T190900
-LOCATION:Sacred Heart Church\, Sacred Heart\, Sacred Heart\, LaPorte\, IN
-DESCRIPTION:Vocations event\; time as printed.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 20
- 26\, page 6. https://irp.cdn-website.com/c10989a8/files/uploaded/1227241
- -4.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-30-con2df4df-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/Chicago:20270105T071500
 DTEND;TZID=America/Chicago:20270105T074500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T055959Z
-LOCATION:Sacred Heart Church\, Sacred Heart\, Sacred Heart\, LaPorte\, IN
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T055959Z
+LOCATION:Sacred Heart\, Sacred Heart\, LaPorte\, IN
 DESCRIPTION:Before 8 a.m. Mass.\nStart time worked out from the Mass time
   printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: H
- oly Family family bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-web
- site.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check the bu
- lletin before you go.
+ oly Family family bulletin\, Jan 3\, 2027\, page 2. https://irp.cdn-webs
+ ite.com/c10989a8/files/uploaded/0103241.pdf\nUnofficial. Check the bulle
+ tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-30-con96258c-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:GRY-30-con96258c-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Sacred Heart
-DTSTART;TZID=America/Chicago:20261231T071500
-DTEND;TZID=America/Chicago:20261231T074500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T055959Z
-LOCATION:Sacred Heart Church\, Sacred Heart\, Sacred Heart\, LaPorte\, IN
+DTSTART;TZID=America/Chicago:20270107T071500
+DTEND;TZID=America/Chicago:20270107T074500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T055959Z
+LOCATION:Sacred Heart\, Sacred Heart\, LaPorte\, IN
 DESCRIPTION:Before 8 a.m. Mass.\nStart time worked out from the Mass time
   printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: H
- oly Family family bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-web
- site.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check the bu
- lletin before you go.
+ oly Family family bulletin\, Jan 3\, 2027\, page 2. https://irp.cdn-webs
+ ite.com/c10989a8/files/uploaded/0103241.pdf\nUnofficial. Check the bulle
+ tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-30-adobe0133-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:GRY-30-adobe0133-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Sacred Heart
-DTSTART;TZID=America/Chicago:20261231T070000
-DTEND;TZID=America/Chicago:20261231T080000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270330T055959Z
-LOCATION:Sacred Heart Church\, Sacred Heart\, Sacred Heart\, LaPorte\, IN
-DESCRIPTION:Before 8 a.m. Mass\; livestream.\nStart time worked out from 
- the Mass time printed.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: Holy Family family bulletin\, Dec 27\, 2026\, page 2. https://ir
- p.cdn-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Che
- ck the bulletin before you go.
+DTSTART;TZID=America/Chicago:20270101T070000
+DTEND;TZID=America/Chicago:20270101T080000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T055959Z
+LOCATION:Sacred Heart\, Sacred Heart\, LaPorte\, IN
+DESCRIPTION:Livestream\; before 8 a.m. Mass.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Holy Family family bulletin\, Jan 3\, 2027\
+ , page 2. https://irp.cdn-website.com/c10989a8/files/uploaded/0103241.pd
+ f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-30-fele9da09-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:GRY-30-fel14da0d-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Nourish for Caregivers Support Group
+DTSTART;TZID=America/Chicago:20270106T183000
+DTEND;TZID=America/Chicago:20270106T193000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270331T055959Z
+LOCATION:Francis House\, 130 Bach St
+DESCRIPTION:Faith-based caregiver support group.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Holy Family family bulletin\, Jan 3\, 2
+ 027\, page 10. https://irp.cdn-website.com/c10989a8/files/uploaded/01032
+ 41.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-evee3b393-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Explore the Word of God (Matthew)
+DTSTART;TZID=America/Chicago:20270106T090000
+DTEND;TZID=America/Chicago:20270106T103000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T055959Z
+LOCATION:Ministry Center\, Mother Theresa Room
+DESCRIPTION:Read and discuss the Gospel of Matthew.\nSource: Holy Family 
+ family bulletin\, Jan 3\, 2027\, page 10. https://irp.cdn-website.com/c1
+ 0989a8/files/uploaded/0103241.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-evec616ab-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Explore the Word of God
+DTSTART;TZID=America/Chicago:20270106T183000
+DTEND;TZID=America/Chicago:20270106T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T055959Z
+LOCATION:Ministry Center\, Mother Theresa Room
+DESCRIPTION:Discuss next Sunday's readings.\nSource: Holy Family family b
+ ulletin\, Jan 3\, 2027\, page 10. https://irp.cdn-website.com/c10989a8/f
+ iles/uploaded/0103241.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-evef0e186-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Fit Shepherds
 DTSTART;TZID=America/Chicago:20270102T063000
 DTEND;TZID=America/Chicago:20270102T073000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T055959Z
-LOCATION:Holy Family Family of Parishes
-DESCRIPTION:Men's fitness and prayer\; Boston Middle School track.\nSourc
- e: Holy Family family bulletin\, Dec 27\, 2026\, page 10. https://irp.cd
- n-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check t
- he bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T055959Z
+LOCATION:Boston Middle School Track
+DESCRIPTION:Men 16 and older\; 1st and C Street.\nSource: Holy Family fam
+ ily bulletin\, Jan 3\, 2027\, page 10. https://irp.cdn-website.com/c1098
+ 9a8/files/uploaded/0103241.pdf\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 END:VCALENDAR

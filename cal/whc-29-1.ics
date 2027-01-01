@@ -23,4 +23,30 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-29-eveb756f8-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:School of Religion
+DTSTART;TZID=America/New_York:20270103T101500
+DTEND;TZID=America/New_York:20270103T111500
+LOCATION:Holy Rosary Family of Parishes
+DESCRIPTION:Class session.\nSource: Holy Rosary family bulletin\, Jan 3\,
+  2027\, page 2. https://holyrosarywv.org/download/january-3/?wpdmdl=1339
+ 1&refresh=6b376ee02df081798794976\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-29-fel289ae7-20270115@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parents Night Out
+DTSTART;TZID=America/New_York:20270115T173000
+DTEND;TZID=America/New_York:20270115T183000
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270331T045959Z
+LOCATION:The Daily Grind
+DESCRIPTION:Kids drop-off 5:15 pm at Parish Center\; pickup by 7:15 pm. N
+ ext Jan 15.\nEnd time not printed\, so it is set to 1 hour.\nSource: Hol
+ y Rosary family bulletin\, Jan 3\, 2027\, page 3. https://holyrosarywv.o
+ rg/download/january-3/?wpdmdl=13391&refresh=6b376ee02df081798794976\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

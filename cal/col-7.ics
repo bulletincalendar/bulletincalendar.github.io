@@ -24,21 +24,228 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-7-lit012410-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God (Bilingual) at St.
-  Mary
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
+UID:COL-7-eved81edb-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Exodus 90 Interest Meeting at St. Mary
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:Moira Hall\, St. Mary\, St. Mary\, Marion\, OH
+DESCRIPTION:Breakfast provided\; all men welcome.\nSource: St. Mary famil
+ y bulletin\, Jan 3\, 2027\, page 4. https://www.marionstmary.org/_api/pu
+ blic/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-you3cdd18-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Youth Group Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20270110T091500
+DTEND;TZID=America/New_York:20270110T104500
+LOCATION:Youth Room\, Upstairs in Commons\, St. Mary\, St. Mary\, Marion\
+ , OH
+DESCRIPTION:High school students welcome.\nSource: St. Mary family bullet
+ in\, Jan 3\, 2027\, page 4. https://www.marionstmary.org/_api/public/fil
+ e/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-eve09aed3-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:PSR Class at St. Mary
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 LOCATION:St. Mary\, St. Mary\, Marion\, OH
-DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, pag
- e 4. https://www.marionstmary.org/_api/public/file/download/bond_c5bc319
- 80e174a8289bc641654299a59\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:PSR calendar date.\nNo time printed.\nSource: St. Mary family
+  bulletin\, Jan 3\, 2027\, page 4. https://www.marionstmary.org/_api/pub
+ lic/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-evec13982-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confirmation Class at St. Mary
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Mary\, St. Mary\, Marion\, OH
+DESCRIPTION:Confirmation calendar date.\nNo time printed.\nSource: St. Ma
+ ry family bulletin\, Jan 3\, 2027\, page 4. https://www.marionstmary.org
+ /_api/public/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-eve148f5c-20270117@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confirmation Class at St. Mary
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:St. Mary\, St. Mary\, Marion\, OH
+DESCRIPTION:Confirmation calendar date.\nNo time printed.\nSource: St. Ma
+ ry family bulletin\, Jan 3\, 2027\, page 4. https://www.marionstmary.org
+ /_api/public/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-youf490ee-20270121@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:March for Life (Washington\, DC)
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Youth Group trip\; through Jan 22.\nNo time printed.\nSource:
+  St. Mary family bulletin\, Jan 3\, 2027\, page 4. https://www.marionstm
+ ary.org/_api/public/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-you8207ce-20270124@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Youth Group Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20270124T091500
+DTEND;TZID=America/New_York:20270124T104500
+LOCATION:Youth Room\, Upstairs in Commons\, St. Mary\, St. Mary\, Marion\
+ , OH
+DESCRIPTION:High school students welcome.\nSource: St. Mary family bullet
+ in\, Jan 3\, 2027\, page 4. https://www.marionstmary.org/_api/public/fil
+ e/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-eve62d0c7-20270124@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:PSR Class at St. Mary
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:St. Mary\, St. Mary\, Marion\, OH
+DESCRIPTION:PSR calendar date.\nNo time printed.\nSource: St. Mary family
+  bulletin\, Jan 3\, 2027\, page 4. https://www.marionstmary.org/_api/pub
+ lic/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-eve56054d-20270124@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confirmation Class at St. Mary
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:St. Mary\, St. Mary\, Marion\, OH
+DESCRIPTION:Confirmation calendar date.\nNo time printed.\nSource: St. Ma
+ ry family bulletin\, Jan 3\, 2027\, page 4. https://www.marionstmary.org
+ /_api/public/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-youdc7daf-20270207@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Youth Group Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20270207T091500
+DTEND;TZID=America/New_York:20270207T104500
+LOCATION:Youth Room\, Upstairs in Commons\, St. Mary\, St. Mary\, Marion\
+ , OH
+DESCRIPTION:High school students welcome.\nSource: St. Mary family bullet
+ in\, Jan 3\, 2027\, page 4. https://www.marionstmary.org/_api/public/fil
+ e/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-eveecef80-20270207@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:PSR Class at St. Mary
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:St. Mary\, St. Mary\, Marion\, OH
+DESCRIPTION:PSR calendar date.\nNo time printed.\nSource: St. Mary family
+  bulletin\, Jan 3\, 2027\, page 4. https://www.marionstmary.org/_api/pub
+ lic/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-eved8577f-20270207@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confirmation Class at St. Mary
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:St. Mary\, St. Mary\, Marion\, OH
+DESCRIPTION:Confirmation calendar date.\nNo time printed.\nSource: St. Ma
+ ry family bulletin\, Jan 3\, 2027\, page 4. https://www.marionstmary.org
+ /_api/public/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-eve3f2c75-20270214@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confirmation Retreat at St. Mary
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+LOCATION:St. Mary\, St. Mary\, Marion\, OH
+DESCRIPTION:Confirmation retreat.\nNo time printed.\nSource: St. Mary fam
+ ily bulletin\, Jan 3\, 2027\, page 4. https://www.marionstmary.org/_api/
+ public/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic Women's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Bus leaves from St. Mary parking lot\; call office.\nNo time 
+ printed.\nSource: St. Mary family bulletin\, Jan 3\, 2027\, page 6. http
+ s://www.marionstmary.org/_api/public/file/download/bond_f1acdb3be9dd4ad9
+ b17fdcedc83b98f8\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-you6aa0d2-20270221@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Youth Group Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20270221T091500
+DTEND;TZID=America/New_York:20270221T104500
+LOCATION:Youth Room\, Upstairs in Commons\, St. Mary\, St. Mary\, Marion\
+ , OH
+DESCRIPTION:High school students welcome.\nSource: St. Mary family bullet
+ in\, Jan 3\, 2027\, page 4. https://www.marionstmary.org/_api/public/fil
+ e/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-eve27a447-20270221@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:PSR Class at St. Mary
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:St. Mary\, St. Mary\, Marion\, OH
+DESCRIPTION:PSR calendar date.\nNo time printed.\nSource: St. Mary family
+  bulletin\, Jan 3\, 2027\, page 4. https://www.marionstmary.org/_api/pub
+ lic/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-eve23bc15-20270221@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confirmation Class at St. Mary
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:St. Mary\, St. Mary\, Marion\, OH
+DESCRIPTION:Confirmation calendar date.\nNo time printed.\nSource: St. Ma
+ ry family bulletin\, Jan 3\, 2027\, page 4. https://www.marionstmary.org
+ /_api/public/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-7-eve094c75-20270227@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic Men's Conference
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Save the date\; register today.\nNo time printed.\nSource: St
+ . Mary family bulletin\, Jan 3\, 2027\, page 6. https://www.marionstmary
+ .org/_api/public/file/download/bond_f1acdb3be9dd4ad9b17fdcedc83b98f8\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-7-lit8721c2-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -50,7 +257,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-7-ado42b915-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:First Friday Adoration with Confessions at St. Mary
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T180000
@@ -61,140 +268,17 @@ DESCRIPTION:First Friday adoration and confessions.\nSource: St. Mary fam
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-7-con97e3db-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COL-7-cona5f483-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T154500
 DTEND;TZID=America/New_York:20270102T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Mary\, St. Mary\, Marion\, OH
-DESCRIPTION:Saturday confession.\nEnd time not printed\, so it is set to 
- 30 minutes.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3. 
- https://www.marionstmary.org/_api/public/file/download/bond_c5bc31980e17
- 4a8289bc641654299a59\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-7-eved81edb-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Exodus 90 Interest Meeting at St. Mary
-DTSTART;TZID=America/New_York:20270103T090000
-DTEND;TZID=America/New_York:20270103T110000
-LOCATION:Moira Hall\, St. Mary\, St. Mary\, Marion\, OH
-DESCRIPTION:Between Masses\; breakfast provided\; all men welcome.\nSourc
- e: St. Mary family bulletin\, Dec 27\, 2026\, page 4. https://www.marion
- stmary.org/_api/public/file/download/bond_c5bc31980e174a8289bc641654299a
- 59\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-7-ado68ab1b-20270108@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:All Day Adoration at St. Mary
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-LOCATION:St. Mary\, St. Mary\, Marion\, OH
-DESCRIPTION:Back to regular schedule.\nNo time printed.\nSource: St. Mary
-  family bulletin\, Dec 27\, 2026\, page 4. https://www.marionstmary.org/
- _api/public/file/download/bond_c5bc31980e174a8289bc641654299a59\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-7-you3cdd18-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Youth Bible Study at St. Mary
-DTSTART;TZID=America/New_York:20270110T091500
-DTEND;TZID=America/New_York:20270110T104500
-LOCATION:Youth Room\, 2Nd Floor of the Commons\, St. Mary\, St. Mary\, Ma
- rion\, OH
-DESCRIPTION:Open to all high school students.\nSource: St. Mary family bu
- lletin\, Dec 27\, 2026\, page 4. https://www.marionstmary.org/_api/publi
- c/file/download/bond_c5bc31980e174a8289bc641654299a59\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-7-youf490ee-20270121@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:March for Life
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-LOCATION:Washington\, DC
-DESCRIPTION:Youth group trip\, Jan 21-22.\nNo time printed.\nSource: St. 
- Mary family bulletin\, Dec 27\, 2026\, page 4. https://www.marionstmary.
- org/_api/public/file/download/bond_c5bc31980e174a8289bc641654299a59\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-7-you8207ce-20270124@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Youth Bible Study at St. Mary
-DTSTART;TZID=America/New_York:20270124T091500
-DTEND;TZID=America/New_York:20270124T104500
-LOCATION:Youth Room\, 2Nd Floor of the Commons\, St. Mary\, St. Mary\, Ma
- rion\, OH
-DESCRIPTION:Open to all high school students.\nSource: St. Mary family bu
- lletin\, Dec 27\, 2026\, page 4. https://www.marionstmary.org/_api/publi
- c/file/download/bond_c5bc31980e174a8289bc641654299a59\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-7-youdc7daf-20270207@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Youth Bible Study at St. Mary
-DTSTART;TZID=America/New_York:20270207T091500
-DTEND;TZID=America/New_York:20270207T104500
-LOCATION:Youth Room\, 2Nd Floor of the Commons\, St. Mary\, St. Mary\, Ma
- rion\, OH
-DESCRIPTION:Open to all high school students.\nSource: St. Mary family bu
- lletin\, Dec 27\, 2026\, page 4. https://www.marionstmary.org/_api/publi
- c/file/download/bond_c5bc31980e174a8289bc641654299a59\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-7-eve3f2c75-20270214@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confirmation Retreat at St. Mary
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-LOCATION:St. Mary\, St. Mary\, Marion\, OH
-DESCRIPTION:Confirmation calendar retreat.\nNo time printed.\nSource: St.
-  Mary family bulletin\, Dec 27\, 2026\, page 4. https://www.marionstmary
- .org/_api/public/file/download/bond_c5bc31980e174a8289bc641654299a59\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-7-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Catholic Women's Conference
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-LOCATION:Agricultural Center Building\, Ohio State Fairgrounds
-DESCRIPTION:Bus leaves from St. Mary parking lot\; call office.\nNo time 
- printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 8. htt
- ps://www.marionstmary.org/_api/public/file/download/bond_c5bc31980e174a8
- 289bc641654299a59\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-7-you6aa0d2-20270221@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Youth Bible Study at St. Mary
-DTSTART;TZID=America/New_York:20270221T091500
-DTEND;TZID=America/New_York:20270221T104500
-LOCATION:Youth Room\, 2Nd Floor of the Commons\, St. Mary\, St. Mary\, Ma
- rion\, OH
-DESCRIPTION:Open to all high school students.\nSource: St. Mary family bu
- lletin\, Dec 27\, 2026\, page 4. https://www.marionstmary.org/_api/publi
- c/file/download/bond_c5bc31980e174a8289bc641654299a59\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-7-dead5d061-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Bulletin Deadline at St. Mary
-DTSTART;TZID=America/New_York:20270104T120000
-DTEND;TZID=America/New_York:20270104T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
-LOCATION:Parish Office\, St. Mary\, St. Mary\, Marion\, OH
-DESCRIPTION:Deadline for weekly bulletin submissions.\nSource: St. Mary f
- amily bulletin\, Dec 27\, 2026\, page 2. https://www.marionstmary.org/_a
- pi/public/file/download/bond_c5bc31980e174a8289bc641654299a59\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: St. Mary family bulletin\, Jan 3\, 2027\, p
+ age 3. https://www.marionstmary.org/_api/public/file/download/bond_f1acd
+ b3be9dd4ad9b17fdcedc83b98f8\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 END:VCALENDAR

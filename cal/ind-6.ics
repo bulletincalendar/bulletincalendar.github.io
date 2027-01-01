@@ -24,32 +24,44 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-6-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Nicholas Church
-DESCRIPTION:Mary\, Mother of God Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 27\, 2
- 026\, page 1. https://files.ecatholic.com/14105/bulletins/20261227.pdf\n
- Unofficial. Check the bulletin before you go.
+UID:IND-6-eve4f6731-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Right to Life Meeting
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Charles Borromeo Family of Parishes
+DESCRIPTION:After the Sunday 8:30am Mass.\nNo time printed.\nSource: St. 
+ Charles Borromeo family bulletin\, Jan 3\, 2027\, page 2. https://files.
+ ecatholic.com/14105/bulletins/20270103.pdf\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-6-lita137ea-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Milan\, IN
-DESCRIPTION:Mary\, Mother of God Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 27\, 2
- 026\, page 1. https://files.ecatholic.com/14105/bulletins/20261227.pdf\n
- Unofficial. Check the bulletin before you go.
+UID:IND-6-eveabb753-20270121@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Finance Committee Meeting
+DTSTART;TZID=America/New_York:20270121T180000
+DTEND;TZID=America/New_York:20270121T190000
+LOCATION:St. Charles Borromeo Family of Parishes
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ harles Borromeo family bulletin\, Jan 3\, 2027\, page 2. https://files.e
+ catholic.com/14105/bulletins/20270103.pdf\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-6-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:IND-6-eve3f1a83-20270121@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parish Council Meeting
+DTSTART;TZID=America/New_York:20270121T190000
+DTEND;TZID=America/New_York:20270121T200000
+LOCATION:St. Charles Borromeo Family of Parishes
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ harles Borromeo family bulletin\, Jan 3\, 2027\, page 2. https://files.e
+ catholic.com/14105/bulletins/20270103.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-6-lit0e1228-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:New Year's Day Mass
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -61,103 +73,104 @@ DESCRIPTION:Mary\, Mother of God Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-con4b8070-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Milan\, IN
-DESCRIPTION:Source: St. Charles Borromeo family bulletin\, Dec 27\, 2026\
- , page 1. https://files.ecatholic.com/14105/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo fami
+ ly bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/14105/b
+ ulletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-cond73ac4-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Milan\, IN
-DESCRIPTION:Source: St. Charles Borromeo family bulletin\, Dec 27\, 2026\
- , page 1. https://files.ecatholic.com/14105/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
+DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo fami
+ ly bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/14105/b
+ ulletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado6c2de1-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270103T000000
 DTEND;TZID=America/New_York:20270103T010000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
-DESCRIPTION:Always open\; open slot needs an adorer.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bulleti
- n\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/14105/bulletins/
- 20261227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Always open\; goal of 2 adorers per hour.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bullet
+ in\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/14105/bulletins/
+ 20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado649be6-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270103T010000
 DTEND;TZID=America/New_York:20270103T020000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
-DESCRIPTION:Always open\; open slot needs an adorer.\nEnd time not printe
+DESCRIPTION:Open hour\; contact Jennifer to sign up.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bulleti
- n\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/14105/bulletins/
- 20261227.pdf\nUnofficial. Check the bulletin before you go.
+ n\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/14105/bulletins/2
+ 0270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-adof71ac2-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270104T080000
 DTEND;TZID=America/New_York:20270104T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
-DESCRIPTION:Always open\; open slot needs an adorer.\nEnd time not printe
+DESCRIPTION:Open hour\; contact Jennifer to sign up.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bulleti
- n\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/14105/bulletins/
- 20261227.pdf\nUnofficial. Check the bulletin before you go.
+ n\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/14105/bulletins/2
+ 0270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado27a7f0-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270104T140000
 DTEND;TZID=America/New_York:20270104T150000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
-DESCRIPTION:Always open\; open slot needs an adorer.\nEnd time not printe
+DESCRIPTION:Open hour\; contact Jennifer to sign up.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bulleti
- n\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/14105/bulletins/
- 20261227.pdf\nUnofficial. Check the bulletin before you go.
+ n\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/14105/bulletins/2
+ 0270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-adoc56181-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270102T010000
 DTEND;TZID=America/New_York:20270102T020000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
-DESCRIPTION:Always open\; open slot needs an adorer.\nEnd time not printe
+DESCRIPTION:Open hour\; contact Jennifer to sign up.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bulleti
- n\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/14105/bulletins/
- 20261227.pdf\nUnofficial. Check the bulletin before you go.
+ n\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/14105/bulletins/2
+ 0270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado3ce987-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270109T170000
 DTEND;TZID=America/New_York:20270109T190000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,5SA;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA,5SA;UNTIL=20270331T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
-DESCRIPTION:Open slot needs an adorer.\nSource: St. Charles Borromeo fami
- ly bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/14105/
- bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Extended hours on 2nd and 5th Saturdays.\nSource: St. Charles
+  Borromeo family bulletin\, Jan 3\, 2027\, page 2. https://files.ecathol
+ ic.com/14105/bulletins/20270103.pdf\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 END:VCALENDAR

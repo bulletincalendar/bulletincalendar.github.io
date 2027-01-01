@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-7-eve5bfca2-20270114@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Catholic Social Teaching: Introduction at St. Helen
 DTSTART;TZID=America/New_York:20270114T183000
 DTEND;TZID=America/New_York:20270114T200000
@@ -38,7 +38,7 @@ DESCRIPTION:Free series\; introduction and life and dignity of the person
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve534258-20270121@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Catholic Social Teaching: Option for the Poor at St. Helen
 DTSTART;TZID=America/New_York:20270121T183000
 DTEND;TZID=America/New_York:20270121T200000
@@ -51,7 +51,7 @@ DESCRIPTION:Free series\; solidarity and care for creation.\nSource: Brea
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-fel3168eb-20270123@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:St. Helen Athletics Fish Fry at St. Helen
 DTSTART;TZID=America/New_York:20270123T170000
 DTEND;TZID=America/New_York:20270123T230000
@@ -64,7 +64,7 @@ DESCRIPTION:Carry-out 5:00–6:00 pm\; in-house festivities 6:00–11:00 pm.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eveda32d3-20270128@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Catholic Social Teaching: Rights and Responsibilities at St. Hele
  n
 DTSTART;TZID=America/New_York:20270128T183000
@@ -77,25 +77,12 @@ DESCRIPTION:Free series\; dignity of work and conclusion.\nSource: Bread
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-7-lit40b9ab-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mass (Check the Bulletin) at St. Helen
-DTSTART;TZID=America/New_York:20261231T090000
-DTEND;TZID=America/New_York:20261231T100000
-LOCATION:St. Helen\, 605 Granville Pl\, Dayton\, OH 45431
-DESCRIPTION:A Mass with the school\, which may be on vacation. Check the 
- bulletin.\nEnd time not printed\, so it is set to 1 hour.\nSource: Bread
-  of Life / Pan de Vida family bulletin\, Jan 3\, 2027. https://stmaryday
- ton.org/bulletins/2027/2027-01-03-EN.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-7-con13f76f-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration and Confession at St. Helen
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T183000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Helen\, 605 Granville Pl\, Dayton\, OH 45431
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: B
  read of Life / Pan de Vida family bulletin\, Jan 3\, 2027\, page 2. http

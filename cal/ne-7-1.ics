@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-7-dea90ca88-20270124@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confirmation Donation Station Return Deadline at Immaculate Conce
  ption
 DTSTART;VALUE=DATE:20270124
@@ -39,7 +39,7 @@ DESCRIPTION:Return donations by 5:00 pm Mass.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve3486bf-20270212@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:The Eucharist Throughout the Ages at Immaculate Conception
 DTSTART;TZID=America/New_York:20270212T180000
 DTEND;TZID=America/New_York:20270212T200000
@@ -52,7 +52,7 @@ DESCRIPTION:Lenten series\; $10\, registration required.\nSource: Bread o
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-evee31a48-20270219@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:The Eucharist Throughout the Ages at Immaculate Conception
 DTSTART;TZID=America/New_York:20270219T180000
 DTEND;TZID=America/New_York:20270219T200000
@@ -65,7 +65,7 @@ DESCRIPTION:Lenten series\; $10\, registration required.\nSource: Bread o
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eveb0c112-20270226@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:The Eucharist Throughout the Ages at Immaculate Conception
 DTSTART;TZID=America/New_York:20270226T180000
 DTEND;TZID=America/New_York:20270226T200000
@@ -77,13 +77,13 @@ DESCRIPTION:Lenten series\; $10\, registration required.\nSource: Bread o
  ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-7-con42f84d-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:NE-7-con42f84d-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Reconciliation\, Adoration & Anointing of the Sick at Immaculate 
  Conception
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
 DESCRIPTION:Anointing of the Sick printed for Jan 7.\nEnd time not printe
  d\, so it is set to 30 minutes.\nSource: Bread of Life / Pan de Vida fam
@@ -92,11 +92,11 @@ DESCRIPTION:Anointing of the Sick printed for Jan 7.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve49ef7f-20270120@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:IC Food Pantry Mobile Meal at Immaculate Conception
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T190000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270331T045959Z
 LOCATION:IC School Parking Lot\, Immaculate Conception\, 2300 S Smithvill
  e Rd\, Dayton\, OH 45420
 DESCRIPTION:Groceries for neighbors\; Jan 20 listed.\nSource: Bread of Li

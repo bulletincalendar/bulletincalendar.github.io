@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LAF-2-evef19285-20270220@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:The Song of Hope Concert at Cathedral of St. Mary of the Immacula
  te Conception
 DTSTART;VALUE=DATE:20270220
@@ -42,11 +42,11 @@ DESCRIPTION:Details to come.\nNo time printed.\nSource: Cathedral of St.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-2-adocf567e-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Cathedral of St. Mary of the Immaculate Conception
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
 LOCATION:Cathedral of St. Mary of the Immaculate Conception\, Cathedral o
  f St. Mary of the Immaculate Conception\, Lafayette\, IN
 DESCRIPTION:With Serra Club.\nEnd time not printed\, so it is set to 1 ho
@@ -57,12 +57,12 @@ DESCRIPTION:With Serra Club.\nEnd time not printed\, so it is set to 1 ho
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-2-conb94538-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:LAF-2-conb94538-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Cathedral of St. Mary of the Immaculate Conception
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270331T045959Z
 LOCATION:Cathedral of St. Mary of the Immaculate Conception\, Cathedral o
  f St. Mary of the Immaculate Conception\, Lafayette\, IN
 DESCRIPTION:Regular confession time.\nEnd time not printed\, so it is set
@@ -74,11 +74,11 @@ DESCRIPTION:Regular confession time.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-2-conebda24-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Cathedral of St. Mary of the Immaculate Conception
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:Cathedral of St. Mary of the Immaculate Conception\, Cathedral o
  f St. Mary of the Immaculate Conception\, Lafayette\, IN
 DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
@@ -90,11 +90,11 @@ DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-2-con336332-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Ann Church and Shrine
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Ann Church and Shrine\, St. Ann Church and Shrine\, Lafayett
  e\, IN
 DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
@@ -106,11 +106,11 @@ DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-2-adocdc5d1-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Ann Church and Shrine
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331T045959Z
 LOCATION:St. Ann Church and Shrine\, St. Ann Church and Shrine\, Lafayett
  e\, IN
 DESCRIPTION:First Saturday adoration.\nEnd time not printed\, so it is se
@@ -122,12 +122,12 @@ DESCRIPTION:First Saturday adoration.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-2-eve8bc703-20270113@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Women and the Word I at Cathedral of St. Mary of the Immaculate C
  onception
 DTSTART;TZID=America/New_York:20270113T093000
 DTEND;TZID=America/New_York:20270113T103000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:Bishop Higi Rm\, Cathedral of St. Mary of the Immaculate Concept
  ion\, Cathedral of St. Mary of the Immaculate Conception\, Lafayette\, I
  N
@@ -140,11 +140,11 @@ DESCRIPTION:Resumes January 13\, 2027.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-2-eve3c8c7e-20270113@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Women and the Word II at St. Ann Church and Shrine
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:Behler\, St. Ann Church and Shrine\, St. Ann Church and Shrine\,
   Lafayette\, IN
 DESCRIPTION:Resumes January 13\, 2027.\nEnd time not printed\, so it is s
@@ -156,11 +156,11 @@ DESCRIPTION:Resumes January 13\, 2027.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-2-you4e23d2-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:High School Youth Ministry
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270329
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330
 LOCATION:Cathedral of St. Mary of the Immaculate Conception Family of Par
  ishes
 DESCRIPTION:Tuesday evening gatherings for grades 9-12.\nNo time printed.

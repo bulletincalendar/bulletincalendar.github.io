@@ -24,8 +24,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:OWB-58-fel7b8d3b-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Epiphany Brunch at Rosary Chapel
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Rosary Chapel\, Rosary Chapel\, Paducah\, KY
+DESCRIPTION:Following Mass\; church provides everything.\nNo time printed
+ .\nSource: Rosary Chapel family bulletin\, Jan 3\, 2027\, page 4. https:
+ //rosarychapel.org/wp-content/uploads/2026/12/01-2027-1-Bulletin.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:OWB-58-litd9d80f-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Rosary Chapel
 DTSTART;TZID=America/Chicago:20270101T103000
 DTEND;TZID=America/Chicago:20270101T113000
@@ -36,54 +48,42 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
  in.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:OWB-58-fel7b8d3b-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Epiphany Brunch at Rosary Chapel
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-LOCATION:Rosary Chapel\, Rosary Chapel\, Paducah\, KY
-DESCRIPTION:Following Mass\; church provides everything.\nNo time printed
- .\nSource: Rosary Chapel family bulletin\, Dec 27\, 2026\, page 4. https
- ://rosarychapel.org/wp-content/uploads/2026/12/12-24-2026-3-Bulletin.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:OWB-58-concda58f-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Rosary Chapel
 DTSTART;TZID=America/Chicago:20270105T150000
 DTEND;TZID=America/Chicago:20270105T153000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T055959Z
 LOCATION:Rosary Chapel\, Rosary Chapel\, Paducah\, KY
 DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: Rosary Chapel family bulletin\, Dec 27\, 2026\, page 
- 1. https://rosarychapel.org/wp-content/uploads/2026/12/12-24-2026-3-Bull
- etin.pdf\nUnofficial. Check the bulletin before you go.
+  minutes.\nSource: Rosary Chapel family bulletin\, Jan 3\, 2027\, page 1
+ . https://rosarychapel.org/wp-content/uploads/2026/12/01-2027-1-Bulletin
+ .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-58-ado78cd21-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Rosary Chapel
 DTSTART;TZID=America/Chicago:20270105T150000
 DTEND;TZID=America/Chicago:20270105T160000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270330T055959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270331T055959Z
 LOCATION:Rosary Chapel\, Rosary Chapel\, Paducah\, KY
 DESCRIPTION:First Tuesday of the month.\nSource: Rosary Chapel family bul
- letin\, Dec 27\, 2026\, page 1. https://rosarychapel.org/wp-content/uplo
- ads/2026/12/12-24-2026-3-Bulletin.pdf\nUnofficial. Check the bulletin be
- fore you go.
+ letin\, Jan 3\, 2027\, page 1. https://rosarychapel.org/wp-content/uploa
+ ds/2026/12/01-2027-1-Bulletin.pdf\nUnofficial. Check the bulletin before
+  you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-58-eved5d0fb-20270124@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Faith in Action Ministry Meeting at Rosary Chapel
+DTSTAMP:20270101T093541Z
+SUMMARY:Faith in Action Ministry at Rosary Chapel
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270329
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270330
 LOCATION:Activity Hall\, Rosary Chapel\, Rosary Chapel\, Paducah\, KY
-DESCRIPTION:Meets immediately following Mass.\nNo time printed.\nSource: 
- Rosary Chapel family bulletin\, Dec 27\, 2026\, page 3. https://rosarych
- apel.org/wp-content/uploads/2026/12/12-24-2026-3-Bulletin.pdf\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:Meets after Mass\, 4th Sunday.\nNo time printed.\nSource: Ros
+ ary Chapel family bulletin\, Jan 3\, 2027\, page 3. https://rosarychapel
+ .org/wp-content/uploads/2026/12/01-2027-1-Bulletin.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,8 +24,94 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:TOL-36-fel68c7cf-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Coffee and Donuts
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+LOCATION:Bishop Hoffman Hall
+DESCRIPTION:Sunday coffee and donuts.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2
+ 027\, page 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20
+ %20Joseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-eve486da1-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:OCIA Session 11
+DTSTART;TZID=America/New_York:20270103T010000
+DTEND;TZID=America/New_York:20270103T020000
+LOCATION:St. Michael Catholic Church
+DESCRIPTION:Printed as 1:00 am.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\, 
+ page 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Jos
+ eph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-eve59f0eb-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:The Gospel with Father Matt
+DTSTART;TZID=America/New_York:20270106T083000
+DTEND;TZID=America/New_York:20270106T093000
+LOCATION:Faith Life Center
+DESCRIPTION:Bible study with Fr. Matt.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 
+ 2027\, page 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%2
+ 0%20Joseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-eve08ff3f-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:CCD
+DTSTART;TZID=America/New_York:20270106T184500
+DTEND;TZID=America/New_York:20270106T194500
+LOCATION:Faith Life Center
+DESCRIPTION:Faith formation.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\, pag
+ e 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph
+ %20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-fel567e7a-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Pints with a Priest
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:Kohler's 818 Club
+DESCRIPTION:Social with a priest.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\
+ , page 6. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20J
+ oseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-eve30ef14-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:OCIA Session 12
+DTSTART;TZID=America/New_York:20270110T010000
+DTEND;TZID=America/New_York:20270110T020000
+LOCATION:St. Michael Catholic Church
+DESCRIPTION:Printed as 1:00 am.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\, 
+ page 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Jos
+ eph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-fel3b50fa-20270113@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Ann Altar Rosary Society Meeting at St. Ann
+DTSTART;TZID=America/New_York:20270113T120000
+DTEND;TZID=America/New_York:20270113T130000
+LOCATION:Elroy's/Scrapetta's\, St. Ann\, St. Ann\, Fremont\, OH
+DESCRIPTION:Next meeting.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\, page 7
+ . https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%20
+ Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:TOL-36-lit5aa15d-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Ann
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -36,42 +122,29 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  20Fremont%2012-27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-36-fel68c7cf-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Coffee and Donuts
-DTSTART;TZID=America/New_York:20270103T093000
-DTEND;TZID=America/New_York:20270103T103000
-LOCATION:Bishop Hoffman Hall
-DESCRIPTION:After 8:30 Mass.\nStart time worked out from the Mass time pr
- inted.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Ann 
- and St. Joseph family bulletin\, Dec 27\, 2026\, page 3. https://files.e
- catholic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-27.p
- df\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-36-ado4f753b-20270120@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Holy Hour and Confession at St. Ann
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T193000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270331T045959Z
 LOCATION:St. Ann\, St. Ann\, Fremont\, OH
 DESCRIPTION:Holy Hour and confessions.\nSource: St. Ann and St. Joseph fa
- mily bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/2477
- 7/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-27.pdf\nUnofficial. C
- heck the bulletin before you go.
+ mily bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/24777
+ /documents/2026/12/Ann%20%20Joseph%20Fremont%201-3.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-36-litc17cfd-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Communion Service at St. Ann
 DTSTART;TZID=America/New_York:20270104T080000
 DTEND;TZID=America/New_York:20270104T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
 LOCATION:St. Ann\, St. Ann\, Fremont\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- nn and St. Joseph family bulletin\, Dec 27\, 2026. https://files.ecathol
- ic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-27.pdf\nUn
- official. Check the bulletin before you go.
+ nn and St. Joseph family bulletin\, Jan 3\, 2027. https://files.ecatholi
+ c.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%201-3.pdf\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

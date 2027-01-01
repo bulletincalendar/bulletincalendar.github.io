@@ -24,33 +24,72 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-1-deac5e4d0-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Year-End Contributions Deadline
-DTSTART;TZID=America/New_York:20261231T120000
-DTEND;TZID=America/New_York:20261231T121500
-LOCATION:Holy Saints of God Family of Parishes
-DESCRIPTION:Must be received by noon for 2026 tax deduction.\nSource: Hol
- y Saints of God family bulletin\, Dec 27\, 2026\, page 2. https://files.
- ecatholic.com/2873/bulletins/20261227.pdf\nUnofficial. Check the bulleti
- n before you go.
+UID:SE-1-fel6b3cf1-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parish Family Breakfast at St. Columbkille
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Parish Center Lower Level\, St. Columbkille\, 73 N Mulberry St\,
+  Wilmington\, OH 45177
+DESCRIPTION:After both AM Masses\; freewill donations\; sponsored by K of
+  C.\nNo time printed.\nSource: Holy Saints of God family bulletin\, Jan 
+ 3\, 2027\, page 3. https://files.ecatholic.com/2873/bulletins/20270103.p
+ df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-litdd19dd-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:9:00 AM Mass Canceled at St. Columbkille
-DTSTART;TZID=America/New_York:20261231T090000
-DTEND;TZID=America/New_York:20261231T100000
+UID:SE-1-eve8817d6-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Faith Formation and OCIA Resume at St. Columbkille
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
 LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
- \nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Saints of
-  God family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.c
- om/2873/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
- u go.
+DESCRIPTION:Classes resume Sunday\, January 3.\nNo time printed.\nSource:
+  Holy Saints of God family bulletin\, Jan 3\, 2027\, page 6. https://fil
+ es.ecatholic.com/2873/bulletins/20270103.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-evef803af-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Baptism Workshop at St. Columbkille
+DTSTART;TZID=America/New_York:20270109T170000
+DTEND;TZID=America/New_York:20270109T180000
+LOCATION:Parish Center Lower Level\, St. Columbkille\, 73 N Mulberry St\,
+  Wilmington\, OH 45177
+DESCRIPTION:Required for first-time parents\; held only if registered.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: Holy Saints of Go
+ d family bulletin\, Jan 3\, 2027\, page 5. https://files.ecatholic.com/2
+ 873/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-eveb71acc-20270114@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Mobile Pantry at St. Columbkille
+DTSTART;TZID=America/New_York:20270114T110000
+DTEND;TZID=America/New_York:20270114T130000
+LOCATION:Parish Center Parking Lot\, St. Columbkille\, 73 N Mulberry St\,
+  Wilmington\, OH 45177
+DESCRIPTION:Drive-thru only\; income eligibility applies.\nSource: Holy S
+ aints of God family bulletin\, Jan 3\, 2027\, page 4. https://files.ecat
+ holic.com/2873/bulletins/20270103.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-eve92cc38-20270206@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Reflect Synod at St. Columbkille
+DTSTART;TZID=America/New_York:20270206T090000
+DTEND;TZID=America/New_York:20270206T153000
+LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
+DESCRIPTION:Family Unity Discernment\; all parishioners invited.\nSource:
+  Holy Saints of God family bulletin\, Jan 3\, 2027\, page 3. https://fil
+ es.ecatholic.com/2873/bulletins/20270103.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-lit502d24-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Columbkille
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -61,97 +100,108 @@ DESCRIPTION:Intention: Paul Camp.\nEnd time not printed\, so it is set to
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-eve98e8cf-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Sunday Mass Choir Practice at St. Columbkille
-DTSTART;TZID=America/New_York:20270105T190000
-DTEND;TZID=America/New_York:20270105T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
-LOCATION:Choir Loft\, St. Columbkille\, 73 N Mulberry St\, Wilmington\, O
- H 45177
-DESCRIPTION:New members welcome\; contact Tim Metter.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: Holy Saints of God family bulletin
- \, Dec 27\, 2026\, page 7. https://files.ecatholic.com/2873/bulletins/20
- 261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-eve083ce1-20270202@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Tuesday Adult Education at St. Columbkille
-DTSTART;TZID=America/New_York:20270202T190000
-DTEND;TZID=America/New_York:20270202T203000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
-LOCATION:Parish Center Lower Level\, St. Columbkille\, 73 N Mulberry St\,
-  Wilmington\, OH 45177
-DESCRIPTION:Resumes Feb 2.\nSource: Holy Saints of God family bulletin\, 
- Dec 27\, 2026\, page 9. https://files.ecatholic.com/2873/bulletins/20261
- 227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-ado64bdd8-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Columbkille
-DTSTART;TZID=America/New_York:20270106T193000
-DTEND;TZID=America/New_York:20270106T203000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:Source: Holy Saints of God family bulletin\, Dec 27\, 2026\, 
- page 7. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-fel3d667f-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Women's Encounter Group at St. Columbkille
-DTSTART;TZID=America/New_York:20270107T094500
-DTEND;TZID=America/New_York:20270107T104500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
-LOCATION:Parish Center Classroom 7/8\, St. Columbkille\, 73 N Mulberry St
- \, Wilmington\, OH 45177
-DESCRIPTION:Christmas break until Jan 7\; then Luminous Mysteries study.\
- nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Saints of 
- God family bulletin\, Dec 27\, 2026\, page 9. https://files.ecatholic.co
- m/2873/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-ado0e0937-20270108@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Columbkille
-DTSTART;TZID=America/New_York:20270108T093000
-DTEND;TZID=America/New_York:20270108T150000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
-EXDATE;TZID=America/New_York:20270101T093000
-LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:No exposition Fri Jan 1.\nSource: Holy Saints of God family b
- ulletin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/2873/bulle
- tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-1-con0808db-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Columbkille
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331T045959Z
 LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:Other times by appointment via Parish Office.\nSource: Holy S
- aints of God family bulletin\, Dec 27\, 2026\, page 7. https://files.eca
- tholic.com/2873/bulletins/20261227.pdf\nUnofficial. Check the bulletin b
- efore you go.
+DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
+ \, Jan 3\, 2027\, page 5. https://files.ecatholic.com/2873/bulletins/202
+ 70103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-fel4ccd62-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Sunday Adult Fellowship & Bible Study at St. Columbkille
-DTSTART;TZID=America/New_York:20270103T101500
-DTEND;TZID=America/New_York:20270103T111500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
-LOCATION:Parish Center Classroom 6\, St. Columbkille\, 73 N Mulberry St\,
+UID:SE-1-ado64bdd8-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Columbkille
+DTSTART;TZID=America/New_York:20270106T193000
+DTEND;TZID=America/New_York:20270106T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
+DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
+ \, Jan 3\, 2027\, page 5. https://files.ecatholic.com/2873/bulletins/202
+ 70103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-ado0e0937-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Columbkille
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T150000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
+DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
+ \, Jan 3\, 2027\, page 5. https://files.ecatholic.com/2873/bulletins/202
+ 70103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-eve507b7f-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Caregiver Support Group (CAN) at St. Columbkille
+DTSTART;TZID=America/New_York:20270104T130000
+DTEND;TZID=America/New_York:20270104T140000
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270331T045959Z
+LOCATION:Parish Center Library\, St. Columbkille\, 73 N Mulberry St\, Wil
+ mington\, OH 45177
+DESCRIPTION:Caregiver Assistance Network support group.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Holy Saints of God family bullet
+ in\, Jan 3\, 2027\, page 7. https://files.ecatholic.com/2873/bulletins/2
+ 0270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-fel935d43-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Men's 5Th Step Fellowship Breakfast at St. Columbkille
+DTSTART;TZID=America/New_York:20270109T070200
+DTEND;TZID=America/New_York:20270109T080200
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270331T045959Z
+LOCATION:Parish Center Lower Level\, St. Columbkille\, 73 N Mulberry St\,
   Wilmington\, OH 45177
-DESCRIPTION:No session first Sunday monthly or Dec 27.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: Holy Saints of God family bulleti
- n\, Dec 27\, 2026\, page 9. https://files.ecatholic.com/2873/bulletins/2
- 0261227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Bring a friend or two.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Holy Saints of God family bulletin\, Jan 3\, 2027\, p
+ age 5. https://files.ecatholic.com/2873/bulletins/20270103.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-eve4aede6-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Sunday Adult Fellowship & Bible Study at St. Columbkille
+DTSTART;TZID=America/New_York:20270110T101500
+DTEND;TZID=America/New_York:20270110T111500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+LOCATION:PC Classroom 6\, St. Columbkille\, 73 N Mulberry St\, Wilmington
+ \, OH 45177
+DESCRIPTION:Resumes Jan 10\; not first Sunday of each month.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Holy Saints of God family b
+ ulletin\, Jan 3\, 2027\, page 7. https://files.ecatholic.com/2873/bullet
+ ins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-eve98e8cf-20270202@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Tuesday Adult Education at St. Columbkille
+DTSTART;TZID=America/New_York:20270202T190000
+DTEND;TZID=America/New_York:20270202T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:PC Lower Level\, St. Columbkille\, 73 N Mulberry St\, Wilmington
+ \, OH 45177
+DESCRIPTION:Resumes Feb 2.\nSource: Holy Saints of God family bulletin\, 
+ Jan 3\, 2027\, page 7. https://files.ecatholic.com/2873/bulletins/202701
+ 03.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-eve69fec6-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Women's Encounter Group at St. Columbkille
+DTSTART;TZID=America/New_York:20270107T094500
+DTEND;TZID=America/New_York:20270107T104500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+LOCATION:PC Classroom 7/8\, St. Columbkille\, 73 N Mulberry St\, Wilmingt
+ on\, OH 45177
+DESCRIPTION:Resumes Jan 7\; exploring Luminous Mysteries.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: Holy Saints of God family bull
+ etin\, Jan 3\, 2027\, page 7. https://files.ecatholic.com/2873/bulletins
+ /20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

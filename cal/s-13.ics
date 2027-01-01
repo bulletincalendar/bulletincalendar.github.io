@@ -24,59 +24,448 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-13-lit329d76-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Vigil Mass (Mary\, Mother of God) at St. Gertrude
-DTSTART;TZID=America/New_York:20261231T163000
-DTEND;TZID=America/New_York:20261231T173000
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Solemnity vigil.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: St. Gertrude family bulletin\, Dec 27\, 2026\, page 07. htt
- ps://stgertrude.org/wp-content/uploads/2026/12/Christmas-December-27-202
- 6-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
+UID:S-13-eve811c89-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Alpha at St. Gertrude
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
+LOCATION:St. Dominic Lobby\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\,
+  OH 45243
+DESCRIPTION:Alpha begins Jan 4\; sign up online.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Gertrude family bulletin\, Jan 3\, 
+ 2027\, page 08. https://stgertrude.org/wp-content/uploads/2026/12/Januar
+ y-3-2027-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lit4a8af2-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mass at St. Gertrude
-DTSTART;TZID=America/New_York:20261231T070000
-DTEND;TZID=America/New_York:20261231T080000
+UID:S-13-eveb986a0-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. John Vianney Prayer Group at St. Gertrude
+DTSTART;TZID=America/New_York:20270104T121500
+DTEND;TZID=America/New_York:20270104T131500
+LOCATION:St. Joseph Room\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, O
+ H 45243
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 08. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-evef90f59-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Healing Rosary at St. Gertrude
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+LOCATION:Church\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 08. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-ado61c795-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Moms & Littles Holy Hour at St. Gertrude
+DTSTART;TZID=America/New_York:20270105T090000
+DTEND;TZID=America/New_York:20270105T100000
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Printed in the day's schedule.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Gertrude family bulletin\, Dec 27\, 2026\
- , page 07. https://stgertrude.org/wp-content/uploads/2026/12/Christmas-D
- ecember-27-2026-Bulletin.pdf\nUnofficial. Check the bulletin before you 
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 11. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-fel537deb-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Moms & Littles Fellowship Gathering at St. Gertrude
+DTSTART;TZID=America/New_York:20270105T100000
+DTEND;TZID=America/New_York:20270105T110000
+LOCATION:St. Dominic Lobby\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\,
+  OH 45243
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 08. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-youc6ee51-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Boy Scouts at St. Gertrude
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:School Cafeteria\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, 
+ OH 45243
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 08. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-ado80df4a-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Pro-Life Holy Hour at St. Gertrude
+DTSTART;TZID=America/New_York:20270106T193000
+DTEND;TZID=America/New_York:20270106T203000
+LOCATION:Church\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
+DESCRIPTION:Respect Life holy hour\; priests for confession.\nSource: St.
+  Gertrude family bulletin\, Jan 3\, 2027\, page 07. https://stgertrude.o
+ rg/wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-eved53c60-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Becoming Catholic at St. Gertrude
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T203000
+LOCATION:Parish Center Lobby\, St. Gertrude\, 6543 Miami Ave\, Cincinnati
+ \, OH 45243
+DESCRIPTION:Monthly group meeting\; inquiry form online.\nSource: St. Ger
+ trude family bulletin\, Jan 3\, 2027\, page 04. https://stgertrude.org/w
+ p-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-you0cd3bb-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Cub Scouts Den Meeting at St. Gertrude
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:School Cafeteria\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, 
+ OH 45243
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 08. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-eve222a41-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Winter Book Study at St. Gertrude
+DTSTART;TZID=America/New_York:20270107T121500
+DTEND;TZID=America/New_York:20270107T131500
+LOCATION:St. Joseph Room\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, O
+ H 45243
+DESCRIPTION:Trustful Surrender\; also Jan 21\, 28\, Feb 4.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 04. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-eve790ebd-20270121@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Winter Book Study at St. Gertrude
+DTSTART;TZID=America/New_York:20270121T121500
+DTEND;TZID=America/New_York:20270121T131500
+LOCATION:St. Joseph Room\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, O
+ H 45243
+DESCRIPTION:Trustful Surrender\; session 2 of 4.\nSource: St. Gertrude fa
+ mily bulletin\, Jan 3\, 2027\, page 04. https://stgertrude.org/wp-conten
+ t/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-evebfdfaf-20270128@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Winter Book Study at St. Gertrude
+DTSTART;TZID=America/New_York:20270128T121500
+DTEND;TZID=America/New_York:20270128T131500
+LOCATION:St. Joseph Room\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, O
+ H 45243
+DESCRIPTION:Trustful Surrender\; session 3 of 4.\nSource: St. Gertrude fa
+ mily bulletin\, Jan 3\, 2027\, page 04. https://stgertrude.org/wp-conten
+ t/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-evea167ae-20270204@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Winter Book Study at St. Gertrude
+DTSTART;TZID=America/New_York:20270204T121500
+DTEND;TZID=America/New_York:20270204T131500
+LOCATION:St. Joseph Room\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, O
+ H 45243
+DESCRIPTION:Trustful Surrender\; final session.\nSource: St. Gertrude fam
+ ily bulletin\, Jan 3\, 2027\, page 04. https://stgertrude.org/wp-content
+ /uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-youff7875-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Young Adults Group at St. Gertrude
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:St. Joseph Room\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, O
+ H 45243
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 08. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-felfb44c2-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic Men's Fellowship at St. Gertrude
+DTSTART;TZID=America/New_York:20270109T073000
+DTEND;TZID=America/New_York:20270109T083000
+LOCATION:School Cafeteria\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, 
+ OH 45243
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 08. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-fel58133d-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Anne & the Child Mary Guild at St. Gertrude
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T100000
+LOCATION:St. Dominic Lobby\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\,
+  OH 45243
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 08. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-eve78c584-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catechist Morning of Reflection at St. Gertrude
+DTSTART;TZID=America/New_York:20270109T093000
+DTEND;TZID=America/New_York:20270109T103000
+LOCATION:School Cafeteria\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, 
+ OH 45243
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 08. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-eved3b315-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Ladies of Charity Organizational Meeting at St. Gertrude
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T110000
+LOCATION:St. Joseph Room\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, O
+ H 45243
+DESCRIPTION:All Catholic women invited\; $15 annual dues.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Gertrude family bulletin\,
+  Jan 3\, 2027\, page 07. https://stgertrude.org/wp-content/uploads/2026/
+ 12/January-3-2027-Bulletin.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-eve733fe6-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Healthy Moms & Babes Collection at St. Gertrude
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:White Van in the Parking Lot\, St. Gertrude\, 6543 Miami Ave\, C
+ incinnati\, OH 45243
+DESCRIPTION:Collecting after 4:30 p.m. Mass.\nNo time printed.\nSource: S
+ t. Gertrude family bulletin\, Jan 3\, 2027\, page 06. https://stgertrude
+ .org/wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-eve525f03-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Healthy Moms & Babes Collection at St. Gertrude
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:White Van in the Parking Lot\, St. Gertrude\, 6543 Miami Ave\, C
+ incinnati\, OH 45243
+DESCRIPTION:Collecting after 8\, 10\, and 12 p.m. Masses.\nNo time printe
+ d.\nSource: St. Gertrude family bulletin\, Jan 3\, 2027\, page 08. https
+ ://stgertrude.org/wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-felc914ae-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Coffee and Donuts at St. Gertrude
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Gym\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
+DESCRIPTION:After 8 and 10 a.m. Masses.\nNo time printed.\nSource: St. Ge
+ rtrude family bulletin\, Jan 3\, 2027\, page 08. https://stgertrude.org/
+ wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-you341d70-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:L'alto: High School Youth Ministry Night at St. Gertrude
+DTSTART;TZID=America/New_York:20270110T190000
+DTEND;TZID=America/New_York:20270110T200000
+LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 08. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-evec930ab-20270111@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adult Spirituality Institute Class
+DTSTART;TZID=America/New_York:20270111T100000
+DTEND;TZID=America/New_York:20270111T123000
+LOCATION:Bartlett Center\, Mt. St. Mary's Seminary
+DESCRIPTION:Three sessions\; Fr. David Endres presents.\nSource: St. Gert
+ rude family bulletin\, Jan 3\, 2027\, page 12. https://stgertrude.org/wp
+ -content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-deab2ba16-20270114@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:RSVP Deadline: Volunteer Appreciation Dinner at St. Gertrude
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
+DESCRIPTION:RSVP via tinyurl.com/Appreciate27.\nNo time printed.\nSource:
+  St. Gertrude family bulletin\, Jan 3\, 2027\, page 09. https://stgertru
+ de.org/wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-lit0b18c9-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Dominican Rite Mass at St. Gertrude
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T100000
+LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
+DESCRIPTION:Sung low Mass in honor of Blessed Virgin Mary.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Gertrude family bulletin\
+ , Jan 3\, 2027\, page 07. https://stgertrude.org/wp-content/uploads/2026
+ /12/January-3-2027-Bulletin.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-evec29fe9-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Arise: A New Catholic Small Group for Women
+DTSTART;TZID=America/New_York:20270116T093000
+DTEND;TZID=America/New_York:20270116T110000
+LOCATION:Sacred Heart Rectory\, 476 N Scott St.\, New Carlisle
+DESCRIPTION:Third Saturdays\; 10 sessions\; begins Jan 16.\nSource: St. G
+ ertrude family bulletin\, Jan 3\, 2027\, page 12. https://stgertrude.org
+ /wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-evef6a371-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:9 Days for Life Novena
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:St. Gertrude Family of Parishes
+DESCRIPTION:Novena Jan 16-24\; daily intentions by email or text.\nNo tim
+ e printed.\nSource: St. Gertrude family bulletin\, Jan 3\, 2027\, page 1
+ 2. https://stgertrude.org/wp-content/uploads/2026/12/January-3-2027-Bull
+ etin.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-felf80345-20270117@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:All-You-Can-Eat Pancake Breakfast at St. Gertrude
+DTSTART;TZID=America/New_York:20270117T083000
+DTEND;TZID=America/New_York:20270117T120000
+LOCATION:Gym\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
+DESCRIPTION:Proceeds support pregnancy resource centers.\nSource: St. Ger
+ trude family bulletin\, Jan 3\, 2027\, page 09. https://stgertrude.org/w
+ p-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-evecb02a8-20270123@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Volunteer Appreciation Dinner at St. Gertrude
+DTSTART;TZID=America/New_York:20270123T173000
+DTEND;TZID=America/New_York:20270123T193000
+LOCATION:Gym\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
+DESCRIPTION:RSVP by January 14.\nSource: St. Gertrude family bulletin\, J
+ an 3\, 2027\, page 09. https://stgertrude.org/wp-content/uploads/2026/12
+ /January-3-2027-Bulletin.pdf\nUnofficial. Check the bulletin before you 
  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-lita3a992-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mass at St. Gertrude
-DTSTART;TZID=America/New_York:20261231T080000
-DTEND;TZID=America/New_York:20261231T090000
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Printed in the day's schedule.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Gertrude family bulletin\, Dec 27\, 2026\
- , page 07. https://stgertrude.org/wp-content/uploads/2026/12/Christmas-D
- ecember-27-2026-Bulletin.pdf\nUnofficial. Check the bulletin before you 
- go.
+UID:S-13-evef832c5-20270209@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:THE WELL
+DTSTART;TZID=America/New_York:20270209T190000
+DTEND;TZID=America/New_York:20270209T213000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd.\, Cincinnati
+DESCRIPTION:Christopher West and Mike Mangione\; tickets required.\nSourc
+ e: St. Gertrude family bulletin\, Jan 3\, 2027\, page 12. https://stgert
+ rude.org/wp-content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-litcf9f53-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mass at St. Gertrude
-DTSTART;TZID=America/New_York:20261231T113000
-DTEND;TZID=America/New_York:20261231T123000
+UID:S-13-lit82e1be-20270213@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parish Mission: Preaching at All Masses at St. Gertrude
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Printed in the day's schedule.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Gertrude family bulletin\, Dec 27\, 2026\
- , page 07. https://stgertrude.org/wp-content/uploads/2026/12/Christmas-D
- ecember-27-2026-Bulletin.pdf\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Fr. James Sullivan and Fr. Cyril Stola\; Feb 13-14\, 20.\nNo 
+ time printed.\nSource: St. Gertrude family bulletin\, Jan 3\, 2027\, pag
+ e 04. https://stgertrude.org/wp-content/uploads/2026/12/January-3-2027-B
+ ulletin.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-lit90f1a3-20270215@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parish Mission Daily Mass at St. Gertrude
+DTSTART;TZID=America/New_York:20270215T113000
+DTEND;TZID=America/New_York:20270215T123000
+LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
+DESCRIPTION:Daily Mass Feb 15-17.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Gertrude family bulletin\, Jan 3\, 2027\, page 04.
+  https://stgertrude.org/wp-content/uploads/2026/12/January-3-2027-Bullet
+ in.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-eve137899-20270215@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parish Mission Conferences at St. Gertrude
+DTSTART;TZID=America/New_York:20270215T190000
+DTEND;TZID=America/New_York:20270215T200000
+LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
+DESCRIPTION:With confession and adoration\; Feb 15-17.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Gertrude family bulletin\, Ja
+ n 3\, 2027\, page 04. https://stgertrude.org/wp-content/uploads/2026/12/
+ January-3-2027-Bulletin.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-evee3096c-20270217@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Parish Mission Final Evening Reception at St. Gertrude
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
+DESCRIPTION:Final evening of mission.\nNo time printed.\nSource: St. Gert
+ rude family bulletin\, Jan 3\, 2027\, page 04. https://stgertrude.org/wp
+ -content/uploads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-13-eve91e75f-20270228@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Sacred Music Series at St. Gertrude
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
+DESCRIPTION:Next Sacred Music Series event\; tickets online.\nNo time pri
+ nted.\nSource: St. Gertrude family bulletin\, Jan 3\, 2027\, page 08. ht
+ tps://stgertrude.org/wp-content/uploads/2026/12/January-3-2027-Bulletin.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lite4a0e3-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -88,7 +477,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lit71856a-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -100,7 +489,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lit22490b-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -111,342 +500,58 @@ DESCRIPTION:Second 12 p.m. Mass.\nEnd time not printed\, so it is set to
  -2026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-felfbd5e4-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:St. Joseph Society at St. Gertrude
-DTSTART;TZID=America/New_York:20270102T053000
-DTEND;TZID=America/New_York:20270102T063000
-LOCATION:Church\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Social 6:30 a.m. in School Cafeteria.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: St. Gertrude family bulletin\, Dec 27\
- , 2026\, page 08. https://stgertrude.org/wp-content/uploads/2026/12/Chri
- stmas-December-27-2026-Bulletin.pdf\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-lit9f69be-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mass for Peace in Jerusalem (in Arabic) at St. Gertrude
-DTSTART;TZID=America/New_York:20270102T090000
-DTEND;TZID=America/New_York:20270102T100000
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Celebrant Fr. Joseph Alobaidi\, O.P.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Gertrude family bulletin\, Dec 27\,
-  2026\, page 07. https://stgertrude.org/wp-content/uploads/2026/12/Chris
- tmas-December-27-2026-Bulletin.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-eve218a16-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Alpha Begins at St. Gertrude
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Sign up at tinyurl.com/AlphaWinter27.\nNo time printed.\nSour
- ce: St. Gertrude family bulletin\, Dec 27\, 2026\, page 04. https://stge
- rtrude.org/wp-content/uploads/2026/12/Christmas-December-27-2026-Bulleti
- n.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-eve222a41-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Winter Book Study: Trustful Surrender at St. Gertrude
-DTSTART;TZID=America/New_York:20270107T121500
-DTEND;TZID=America/New_York:20270107T131500
-LOCATION:St. Joseph Room\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, O
- H 45243
-DESCRIPTION:Only 15 spots\; tinyurl.com/TrustfulSurrender27.\nSource: St.
-  Gertrude family bulletin\, Dec 27\, 2026\, page 05. https://stgertrude.
- org/wp-content/uploads/2026/12/Christmas-December-27-2026-Bulletin.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-feld40637-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Ladies of Charity Organizational Meeting at St. Gertrude
-DTSTART;TZID=America/New_York:20270109T100000
-DTEND;TZID=America/New_York:20270109T110000
-LOCATION:Parish Center St. Joseph Room\, St. Gertrude\, 6543 Miami Ave\, 
- Cincinnati\, OH 45243
-DESCRIPTION:Annual dues $15\; contact Jean Wilkinson.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Gertrude family bulletin\, Dec
-  27\, 2026\, page 06. https://stgertrude.org/wp-content/uploads/2026/12/
- Christmas-December-27-2026-Bulletin.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-eve733fe6-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Healthy Moms & Babes Collection at St. Gertrude
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-LOCATION:White Van\, Parking Lot\, St. Gertrude\, 6543 Miami Ave\, Cincin
- nati\, OH 45243
-DESCRIPTION:After all Masses except 6 p.m.\nNo time printed.\nSource: St.
-  Gertrude family bulletin\, Dec 27\, 2026\, page 06. https://stgertrude.
- org/wp-content/uploads/2026/12/Christmas-December-27-2026-Bulletin.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-eve525f03-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Healthy Moms & Babes Collection at St. Gertrude
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-LOCATION:White Van\, Parking Lot\, St. Gertrude\, 6543 Miami Ave\, Cincin
- nati\, OH 45243
-DESCRIPTION:After all Masses except 6 p.m.\nNo time printed.\nSource: St.
-  Gertrude family bulletin\, Dec 27\, 2026\, page 06. https://stgertrude.
- org/wp-content/uploads/2026/12/Christmas-December-27-2026-Bulletin.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-deab2ba16-20270114@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Volunteer Appreciation Dinner RSVP Deadline at St. Gertrude
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:RSVP at tinyurl.com/Appreciate27.\nNo time printed.\nSource: 
- St. Gertrude family bulletin\, Dec 27\, 2026\, page 05. https://stgertru
- de.org/wp-content/uploads/2026/12/Christmas-December-27-2026-Bulletin.pd
- f\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-lit0b18c9-20270116@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Dominican Rite Mass at St. Gertrude
-DTSTART;TZID=America/New_York:20270116T090000
-DTEND;TZID=America/New_York:20270116T100000
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Sung low Mass\; Novitiate Choir sings chant.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: St. Gertrude family bulletin\, 
- Dec 27\, 2026\, page 07. https://stgertrude.org/wp-content/uploads/2026/
- 12/Christmas-December-27-2026-Bulletin.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-eve790ebd-20270121@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Winter Book Study: Trustful Surrender at St. Gertrude
-DTSTART;TZID=America/New_York:20270121T121500
-DTEND;TZID=America/New_York:20270121T131500
-LOCATION:St. Joseph Room\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, O
- H 45243
-DESCRIPTION:Only 15 spots\; tinyurl.com/TrustfulSurrender27.\nSource: St.
-  Gertrude family bulletin\, Dec 27\, 2026\, page 05. https://stgertrude.
- org/wp-content/uploads/2026/12/Christmas-December-27-2026-Bulletin.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-evecb02a8-20270123@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Volunteer Appreciation Dinner at St. Gertrude
-DTSTART;TZID=America/New_York:20270123T173000
-DTEND;TZID=America/New_York:20270123T193000
-LOCATION:Gym\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:RSVP by Jan 14.\nSource: St. Gertrude family bulletin\, Dec 2
- 7\, 2026\, page 05. https://stgertrude.org/wp-content/uploads/2026/12/Ch
- ristmas-December-27-2026-Bulletin.pdf\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-evebfdfaf-20270128@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Winter Book Study: Trustful Surrender at St. Gertrude
-DTSTART;TZID=America/New_York:20270128T121500
-DTEND;TZID=America/New_York:20270128T131500
-LOCATION:St. Joseph Room\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, O
- H 45243
-DESCRIPTION:Only 15 spots\; tinyurl.com/TrustfulSurrender27.\nSource: St.
-  Gertrude family bulletin\, Dec 27\, 2026\, page 05. https://stgertrude.
- org/wp-content/uploads/2026/12/Christmas-December-27-2026-Bulletin.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-evea167ae-20270204@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Winter Book Study: Trustful Surrender at St. Gertrude
-DTSTART;TZID=America/New_York:20270204T121500
-DTEND;TZID=America/New_York:20270204T131500
-LOCATION:St. Joseph Room\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, O
- H 45243
-DESCRIPTION:Only 15 spots\; tinyurl.com/TrustfulSurrender27.\nSource: St.
-  Gertrude family bulletin\, Dec 27\, 2026\, page 05. https://stgertrude.
- org/wp-content/uploads/2026/12/Christmas-December-27-2026-Bulletin.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-fel8ea4bf-20270209@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mardi Gras Potluck at St. Gertrude
-DTSTART;TZID=America/New_York:20270209T173000
-DTEND;TZID=America/New_York:20270209T200000
-LOCATION:Parish Center\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 
- 45243
-DESCRIPTION:Volunteer signup coming soon.\nSource: St. Gertrude family bu
- lletin\, Dec 27\, 2026\, page 09. https://stgertrude.org/wp-content/uplo
- ads/2026/12/Christmas-December-27-2026-Bulletin.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-lit2e8fc8-20270210@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Ash Wednesday Mass at St. Gertrude
-DTSTART;TZID=America/New_York:20270210T070000
-DTEND;TZID=America/New_York:20270210T080000
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Ashes distributed.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Gertrude family bulletin\, Dec 27\, 2026\, page 09. h
- ttps://stgertrude.org/wp-content/uploads/2026/12/Christmas-December-27-2
- 026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-litc17ac5-20270210@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Ash Wednesday Mass at St. Gertrude
-DTSTART;TZID=America/New_York:20270210T080000
-DTEND;TZID=America/New_York:20270210T090000
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Ashes distributed.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Gertrude family bulletin\, Dec 27\, 2026\, page 09. h
- ttps://stgertrude.org/wp-content/uploads/2026/12/Christmas-December-27-2
- 026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-litcf0f96-20270210@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Ash Wednesday Mass at St. Gertrude
-DTSTART;TZID=America/New_York:20270210T113000
-DTEND;TZID=America/New_York:20270210T123000
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Ashes distributed.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Gertrude family bulletin\, Dec 27\, 2026\, page 09. h
- ttps://stgertrude.org/wp-content/uploads/2026/12/Christmas-December-27-2
- 026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-lit5057ff-20270210@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Ash Wednesday Mass at St. Gertrude
-DTSTART;TZID=America/New_York:20270210T190000
-DTEND;TZID=America/New_York:20270210T200000
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Ashes distributed.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Gertrude family bulletin\, Dec 27\, 2026\, page 09. h
- ttps://stgertrude.org/wp-content/uploads/2026/12/Christmas-December-27-2
- 026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-lit82e1be-20270213@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Lenten Parish Mission: Preaching at All Masses at St. Gertrude
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Feb 13-14\; Fr. James Sullivan and Fr. Cyril Stola\, O.P.\nNo
-  time printed.\nSource: St. Gertrude family bulletin\, Dec 27\, 2026\, p
- age 05. https://stgertrude.org/wp-content/uploads/2026/12/Christmas-Dece
- mber-27-2026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-lit90f1a3-20270215@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Lenten Parish Mission Daily Mass at St. Gertrude
-DTSTART;TZID=America/New_York:20270215T113000
-DTEND;TZID=America/New_York:20270215T123000
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Mission runs Feb 15-17.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Gertrude family bulletin\, Dec 27\, 2026\, page 
- 05. https://stgertrude.org/wp-content/uploads/2026/12/Christmas-December
- -27-2026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-eve137899-20270215@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Lenten Parish Mission Conference at St. Gertrude
-DTSTART;TZID=America/New_York:20270215T190000
-DTEND;TZID=America/New_York:20270215T200000
-LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:With Confession and Adoration\; also Feb 16-17.\nEnd time not
-  printed\, so it is set to 1 hour.\nSource: St. Gertrude family bulletin
- \, Dec 27\, 2026\, page 05. https://stgertrude.org/wp-content/uploads/20
- 26/12/Christmas-December-27-2026-Bulletin.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-13-condb46c3-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:S-13-condb46c3-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Gertrude
-DTSTART;TZID=America/New_York:20270104T160000
-DTEND;TZID=America/New_York:20270104T163000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270330T045959Z
-EXDATE;TZID=America/New_York:20261224T160000
-EXDATE;TZID=America/New_York:20261225T160000
-EXDATE;TZID=America/New_York:20261226T160000
-EXDATE;TZID=America/New_York:20261231T160000
-EXDATE;TZID=America/New_York:20270101T160000
+DTSTART;TZID=America/New_York:20270101T160000
+DTEND;TZID=America/New_York:20270101T163000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:No confessions Dec 24-26\, 31\, Jan 1.\nEnd time not printed\
- , so it is set to 30 minutes.\nSource: St. Gertrude family bulletin\, De
- c 27\, 2026\, page 08. https://stgertrude.org/wp-content/uploads/2026/12
- /Christmas-December-27-2026-Bulletin.pdf\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Regular confession\; also by appointment.\nEnd time not print
+ ed\, so it is set to 30 minutes.\nSource: St. Gertrude family bulletin\,
+  Jan 3\, 2027\, page 08. https://stgertrude.org/wp-content/uploads/2026/
+ 12/January-3-2027-Bulletin.pdf\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-con450984-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confession at St. Gertrude
+DTSTAMP:20270101T093541Z
+SUMMARY:Holy Hour and Confession at St. Gertrude
 DTSTART;TZID=America/New_York:20270106T193000
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:Wednesday evening confessions.\nEnd time not printed\, so it 
- is set to 30 minutes.\nSource: St. Gertrude family bulletin\, Dec 27\, 2
- 026\, page 08. https://stgertrude.org/wp-content/uploads/2026/12/Christm
- as-December-27-2026-Bulletin.pdf\nUnofficial. Check the bulletin before 
- you go.
+DESCRIPTION:Wednesday holy hour with confessions.\nEnd time not printed\,
+  so it is set to 30 minutes.\nSource: St. Gertrude family bulletin\, Jan
+  3\, 2027\, page 08. https://stgertrude.org/wp-content/uploads/2026/12/J
+ anuary-3-2027-Bulletin.pdf\nUnofficial. Check the bulletin before you go
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-conc4a80f-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Gertrude
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
-EXDATE;TZID=America/New_York:20261226T153000
-EXDATE;TZID=America/New_York:20270101T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
-DESCRIPTION:No confessions Dec 26 or Jan 1.\nEnd time not printed\, so it
-  is set to 30 minutes.\nSource: St. Gertrude family bulletin\, Dec 27\, 
- 2026\, page 08. https://stgertrude.org/wp-content/uploads/2026/12/Christ
- mas-December-27-2026-Bulletin.pdf\nUnofficial. Check the bulletin before
-  you go.
+DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
+  30 minutes.\nSource: St. Gertrude family bulletin\, Jan 3\, 2027\, page
+  08. https://stgertrude.org/wp-content/uploads/2026/12/January-3-2027-Bu
+ lletin.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-13-ado484e6e-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Gertrude
-DTSTART;TZID=America/New_York:20270104T073000
-DTEND;TZID=America/New_York:20270104T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270330T045959Z
-EXDATE;TZID=America/New_York:20261224T073000
-EXDATE;TZID=America/New_York:20261225T073000
-EXDATE;TZID=America/New_York:20261226T073000
-EXDATE;TZID=America/New_York:20261227T073000
-EXDATE;TZID=America/New_York:20261228T073000
-EXDATE;TZID=America/New_York:20261229T073000
-EXDATE;TZID=America/New_York:20261230T073000
-EXDATE;TZID=America/New_York:20261231T073000
-EXDATE;TZID=America/New_York:20270101T073000
-EXDATE;TZID=America/New_York:20270102T073000
-EXDATE;TZID=America/New_York:20270103T073000
+UID:S-13-ado484e6e-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Mother of Mercy Adoration Chapel at St. Gertrude
+DTSTART;TZID=America/New_York:20270101T073000
+DTEND;TZID=America/New_York:20270101T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270331T045959Z
 LOCATION:Mother of Mercy Adoration Chapel\, St. Gertrude\, 6543 Miami Ave
  \, Cincinnati\, OH 45243
-DESCRIPTION:Closed Dec 24-Jan 3\; overnight Wednesday.\nSource: St. Gertr
- ude family bulletin\, Dec 27\, 2026\, page 08. https://stgertrude.org/wp
- -content/uploads/2026/12/Christmas-December-27-2026-Bulletin.pdf\nUnoffi
- cial. Check the bulletin before you go.
+DESCRIPTION:Also open overnight Wednesday.\nSource: St. Gertrude family b
+ ulletin\, Jan 3\, 2027\, page 08. https://stgertrude.org/wp-content/uplo
+ ads/2026/12/January-3-2027-Bulletin.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 END:VCALENDAR

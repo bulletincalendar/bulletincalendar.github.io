@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-13-dea0cc58a-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:2026 Donation and Transfer Deadline at Sacred Heart
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Parish Office\, Sacred Heart\, Sacred Heart\, New Philadelphia\,
-  OH
-DESCRIPTION:Donations and transfers must be completed by Dec 31.\nNo time
-  printed.\nSource: Sacred Heart family bulletin\, Jan 3\, 2027\, page 3.
-  https://bulletins.discovermass.com/download.php?bulletin=6iDNJSoDrP6Ewf
- SaU%2BkdFvDm%2BGOCt4r2ZfRJa725Z8uMuqYkkLET46NcKGPTUIfDqdVQQVdDDeavNJslfF
- fNWMsZDYj%2Fz7zq15YVqyzKMpk%3D\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-13-evedf6a24-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Altar Society
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T190000
@@ -53,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-13-eve962145-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Book Club
 DTSTART;TZID=America/New_York:20270106T090000
 DTEND;TZID=America/New_York:20270106T100000
@@ -66,7 +51,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-13-eve9a2478-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adult Volleyball at Sacred Heart
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T190000
@@ -79,7 +64,7 @@ DESCRIPTION:Source: Sacred Heart family bulletin\, Jan 3\, 2027\, page 2.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-13-eve6e7a31-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Walking Women
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T100000
@@ -92,7 +77,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-13-eve676275-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:K of C
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
@@ -105,7 +90,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-13-evec4be25-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:K of C Free Throw at Sacred Heart
 DTSTART;TZID=America/New_York:20270110T120000
 DTEND;TZID=America/New_York:20270110T140000
@@ -118,7 +103,7 @@ DESCRIPTION:Source: Sacred Heart family bulletin\, Jan 3\, 2027\, page 2.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-13-you922646-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Youth Group
 DTSTART;TZID=America/New_York:20270110T180000
 DTEND;TZID=America/New_York:20270110T190000
@@ -130,22 +115,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
  Mpk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-13-fel21853e-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Walking Women
-DTSTART;TZID=America/New_York:20261231T090000
-DTEND;TZID=America/New_York:20261231T100000
-LOCATION:KH Hall
-DESCRIPTION:Walking group at KH Hall.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, pag
- e 2. https://bulletins.discovermass.com/download.php?bulletin=d%2BI6Wltm
- y1fL3crRtfFThFgtXxSDa0k30ON9XDm0sesJmepVU5c9ztKuXHK7mGMjUlWi7nSIdrYehWXg
- Iiq3plU4VLKbShhZGf6AyxRjfJA%3D\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-13-lite0e4c6-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at Sacred Heart
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -158,11 +129,11 @@ DESCRIPTION:Holy day Mass\; time not printed.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-13-ado9bc458-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270105T070000
 DTEND;TZID=America/New_York:20270105T210000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:SH Church\, Sacred Heart\, Sacred Heart\, New Philadelphia\, OH
 DESCRIPTION:Volunteers needed for regular scheduled hours.\nSource: Sacre
  d Heart family bulletin\, Jan 3\, 2027\, page 3. https://bulletins.disco

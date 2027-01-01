@@ -24,32 +24,198 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-131-lit7c364d-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261231T073000
-DTEND;TZID=America/New_York:20261231T083000
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Parish office closed today.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Mary\, Chardon family bulletin\, Dec 27\, 20
- 26\, page 3. https://files.ecatholic.com/23926/bulletins/20261227.pdf\nU
- nofficial. Check the bulletin before you go.
+UID:CLE-131-fele211a0-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:COR Men's Group at St. Mary
+DTSTART;TZID=America/New_York:20270102T073000
+DTEND;TZID=America/New_York:20270102T083000
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary\, Chardon family bulletin\, Jan 3\, 2027\, page 3. https://files.eca
+ tholic.com/23926/bulletins/20270103.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-131-lit2d3953-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
-DTSTART;TZID=America/New_York:20261231T163000
-DTEND;TZID=America/New_York:20261231T173000
+UID:CLE-131-eve5a5443-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:WOW Prayer Group at St. Mary
+DTSTART;TZID=America/New_York:20270102T091500
+DTEND;TZID=America/New_York:20270102T101500
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary\, Chardon family bulletin\, Jan 3\, 2027\, page 3. https://files.eca
+ tholic.com/23926/bulletins/20270103.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-feld9607e-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Pastries with Parishioners at St. Mary
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:After 8:00 and 10:00 a.m. Masses.\nNo time printed.\nSource: 
+ St. Mary\, Chardon family bulletin\, Jan 3\, 2027\, page 3. https://file
+ s.ecatholic.com/23926/bulletins/20270103.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-eve2c3c1a-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Prayer Shawl Ministry at St. Mary
+DTSTART;TZID=America/New_York:20270103T130000
+DTEND;TZID=America/New_York:20270103T140000
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary\, Chardon family bulletin\, Jan 3\, 2027\, page 3. https://files.eca
+ tholic.com/23926/bulletins/20270103.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-youa4ceca-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:PSR and EDGE Classes at St. Mary
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:EDGE class at 6:15 p.m.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Mary\, Chardon family bulletin\, Jan 3\, 2027\, 
+ page 3. https://files.ecatholic.com/23926/bulletins/20270103.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-eve713a21-20270109@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Friends of Jesus at St. Mary
+DTSTART;TZID=America/New_York:20270109T173000
+DTEND;TZID=America/New_York:20270109T183000
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:Adaptive ministry meeting after 4:30 p.m. Mass.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Mary\, Chardon family bu
+ lletin\, Jan 3\, 2027\, page 4. https://files.ecatholic.com/23926/bullet
+ ins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-you37337e-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Life Teen Life Night at St. Mary
+DTSTART;TZID=America/New_York:20270110T180000
+DTEND;TZID=America/New_York:20270110T190000
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary\, Chardon family bulletin\, Jan 3\, 2027\, page 3. https://files.eca
+ tholic.com/23926/bulletins/20270103.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-eveb6b277-20270113@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:What Would Monica Do Book Study at St. Mary
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T201500
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:Register online or at weekend desk.\nSource: St. Mary\, Chard
+ on family bulletin\, Jan 3\, 2027\, page 5. https://files.ecatholic.com/
+ 23926/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-dea9b7958-20270114@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Empty Nesters Breakfast Reply Deadline at St. Mary
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
 LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Mary\, Chardon family bulletin\, Dec 27\, 
- 2026\, page 3. https://files.ecatholic.com/23926/bulletins/20261227.pdf\
- nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Reply to Beth or Linda by this date.\nNo time printed.\nSourc
+ e: St. Mary\, Chardon family bulletin\, Jan 3\, 2027\, page 4. https://f
+ iles.ecatholic.com/23926/bulletins/20270103.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-felc42fbe-20270117@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Empty Nesters Annual Breakfast Meeting at St. Mary
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Cafeteria\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:After 8:00 a.m. Mass\; bring a dish.\nNo time printed.\nSourc
+ e: St. Mary\, Chardon family bulletin\, Jan 3\, 2027\, page 4. https://f
+ iles.ecatholic.com/23926/bulletins/20270103.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-eve8fdb08-20270120@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:What Would Monica Do Book Study at St. Mary
+DTSTART;TZID=America/New_York:20270120T190000
+DTEND;TZID=America/New_York:20270120T201500
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:Wednesday session two.\nSource: St. Mary\, Chardon family bul
+ letin\, Jan 3\, 2027\, page 5. https://files.ecatholic.com/23926/bulleti
+ ns/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-eved73ca9-20270127@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:What Would Monica Do Book Study at St. Mary
+DTSTART;TZID=America/New_York:20270127T190000
+DTEND;TZID=America/New_York:20270127T201500
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:Wednesday session three.\nSource: St. Mary\, Chardon family b
+ ulletin\, Jan 3\, 2027\, page 5. https://files.ecatholic.com/23926/bulle
+ tins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-eve5d56a0-20270128@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Baptism Preparation Program at St. Mary
+DTSTART;TZID=America/New_York:20270128T190000
+DTEND;TZID=America/New_York:20270128T200000
+LOCATION:St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:Register by QR code or Parish Office.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Mary\, Chardon family bulletin\, J
+ an 3\, 2027\, page 4. https://files.ecatholic.com/23926/bulletins/202701
+ 03.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-eve41367e-20270206@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Viking Quest 2027
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:St. Mary\, Chardon Family of Parishes
+DESCRIPTION:School fundraiser for gymnasium upgrades.\nNo time printed.\n
+ Source: St. Mary\, Chardon family bulletin\, Jan 3\, 2027\, page 4. http
+ s://files.ecatholic.com/23926/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-eve95a937-20270213@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Men's Retreat: Come Holy Spirit at St. Mary
+DTSTART;TZID=America/New_York:20270213T080000
+DTEND;TZID=America/New_York:20270213T143000
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:Freewill offering $15\; register by email.\nSource: St. Mary\
+ , Chardon family bulletin\, Jan 3\, 2027\, page 5. https://files.ecathol
+ ic.com/23926/bulletins/20270103.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-deaa34cfd-20270219@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Pre-Cana Registration Deadline at St. Mary
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:St. Mary – Chardon\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:Pre-Cana is March 6\; space is limited.\nNo time printed.\nSo
+ urce: St. Mary\, Chardon family bulletin\, Jan 3\, 2027\, page 5. https:
+ //files.ecatholic.com/23926/bulletins/20270103.pdf\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-lit52b8ed-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -60,261 +226,66 @@ DESCRIPTION:Holy Day of Obligation\; parish office closed.\nEnd time not
  ins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-131-evedaa6e4-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:COR Men's Prayer Group at St. Mary
-DTSTART;TZID=America/New_York:20270102T073000
-DTEND;TZID=America/New_York:20270102T083000
-LOCATION:Banquet Room\, St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Men's prayer session.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Mary\, Chardon family bulletin\, Dec 27\, 2026\, p
- age 3. https://files.ecatholic.com/23926/bulletins/20261227.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-eve5a5443-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:WOW Prayer Group at St. Mary
-DTSTART;TZID=America/New_York:20270102T091500
-DTEND;TZID=America/New_York:20270102T101500
-LOCATION:ABC Room\, St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:RSVP to wow@stmarychardon.org as "WOW Jan".\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Mary\, Chardon family bullet
- in\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/23926/bulletins
- /20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-feld9607e-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Pastries with Parishioners at St. Mary
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:After 8:00 and 10:00 a.m. Masses.\nNo time printed.\nSource: 
- St. Mary\, Chardon family bulletin\, Dec 27\, 2026\, page 5. https://fil
- es.ecatholic.com/23926/bulletins/20261227.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-eve2c3c1a-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Prayer Shawl Ministry at St. Mary
-DTSTART;TZID=America/New_York:20270103T130000
-DTEND;TZID=America/New_York:20270103T140000
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Sunday afternoon ministry.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Mary\, Chardon family bulletin\, Dec 27\, 202
- 6\, page 3. https://files.ecatholic.com/23926/bulletins/20261227.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-evec722e1-20270109@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Friends of Jesus Meetings Resume at St. Mary
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Adaptive ministry group\; all are welcome.\nNo time printed.\
- nSource: St. Mary\, Chardon family bulletin\, Dec 27\, 2026\, page 4. ht
- tps://files.ecatholic.com/23926/bulletins/20261227.pdf\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-eveb6b277-20270113@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:What Would Monica Do Book Study at St. Mary
-DTSTART;TZID=America/New_York:20270113T190000
-DTEND;TZID=America/New_York:20270113T201500
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Register by QR code or weekend desk.\nSource: St. Mary\, Char
- don family bulletin\, Dec 27\, 2026\, page 5. https://files.ecatholic.co
- m/23926/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-eve8fdb08-20270120@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:What Would Monica Do Book Study at St. Mary
-DTSTART;TZID=America/New_York:20270120T190000
-DTEND;TZID=America/New_York:20270120T201500
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Register by QR code or weekend desk.\nSource: St. Mary\, Char
- don family bulletin\, Dec 27\, 2026\, page 5. https://files.ecatholic.co
- m/23926/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-eved73ca9-20270127@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:What Would Monica Do Book Study at St. Mary
-DTSTART;TZID=America/New_York:20270127T190000
-DTEND;TZID=America/New_York:20270127T201500
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Register by QR code or weekend desk.\nSource: St. Mary\, Char
- don family bulletin\, Dec 27\, 2026\, page 5. https://files.ecatholic.co
- m/23926/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-eve8b2b3d-20270117@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Empty Nesters Annual Breakfast Meeting at St. Mary
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-LOCATION:Cafeteria\, St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:After 8:00 a.m. Mass\; bring a dish.\nNo time printed.\nSourc
- e: St. Mary\, Chardon family bulletin\, Dec 27\, 2026\, page 4. https://
- files.ecatholic.com/23926/bulletins/20261227.pdf\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-dea9b7958-20270114@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Empty Nesters Breakfast RSVP Deadline at St. Mary
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Call Beth or Linda to say what you bring.\nNo time printed.\n
- Source: St. Mary\, Chardon family bulletin\, Dec 27\, 2026\, page 4. htt
- ps://files.ecatholic.com/23926/bulletins/20261227.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-eve696635-20270206@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Viking Quest 2027 at St. Mary
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Fund-A-Need\; tickets on sale Jan 1.\nNo time printed.\nSourc
- e: St. Mary\, Chardon family bulletin\, Dec 27\, 2026\, page 4. https://
- files.ecatholic.com/23926/bulletins/20261227.pdf\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-eve95a937-20270213@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Men's One-Day Retreat: Come Holy Spirit! at St. Mary
-DTSTART;TZID=America/New_York:20270213T080000
-DTEND;TZID=America/New_York:20270213T143000
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Begins with Mass\; $15 freewill\; register by email.\nSource:
-  St. Mary\, Chardon family bulletin\, Dec 27\, 2026\, page 6. https://fi
- les.ecatholic.com/23926/bulletins/20261227.pdf\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-deaa34cfd-20270219@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Pre-Cana Registration Deadline at St. Mary
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Online form at stmarychardon.org/marriage.\nNo time printed.\
- nSource: St. Mary\, Chardon family bulletin\, Dec 27\, 2026\, page 6. ht
- tps://files.ecatholic.com/23926/bulletins/20261227.pdf\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-lit3ed536-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Patrick's
-DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Mary\, Chardon family bulletin\, Dec 27\, 
- 2026. https://files.ecatholic.com/23926/bulletins/20261227.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-131-lit4fd09f-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
 LOCATION:St. Patrick's
 DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Mary\, Chardon family bulletin\, Dec 27\, 2026. 
- https://files.ecatholic.com/23926/bulletins/20261227.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+ to 1 hour.\nSource: St. Mary\, Chardon family bulletin\, Jan 3\, 2027. h
+ ttps://files.ecatholic.com/23926/bulletins/20270103.pdf\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-con220104-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
 DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
-  30 minutes.\nSource: St. Mary\, Chardon family bulletin\, Dec 27\, 2026
- \, page 3. https://files.ecatholic.com/23926/bulletins/20261227.pdf\nUno
- fficial. Check the bulletin before you go.
+  30 minutes.\nSource: St. Mary\, Chardon family bulletin\, Jan 3\, 2027\
+ , page 3. https://files.ecatholic.com/23926/bulletins/20270103.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-131-ado1d0a32-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Fatima Holy Hour at St. Mary
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270331T045959Z
+LOCATION:St. Mary's Church\, St. Mary\, St. Mary\, Chardon\, OH
+DESCRIPTION:Benediction\, adoration\, Rosary\, Divine Mercy Chaplet.\nSou
+ rce: St. Mary\, Chardon family bulletin\, Jan 3\, 2027\, page 4. https:/
+ /files.ecatholic.com/23926/bulletins/20270103.pdf\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-ado440091-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20270106T123000
 DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Mary\, St. Mary\, Chardon\, OH
 DESCRIPTION:Wednesday adoration.\nSource: St. Mary\, Chardon family bulle
- tin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/23926/bulletin
- s/20261227.pdf\nUnofficial. Check the bulletin before you go.
+ tin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/23926/bulletins
+ /20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-con9a7e23-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confessions at Adoration at St. Mary
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T183000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Mary\, St. Mary\, Chardon\, OH
 DESCRIPTION:Wednesday confessions during adoration.\nEnd time not printed
  \, so it is set to 30 minutes.\nSource: St. Mary\, Chardon family bullet
- in\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/23926/bulletins
- /20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-lita20faf-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Benediction at St. Mary
-DTSTART;TZID=America/New_York:20270106T184500
-DTEND;TZID=America/New_York:20270106T194500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Wednesday Benediction.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. Mary\, Chardon family bulletin\, Dec 27\, 2026\, 
- page 3. https://files.ecatholic.com/23926/bulletins/20261227.pdf\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-eve44829f-20270130@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:COR Men's Prayer Group at St. Mary
-DTSTART;TZID=America/New_York:20270130T073000
-DTEND;TZID=America/New_York:20270130T083000
-RRULE:FREQ=MONTHLY;BYDAY=-1SA;UNTIL=20270330T045959Z
-EXDATE;TZID=America/New_York:20261226T073000
-LOCATION:Banquet Room\, St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:Next session Jan 2\; none Dec 26.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Mary\, Chardon family bulletin\, Dec 2
- 7\, 2026\, page 3. https://files.ecatholic.com/23926/bulletins/20261227.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-131-litc88d61-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mass at St. Mary
-DTSTART;TZID=America/New_York:20270102T083000
-DTEND;TZID=America/New_York:20270102T093000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270330T045959Z
-LOCATION:St. Mary\, St. Mary\, Chardon\, OH
-DESCRIPTION:1st Sat only.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Mary\, Chardon family bulletin\, Dec 27\, 2026. https://fi
- les.ecatholic.com/23926/bulletins/20261227.pdf\nUnofficial. Check the bu
- lletin before you go.
+ in\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/23926/bulletins/
+ 20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

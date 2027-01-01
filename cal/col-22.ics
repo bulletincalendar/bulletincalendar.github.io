@@ -24,20 +24,108 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-22-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Catholic Man of the Year Nominations Due
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Nicholas Family of Parishes
-DESCRIPTION:Online nomination form\; follow all instructions carefully.\n
- No time printed.\nSource: St. Nicholas family bulletin\, Dec 20\, 2026\,
-  page 2. https://files.ecatholic.com/22371/bulletins/20261220.pdf\nUnoff
- icial. Check the bulletin before you go.
+UID:COL-22-dea8a3bf0-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Bible Study Registration Deadline at St. Nicholas
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Nicholas Parish Office\, St. Nicholas\, St. Nicholas\, Zanes
+ ville\, OH
+DESCRIPTION:Call 740-453-3301 ext. 404 to register.\nNo time printed.\nSo
+ urce: St. Nicholas family bulletin\, Jan 3\, 2027\, page 2. https://file
+ s.ecatholic.com/22371/bulletins/20270103.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-22-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:COL-22-fel376e5e-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Breakfast at St. Nicholas
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Nicholas\, St. Nicholas\, Zanesville\, OH
+DESCRIPTION:After 8:15 and 10:45 a.m. Masses\; donations accepted.\nNo ti
+ me printed.\nSource: St. Nicholas family bulletin\, Jan 3\, 2027\, page 
+ 2. https://files.ecatholic.com/22371/bulletins/20270103.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-22-eve43a62d-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Sunday School
+DTSTART;TZID=America/New_York:20270110T091500
+DTEND;TZID=America/New_York:20270110T101500
+LOCATION:Bishop Fenwick School
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. N
+ icholas family bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic
+ .com/22371/bulletins/20270103.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-22-eve82bdeb-20270111@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic Women of Faith Meeting
+DTSTART;TZID=America/New_York:20270111T173000
+DTEND;TZID=America/New_York:20270111T183000
+LOCATION:St. Nicholas Family of Parishes
+DESCRIPTION:All women 16 and older\; call Peggy 740-607-5833.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Nicholas family bullet
+ in\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/22371/bulletins/
+ 20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-22-you7481b1-20270117@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catalyst Night
+DTSTART;TZID=America/New_York:20270117T170000
+DTEND;TZID=America/New_York:20270117T180000
+LOCATION:St. Nicholas Family of Parishes
+DESCRIPTION:Grades 7-12\; dinner\, games\, skits\, prayer\; parents welco
+ me.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Nichola
+ s family bulletin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/2
+ 2371/bulletins/20270103.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-22-eve77e9a9-20270126@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Pre-Jordan Class at St. Nicholas
+DTSTART;TZID=America/New_York:20270126T183000
+DTEND;TZID=America/New_York:20270126T193000
+LOCATION:St. Nicholas Parish Office Building\, St. Nicholas\, St. Nichola
+ s\, Zanesville\, OH
+DESCRIPTION:Parents and sponsors of infants to be baptized\; register 740
+ -453-0597.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. 
+ Nicholas family bulletin\, Jan 3\, 2027\, page 2. https://files.ecatholi
+ c.com/22371/bulletins/20270103.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-22-evec30b83-20270220@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Columbus Catholic Women's Conference
+DTSTART;TZID=America/New_York:20270220T080000
+DTEND;TZID=America/New_York:20270220T170000
+LOCATION:St. Nicholas Family of Parishes
+DESCRIPTION:Theme Abide in Me\; register at columbuscatholicwomen.com\; b
+ us available.\nSource: St. Nicholas family bulletin\, Jan 3\, 2027\, pag
+ e 2. https://files.ecatholic.com/22371/bulletins/20270103.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-22-eve094c75-20270227@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Catholic Men's Conference
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+LOCATION:St. Nicholas Family of Parishes
+DESCRIPTION:Ohio Ag Building\, Ohio Expo Center\; register online.\nNo ti
+ me printed.\nSource: St. Nicholas family bulletin\, Jan 3\, 2027\, page 
+ 5. https://files.ecatholic.com/22371/bulletins/20270103.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-22-litea727c-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -49,7 +137,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-22-ado436710-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:1St Friday Adoration (Cancelled) at St. Nicholas
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -60,104 +148,56 @@ DESCRIPTION:Cancelled due to holiday.\nNo time printed.\nSource: St. Nich
  ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-22-dea25096e-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Bible Study Registration Deadline
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-LOCATION:St. Nicholas Family of Parishes
-DESCRIPTION:Call 740-453-3301 ext. 404 to register.\nNo time printed.\nSo
- urce: St. Nicholas family bulletin\, Dec 20\, 2026\, page 2. https://fil
- es.ecatholic.com/22371/bulletins/20261220.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-22-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Catholic Man of the Year Luncheon
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-LOCATION:Columbus St. Patrick Church\, 280 N. Grant Avenue
-DESCRIPTION:Bishop Earl Fernandes presents 2027 award.\nNo time printed.\
- nSource: St. Nicholas family bulletin\, Dec 20\, 2026\, page 2. https://
- files.ecatholic.com/22371/bulletins/20261220.pdf\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-22-eve77e9a9-20270126@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Pre-Jordan Baptism Class at St. Nicholas
-DTSTART;TZID=America/New_York:20270126T183000
-DTEND;TZID=America/New_York:20270126T193000
-LOCATION:Parish Office Building\, St. Nicholas\, St. Nicholas\, Zanesvill
- e\, OH
-DESCRIPTION:Required for parents\; register with Patty Boggs.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: St. Nicholas family bullet
- in\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/22371/bulletins
- /20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-22-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Columbus Catholic Women's Conference
-DTSTART;TZID=America/New_York:20270220T080000
-DTEND;TZID=America/New_York:20270220T170000
-LOCATION:Ohio Expo Center
-DESCRIPTION:Parish bus\; call Patty at the Parish Office to reserve a sea
- t.\nSource: St. Nicholas family bulletin\, Dec 20\, 2026\, page 2. https
- ://files.ecatholic.com/22371/bulletins/20261220.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-22-eve9556be-20270112@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Ephesians Bible Study at St. Nicholas
-DTSTART;TZID=America/New_York:20270112T130000
-DTEND;TZID=America/New_York:20270112T140000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
-LOCATION:St. Nicholas Parish Office\, St. Nicholas\, St. Nicholas\, Zanes
- ville\, OH
-DESCRIPTION:Begins Jan 12\, 2027\; Ascension Press.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Nicholas family bulletin\, Dec 2
- 0\, 2026\, page 2. https://files.ecatholic.com/22371/bulletins/20261220.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-22-fel5e79c6-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Coffee Talk at St. Nicholas
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270329
-LOCATION:Parish Office\, St. Nicholas\, St. Nicholas\, Zanesville\, OH
-DESCRIPTION:Donuts and coffee after Mass\; Rosary at 9:30 a.m.\nNo time p
- rinted.\nSource: St. Nicholas family bulletin\, Dec 20\, 2026\, page 2. 
- https://files.ecatholic.com/22371/bulletins/20261220.pdf\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-22-con1882c2-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Nicholas
 DTSTART;TZID=America/New_York:20270102T161500
 DTEND;TZID=America/New_York:20270102T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
-LOCATION:Church\, St. Nicholas\, St. Nicholas\, Zanesville\, OH
-DESCRIPTION:Also available by appointment.\nSource: St. Nicholas family b
- ulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/22371/bull
- etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+LOCATION:St. Nicholas\, St. Nicholas\, Zanesville\, OH
+DESCRIPTION:Also by appointment.\nSource: St. Nicholas family bulletin\, 
+ Jan 3\, 2027\, page 1. https://files.ecatholic.com/22371/bulletins/20270
+ 103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-22-fel3e0e18-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Coffee Talk and Rosary at St. Nicholas
+DTSTART;TZID=America/New_York:20270104T093000
+DTEND;TZID=America/New_York:20270104T103000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+LOCATION:St. Nicholas Parish Office\, St. Nicholas\, St. Nicholas\, Zanes
+ ville\, OH
+DESCRIPTION:Coffee after Mass\; Rosary follows.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Nicholas family bulletin\, Jan 3\, 2
+ 027\, page 2. https://files.ecatholic.com/22371/bulletins/20270103.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-22-eve9556be-20270112@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Ephesians Bible Study at St. Nicholas
+DTSTART;TZID=America/New_York:20270112T130000
+DTEND;TZID=America/New_York:20270112T140000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:St. Nicholas Parish Office\, St. Nicholas\, St. Nicholas\, Zanes
+ ville\, OH
+DESCRIPTION:Starting Jan 12\; register by Jan 4.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Nicholas family bulletin\, Jan 3\, 
+ 2027\, page 2. https://files.ecatholic.com/22371/bulletins/20270103.pdf\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-22-fel51ae20-20270112@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Knights of Columbus Meeting
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270330T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270331T045959Z
 LOCATION:Sunrise Center Clubhouse
-DESCRIPTION:Meets 2nd Tuesday of each month.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Nicholas family bulletin\, Dec 20\, 202
- 6\, page 1. https://files.ecatholic.com/22371/bulletins/20261220.pdf\nUn
- official. Check the bulletin before you go.
+DESCRIPTION:Meetings second Tuesday monthly.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Nicholas family bulletin\, Jan 3\, 2027
+ \, page 1. https://files.ecatholic.com/22371/bulletins/20270103.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

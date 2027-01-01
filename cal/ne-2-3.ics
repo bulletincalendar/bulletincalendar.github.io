@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-2-litbde967-20270101@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -34,5 +34,43 @@ DESCRIPTION:Holy Day Mass\; holy-day box says 11:00 p.m.\nEnd time not pr
  inted\, so it is set to 1 hour.\nSource: St. Rose family bulletin\, Dec 
  27\, 2026\, page 3. https://files.ecatholic.com/37798/bulletins/20261227
  .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-adocf375b-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Spanish Adoration
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Rose Family of Parishes
+DESCRIPTION:Spanish-language devotions page.\nSource: St. Rose family bul
+ letin\, Jan 3\, 2027\, page 8. https://files.ecatholic.com/37798/bulleti
+ ns/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-evefa45f0-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Rosario
+DTSTART;TZID=America/New_York:20270105T140000
+DTEND;TZID=America/New_York:20270105T150000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:St. Rose Family of Parishes
+DESCRIPTION:School year only\; Catholic Central chapel\, back entrance.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. Rose family 
+ bulletin\, Jan 3\, 2027\, page 8. https://files.ecatholic.com/37798/bull
+ etins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-eveae39c3-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Arise Small Group for Women
+DTSTART;TZID=America/New_York:20270116T093000
+DTEND;TZID=America/New_York:20270116T110000
+RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270331T045959Z
+LOCATION:St. Rose Family of Parishes
+DESCRIPTION:Starting Jan 16\; 10 sessions\; Sacred Heart Rectory\, New Ca
+ rlisle.\nSource: St. Rose family bulletin\, Jan 3\, 2027\, page 8. https
+ ://files.ecatholic.com/37798/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -24,8 +24,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:TOL-17-lit1df667-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Epiphany Mass at Immaculate Conception
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Toledo\, OH
+DESCRIPTION:Solemnity\; Msgr. Chris presiding.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Immaculate Conception family bulletin\, J
+ an 3\, 2027\, page 3. https://stpatshistoric.org/wp-content/uploads/2026
+ /12/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:TOL-17-litdf7a26-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:New Year's Day Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -37,29 +49,43 @@ DESCRIPTION:Msgr. Chris.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-17-conf2f1d0-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Immaculate Conception
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:Immaculate Conception\, Immaculate Conception\, Toledo\, OH
-DESCRIPTION:Penance\; by appointment also.\nEnd time not printed\, so it 
- is set to 30 minutes.\nSource: Immaculate Conception family bulletin\, D
- ec 27\, 2026\, page 2. https://stpatshistoric.org/wp-content/uploads/202
- 6/12/20261227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Regular Saturday penance\, before 4:00 Mass.\nEnd time not pr
+ inted\, so it is set to 30 minutes.\nSource: Immaculate Conception famil
+ y bulletin\, Jan 3\, 2027\, page 2. https://stpatshistoric.org/wp-conten
+ t/uploads/2026/12/20270103.pdf\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-17-con3bd8db-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at Immaculate Conception
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:Immaculate Conception\, Immaculate Conception\, Toledo\, OH
-DESCRIPTION:Before Sunday Mass\; by appointment also.\nStart time worked 
- out from the Mass time printed.\nEnd time not printed\, so it is set to 
- 30 minutes.\nSource: Immaculate Conception family bulletin\, Dec 27\, 20
- 26\, page 2. https://stpatshistoric.org/wp-content/uploads/2026/12/20261
- 227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Regular Sunday confessions before 11:00 Mass.\nEnd time not p
+ rinted\, so it is set to 30 minutes.\nSource: Immaculate Conception fami
+ ly bulletin\, Jan 3\, 2027\, page 3. https://stpatshistoric.org/wp-conte
+ nt/uploads/2026/12/20270103.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-17-evee28812-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:OCIA at Immaculate Conception
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T210000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+LOCATION:Immaculate Conception\, Immaculate Conception\, Toledo\, OH
+DESCRIPTION:Weekly Sept through Easter\; call Deacon Paul.\nSource: Immac
+ ulate Conception family bulletin\, Jan 3\, 2027\, page 3. https://stpats
+ historic.org/wp-content/uploads/2026/12/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

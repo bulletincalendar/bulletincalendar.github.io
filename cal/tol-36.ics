@@ -24,21 +24,156 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-36-lit87e677-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261231T173000
-DTEND;TZID=America/New_York:20261231T183000
-LOCATION:St. Joseph Church\, St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:Vigil Mass for Solemnity of Mary.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, D
- ec 27\, 2026\, page 6. https://files.ecatholic.com/24777/documents/2026/
- 12/Ann%20%20Joseph%20Fremont%2012-27.pdf\nUnofficial. Check the bulletin
-  before you go.
+UID:TOL-36-fel68c7cf-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Coffee and Donuts
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+LOCATION:Bishop Hoffman Hall
+DESCRIPTION:Sunday coffee and donuts.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2
+ 027\, page 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20
+ %20Joseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-fel4fd630-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Coffee and Donuts at St. Joseph
+DTSTART;TZID=America/New_York:20270103T103000
+DTEND;TZID=America/New_York:20270103T113000
+LOCATION:St. Joseph Hall\, St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Sunday coffee and donuts.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2
+ 027\, page 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20
+ %20Joseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-eve486da1-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:OCIA Session 11
+DTSTART;TZID=America/New_York:20270103T010000
+DTEND;TZID=America/New_York:20270103T020000
+LOCATION:St. Michael Catholic Church
+DESCRIPTION:Printed as 1:00 am.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\, 
+ page 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Jos
+ eph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-eve59f0eb-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:The Gospel with Father Matt
+DTSTART;TZID=America/New_York:20270106T083000
+DTEND;TZID=America/New_York:20270106T093000
+LOCATION:Faith Life Center
+DESCRIPTION:Bible study with Fr. Matt.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 
+ 2027\, page 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%2
+ 0%20Joseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-eve08ff3f-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:CCD
+DTSTART;TZID=America/New_York:20270106T184500
+DTEND;TZID=America/New_York:20270106T194500
+LOCATION:Faith Life Center
+DESCRIPTION:Faith formation.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\, pag
+ e 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph
+ %20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-fele823ea-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Walking with Purpose at St. Joseph
+DTSTART;TZID=America/New_York:20270107T100000
+DTEND;TZID=America/New_York:20270107T110000
+LOCATION:St. Joseph Hall\, St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Walking group.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\, page 
+ 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%2
+ 0Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-fel567e7a-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Pints with a Priest
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:Kohler's 818 Club
+DESCRIPTION:Social with a priest.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\
+ , page 6. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20J
+ oseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-fel76fad6-20270108@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Hispanic Music and Social at St. Joseph
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T200000
+LOCATION:St. Joseph Hall\, St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Friday evening social.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027
+ \, page 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20
+ Joseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-eve8e71a9-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Guadalupe Society Meeting at St. Joseph
+DTSTART;TZID=America/New_York:20270110T090000
+DTEND;TZID=America/New_York:20270110T100000
+LOCATION:St. Joseph Hall\, St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Society meeting.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\, pag
+ e 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph
+ %20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-eve30ef14-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:OCIA Session 12
+DTSTART;TZID=America/New_York:20270110T010000
+DTEND;TZID=America/New_York:20270110T020000
+LOCATION:St. Michael Catholic Church
+DESCRIPTION:Printed as 1:00 am.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\, 
+ page 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Jos
+ eph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-fel3b50fa-20270113@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:St. Ann Altar Rosary Society Meeting at St. Ann
+DTSTART;TZID=America/New_York:20270113T120000
+DTEND;TZID=America/New_York:20270113T130000
+LOCATION:Elroy's/Scrapetta's\, St. Ann\, St. Ann\, Fremont\, OH
+DESCRIPTION:Next meeting.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\, page 7
+ . https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%20
+ Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-youda7616-20270117@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:High School Youth Night at St. Joseph
+DTSTART;TZID=America/New_York:20270117T190000
+DTEND;TZID=America/New_York:20270117T210000
+LOCATION:St. Joseph Parish Hall\, St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Games\, movie\, snacks\, hot chocolate bar.\nSource: St. Ann 
+ and St. Joseph family bulletin\, Jan 3\, 2027\, page 7. https://files.ec
+ atholic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%201-3.pdf\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-36-lit5aa15d-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Ann
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -49,235 +184,176 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  20Fremont%2012-27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-36-eveecc18c-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rosary Walk at St. Joseph
-DTSTART;TZID=America/New_York:20270102T073000
-DTEND;TZID=America/New_York:20270102T083000
-LOCATION:St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:Rosary walk at St. Joseph Cemetery.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Ann and St. Joseph family bulletin\,
-  Dec 27\, 2026\, page 3. https://files.ecatholic.com/24777/documents/202
- 6/12/Ann%20%20Joseph%20Fremont%2012-27.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-36-adofff48f-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:First Saturday Adoration and Hispanic Prayer Group at St. Joseph
-DTSTART;TZID=America/New_York:20270102T190000
-DTEND;TZID=America/New_York:20270102T200000
-LOCATION:St. Joseph Church\, St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- nn and St. Joseph family bulletin\, Dec 27\, 2026\, page 3. https://file
- s.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-2
- 7.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-36-fel5100af-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Hispanic Prayer Group Dinner at St. Joseph
-DTSTART;TZID=America/New_York:20270102T200000
-DTEND;TZID=America/New_York:20270102T210000
-LOCATION:St. Joseph Hall\, St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- nn and St. Joseph family bulletin\, Dec 27\, 2026\, page 3. https://file
- s.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-2
- 7.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-36-fel68c7cf-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Coffee and Donuts
-DTSTART;TZID=America/New_York:20270103T093000
-DTEND;TZID=America/New_York:20270103T103000
-LOCATION:Bishop Hoffman Hall
-DESCRIPTION:After 8:30 Mass.\nStart time worked out from the Mass time pr
- inted.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Ann 
- and St. Joseph family bulletin\, Dec 27\, 2026\, page 3. https://files.e
- catholic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-27.p
- df\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-36-fel4fd630-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Coffee and Donuts at St. Joseph
-DTSTART;TZID=America/New_York:20270103T103000
-DTEND;TZID=America/New_York:20270103T113000
-LOCATION:St. Joseph Hall\, St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:After 10:30 Mass.\nStart time worked out from the Mass time p
- rinted.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Ann
-  and St. Joseph family bulletin\, Dec 27\, 2026\, page 3. https://files.
- ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-27.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-36-youda7616-20270117@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:F.A.C.T. High School Event at St. Joseph
-DTSTART;TZID=America/New_York:20270117T190000
-DTEND;TZID=America/New_York:20270117T210000
-LOCATION:St. Joseph Parish Hall\, St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:Games\, movie\, snacks\, hot chocolate bar.\nSource: St. Ann 
- and St. Joseph family bulletin\, Dec 27\, 2026\, page 7. https://files.e
- catholic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-27.p
- df\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-36-eve8edebb-20270130@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Marriage Retreat at St. Joseph
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-LOCATION:Fremont St. Joseph Catholic Church\, St. Joseph\, St. Joseph\, F
- remont\, OH
-DESCRIPTION:Sat-Sun\, likely Jan 30-31\; $200 per couple.\nNo time printe
- d.\nSource: St. Ann and St. Joseph family bulletin\, Dec 27\, 2026\, pag
- e 8. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph
- %20Fremont%2012-27.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-36-litf61e4c-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mass (Check the Bulletin) at St. Joseph
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
 LOCATION:St. Joseph\, St. Joseph\, Fremont\, OH
 DESCRIPTION:Not on the parish's New Year's list. Check the bulletin.\nEnd
   time not printed\, so it is set to 1 hour.\nSource: St. Ann and St. Jos
- eph family bulletin\, Dec 27\, 2026. https://files.ecatholic.com/24777/d
- ocuments/2026/12/Ann%20%20Joseph%20Fremont%2012-27.pdf\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-36-con35c4f1-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confession at St. Joseph
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270329
-LOCATION:St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:After 8:00am Mass.\nNo time printed.\nSource: St. Ann and St.
-  Joseph family bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholi
- c.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-27.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-36-con1a51bb-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confession at St. Joseph
-DTSTART;TZID=America/New_York:20270102T150000
-DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:Source: St. Ann and St. Joseph family bulletin\, Dec 27\, 202
- 6\, page 1. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%2
- 0Joseph%20Fremont%2012-27.pdf\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-36-ado7e21e8-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20270105T090000
-DTEND;TZID=America/New_York:20270105T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:Source: St. Ann and St. Joseph family bulletin\, Dec 27\, 202
- 6\, page 1. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%2
- 0Joseph%20Fremont%2012-27.pdf\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-36-ado03c818-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T160000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:Source: St. Ann and St. Joseph family bulletin\, Dec 27\, 202
- 6\, page 1. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%2
- 0Joseph%20Fremont%2012-27.pdf\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-36-ado4f753b-20270120@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Holy Hour and Confession at St. Ann
-DTSTART;TZID=America/New_York:20270120T183000
-DTEND;TZID=America/New_York:20270120T193000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270330T045959Z
-LOCATION:St. Ann\, St. Ann\, Fremont\, OH
-DESCRIPTION:Holy Hour and confessions.\nSource: St. Ann and St. Joseph fa
- mily bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/2477
- 7/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-27.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-36-eveddcb7c-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Men's Group at St. Joseph
-DTSTART;TZID=America/New_York:20270102T070000
-DTEND;TZID=America/New_York:20270102T080000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
-LOCATION:St. Joseph Hall\, St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:Revelation of the Father series\; Jan 2 TBD.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: St. Ann and St. Joseph family b
- ulletin\, Dec 27\, 2026\, page 6. https://files.ecatholic.com/24777/docu
- ments/2026/12/Ann%20%20Joseph%20Fremont%2012-27.pdf\nUnofficial. Check t
+ eph family bulletin\, Jan 3\, 2027. https://files.ecatholic.com/24777/do
+ cuments/2026/12/Ann%20%20Joseph%20Fremont%201-3.pdf\nUnofficial. Check t
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-36-eveb52477-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Men & Women's Bible Study at St. Joseph
-DTSTART;TZID=America/New_York:20270104T180000
-DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
-LOCATION:St. Joseph Parish Hall\, St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:Unlocking the Mystery of the Bible\; 8 sessions from Jan 2027
- .\nSource: St. Ann and St. Joseph family bulletin\, Dec 27\, 2026\, page
-  8. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%
- 20Fremont%2012-27.pdf\nUnofficial. Check the bulletin before you go.
+UID:TOL-36-con1a51bb-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+LOCATION:St. Joseph Church\, St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Printed for Jan 9\; regular time.\nEnd time not printed\, so 
+ it is set to 30 minutes.\nSource: St. Ann and St. Joseph family bulletin
+ \, Jan 3\, 2027\, page 3. https://files.ecatholic.com/24777/documents/20
+ 26/12/Ann%20%20Joseph%20Fremont%201-3.pdf\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-36-eve0a55cf-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Women's Bible Study at St. Joseph
-DTSTART;TZID=America/New_York:20261231T100000
-DTEND;TZID=America/New_York:20261231T113000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
-LOCATION:St. Joseph Parish Hall\, St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:Unlocking the Mystery of the Bible\; 8 sessions from Jan 2027
- .\nSource: St. Ann and St. Joseph family bulletin\, Dec 27\, 2026\, page
-  8. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%
- 20Fremont%2012-27.pdf\nUnofficial. Check the bulletin before you go.
+UID:TOL-36-ado7e21e8-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270105T090000
+DTEND;TZID=America/New_York:20270105T100000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:St. Joseph Church\, St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Tuesday adoration.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027\, p
+ age 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Jose
+ ph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-36-litd85794-20270116@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mass at St. Joseph
-DTSTART;TZID=America/New_York:20270116T180000
-DTEND;TZID=America/New_York:20270116T190000
-RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270330T045959Z
+UID:TOL-36-ado03c818-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:First Friday Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+LOCATION:St. Joseph Church\, St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Printed once\; confirm first-Friday schedule.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Ann and St. Joseph family 
+ bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/24777/docu
+ ments/2026/12/Ann%20%20Joseph%20Fremont%201-3.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-eve46eb3e-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confraternity of the Blessed Sacrament at St. Joseph
+DTSTART;TZID=America/New_York:20270101T140000
+DTEND;TZID=America/New_York:20270101T150000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+LOCATION:St. Joseph Church\, St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Weekday 2:00 p.m. meetings.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\,
+  2027\, page 3. https://files.ecatholic.com/24777/documents/2026/12/Ann%
+ 20%20Joseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-eveddcb7c-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Fremont Area Men's Group at St. Joseph
+DTSTART;TZID=America/New_York:20270102T070000
+DTEND;TZID=America/New_York:20270102T080000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+LOCATION:St. Joseph Hall\, St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Revelation of the Father series.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Ja
+ n 3\, 2027\, page 6. https://files.ecatholic.com/24777/documents/2026/12
+ /Ann%20%20Joseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-con35c4f1-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Joseph
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330
 LOCATION:St. Joseph\, St. Joseph\, Fremont\, OH
-DESCRIPTION:Spanish\, 3rd Sat only.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Dec 27\, 20
- 26. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%
- 20Fremont%2012-27.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:After 8:00am Mass.\nNo time printed.\nSource: St. Ann and St.
+  Joseph family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic
+ .com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%201-3.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-con5e5254-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Source: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027
+ \, page 1. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20
+ Joseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-adoabce11-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270105T090000
+DTEND;TZID=America/New_York:20270105T170000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Source: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027
+ \, page 1. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20
+ Joseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-ado044780-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T160000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Source: St. Ann and St. Joseph family bulletin\, Jan 3\, 2027
+ \, page 1. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20
+ Joseph%20Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-ado4f753b-20270120@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Holy Hour and Confession at St. Ann
+DTSTART;TZID=America/New_York:20270120T183000
+DTEND;TZID=America/New_York:20270120T193000
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270331T045959Z
+LOCATION:St. Ann\, St. Ann\, Fremont\, OH
+DESCRIPTION:Holy Hour and confessions.\nSource: St. Ann and St. Joseph fa
+ mily bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/24777
+ /documents/2026/12/Ann%20%20Joseph%20Fremont%201-3.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-36-litc17cfd-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Communion Service at St. Ann
 DTSTART;TZID=America/New_York:20270104T080000
 DTEND;TZID=America/New_York:20270104T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
 LOCATION:St. Ann\, St. Ann\, Fremont\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- nn and St. Joseph family bulletin\, Dec 27\, 2026. https://files.ecathol
- ic.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%2012-27.pdf\nUn
- official. Check the bulletin before you go.
+ nn and St. Joseph family bulletin\, Jan 3\, 2027. https://files.ecatholi
+ c.com/24777/documents/2026/12/Ann%20%20Joseph%20Fremont%201-3.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-36-litd85794-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270116T180000
+DTEND;TZID=America/New_York:20270116T190000
+RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270331T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Fremont\, OH
+DESCRIPTION:Spanish\, 3rd Sat only.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Ann and St. Joseph family bulletin\, Jan 3\, 202
+ 7. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%2
+ 0Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -25,153 +25,177 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-2-lit56eb7a-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Vigil Mass (Spanish) at St. Teresa of the Child Jesus
-DTSTART;TZID=America/New_York:20261231T180000
-DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:Holy Day vigil Mass in Spanish.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, p
- age 3. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-2-con6527b9-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Teresa of the Child Jesus
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:Weekly confession.\nSource: St. Rose family bulletin\, Dec 27
- \, 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261227.p
- df\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:Church\, St. Teresa of the Child Jesus\, 1827 N Limestone St\, S
+ pringfield\, OH 45503
+DESCRIPTION:Weekday schedule effective Jan 1\, 2027.\nSource: St. Rose fa
+ mily bulletin\, Jan 3\, 2027\, page 4. https://files.ecatholic.com/37798
+ /bulletins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-2-ado000711-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:NE-2-cona01301-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Confessions During Adoration at St. Teresa of the Child Jesus
+DTSTART;TZID=America/New_York:20270102T083000
+DTEND;TZID=America/New_York:20270102T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+LOCATION:Church\, St. Teresa of the Child Jesus\, 1827 N Limestone St\, S
+ pringfield\, OH 45503
+DESCRIPTION:Saturday\, during adoration.\nSource: St. Rose family bulleti
+ n\, Jan 3\, 2027\, page 4. https://files.ecatholic.com/37798/bulletins/2
+ 0270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-ado2b1f5a-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Teresa of the Child Jesus
-DTSTART;TZID=America/New_York:20270106T190000
+DTSTART;TZID=America/New_York:20270106T103000
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:Weekly adoration.\nSource: St. Rose family bulletin\, Dec 27\
- , 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261227.pd
- f\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:Church\, St. Teresa of the Child Jesus\, 1827 N Limestone St\, S
+ pringfield\, OH 45503
+DESCRIPTION:Benediction at 8:00 PM.\nSource: St. Rose family bulletin\, J
+ an 3\, 2027\, page 4. https://files.ecatholic.com/37798/bulletins/202701
+ 03.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-2-litb9a8b8-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:First Friday Mass and Adoration at St. Teresa of the Child Jesus
+UID:NE-2-ado5256db-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Eucharistic Guardian Hours at St. Teresa of the Child Jesus
+DTSTART;TZID=America/New_York:20270106T110000
+DTEND;TZID=America/New_York:20270106T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:Church\, St. Teresa of the Child Jesus\, 1827 N Limestone St\, S
+ pringfield\, OH 45503
+DESCRIPTION:Sign-up hours\; Starting Jan 6.\nSource: St. Rose family bull
+ etin\, Jan 3\, 2027\, page 7. https://files.ecatholic.com/37798/bulletin
+ s/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-ado3e52ba-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Spanish Eucharistic Adoration at St. Teresa of the Child Jesus
 DTSTART;TZID=America/New_York:20270101T183000
 DTEND;TZID=America/New_York:20270101T193000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:Spanish\; Mass and adoration.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, pag
- e 2. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-lit511ec7-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Holy Rosary and Mass at St. Teresa of the Child Jesus
-DTSTART;TZID=America/New_York:20270102T060000
-DTEND;TZID=America/New_York:20270102T070000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270330T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:Spanish\; first Saturday.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, page 2.
-  https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficial. C
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+LOCATION:Church\, St. Teresa of the Child Jesus\, 1827 N Limestone St\, S
+ pringfield\, OH 45503
+DESCRIPTION:First Friday of the month.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Rose family bulletin\, Jan 3\, 2027\, page 2.
+  https://files.ecatholic.com/37798/bulletins/20270103.pdf\nUnofficial. C
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-2-evec20719-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Éxodo 90 at St. Teresa of the Child Jesus
-DTSTART;TZID=America/New_York:20270106T200000
-DTEND;TZID=America/New_York:20270106T210000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:Basement\, St. Teresa of the Child Jesus\, 1827 N Limestone St\,
-  Springfield\, OH 45503
-DESCRIPTION:Spanish\; Éxodo 90 meetings.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, page
-  6. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-con724b12-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Santo Rosario y Confesiones at St. Teresa of the Child Jesus
-DTSTART;TZID=America/New_York:20270106T183000
-DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:Spanish\; rosary and confessions.\nEnd time not printed\, so 
- it is set to 30 minutes.\nSource: St. Rose family bulletin\, Dec 27\, 20
- 26\, page 6. https://files.ecatholic.com/37798/bulletins/20261227.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-con58531e-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confession at St. Teresa of the Child Jesus
-DTSTART;TZID=America/New_York:20270106T190000
-DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330T045959Z
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:Weekly confessions.\nSource: St. Rose family bulletin\, Dec 2
- 7\, 2026\, page 4. https://files.ecatholic.com/37798/bulletins/20261227.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-2-ado543037-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Adoration at St. Teresa of the Child Jesus
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270329
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:After 10:00 AM Mass until 8:00 PM\; Benediction 8:00 PM\; sta
- rting Jan 1.\nNo time printed.\nSource: St. Rose family bulletin\, Dec 2
- 7\, 2026\, page 4. https://files.ecatholic.com/37798/bulletins/20261227.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-2-adof606d8-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Holy Hour at St. Teresa of the Child Jesus
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:After 8:00 AM Mass until 9:30 AM\; starting Jan 1.\nNo time p
- rinted.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, page 4. http
- s://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficial. Check 
- the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330
+LOCATION:Church\, St. Teresa of the Child Jesus\, 1827 N Limestone St\, S
+ pringfield\, OH 45503
+DESCRIPTION:After 8:00 AM Mass until 9:30 AM.\nNo time printed.\nSource: 
+ St. Rose family bulletin\, Jan 3\, 2027\, page 2. https://files.ecatholi
+ c.com/37798/bulletins/20270103.pdf\nUnofficial. Check the bulletin befor
+ e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-2-con652ce6-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Confession at St. Teresa of the Child Jesus
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270329
-LOCATION:St. Teresa of the Child Jesus\, 1827 N Limestone St\, Springfiel
- d\, OH 45503
-DESCRIPTION:During Holy Hour adoration\; starting Jan 1.\nNo time printed
- .\nSource: St. Rose family bulletin\, Dec 27\, 2026\, page 4. https://fi
- les.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficial. Check the bu
+UID:NE-2-adobc2686-20270102@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:First Saturday Holy Rosary at St. Teresa of the Child Jesus
+DTSTART;TZID=America/New_York:20270102T070000
+DTEND;TZID=America/New_York:20270102T080000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331T045959Z
+LOCATION:Church\, St. Teresa of the Child Jesus\, 1827 N Limestone St\, S
+ pringfield\, OH 45503
+DESCRIPTION:First Saturday of the month.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Rose family bulletin\, Jan 3\, 2027\, page 
+ 2. https://files.ecatholic.com/37798/bulletins/20270103.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-litb9a8b8-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Mass (Spanish) at St. Teresa of the Child Jesus
+DTSTART;TZID=America/New_York:20270101T183000
+DTEND;TZID=America/New_York:20270101T193000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+LOCATION:Church\, St. Teresa of the Child Jesus\, 1827 N Limestone St\, S
+ pringfield\, OH 45503
+DESCRIPTION:First Friday of the month.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Rose family bulletin\, Jan 3\, 2027\, page 2.
+  https://files.ecatholic.com/37798/bulletins/20270103.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-adocf375b-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Spanish Adoration
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Rose Family of Parishes
+DESCRIPTION:Spanish-language devotions page.\nSource: St. Rose family bul
+ letin\, Jan 3\, 2027\, page 8. https://files.ecatholic.com/37798/bulleti
+ ns/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-con724b12-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Santo Rosario y Confesiones at St. Teresa of the Child Jesus
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:Church\, St. Teresa of the Child Jesus\, 1827 N Limestone St\, S
+ pringfield\, OH 45503
+DESCRIPTION:Rosary and confessions.\nEnd time not printed\, so it is set 
+ to 30 minutes.\nSource: St. Rose family bulletin\, Jan 3\, 2027\, page 8
+ . https://files.ecatholic.com/37798/bulletins/20270103.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-evec20719-20270106@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Éxodo 90 at St. Teresa of the Child Jesus
+DTSTART;TZID=America/New_York:20270106T200000
+DTEND;TZID=America/New_York:20270106T210000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:Basement\, St. Teresa of the Child Jesus\, 1827 N Limestone St\,
+  Springfield\, OH 45503
+DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Rose family bulletin\, Jan 3\, 2027\, page 8. https://fi
+ les.ecatholic.com/37798/bulletins/20270103.pdf\nUnofficial. Check the bu
  lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-evefa45f0-20270105@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Rosario
+DTSTART;TZID=America/New_York:20270105T140000
+DTEND;TZID=America/New_York:20270105T150000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+LOCATION:St. Rose Family of Parishes
+DESCRIPTION:School year only\; Catholic Central chapel\, back entrance.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. Rose family 
+ bulletin\, Jan 3\, 2027\, page 8. https://files.ecatholic.com/37798/bull
+ etins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-eveae39c3-20270116@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Arise Small Group for Women
+DTSTART;TZID=America/New_York:20270116T093000
+DTEND;TZID=America/New_York:20270116T110000
+RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270331T045959Z
+LOCATION:St. Rose Family of Parishes
+DESCRIPTION:Starting Jan 16\; 10 sessions\; Sacred Heart Rectory\, New Ca
+ rlisle.\nSource: St. Rose family bulletin\, Jan 3\, 2027\, page 8. https
+ ://files.ecatholic.com/37798/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 END:VCALENDAR

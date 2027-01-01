@@ -24,45 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-85-ado08ec99-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Holy Hour Before Vigil Mass at St. Barnabas
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:Church\, St. Barnabas\, St. Barnabas\, Indianapolis\, IN
-DESCRIPTION:Eucharistic Adoration before vigil Mass.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. Barnabas family bulletin\, Dec 
- 27\, 2026\, page 2. https://container.parishesonline.com/bulletins/01/10
- 64/20261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-85-lit44ca98-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Mary\, Mother of God Vigil Mass at St. Barnabas
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-LOCATION:Church\, St. Barnabas\, St. Barnabas\, Indianapolis\, IN
-DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Barnabas family bulletin\, Dec 27\, 2026\, page 
- 2. https://container.parishesonline.com/bulletins/01/1064/20261227B.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-85-dea6db93f-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:2026 Contributions Deadline at St. Barnabas
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Parish Office\, ACH\, ParishSOFT\, or Basket\, St. Barnabas\, St
- . Barnabas\, Indianapolis\, IN
-DESCRIPTION:Must be made by Dec 31 for tax statement.\nNo time printed.\n
- Source: St. Barnabas family bulletin\, Dec 27\, 2026\, page 2. https://c
- ontainer.parishesonline.com/bulletins/01/1064/20261227B.pdf\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-85-litfe1a72-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mary\, Mother of God Mass at St. Barnabas
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -74,7 +37,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-85-lit53fac3-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Healing Service at St. Barnabas
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -86,7 +49,7 @@ DESCRIPTION:After Mass.\nNo time printed.\nSource: St. Barnabas family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-85-felf26ab0-20270113@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Grandparent Ministry: The Bible\, Our Catholic Family Story at St
  . Barnabas
 DTSTART;TZID=America/New_York:20270113T091500
@@ -100,7 +63,7 @@ DESCRIPTION:After 8:30 Mass\; bring favorite Catholic Bible.\nStart time
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-85-fel6c354e-20270114@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:St. Mark Card Party
 DTSTART;TZID=America/New_York:20270114T133000
 DTEND;TZID=America/New_York:20270114T153000
@@ -112,7 +75,7 @@ DESCRIPTION:Euchre\, Bridge\, 5 Crowns\; bring snack.\nSource: St. Barnab
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-85-eve825b19-20270116@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Family Day for Vocations
 DTSTART;TZID=America/New_York:20270116T120000
 DTEND;TZID=America/New_York:20270116T130000
@@ -124,7 +87,7 @@ DESCRIPTION:Adoration\, crafts\, lunch for high schoolers.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-85-evee89c86-20270117@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:EMHC Training Session at St. Barnabas
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -137,7 +100,7 @@ DESCRIPTION:After 11:00 AM Mass\; registered parishioners.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-85-fel0b7ae5-20270123@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:All-Star Champions of Chance
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -148,12 +111,12 @@ DESCRIPTION:21+ event\; $70 ticket\; bingo\, dinner included.\nNo time pr
  fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-85-ado71e9fb-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:IND-85-ado71e9fb-20270104@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration at St. Barnabas
-DTSTART;TZID=America/New_York:20261231T090000
-DTEND;TZID=America/New_York:20261231T220000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270104T090000
+DTEND;TZID=America/New_York:20270104T220000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
 EXDATE;TZID=America/New_York:20270101T090000
 LOCATION:Adoration Chapel\, St. Barnabas\, St. Barnabas\, Indianapolis\, 
  IN
@@ -163,11 +126,11 @@ DESCRIPTION:Chapel closed Jan 1.\nSource: St. Barnabas family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-85-adodf3ce6-20270104@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration Hour\, Needs Adorer at St. Barnabas
 DTSTART;TZID=America/New_York:20270104T130000
 DTEND;TZID=America/New_York:20270104T140000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
 LOCATION:Adoration Chapel\, St. Barnabas\, St. Barnabas\, Indianapolis\, 
  IN
 DESCRIPTION:Hour still needs a scheduled adorer.\nSource: St. Barnabas fa
@@ -177,11 +140,11 @@ DESCRIPTION:Hour still needs a scheduled adorer.\nSource: St. Barnabas fa
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-85-ado24f809-20270105@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration Hour\, Needs Adorer at St. Barnabas
 DTSTART;TZID=America/New_York:20270105T150000
 DTEND;TZID=America/New_York:20270105T160000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:Adoration Chapel\, St. Barnabas\, St. Barnabas\, Indianapolis\, 
  IN
 DESCRIPTION:Hour still needs a scheduled adorer.\nSource: St. Barnabas fa
@@ -191,11 +154,11 @@ DESCRIPTION:Hour still needs a scheduled adorer.\nSource: St. Barnabas fa
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-85-adoc49360-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Adoration Hour\, Needs Adorer at St. Barnabas
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
 LOCATION:Adoration Chapel\, St. Barnabas\, St. Barnabas\, Indianapolis\, 
  IN
 DESCRIPTION:Hour still needs a scheduled adorer.\nSource: St. Barnabas fa
@@ -204,12 +167,12 @@ DESCRIPTION:Hour still needs a scheduled adorer.\nSource: St. Barnabas fa
  ore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-85-con7eb954-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:IND-85-con7eb954-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Barnabas
-DTSTART;TZID=America/New_York:20261231T074500
-DTEND;TZID=America/New_York:20261231T082000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T074500
+DTEND;TZID=America/New_York:20270107T082000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:Church\, St. Barnabas\, St. Barnabas\, Indianapolis\, IN
 DESCRIPTION:Before 8:30 AM Mass.\nStart time worked out from the Mass tim
  e printed.\nSource: St. Barnabas family bulletin\, Dec 27\, 2026\, page 
@@ -217,12 +180,12 @@ DESCRIPTION:Before 8:30 AM Mass.\nStart time worked out from the Mass tim
  nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-85-conb6a790-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:IND-85-conb6a790-20270107@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Barnabas
-DTSTART;TZID=America/New_York:20261231T090000
-DTEND;TZID=America/New_York:20261231T093000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330T045959Z
+DTSTART;TZID=America/New_York:20270107T090000
+DTEND;TZID=America/New_York:20270107T093000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 LOCATION:Church\, St. Barnabas\, St. Barnabas\, Indianapolis\, IN
 DESCRIPTION:After 8:30 AM Mass.\nStart time worked out from the Mass time
   printed.\nSource: St. Barnabas family bulletin\, Dec 27\, 2026\, page 1
@@ -231,11 +194,11 @@ DESCRIPTION:After 8:30 AM Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-85-cond86902-20270102@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Confession at St. Barnabas
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:Church\, St. Barnabas\, St. Barnabas\, Indianapolis\, IN
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Barnabas family bulletin\, Dec 27\, 2026\, page 1. https://container.

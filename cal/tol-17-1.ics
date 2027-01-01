@@ -24,109 +24,95 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-17-litf94f46-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:New Year's Eve Mass at St. Patrick Historic
-DTSTART;TZID=America/New_York:20261231T173000
-DTEND;TZID=America/New_York:20261231T183000
+UID:TOL-17-lit8c7c7d-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Epiphany Mass at St. Patrick Historic
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T090000
 LOCATION:St. Patrick Historic\, St. Patrick Historic\, Toledo\, OH
-DESCRIPTION:Msgr. Chris/Deacon Paul.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 27\, 20
- 26\, page 3. https://stpatshistoric.org/wp-content/uploads/2026/12/20261
- 227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Solemnity\; intention for parishioners of St. Patrick.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: Immaculate Conception
+  family bulletin\, Jan 3\, 2027\, page 3. https://stpatshistoric.org/wp-
+ content/uploads/2026/12/20270103.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-17-litcd7d2b-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Epiphany Mass at St. Patrick Historic
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:St. Patrick Historic\, St. Patrick Historic\, Toledo\, OH
+DESCRIPTION:Solemnity\; intention for Patrick Williams.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Immaculate Conception family bul
+ letin\, Jan 3\, 2027\, page 3. https://stpatshistoric.org/wp-content/upl
+ oads/2026/12/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-17-eve1d1d53-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Blood Pressure Checks at St. Patrick Historic
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 LOCATION:Statue of the Pieta\, St. Patrick Historic\, St. Patrick Histori
  c\, Toledo\, OH
-DESCRIPTION:After Mass\; Food Pantry Sunday.\nNo time printed.\nSource: I
- mmaculate Conception family bulletin\, Dec 27\, 2026\, page 7. https://s
- tpatshistoric.org/wp-content/uploads/2026/12/20261227.pdf\nUnofficial. C
- heck the bulletin before you go.
+DESCRIPTION:After Mass\, Sunday.\nNo time printed.\nSource: Immaculate Co
+ nception family bulletin\, Jan 3\, 2027\, page 7. https://stpatshistoric
+ .org/wp-content/uploads/2026/12/20270103.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-17-eve5a7bbe-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Padre Pio Prayer Group Meeting at St. Patrick Historic
-DTSTART;TZID=America/New_York:20270110T110000
-DTEND;TZID=America/New_York:20270110T120000
-LOCATION:St. Joseph's Side Altar Pews\, St. Patrick Historic\, St. Patric
- k Historic\, Toledo\, OH
-DESCRIPTION:Second Sunday\; Rosary 9:30\, Mass 10:00.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: Immaculate Conception family bulle
- tin\, Dec 27\, 2026\, page 6. https://stpatshistoric.org/wp-content/uplo
- ads/2026/12/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-17-con5a4a7e-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:Rosary & Confessions at St. Patrick Historic
-DTSTART;TZID=America/New_York:20270103T093000
-DTEND;TZID=America/New_York:20270103T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
-LOCATION:St. Patrick Historic\, St. Patrick Historic\, Toledo\, OH
-DESCRIPTION:Before Sunday Mass\; by appointment also.\nStart time worked 
- out from the Mass time printed.\nEnd time not printed\, so it is set to 
- 30 minutes.\nSource: Immaculate Conception family bulletin\, Dec 27\, 20
- 26\, page 2. https://stpatshistoric.org/wp-content/uploads/2026/12/20261
- 227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-17-eve7a4593-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:HSP Soup Kitchen at St. Patrick Historic
-DTSTART;TZID=America/New_York:20270103T100000
-DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330T045959Z
-LOCATION:LMHA Building\, St. Patrick Historic\, St. Patrick Historic\, To
- ledo\, OH
-DESCRIPTION:Meals and clothing for community in need.\nSource: Immaculate
-  Conception family bulletin\, Dec 27\, 2026\, page 5. https://stpatshist
- oric.org/wp-content/uploads/2026/12/20261227.pdf\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-17-eve27c12f-20270101@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:St. Patrick's Food Pantry at St. Patrick Historic
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270329
-LOCATION:St. Patrick Historic\, St. Patrick Historic\, Toledo\, OH
-DESCRIPTION:Community food pantry three days weekly.\nNo time printed.\nS
- ource: Immaculate Conception family bulletin\, Dec 27\, 2026\, page 5. h
- ttps://stpatshistoric.org/wp-content/uploads/2026/12/20261227.pdf\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-17-eveaa6483-20270113@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:TOL-17-eve863848-20270113@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Bible Study with Jeff Cavins at St. Patrick Historic
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270329
 LOCATION:St. Patrick Historic\, St. Patrick Historic\, Toledo\, OH
-DESCRIPTION:Starting Jan 13\, 2027\; sign-ups beginning soon.\nNo time pr
- inted.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\, 
- page 7. https://stpatshistoric.org/wp-content/uploads/2026/12/20261227.p
- df\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Starts Wed Jan 13\; sign-ups beginning soon.\nNo time printed
+ .\nSource: Immaculate Conception family bulletin\, Jan 3\, 2027\, page 7
+ . https://stpatshistoric.org/wp-content/uploads/2026/12/20270103.pdf\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-17-eve51724f-20270103@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
-SUMMARY:2027 March Calendar Sales at St. Patrick Historic
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270228
-LOCATION:Back of Church\, St. Patrick Historic\, St. Patrick Historic\, T
- oledo\, OH
-DESCRIPTION:Through Feb 28\; $10\; proceeds to Preservation Society.\nNo 
- time printed.\nSource: Immaculate Conception family bulletin\, Dec 27\, 
- 2026\, page 7. https://stpatshistoric.org/wp-content/uploads/2026/12/202
- 61227.pdf\nUnofficial. Check the bulletin before you go.
+UID:TOL-17-con5a4a7e-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Rosary & Confessions at St. Patrick Historic
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+LOCATION:St. Patrick Historic\, St. Patrick Historic\, Toledo\, OH
+DESCRIPTION:Regular Sunday confessions before 10:00 Mass.\nEnd time not p
+ rinted\, so it is set to 30 minutes.\nSource: Immaculate Conception fami
+ ly bulletin\, Jan 3\, 2027\, page 3. https://stpatshistoric.org/wp-conte
+ nt/uploads/2026/12/20270103.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-17-eve7a4593-20270103@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Soup Kitchen at St. Patrick Historic
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T120000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+LOCATION:LMHA Building\, St. Patrick Historic\, St. Patrick Historic\, To
+ ledo\, OH
+DESCRIPTION:Meals and clothing for community in need.\nSource: Immaculate
+  Conception family bulletin\, Jan 3\, 2027\, page 5. https://stpatshisto
+ ric.org/wp-content/uploads/2026/12/20270103.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-17-eve24a58d-20270110@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
+SUMMARY:Padre Pio Prayer Group at St. Patrick Historic
+DTSTART;TZID=America/New_York:20270110T093000
+DTEND;TZID=America/New_York:20270110T110000
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270331T045959Z
+LOCATION:St. Joseph's Side Altar Pews\, St. Patrick Historic\, St. Patric
+ k Historic\, Toledo\, OH
+DESCRIPTION:Rosary/confession 9:30\, Mass 10:00\, meeting 11:00.\nSource:
+  Immaculate Conception family bulletin\, Jan 3\, 2027\, page 6. https://
+ stpatshistoric.org/wp-content/uploads/2026/12/20270103.pdf\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-20-evec1fc16-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:That Man Is You at Immaculate\, Parish of the Immaculate
 DTSTART;TZID=America/Chicago:20270106T061500
 DTEND;TZID=America/Chicago:20270106T071500
@@ -38,7 +38,7 @@ DESCRIPTION:Wednesday morning event.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-fel50f343-20270106@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Parish Volunteer Dinner at Immaculate\, Parish of the Immaculate
 DTSTART;TZID=America/Chicago:20270106T180000
 DTEND;TZID=America/Chicago:20270106T190000
@@ -51,7 +51,7 @@ DESCRIPTION:Parish volunteer dinner.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-eve2b1bc1-20270107@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:OCIA at Immaculate\, Parish of the Immaculate
 DTSTART;TZID=America/Chicago:20270107T183000
 DTEND;TZID=America/Chicago:20270107T193000
@@ -65,7 +65,7 @@ DESCRIPTION:Order of Christian Initiation of Adults.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-litdc4211-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Children's Liturgy of the Word at Immaculate\, Parish of the Imma
  culate
 DTSTART;TZID=America/Chicago:20270110T100000
@@ -79,7 +79,7 @@ DESCRIPTION:Volunteers needed\; training Jan 17.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-evee6b4fc-20270110@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Religious Education at Immaculate\, Parish of the Immaculate
 DTSTART;TZID=America/Chicago:20270110T110000
 DTEND;TZID=America/Chicago:20270110T120000
@@ -92,7 +92,7 @@ DESCRIPTION:Sunday religious education.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-eve23f73f-20270117@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Children's Liturgy Training at Immaculate\, Parish of the Immacul
  ate
 DTSTART;VALUE=DATE:20270117
@@ -106,7 +106,7 @@ DESCRIPTION:After 10:00 a.m. Mass\; materials provided.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-lit7bd760-20270120@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Mass for Parish Self-Study at Immaculate\, Parish of the Immacula
  te
 DTSTART;TZID=America/Chicago:20270120T173000
@@ -120,7 +120,7 @@ DESCRIPTION:Prayer for the evening's success.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-20-eve66163b-20270120@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+DTSTAMP:20270101T093541Z
 SUMMARY:Parish Council Open Meeting at Immaculate\, Parish of the Immacul
  ate
 DTSTART;TZID=America/Chicago:20270120T180000
@@ -134,12 +134,12 @@ DESCRIPTION:Parish Self-Study spiritual conversation.\nEnd time not print
  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:OWB-20-liteaff28-20261231@bulletin-to-calendar
-DTSTAMP:20261231T140046Z
+UID:OWB-20-liteaff28-20270101@bulletin-to-calendar
+DTSTAMP:20270101T093541Z
 SUMMARY:Rosary at Immaculate\, Parish of the Immaculate
-DTSTART;TZID=America/Chicago:20261231T150000
-DTEND;TZID=America/Chicago:20261231T160000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270330T055959Z
+DTSTART;TZID=America/Chicago:20270101T150000
+DTEND;TZID=America/Chicago:20270101T160000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270331T055959Z
 LOCATION:Church\, Immaculate\, Parish of the Immaculate\, Immaculate\, Pa
  rish of the Immaculate\, Owensboro\, KY
 DESCRIPTION:Said daily.\nEnd time not printed\, so it is set to 1 hour.\n
