@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-48-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-48-eved4072f-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:The Chosen Season 6 Movie Night (Episodes 1 & 2) at St. Ignatius
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
@@ -52,7 +52,7 @@ DESCRIPTION:Light refreshments.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-48-eve7c2640-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Bingo
 DTSTART;TZID=America/New_York:20270106T130000
 DTEND;TZID=America/New_York:20270106T140000
@@ -65,7 +65,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. I
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-48-eve99aaa1-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Pack Lunches for Manna Pantry at St. Ignatius
 DTSTART;TZID=America/New_York:20270108T180000
 DTEND;TZID=America/New_York:20270108T190000
@@ -79,7 +79,7 @@ DESCRIPTION:Youth dinner-style pack lunches.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-48-eveb5a2cb-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Monthly Meeting at St. Ignatius
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
@@ -92,7 +92,7 @@ DESCRIPTION:Monthly meeting.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-48-eved7e0ff-20270113@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:The Chosen Season 6 Movie Night (Episodes 3 & 4) at St. Ignatius
 DTSTART;TZID=America/New_York:20270113T180000
 DTEND;TZID=America/New_York:20270113T190000
@@ -105,7 +105,7 @@ DESCRIPTION:Light refreshments.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-48-eve2f503e-20270119@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:The Chosen Season 6 Movie Night (Episodes 5 & 6) at St. Ignatius
 DTSTART;TZID=America/New_York:20270119T180000
 DTEND;TZID=America/New_York:20270119T190000
@@ -118,7 +118,7 @@ DESCRIPTION:Light refreshments.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-48-eve82b3d0-20270126@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:The Chosen Season 6 Movie Night (Weather Date) at St. Ignatius
 DTSTART;TZID=America/New_York:20270126T180000
 DTEND;TZID=America/New_York:20270126T190000
@@ -132,7 +132,7 @@ DESCRIPTION:Weather date if needed.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-48-felac97c8-20270131@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Coffee and Donuts
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -144,8 +144,50 @@ DESCRIPTION:MOSAIC women welcome.\nNo time printed.\nSource: St. Ignatius
  official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:TOL-48-litf05d72-20270104@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:8:00 AM Mass Canceled at St. Ignatius
+DTSTART;TZID=America/New_York:20270104T080000
+DTEND;TZID=America/New_York:20270104T090000
+LOCATION:St. Ignatius\, St. Ignatius\, Oregon\, OH
+DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. Ignatius family bulleti
+ n\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.
+ php?bulletin=SsdsKJwAdP2EZiERnsqEBhOFfBKAzwDrZe5s9vlTM0QakMYs7E6CU%2BYlb
+ iuqxcTL7SBSxm3xxbT1j2nQGlzaa7mpTvR45n5lI0khIvuNzKs%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-48-lit97b985-20270106@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:8:00 AM Mass Canceled at St. Ignatius
+DTSTART;TZID=America/New_York:20270106T080000
+DTEND;TZID=America/New_York:20270106T090000
+LOCATION:St. Ignatius\, St. Ignatius\, Oregon\, OH
+DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. Ignatius family bulleti
+ n\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.
+ php?bulletin=SsdsKJwAdP2EZiERnsqEBhOFfBKAzwDrZe5s9vlTM0QakMYs7E6CU%2BYlb
+ iuqxcTL7SBSxm3xxbT1j2nQGlzaa7mpTvR45n5lI0khIvuNzKs%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-48-lit751c8a-20270107@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:8:00 AM Mass Canceled at St. Ignatius
+DTSTART;TZID=America/New_York:20270107T080000
+DTEND;TZID=America/New_York:20270107T090000
+LOCATION:St. Ignatius\, St. Ignatius\, Oregon\, OH
+DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. Ignatius family bulleti
+ n\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.
+ php?bulletin=SsdsKJwAdP2EZiERnsqEBhOFfBKAzwDrZe5s9vlTM0QakMYs7E6CU%2BYlb
+ iuqxcTL7SBSxm3xxbT1j2nQGlzaa7mpTvR45n5lI0khIvuNzKs%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:TOL-48-eve9678fa-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Scripture Study at St. Ignatius
 DTSTART;TZID=America/New_York:20270104T130000
 DTEND;TZID=America/New_York:20270104T140000
@@ -159,7 +201,7 @@ DESCRIPTION:Everyone is welcome.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-48-eve8ac510-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Phone Rosary and Divine Mercy Chaplet
 DTSTART;TZID=America/New_York:20270104T130000
 DTEND;TZID=America/New_York:20270104T140000
@@ -174,7 +216,7 @@ DESCRIPTION:Code 159848#\; host Diane Adams.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-48-adof0a72b-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Adoration at St. Ignatius
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T090000

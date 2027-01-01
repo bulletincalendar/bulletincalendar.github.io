@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:EVV-11-lit3559d7-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary\, Sts. Mary and John Parish
 DTSTART;TZID=America/Chicago:20270101T090000
 DTEND;TZID=America/Chicago:20270101T100000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-11-eve6d5154-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Candles and Carols Cantata at St. Mary\, Sts. Mary and John Paris
  h
 DTSTART;TZID=America/Chicago:20270103T093000
@@ -54,7 +54,7 @@ DESCRIPTION:Choir cantata before 10:00 am Mass.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-11-evee9870e-20270123@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Souper Supper Potluck at St. Mary\, Sts. Mary and John Parish
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -68,7 +68,7 @@ DESCRIPTION:After 4:00 pm Mass\; bring a pot of soup.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-11-eve7176a5-20270209@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Mardi Gras Tuesday at St. Mary\, Sts. Mary and John Parish
 DTSTART;TZID=America/Chicago:20270209T180000
 DTEND;TZID=America/Chicago:20270209T190000
@@ -81,8 +81,36 @@ DESCRIPTION:Ministry information also offered.\nEnd time not printed\, so
  fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:EVV-11-lit13c7ad-20270104@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:12:05 PM Mass Canceled at St. Mary\, Sts. Mary and John Parish
+DTSTART;TZID=America/Chicago:20270104T120500
+DTEND;TZID=America/Chicago:20270104T130500
+LOCATION:St. Mary\, Sts. Mary and John Parish\, St. Mary\, Sts. Mary and 
+ John Parish\, Evansville\, IN
+DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Sts. Mary and John family b
+ ulletin\, Dec 27\, 2026\, page 2. https://stsmaryandjohnparish.org/sites
+ /maryjohn/files/uploads/bulletins/bulletindec27-2026-jan3-2027_202612230
+ 93940.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-11-lit67ce8d-20270105@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:12:05 PM Mass Canceled at St. Mary\, Sts. Mary and John Parish
+DTSTART;TZID=America/Chicago:20270105T120500
+DTEND;TZID=America/Chicago:20270105T130500
+LOCATION:St. Mary\, Sts. Mary and John Parish\, St. Mary\, Sts. Mary and 
+ John Parish\, Evansville\, IN
+DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Sts. Mary and John family b
+ ulletin\, Dec 27\, 2026\, page 2. https://stsmaryandjohnparish.org/sites
+ /maryjohn/files/uploads/bulletins/bulletindec27-2026-jan3-2027_202612230
+ 93940.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:EVV-11-con8e40eb-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Confession at St. Mary\, Sts. Mary and John Parish
 DTSTART;TZID=America/Chicago:20270103T091500
 DTEND;TZID=America/Chicago:20270103T094500
@@ -97,7 +125,7 @@ DESCRIPTION:Before 10:00 am Mass.\nStart time worked out from the Mass ti
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-11-condb9445-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Confession at St. Mary\, Sts. Mary and John Parish
 DTSTART;TZID=America/Chicago:20270102T151500
 DTEND;TZID=America/Chicago:20270102T154500
@@ -112,7 +140,7 @@ DESCRIPTION:Before 4:00 pm Mass.\nStart time worked out from the Mass tim
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-11-adoaa71a7-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Adoration at St. Mary\, Sts. Mary and John Parish
 DTSTART;TZID=America/Chicago:20270101T110000
 DTEND;TZID=America/Chicago:20270101T120000
@@ -126,13 +154,15 @@ DESCRIPTION:Weekday adoration\; no mass during holiday week.\nEnd time no
  93940.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-11-con3c059f-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:EVV-11-con3c059f-20270106@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
 SUMMARY:Confession at St. Mary\, Sts. Mary and John Parish
-DTSTART;TZID=America/Chicago:20270104T113000
-DTEND;TZID=America/Chicago:20270104T115500
+DTSTART;TZID=America/Chicago:20270106T113000
+DTEND;TZID=America/Chicago:20270106T115500
 RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T055959Z
 EXDATE;TZID=America/Chicago:20270101T113000
+EXDATE;TZID=America/Chicago:20270104T113000
+EXDATE;TZID=America/Chicago:20270105T113000
 LOCATION:St. Mary\, Sts. Mary and John Parish\, St. Mary\, Sts. Mary and 
  John Parish\, Evansville\, IN
 DESCRIPTION:Weekday confession before 12:05 pm Mass.\nSource: Sts. Mary a

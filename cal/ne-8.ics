@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-8-lit6b8194-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Mary\, Mother of God Mass at St. Benedict the Moor
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -37,8 +37,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-litacf3c0-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:First Monday Mass at Queen of Martyrs
+DTSTAMP:20270101T171115Z
+SUMMARY:Liturgy of the Hours at Queen of Martyrs
 DTSTART;TZID=America/New_York:20270104T114000
 DTEND;TZID=America/New_York:20270104T124000
 LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
@@ -49,7 +49,7 @@ DESCRIPTION:With Adoration\; adoration starts 9:00 AM.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-dea25096e-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Bulletin Deadline for January 10 Issue
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -61,7 +61,7 @@ DESCRIPTION:Submissions to ethan@holyspiritdayton.org.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-dea78b627-20270111@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Bulletin Deadline for January 17 Issue
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -73,7 +73,7 @@ DESCRIPTION:Submissions to ethan@holyspiritdayton.org.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-eve151ee5-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Mardi Gras Dance at St. Benedict the Moor
 DTSTART;TZID=America/New_York:20270206T200000
 DTEND;TZID=America/New_York:20270206T210000
@@ -85,7 +85,7 @@ DESCRIPTION:Knights of Peter Claver\; $25 tickets\; 21+.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-lit5bb2af-20270207@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Blessing of the Throats
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -97,7 +97,7 @@ DESCRIPTION:All regular weekend Masses\; St. Blaise feast.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-litd96027-20270210@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Ash Wednesday Mass at Queen of Martyrs
 DTSTART;TZID=America/New_York:20270210T113000
 DTEND;TZID=America/New_York:20270210T123000
@@ -109,7 +109,7 @@ DESCRIPTION:Ash Wednesday.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-lit5be408-20270210@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Ash Wednesday Mass at St. Benedict the Moor
 DTSTART;TZID=America/New_York:20270210T183000
 DTEND;TZID=America/New_York:20270210T193000
@@ -121,7 +121,7 @@ DESCRIPTION:Ash Wednesday.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-lit6b33cc-20270210@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Ash Wednesday Mass at St. Augustine
 DTSTART;TZID=America/New_York:20270210T190000
 DTEND;TZID=America/New_York:20270210T200000
@@ -132,8 +132,150 @@ DESCRIPTION:Ash Wednesday.\nEnd time not printed\, so it is set to 1 hour
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:NE-8-lit42d73a-20270102@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:Mass at St. Benedict the Moor
+DTSTART;TZID=America/New_York:20270102T160000
+DTEND;TZID=America/New_York:20270102T170000
+LOCATION:St. Benedict the Moor\, 519 Liscum Dr\, Dayton\, OH 45417
+DESCRIPTION:The bulletin's Mass for this day.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Holy Spirit family bulletin\, Dec 27\, 202
+ 6\, page 2. https://files.ecatholic.com/40259/bulletins/20261227.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lit094799-20270102@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:Mass at Our Lady of Grace
+DTSTART;TZID=America/New_York:20270102T163000
+DTEND;TZID=America/New_York:20270102T173000
+LOCATION:Our Lady of Mercy Church\, Our Lady of Grace\, 220 W Siebenthale
+ r Ave\, Dayton\, OH 45405
+DESCRIPTION:At Our Lady of Mercy\, by the bulletin for this day.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: Holy Spirit family bull
+ etin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/40259/bulleti
+ ns/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lit9663be-20270103@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:Mass at Our Lady of Grace
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:Corpus Christi Church\, Our Lady of Grace\, 220 W Siebenthaler A
+ ve\, Dayton\, OH 45405
+DESCRIPTION:At Corpus Christi\, by the bulletin for this day.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Holy Spirit family bulleti
+ n\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/40259/bulletins/
+ 20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lit902bf9-20270104@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:10:30 AM Mass Canceled at Queen of Martyrs
+DTSTART;TZID=America/New_York:20270104T103000
+DTEND;TZID=America/New_York:20270104T113000
+LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
+DESCRIPTION:The bulletin prints the Liturgy of the Hours at this time\, n
+ ot Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
+ pirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
+ com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-litb50aaa-20270111@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:10:30 AM Mass Canceled at Queen of Martyrs
+DTSTART;TZID=America/New_York:20270111T103000
+DTEND;TZID=America/New_York:20270111T113000
+LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
+DESCRIPTION:The bulletin prints the Liturgy of the Hours at this time\, n
+ ot Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
+ pirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
+ com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lit7433c3-20270118@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:10:30 AM Mass Canceled at Queen of Martyrs
+DTSTART;TZID=America/New_York:20270118T103000
+DTEND;TZID=America/New_York:20270118T113000
+LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
+DESCRIPTION:The bulletin prints the Liturgy of the Hours at this time\, n
+ ot Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
+ pirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
+ com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lite0c264-20270125@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:10:30 AM Mass Canceled at Queen of Martyrs
+DTSTART;TZID=America/New_York:20270125T103000
+DTEND;TZID=America/New_York:20270125T113000
+LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
+DESCRIPTION:The bulletin prints the Liturgy of the Hours at this time\, n
+ ot Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
+ pirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
+ com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lit487532-20270106@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:4:30 PM Mass Canceled at St. Augustine
+DTSTART;TZID=America/New_York:20270106T163000
+DTEND;TZID=America/New_York:20270106T173000
+LOCATION:St. Augustine\, 6939 Weaver Rd\, Germantown\, OH 45327
+DESCRIPTION:The bulletin prints the Liturgy of the Hours at this time\, n
+ ot Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
+ pirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
+ com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lit1fc3c0-20270113@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:4:30 PM Mass Canceled at St. Augustine
+DTSTART;TZID=America/New_York:20270113T163000
+DTEND;TZID=America/New_York:20270113T173000
+LOCATION:St. Augustine\, 6939 Weaver Rd\, Germantown\, OH 45327
+DESCRIPTION:The bulletin prints the Liturgy of the Hours at this time\, n
+ ot Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
+ pirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
+ com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lit6c10d1-20270120@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:4:30 PM Mass Canceled at St. Augustine
+DTSTART;TZID=America/New_York:20270120T163000
+DTEND;TZID=America/New_York:20270120T173000
+LOCATION:St. Augustine\, 6939 Weaver Rd\, Germantown\, OH 45327
+DESCRIPTION:The bulletin prints the Liturgy of the Hours at this time\, n
+ ot Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
+ pirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
+ com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lit0846b0-20270127@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:4:30 PM Mass Canceled at St. Augustine
+DTSTART;TZID=America/New_York:20270127T163000
+DTEND;TZID=America/New_York:20270127T173000
+LOCATION:St. Augustine\, 6939 Weaver Rd\, Germantown\, OH 45327
+DESCRIPTION:The bulletin prints the Liturgy of the Hours at this time\, n
+ ot Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
+ pirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
+ com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-8-cona7fd42-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Confession at St. Benedict the Moor
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -143,5 +285,31 @@ DESCRIPTION:Before Saturday Mass\; also by appointment.\nNo time printed.
  \nSource: Holy Spirit family bulletin\, Dec 27\, 2026\, page 2. https://
  files.ecatholic.com/40259/bulletins/20261227.pdf\nUnofficial. Check the 
  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-litaaaeac-20270104@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:Liturgy of the Hours at Queen of Martyrs
+DTSTART;TZID=America/New_York:20270104T103000
+DTEND;TZID=America/New_York:20270104T113000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic
+ .com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lit7a1295-20270106@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:Liturgy of the Hours at St. Augustine
+DTSTART;TZID=America/New_York:20270106T163000
+DTEND;TZID=America/New_York:20270106T173000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Augustine\, 6939 Weaver Rd\, Germantown\, OH 45327
+DESCRIPTION:With Rosary.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: Holy Spirit family bulletin\, Dec 27\, 2026\, page 2. https://f
+ iles.ecatholic.com/40259/bulletins/20261227.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 END:VCALENDAR

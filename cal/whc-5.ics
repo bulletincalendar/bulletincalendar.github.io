@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-5-lite3185f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Mass at Annunciation of Our Lord
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy Day of Obligation\; Scott Thibault healing.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-5-litcbed1d-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Mass at St. Anthony
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -52,7 +52,7 @@ DESCRIPTION:Holy Day of Obligation\; Victor W. Ryan Jr.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-5-lit0ae205-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Vigil Mass at Annunciation of Our Lord
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T173000
@@ -65,8 +65,21 @@ DESCRIPTION:Sts Basil the Great & Gregory Nazianzen\; Chuck Smith healing
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:WHC-5-lit89d56a-20270102@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:Mass at St. Anthony
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:St. Anthony\, St. Anthony\, Ridgeley\, WV
+DESCRIPTION:From the bulletin's Mass list for this week.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: Annunciation of Our Lord family
+  bulletin\, Jan 3\, 2027\, page 2. https://aoolsa.org/download/december-
+ 27-2026/?wpdmdl=1260&refresh=6b2d76220d0fa1798141474\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:WHC-5-con7f84b1-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Confession at Annunciation of Our Lord
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T161500
@@ -80,7 +93,7 @@ DESCRIPTION:Or by appointment not printed\; Saturdays only.\nSource: Annu
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-5-adof09af7-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Adoration at St. Anthony
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T183000
@@ -93,7 +106,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Annun
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-5-con13c372-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Confession at St. Anthony
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T181500

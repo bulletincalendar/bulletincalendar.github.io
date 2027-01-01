@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-55-lit51acbe-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Solemnity of Mary\, Mother of God at St. Mary of the Assumption
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -38,7 +38,7 @@ DESCRIPTION:Holy day of obligation\; Thursday evening and Friday morning
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-55-eve4f672a-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Parish Finance Meeting at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
@@ -51,7 +51,7 @@ DESCRIPTION:Parish finance meeting.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-55-ado7b5f0a-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:All Day Eucharistic Exposition at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20270107T093000
 DTEND;TZID=America/New_York:20270107T170000
@@ -64,7 +64,7 @@ DESCRIPTION:Stop by church to spend time with Jesus.\nSource: St. Mary of
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-55-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:St. Mary Gala
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -76,7 +76,7 @@ DESCRIPTION:Annual parish gala\; preparations underway.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-55-litb6a53e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Mass at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -90,7 +90,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; special intentions.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-55-lit7986f4-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Mass
 DTSTART;TZID=America/New_York:20270101T101500
 DTEND;TZID=America/New_York:20270101T111500
@@ -103,7 +103,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; special intentions.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-55-eve5b5343-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:No Morning Mass or Patriotic Rosary at St. Mary of the Assumption
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -115,8 +115,22 @@ DESCRIPTION:Cancelled Jan 2\, Fr. Dave away.\nNo time printed.\nSource: S
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:FWSB-55-lit0e479a-20270102@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:9:00 AM Mass Canceled at St. Mary of the Assumption
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:St. Mary of the Assumption\, St. Mary of the Assumption\, Avilla
+ \, IN
+DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. Mary of the Assumption\
+ , Avilla family bulletin\, Jan 3\, 2027\, page 4. https://files.ecatholi
+ c.com/36555/bulletins/20270103.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:FWSB-55-con3051df-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -130,7 +144,7 @@ DESCRIPTION:Sit in back pew after any Mass or ask Fr. Dave.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-55-conb00188-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T174500
@@ -144,7 +158,7 @@ DESCRIPTION:Also anytime by asking or appointment.\nSource: St. Mary of t
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-55-con0d906e-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T162500

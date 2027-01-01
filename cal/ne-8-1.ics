@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-8-litacf3c0-20270104@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
-SUMMARY:First Monday Mass at Queen of Martyrs
+DTSTAMP:20270101T171115Z
+SUMMARY:Liturgy of the Hours at Queen of Martyrs
 DTSTART;TZID=America/New_York:20270104T114000
 DTEND;TZID=America/New_York:20270104T124000
 LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
@@ -37,7 +37,7 @@ DESCRIPTION:With Adoration\; adoration starts 9:00 AM.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-dea25096e-20270104@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Bulletin Deadline for January 10 Issue
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -49,7 +49,7 @@ DESCRIPTION:Submissions to ethan@holyspiritdayton.org.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-dea78b627-20270111@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Bulletin Deadline for January 17 Issue
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -61,7 +61,7 @@ DESCRIPTION:Submissions to ethan@holyspiritdayton.org.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-lit5bb2af-20270207@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Blessing of the Throats
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -73,7 +73,7 @@ DESCRIPTION:All regular weekend Masses\; St. Blaise feast.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-litd96027-20270210@bulletin-to-calendar
-DTSTAMP:20261230T135855Z
+DTSTAMP:20270101T171115Z
 SUMMARY:Ash Wednesday Mass at Queen of Martyrs
 DTSTART;TZID=America/New_York:20270210T113000
 DTEND;TZID=America/New_York:20270210T123000
@@ -82,5 +82,70 @@ DESCRIPTION:Ash Wednesday.\nEnd time not printed\, so it is set to 1 hour
  .\nSource: Holy Spirit family bulletin\, Dec 27\, 2026\, page 3. https:/
  /files.ecatholic.com/40259/bulletins/20261227.pdf\nUnofficial. Check the
   bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lit902bf9-20270104@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:10:30 AM Mass Canceled at Queen of Martyrs
+DTSTART;TZID=America/New_York:20270104T103000
+DTEND;TZID=America/New_York:20270104T113000
+LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
+DESCRIPTION:The bulletin prints the Liturgy of the Hours at this time\, n
+ ot Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
+ pirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
+ com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-litb50aaa-20270111@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:10:30 AM Mass Canceled at Queen of Martyrs
+DTSTART;TZID=America/New_York:20270111T103000
+DTEND;TZID=America/New_York:20270111T113000
+LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
+DESCRIPTION:The bulletin prints the Liturgy of the Hours at this time\, n
+ ot Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
+ pirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
+ com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lit7433c3-20270118@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:10:30 AM Mass Canceled at Queen of Martyrs
+DTSTART;TZID=America/New_York:20270118T103000
+DTEND;TZID=America/New_York:20270118T113000
+LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
+DESCRIPTION:The bulletin prints the Liturgy of the Hours at this time\, n
+ ot Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
+ pirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
+ com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-lite0c264-20270125@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:10:30 AM Mass Canceled at Queen of Martyrs
+DTSTART;TZID=America/New_York:20270125T103000
+DTEND;TZID=America/New_York:20270125T113000
+LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
+DESCRIPTION:The bulletin prints the Liturgy of the Hours at this time\, n
+ ot Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
+ pirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.
+ com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-8-litaaaeac-20270104@bulletin-to-calendar
+DTSTAMP:20270101T171115Z
+SUMMARY:Liturgy of the Hours at Queen of Martyrs
+DTSTART;TZID=America/New_York:20270104T103000
+DTEND;TZID=America/New_York:20270104T113000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+LOCATION:Queen of Martyrs\, 4134 Cedar Ridge Rd\, Dayton\, OH 45414
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic
+ .com/40259/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
 END:VEVENT
 END:VCALENDAR
