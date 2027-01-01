@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-9-evea4bc64-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Monthly Sandwich Collection at St. Peter
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -37,7 +37,7 @@ DESCRIPTION:Before each Mass\; contact Robin Ruehlen.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-evef3f8e0-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Monthly Sandwich Collection at St. Peter
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -49,7 +49,7 @@ DESCRIPTION:Before each Mass\; contact Robin Ruehlen.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-evef19802-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Becoming Catholic First Session at St. Peter
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T203000
@@ -61,7 +61,7 @@ DESCRIPTION:Dinner included\; register by QR code or ocia@spsjoa.org.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-eve752c22-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:St. Teresa's Outreach Monthly Gathering at St. Peter
 DTSTART;TZID=America/New_York:20270117T121500
 DTEND;TZID=America/New_York:20270117T133000
@@ -73,7 +73,7 @@ DESCRIPTION:Justice Ministry gathering\; register online.\nSource: St. Pe
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-you59a8c7-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Free Throw Championship at St. Peter
 DTSTART;TZID=America/New_York:20270117T140000
 DTEND;TZID=America/New_York:20270117T150000
@@ -86,7 +86,7 @@ DESCRIPTION:Ages 9-14\; free\; registration begins 1:30 pm.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Couples Mass Dinner
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -98,7 +98,7 @@ DESCRIPTION:$125 per couple\; register today.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-eve094c75-20270227@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Catholic Men's Conference
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
@@ -111,7 +111,7 @@ DESCRIPTION:NEW Ohio Ag Building\, Ohio Expo Center\; register online.\nN
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-litb93234-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Mary\, Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -123,7 +123,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-litf27e8d-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Mary\, Mother of God Mass (Spanish) at St. Peter
 DTSTART;TZID=America/New_York:20270101T130000
 DTEND;TZID=America/New_York:20270101T140000
@@ -134,8 +134,34 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
  SH.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:COL-9-lit64e6da-20270107@bulletin-to-calendar
+DTSTAMP:20270101T174857Z
+SUMMARY:5:30 PM Mass Canceled at St. Peter
+DTSTART;TZID=America/New_York:20270107T173000
+DTEND;TZID=America/New_York:20270107T183000
+LOCATION:St. Peter\, St. Peter\, Columbus\, OH
+DESCRIPTION:The bulletin prints 4:00 PM this day.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Peter St. Joan of Arc family bulle
+ tin\, Jan 3\, 2027\, page 2. https://spsjoa.org/wp-content/uploads/2026/
+ 12/St-Peter-St-Joan-of-Arc-1-3-English.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-9-litb10bad-20270107@bulletin-to-calendar
+DTSTAMP:20270101T174857Z
+SUMMARY:Mass at St. Peter
+DTSTART;TZID=America/New_York:20270107T160000
+DTEND;TZID=America/New_York:20270107T170000
+LOCATION:St. Peter\, St. Peter\, Columbus\, OH
+DESCRIPTION:From the bulletin's Mass list for this week.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Peter St. Joan of Arc famil
+ y bulletin\, Jan 3\, 2027\, page 2. https://spsjoa.org/wp-content/upload
+ s/2026/12/St-Peter-St-Joan-of-Arc-1-3-English.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-9-cond67fcb-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T183000
@@ -149,7 +175,7 @@ DESCRIPTION:Until all are heard.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-evea7890a-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:January Events at St. Peter
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T200000

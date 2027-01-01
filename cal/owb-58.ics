@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-58-fel7b8d3b-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Epiphany Brunch at Rosary Chapel
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -37,7 +37,7 @@ DESCRIPTION:Following Mass\; church provides everything.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-58-litd9d80f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Mary\, Mother of God Mass at Rosary Chapel
 DTSTART;TZID=America/Chicago:20270101T103000
 DTEND;TZID=America/Chicago:20270101T113000
@@ -48,8 +48,21 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
  in.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:OWB-58-litaeeb63-20270105@bulletin-to-calendar
+DTSTAMP:20270101T174857Z
+SUMMARY:4:00 PM Mass Canceled at Rosary Chapel
+DTSTART;TZID=America/Chicago:20270105T160000
+DTEND;TZID=America/Chicago:20270105T170000
+LOCATION:Rosary Chapel\, Rosary Chapel\, Paducah\, KY
+DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Rosary Chapel family bullet
+ in\, Jan 3\, 2027\, page 4. https://rosarychapel.org/wp-content/uploads/
+ 2026/12/01-2027-1-Bulletin.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
 UID:OWB-58-concda58f-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Confession at Rosary Chapel
 DTSTART;TZID=America/Chicago:20270105T150000
 DTEND;TZID=America/Chicago:20270105T153000
@@ -62,7 +75,7 @@ DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-58-ado78cd21-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Adoration at Rosary Chapel
 DTSTART;TZID=America/Chicago:20270105T150000
 DTEND;TZID=America/Chicago:20270105T160000
@@ -75,7 +88,7 @@ DESCRIPTION:First Tuesday of the month.\nSource: Rosary Chapel family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-58-eved5d0fb-20270124@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Faith in Action Ministry at Rosary Chapel
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-12-lit0afb82-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Mary\, Mother of God Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy day Mass\; holy day of obligation.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-lit4d043f-20270124@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:St. Francis de Sales Feast Mass
 DTSTART;TZID=America/New_York:20270124T170000
 DTEND;TZID=America/New_York:20270124T180000
@@ -53,7 +53,7 @@ DESCRIPTION:Replaces former First Saturday Mass there.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Catholic Women's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -67,7 +67,7 @@ DESCRIPTION:Abide In Me\, And I In You\; columbuscatholicwomen.com.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-dea5fe8e8-20270221@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:CWC Collins Meat Market Raffle Ticket Returns at Sacred Heart
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
@@ -81,7 +81,7 @@ DESCRIPTION:Return envelopes by February 21.\nNo time printed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-eve094c75-20270227@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Catholic Men's Conference
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
@@ -95,7 +95,7 @@ DESCRIPTION:Come Receive His Mercy\; catholicmensministry.com.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-litf9a254-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -108,8 +108,22 @@ DESCRIPTION:Mass at Saint Peter.\nEnd time not printed\, so it is set to
  ou go.
 END:VEVENT
 BEGIN:VEVENT
+UID:COL-12-litc98606-20270107@bulletin-to-calendar
+DTSTAMP:20270101T174857Z
+SUMMARY:Mass (Check the Bulletin) at Sacred Heart
+DTSTART;TZID=America/New_York:20270107T090000
+DTEND;TZID=America/New_York:20270107T100000
+LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
+DESCRIPTION:The bulletin prints both 9:00 AM and 5:00 PM for this day. Ch
+ eck the bulletin.\nEnd time not printed\, so it is set to 1 hour.\nSourc
+ e: Sacred Heart family bulletin\, Jan 3\, 2027\, page 2. https://bulleti
+ ns.discovermass.com/download.php?bulletin=q%2F%2FqsRmoZ2%2FvZJH1lR21gZZG
+ u%2Fg6lA1qJcFdAdmSUR4X%2F%2FDmAAI1Uuon6sHnWFFZvaPTwnMHsATT9okMQVYUsCbgcn
+ bVcyBs2ndgSTuEdxI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-12-con643684-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T173000
@@ -123,7 +137,7 @@ DESCRIPTION:Regular confession.\nSource: Sacred Heart family bulletin\, J
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-confc2efd-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T164500
@@ -137,7 +151,7 @@ DESCRIPTION:Also anytime by appointment.\nSource: Sacred Heart family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-ado9c5c25-20270205@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270205T094500
 DTEND;TZID=America/New_York:20270205T210000
@@ -152,7 +166,7 @@ DESCRIPTION:First Friday adoration until 9 pm.\nSource: Sacred Heart fami
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-adobca484-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270108T094500
 DTEND;TZID=America/New_York:20270108T120000
@@ -166,7 +180,7 @@ DESCRIPTION:All other Fridays until noon.\nSource: Sacred Heart family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-lit78a0e7-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Communion Service at Sacred Heart
 DTSTART;TZID=America/New_York:20270104T090000
 DTEND;TZID=America/New_York:20270104T100000
@@ -181,7 +195,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-lit628b5f-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Communion Service at Sacred Heart
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T183000
@@ -195,7 +209,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-ado72ff50-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270108T094500
 DTEND;TZID=America/New_York:20270108T120000

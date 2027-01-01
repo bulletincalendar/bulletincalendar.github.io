@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-17-fel1dd72c-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Our Lady of the Lakes Women's Guild Meeting at St. Catherine
 DTSTART;TZID=America/New_York:20270106T103000
 DTEND;TZID=America/New_York:20270106T113000
@@ -40,7 +40,7 @@ DESCRIPTION:Next Women's Guild meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-eve09cce5-20270116@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Knight at the Races
 DTSTART;TZID=America/New_York:20270116T170000
 DTEND;TZID=America/New_York:20270116T210000
@@ -55,7 +55,7 @@ DESCRIPTION:Knights of Columbus #17398\; $25 dinner\; tickets at parish o
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-eved17d34-20270129@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Retrouvaille Marriage Program
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -69,8 +69,22 @@ DESCRIPTION:Jan 29-31\; 3-phase program\; call 216-509-0301.\nNo time pri
  fore you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:YNG-17-lit8cdc70-20270107@bulletin-to-calendar
+DTSTAMP:20270101T174857Z
+SUMMARY:Mass at St. Catherine
+DTSTART;TZID=America/New_York:20270107T090000
+DTEND;TZID=America/New_York:20270107T100000
+LOCATION:St. Catherine\, St. Catherine\, Lake Milton\, OH
+DESCRIPTION:From the bulletin's Mass list for this week.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: Mahoning River Catholic Pastora
+ te (St. Joseph\, Newton Falls\, and Our Lady of the Lakes\, Lake Milton)
+  family bulletin\, Jan 3\, 2027\, page 2. https://www.mahoningriverpasto
+ rate.com/_files/ugd/c44f36_aae21ba94f644df588c8d484876bf043.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:YNG-17-con89dae0-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Confession at St. Catherine
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T183000

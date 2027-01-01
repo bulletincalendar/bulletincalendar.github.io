@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SW-4-you690c12-20270110@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20270101T174857Z
 SUMMARY:SJB Youth Group Meeting
 DTSTART;TZID=America/New_York:20270110T100000
 DTEND;TZID=America/New_York:20270110T120000
@@ -38,7 +38,7 @@ DESCRIPTION:Source: St. John Bosco family bulletin\, Jan 3\, 2027\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-evea3aaa0-20270115@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20270101T174857Z
 SUMMARY:8Th-Grade Confirmandi Retreat
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -52,7 +52,7 @@ DESCRIPTION:Pray for Confirmandi retreat at the Cathedral.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-dea0ff3aa-20270118@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20270101T174857Z
 SUMMARY:RSVP Deadline for Date Night
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -66,7 +66,7 @@ DESCRIPTION:Call 513-921-9200 ext 151 or email gyuellig@wscatholic.org.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-eve433aeb-20270131@bulletin-to-calendar
-DTSTAMP:20261229T041904Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Open House for New Families
 DTSTART;TZID=America/New_York:20270131T100000
 DTEND;TZID=America/New_York:20270131T120000
@@ -76,5 +76,19 @@ DESCRIPTION:Grades PreK-8 families welcome.\nSource: St. John Bosco famil
  download.php?bulletin=0JthQyKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2BWkl6BaUTRMYGu
  vu1EiM4HQsUqrcUxhB6UtOD5WXTD8C8Pd%2B5cuISxppK%2FdeuZulC2a6BJsEKJSjo%3D\n
  Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-4-litddd70b-20270106@bulletin-to-calendar
+DTSTAMP:20270101T174857Z
+SUMMARY:School Mass at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20270106T083000
+DTEND;TZID=America/New_York:20270106T093000
+LOCATION:Resurrection of Our Lord\, 1750 1st Ave\, Cincinnati\, OH 45205
+DESCRIPTION:From the bulletin's Mass list for this week.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. John Bosco family bulletin\
+ , Jan 3\, 2027\, page 6. https://bulletins.discovermass.com/download.php
+ ?bulletin=0JthQyKKHIcm%2FTVMa%2FXd9GiFCAPvTx%2BWkl6BaUTRMYGuvu1EiM4HQsUq
+ rcUxhB6UtOD5WXTD8C8Pd%2B5cuISxppK%2FdeuZulC2a6BJsEKJSjo%3D\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

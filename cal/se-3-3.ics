@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-3-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270101T174857Z
 SUMMARY:A Knight to Remember St. Michael School Gala
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -38,7 +38,7 @@ DESCRIPTION:School gala\; register online or call school.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-eve41367e-20270206@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Fasching Dinner
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -51,7 +51,7 @@ DESCRIPTION:Dinner\; time and location not printed.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-lit43c924-20270101@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Mary\, Mother of God Mass at St. George
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -64,7 +64,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-litbbabb2-20270102@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Mass at St. George
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -77,8 +77,22 @@ DESCRIPTION:From the bulletin's Mass list for this week.\nEnd time not pr
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:SE-3-litbed650-20270107@bulletin-to-calendar
+DTSTAMP:20270101T174857Z
+SUMMARY:Mass at St. George
+DTSTART;TZID=America/New_York:20270107T120000
+DTEND;TZID=America/New_York:20270107T130000
+LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
+DESCRIPTION:From the bulletin's Mass list for this week.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, 
+ Jan 3\, 2027\, page 2. https://bulletins.discovermass.com/download.php?b
+ ulletin=j2MwGGBut4ljpE0Zwoyc%2BMaHREMqahRkoQBVEDHcM2N5U5OsZZdTbTFgl5k3hl
+ FgBw6X9iBHBmtMFy8orwqITbB%2FKN8c%2FN6HW%2Fg7FPuDZHE%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:SE-3-con371bff-20270107@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Confession at St. George
 DTSTART;TZID=America/New_York:20270107T124500
 DTEND;TZID=America/New_York:20270107T131500
@@ -93,7 +107,7 @@ DESCRIPTION:Regular Thursday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-ado84d665-20270107@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Adoration at St. George
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -107,7 +121,7 @@ DESCRIPTION:Thursday adoration ending with benediction.\nSource: Sacred H
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-eve942725-20270102@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270101T174857Z
 SUMMARY:Men's S-3 Project at St. George
 DTSTART;TZID=America/New_York:20270102T073000
 DTEND;TZID=America/New_York:20270102T083000
