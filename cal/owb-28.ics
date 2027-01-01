@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-28-youd48c9b-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:Faith Formation at Sts. Joseph & Paul
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -37,7 +37,7 @@ DESCRIPTION:Faith formation and catequesis.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-cond58029-20270116@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:1St Reconciliation Retreat at Sts. Joseph & Paul
 DTSTART;TZID=America/Chicago:20270116T090000
 DTEND;TZID=America/Chicago:20270116T093000
@@ -50,7 +50,7 @@ DESCRIPTION:Families invited.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-conb96e65-20270116@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:1St Reconciliation Service at Sts. Joseph & Paul
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -63,7 +63,7 @@ DESCRIPTION:All families invited for Reconciliation.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-you4347af-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:Faith Formation at Sts. Joseph & Paul
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -75,7 +75,7 @@ DESCRIPTION:Faith formation and catequesis.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-eve4c65f8-20270119@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:Finance Committee Meeting at Sts. Joseph & Paul
 DTSTART;TZID=America/Chicago:20270119T130000
 DTEND;TZID=America/Chicago:20270119T140000
@@ -88,7 +88,7 @@ DESCRIPTION:Tuesday\, January 19.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-yoube2360-20270124@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:Faith Formation at Sts. Joseph & Paul
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -100,7 +100,7 @@ DESCRIPTION:Faith formation and catequesis.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-you6bbcb5-20270127@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:Faith Formation at Sts. Joseph & Paul
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
@@ -112,7 +112,7 @@ DESCRIPTION:Faith formation and catequesis.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-evea2ae45-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:Women's Retreat
 DTSTART;TZID=America/Chicago:20270206T090000
 DTEND;TZID=America/Chicago:20270206T143000
@@ -124,7 +124,7 @@ DESCRIPTION:Pre-registration recommended\; $30 per person.\nSource: Sts.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-evea8871c-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:Catholic Men's Conference
 DTSTART;TZID=America/Chicago:20270206T093000
 DTEND;TZID=America/Chicago:20270206T160000
@@ -136,7 +136,7 @@ DESCRIPTION:Called to Witness\; doors 8:30am\; $40.\nSource: Sts. Joseph
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-lit0525c3-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:Men's Conference Mass
 DTSTART;TZID=America/Chicago:20270206T163000
 DTEND;TZID=America/Chicago:20270206T173000
@@ -148,7 +148,7 @@ DESCRIPTION:Catholic Men's Conference Mass.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-lit76f24e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:Mary\, Mother of God Mass at Sts. Joseph & Paul
 DTSTART;TZID=America/Chicago:20270101T090000
 DTEND;TZID=America/Chicago:20270101T100000
@@ -160,7 +160,7 @@ DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-28-lit8bd70e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:Mary\, Mother of God Mass at Sts. Joseph & Paul
 DTSTART;TZID=America/Chicago:20270101T120000
 DTEND;TZID=America/Chicago:20270101T130000
@@ -171,8 +171,21 @@ DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:OWB-28-lit572e3b-20270101@bulletin-to-calendar
+DTSTAMP:20270101T151123Z
+SUMMARY:5:30 PM Mass Canceled
+DTSTART;TZID=America/Chicago:20270101T173000
+DTEND;TZID=America/Chicago:20270101T183000
+LOCATION:Sts. Joseph & Paul Family of Parishes
+DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: Sts. Joseph & 
+ Paul family bulletin\, Jan 3\, 2027\, page 6. https://stjpc.org/wp-conte
+ nt/uploads/Joseph-Paul-1-3.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
 UID:OWB-28-litc17cdf-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T151123Z
 SUMMARY:Nursing Home Mass
 DTSTART;TZID=America/Chicago:20270105T103000
 DTEND;TZID=America/Chicago:20270105T113000
