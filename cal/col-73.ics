@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-73-eve7aa3f8-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Blood Drive at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T180000
@@ -38,7 +38,7 @@ DESCRIPTION:Schedule a donation appointment.\nSource: St. Catharine famil
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-fel360a21-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Christina Ann Allwein Catholic Retreat Fund Dinner at St. Cathari
  ne of Siena
 DTSTART;TZID=America/New_York:20270117T180000
@@ -53,7 +53,7 @@ DESCRIPTION:Food\, reflection\, spiritual depth\; reservations online.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Columbus Catholic Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -65,7 +65,7 @@ DESCRIPTION:Register online today.\nNo time printed.\nSource: St. Cathari
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-eve094c75-20270227@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Catholic Men's Conference
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
@@ -77,7 +77,7 @@ DESCRIPTION:Holy Mass with the Bishop\; register online.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-liteae127-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Holy Mass John E. Prunte at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -91,7 +91,7 @@ DESCRIPTION:Solemnity of Mary\, The Holy Mother of God.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-lit0e6ffe-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Holy Mass: Solemnity of Mary at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -105,7 +105,7 @@ DESCRIPTION:Solemnity of Mary\, The Holy Mother of God.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-con2c6d9a-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T190000
@@ -119,12 +119,13 @@ DESCRIPTION:Regular Wednesday confession.\nEnd time not printed\, so it i
   go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-73-con9ecc82-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-73-con9ecc82-20270109@bulletin-to-calendar
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Catharine of Siena
-DTSTART;TZID=America/New_York:20270102T090000
-DTEND;TZID=America/New_York:20270102T093000
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T093000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20270102T090000
 LOCATION:St. Catharine of Siena\, St. Catharine of Siena\, Columbus (Bexl
  ey)\, OH
 DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
@@ -135,7 +136,7 @@ DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-ado68ee46-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270101T060000
 DTEND;TZID=America/New_York:20270101T070000
@@ -149,12 +150,13 @@ DESCRIPTION:Sunday through Friday hours\; Runs past midnight\, until 00:0
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-73-ado3a34dd-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-73-ado3a34dd-20270109@bulletin-to-calendar
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. Catharine of Siena
-DTSTART;TZID=America/New_York:20270102T060000
-DTEND;TZID=America/New_York:20270102T160000
+DTSTART;TZID=America/New_York:20270109T060000
+DTEND;TZID=America/New_York:20270109T160000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20270102T060000
 LOCATION:Eucharistic Adoration Chapel\, St. Catharine of Siena\, St. Cath
  arine of Siena\, Columbus (Bexley)\, OH
 DESCRIPTION:Saturday hours.\nSource: St. Catharine family bulletin\, Jan 
@@ -164,7 +166,7 @@ DESCRIPTION:Saturday hours.\nSource: St. Catharine family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-adoa589ce-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Respect Life Holy Hour at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270106T160000
 DTEND;TZID=America/New_York:20270106T170000
@@ -178,7 +180,7 @@ DESCRIPTION:Wednesdays.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-ado55bb5b-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Chaplet of Divine Mercy at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270101T150000
 DTEND;TZID=America/New_York:20270101T160000
@@ -192,7 +194,7 @@ DESCRIPTION:Fridays.\nEnd time not printed\, so it is set to 1 hour.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-ado968ec7-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Children's Holy Hour at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
@@ -206,7 +208,7 @@ DESCRIPTION:Saturdays.\nEnd time not printed\, so it is set to 1 hour.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-ado4236de-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:ADORE Night at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -221,7 +223,7 @@ DESCRIPTION:Candle-lit Adoration\, Confession\, praise and prayer.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-eve2e3818-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Infant Baptism Prep at St. Catharine of Siena
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104

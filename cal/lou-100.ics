@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-100-litfce719-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Mary\, Mother of God Mass at St. James
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -39,7 +39,7 @@ DESCRIPTION:New Year's Day Mass\; no adoration.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-lit3305a6-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:8:00 AM Mass Canceled at St. James
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -53,7 +53,7 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-eved1bf9b-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Men's Study Group at St. James
 DTSTART;TZID=America/New_York:20270102T084500
 DTEND;TZID=America/New_York:20270102T094500
@@ -66,7 +66,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-conf51cd1-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. James
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
@@ -79,7 +79,7 @@ DESCRIPTION:Extra confession time before Saturday Mass.\nSource: St. Jame
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-litbc6e95-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Multicultural Mass at St. James
 DTSTART;TZID=America/New_York:20270103T120000
 DTEND;TZID=America/New_York:20270103T130000
@@ -93,7 +93,7 @@ DESCRIPTION:Potluck with foods from around the world follows.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-fel43dd7c-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Multicultural Potluck at St. James
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -106,7 +106,7 @@ DESCRIPTION:Follows the Multicultural Mass.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-eve3754d3-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Grand Prize Raffle Drawing at St. James
 DTSTART;TZID=America/New_York:20270206T210000
 DTEND;TZID=America/New_York:20270206T220000
@@ -120,7 +120,7 @@ DESCRIPTION:$10\,000 cash prize\; proceeds benefit St. James School.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-ado2b438e-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. James
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T200000
@@ -135,7 +135,7 @@ DESCRIPTION:After daily Mass\; not during holidays.\nStart time worked ou
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-ado2df290-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. James
 DTSTART;TZID=America/New_York:20270105T083000
 DTEND;TZID=America/New_York:20270105T123000
@@ -149,7 +149,7 @@ DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-adof0c9c2-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. James
 DTSTART;TZID=America/New_York:20270106T083000
 DTEND;TZID=America/New_York:20270106T123000
@@ -163,7 +163,7 @@ DESCRIPTION:9:30 am when Mass is at school.\nSource: St. James family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-ado75deda-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. James
 DTSTART;TZID=America/New_York:20270107T083000
 DTEND;TZID=America/New_York:20270107T123000
@@ -176,12 +176,13 @@ DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-100-adoeaeee8-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:LOU-100-adoeaeee8-20270108@bulletin-to-calendar
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. James
-DTSTART;TZID=America/New_York:20270101T083000
-DTEND;TZID=America/New_York:20270101T173000
+DTSTART;TZID=America/New_York:20270108T083000
+DTEND;TZID=America/New_York:20270108T173000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20270101T083000
 LOCATION:Church\, St. James\, St. James\, Elizabethtown\, KY
 DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
  lletin\, Dec 27\, 2026\, page 12. https://bulletins.discovermass.com/dow
@@ -191,7 +192,7 @@ DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-adod023f7-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. James
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T090000
@@ -205,7 +206,7 @@ DESCRIPTION:Not during holidays or funerals.\nSource: St. James family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-100-eve58f97c-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Feeding America Volunteer Service
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113

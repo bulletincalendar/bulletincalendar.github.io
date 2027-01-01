@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-6-eve4eb85f-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:St. Mary Fish Fry Planning Meeting at St. Mary
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -37,7 +37,7 @@ DESCRIPTION:Lasts one hour\; all interested welcome.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-dea6744be-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Bulletin Deadline
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -49,7 +49,7 @@ DESCRIPTION:Submit to rwilliams@stellamarisfamily.org.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-eved93f55-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Stella Maris Men's Conference at St. Mary
 DTSTART;TZID=America/New_York:20270206T080000
 DTEND;TZID=America/New_York:20270206T150000
@@ -61,7 +61,7 @@ DESCRIPTION:St. Joseph: The Protector\; doors open 7 am\; register online
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-lit6f4713-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -73,11 +73,13 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-ado6febd3-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20270107T170000
 DTEND;TZID=America/New_York:20270107T190000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270105T045959Z
+EXDATE;TZID=America/New_York:20261224T170000
+EXDATE;TZID=America/New_York:20261231T170000
 LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
 DESCRIPTION:Holiday break through Jan 4.\nSource: Stella Maris family bul
  letin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/30362/bulleti
@@ -85,7 +87,7 @@ DESCRIPTION:Holiday break through Jan 4.\nSource: Stella Maris family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-con83f95c-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000

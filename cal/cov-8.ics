@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COV-8-lit507afd-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Mary\, Mother of God Mass at St. Benedict
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-felcf6000-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Holy Name Raffle & Party at St. Benedict
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
@@ -53,7 +53,7 @@ DESCRIPTION:Raffle at 8:00pm\; for ticket sellers and buyers.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-dea497fd0-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Stewardship Forms Due at St. Benedict
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -66,7 +66,7 @@ DESCRIPTION:Mailed reminder sent if not received.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-eved1b129-20270130@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Gaming Night Fundraiser at St. Benedict
 DTSTART;TZID=America/New_York:20270130T183000
 DTEND;TZID=America/New_York:20270130T233000
@@ -79,7 +79,7 @@ DESCRIPTION:18+ fundraiser for summer storm repairs.\nSource: St. Benedic
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-adoe16524-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Quiet Time in Church at St. Benedict
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -95,12 +95,13 @@ DESCRIPTION:Continues\; no adoration Dec 24 and 31.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-ado5dd76b-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. Benedict
 DTSTART;TZID=America/New_York:20270107T083000
 DTEND;TZID=America/New_York:20270107T153000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
 EXDATE;TZID=America/New_York:20261224T083000
+EXDATE;TZID=America/New_York:20261231T083000
 LOCATION:St. Benedict\, St. Benedict\, Covington\, KY
 DESCRIPTION:Not held Dec 24 per bulletin.\nSource: St. Benedict family bu
  lletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/down
@@ -110,7 +111,7 @@ DESCRIPTION:Not held Dec 24 per bulletin.\nSource: St. Benedict family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-con839ce8-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Benedict
 DTSTART;TZID=America/New_York:20270102T154500
 DTEND;TZID=America/New_York:20270102T161500
@@ -125,7 +126,7 @@ DESCRIPTION:Before Saturday Vigil Mass.\nStart time worked out from the M
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-cond02497-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Benedict
 DTSTART;TZID=America/New_York:20270103T091500
 DTEND;TZID=America/New_York:20270103T094500
@@ -140,7 +141,7 @@ DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-8-dea163249-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Bulletin Deadline at St. Benedict
 DTSTART;TZID=America/New_York:20270107T120000
 DTEND;TZID=America/New_York:20270107T121500

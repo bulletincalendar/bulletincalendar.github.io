@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-20-dea25096e-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Surviving Divorce Program Registration Deadline
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -37,7 +37,7 @@ DESCRIPTION:12 weeks\, $20\; email ulook22@yahoo.com.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-you28bb9d-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Melchizedek Project/Knights of the Holy Temple at St. Bernadette
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -50,7 +50,7 @@ DESCRIPTION:Boys grades 5-12\; dinner served after 6:00 PM Mass.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-fel911e1c-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confraternity of Christian Mothers at St. Bernadette
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T110000
@@ -63,7 +63,7 @@ DESCRIPTION:Prayers 9:45 AM in church\; talk by Fr. Hinterschied.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-dea43252c-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Knights of Columbus Poster Contest Deadline at St. Bernadette
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -75,7 +75,7 @@ DESCRIPTION:Slogan and original image\; grades K-8.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-evec44fc4-20270111@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Foundation Dinners Volunteer Shift
 DTSTART;TZID=America/New_York:20270111T153000
 DTEND;TZID=America/New_York:20270111T173000
@@ -87,7 +87,7 @@ DESCRIPTION:Serve free dinners\; ages 18+\; email Kara.tencza@gmail.com.\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Columbus Catholic Women's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T170000
@@ -98,7 +98,7 @@ DESCRIPTION:"Abide in Me\, and I in You".\nSource: St. Bernadette family
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-evec1032f-20270227@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Columbus Catholic Men's Conference
 DTSTART;TZID=America/New_York:20270227T070000
 DTEND;TZID=America/New_York:20270227T150000
@@ -109,7 +109,7 @@ DESCRIPTION:"Come\, Receive His Mercy".\nSource: St. Bernadette family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-lite363d6-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Mary\, Mother of God Mass at St. Bernadette
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -121,7 +121,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-con2e86a0-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Bernadette
 DTSTART;TZID=America/New_York:20270102T081500
 DTEND;TZID=America/New_York:20270102T084500
@@ -134,7 +134,7 @@ DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-con90d9db-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Bernadette
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
@@ -147,7 +147,7 @@ DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-con86cc34-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Bernadette
 DTSTART;TZID=America/New_York:20270107T170000
 DTEND;TZID=America/New_York:20270107T173000
@@ -160,11 +160,12 @@ DESCRIPTION:Regular Thursday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-ado50ca1b-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. Bernadette
 DTSTART;TZID=America/New_York:20270106T090000
 DTEND;TZID=America/New_York:20270106T100000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20261223T090000
 LOCATION:St. Bernadette\, St. Bernadette\, Lancaster\, OH
 DESCRIPTION:Exposition of the Blessed Sacrament.\nEnd time not printed\, 
  so it is set to 1 hour.\nSource: St. Bernadette family bulletin\, Jan 3\
@@ -173,7 +174,7 @@ DESCRIPTION:Exposition of the Blessed Sacrament.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-adoaddb4a-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Benediction and Reposition at St. Bernadette
 DTSTART;TZID=America/New_York:20270106T140000
 DTEND;TZID=America/New_York:20270106T150000
@@ -186,11 +187,13 @@ DESCRIPTION:Weekly Benediction and Reposition.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-ado5a1226-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Eucharistic Exposition (Overnight) at St. Bernadette
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20261224T180000
+EXDATE;TZID=America/New_York:20261231T180000
 LOCATION:St. Bernadette\, St. Bernadette\, Lancaster\, OH
 DESCRIPTION:Exposition until Friday 8:00 AM\; Runs past midnight\, until 
  08:00 the next day.\nEnd time not printed\, so it is set to 1 hour.\nSou
@@ -200,7 +203,7 @@ DESCRIPTION:Exposition until Friday 8:00 AM\; Runs past midnight\, until
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-eve9e793e-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:OCIA at St. Bernadette
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T120000

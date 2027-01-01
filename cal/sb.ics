@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-3-dea03112f-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Bulletin Deadline for January 17 Issue
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T171500
@@ -38,7 +38,7 @@ DESCRIPTION:Submit to parish office.\nSource: St. Michael the Archangel f
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-dea938700-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Bulletin Deadline for January 24 Issue
 DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T171500
@@ -51,7 +51,7 @@ DESCRIPTION:Submit to parish office.\nSource: St. Michael the Archangel f
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-lit2e618b-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Mass at St. Brigid
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -65,7 +65,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-adoc7d16e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Perpetual Adoration at St. Brigid
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -79,7 +79,7 @@ DESCRIPTION:Benediction 9:30 a.m.\; 4 p.m. First Fridays.\nSource: St. Mi
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con945cd6-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Brigid
 DTSTART;TZID=America/New_York:20270105T073000
 DTEND;TZID=America/New_York:20270105T080000
@@ -92,12 +92,13 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  nEWxNRq2IJm06kXgcw%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-con6a2609-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:NE-3-con6a2609-20270108@bulletin-to-calendar
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Brigid
-DTSTART;TZID=America/New_York:20270101T083000
-DTEND;TZID=America/New_York:20270101T090000
+DTSTART;TZID=America/New_York:20270108T083000
+DTEND;TZID=America/New_York:20270108T090000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20270101T083000
 LOCATION:St. Brigid\, 312 Fairground Rd\, Xenia\, OH 45385
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Michael the Archangel family bulletin\, Jan 3\, 2027\, page 2. https:
@@ -107,7 +108,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con6300cc-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Brigid
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
@@ -121,7 +122,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-eve84a73d-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:WWP Bible Study at St. Brigid
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -135,7 +136,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-ado48323b-20270205@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. Brigid
 DTSTART;TZID=America/New_York:20270205T160000
 DTEND;TZID=America/New_York:20270205T170000

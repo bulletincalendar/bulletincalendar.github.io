@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-10-evef78802-20270228@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Living Right with Dr. Ray Taping
 DTSTART;TZID=America/New_York:20270228T150000
 DTEND;TZID=America/New_York:20270228T160000
@@ -39,7 +39,7 @@ DESCRIPTION:Free audience tickets\; sign-ups after New Year.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-evefbe8d9-20270228@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Living Right with Dr. Ray Taping
 DTSTART;TZID=America/New_York:20270228T170000
 DTEND;TZID=America/New_York:20270228T180000
@@ -53,7 +53,7 @@ DESCRIPTION:Free audience tickets\; sign-ups after New Year.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-lit066d42-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Mary\, Mother of God Mass at Most Precious Blood
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -67,7 +67,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-con73a593-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at Most Precious Blood
 DTSTART;TZID=America/New_York:20270101T084500
 DTEND;TZID=America/New_York:20270101T091500
@@ -82,7 +82,7 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-con9d5b6c-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at Most Precious Blood
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T190000
@@ -97,7 +97,7 @@ DESCRIPTION:Regular confession\, Rosary before weekday Mass.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-con06c0c8-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at Most Precious Blood
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T163000
@@ -111,11 +111,13 @@ DESCRIPTION:Regular confession.\nSource: Most Precious Blood family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-ado5b48e9-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at Most Precious Blood
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T210000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20261222T190000
+EXDATE;TZID=America/New_York:20261229T190000
 LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, IN
 DESCRIPTION:Resumes Jan 5.\nSource: Most Precious Blood family bulletin\,
   Jan 3\, 2027\, page 3. https://bulletins.discovermass.com/download.php?
@@ -125,7 +127,7 @@ DESCRIPTION:Resumes Jan 5.\nSource: Most Precious Blood family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-ado8332d5-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at Most Precious Blood
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -139,7 +141,7 @@ DESCRIPTION:Following 8:15am Mass\; resumes Jan 8.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-eveccd6be-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Rosary at Most Precious Blood
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
@@ -155,7 +157,7 @@ DESCRIPTION:March thru June\, Sept thru Dec.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-felca35fd-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Spirit and Social Committee Prayer Group at Most Precious Blood
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
@@ -170,7 +172,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-eve0d6b60-20270120@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Parish Council at Most Precious Blood
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T190000
@@ -185,7 +187,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-fel876571-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Coffee and Donuts at Most Precious Blood
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -200,7 +202,7 @@ DESCRIPTION:Following Mass.\nNo time printed.\nSource: Most Precious Bloo
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-evec69401-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Scrip Store Hours at Most Precious Blood
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T140000
@@ -215,7 +217,7 @@ DESCRIPTION:Sales resume Jan 3.\nSource: Most Precious Blood family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-evec79288-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Scrip Store Hours at Most Precious Blood
 DTSTART;TZID=America/New_York:20270108T140000
 DTEND;TZID=America/New_York:20270108T150000
@@ -230,7 +232,7 @@ DESCRIPTION:Sales resume Jan 3.\nSource: Most Precious Blood family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-10-eve9f0885-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Scrip Store Hours at Most Precious Blood
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104

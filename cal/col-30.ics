@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-30-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Columbus Catholic Men's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T170000
@@ -37,7 +37,7 @@ DESCRIPTION:30th annual\; Catholic Men's Ministry\; register today.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-30-lit26d66a-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Holy Day Mass at Church of the Ascension
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -51,7 +51,7 @@ DESCRIPTION:Ad orientem\, no music\; Solemnity of Mary.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-30-lit97f74d-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Mass at Church of the Ascension
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -65,7 +65,7 @@ DESCRIPTION:Solemnity of Mary\, Holy Mother of God.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-30-confc26ae-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at Church of the Ascension
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T180000
@@ -78,7 +78,7 @@ DESCRIPTION:Source: Church of the Ascension family bulletin\, Jan 3\, 202
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-30-ado7f76db-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at Church of the Ascension
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T180000
@@ -91,7 +91,7 @@ DESCRIPTION:Source: Church of the Ascension family bulletin\, Jan 3\, 202
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-30-conb1fd6e-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at Church of the Ascension
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
@@ -106,7 +106,7 @@ DESCRIPTION:Before Vigil Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-30-con3acf1e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at Church of the Ascension
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T180000
@@ -118,12 +118,13 @@ DESCRIPTION:Source: Church of the Ascension family bulletin\, Jan 3\, 202
  8f4524846b393a69857840dfb\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-30-ado6ea3ae-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-30-ado6ea3ae-20270205@bulletin-to-calendar
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at Church of the Ascension
-DTSTART;TZID=America/New_York:20270101T083000
-DTEND;TZID=America/New_York:20270101T180000
+DTSTART;TZID=America/New_York:20270205T083000
+DTEND;TZID=America/New_York:20270205T180000
 RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20270101T083000
 LOCATION:Church of the Ascension\, Church of the Ascension\, Johnstown\, 
  OH
 DESCRIPTION:Family Hour 5:00-6:00 p.m.\nSource: Church of the Ascension f
@@ -133,7 +134,7 @@ DESCRIPTION:Family Hour 5:00-6:00 p.m.\nSource: Church of the Ascension f
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-30-adof97421-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at Church of the Ascension
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T093000
@@ -147,7 +148,7 @@ DESCRIPTION:First Saturday only.\nSource: Church of the Ascension family
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-30-fel111e0b-20270121@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Third Thursday Social at Church of the Ascension
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -161,7 +162,7 @@ DESCRIPTION:Mass\, then coffee and fellowship\; starting Jan 21.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-30-lit5414fc-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Mass at Church of the Ascension
 DTSTART;TZID=America/New_York:20270102T080000
 DTEND;TZID=America/New_York:20270102T090000

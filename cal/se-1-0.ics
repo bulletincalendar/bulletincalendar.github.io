@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-1-evebfc58a-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Faith Formation and OCIA Resume at St. Augustine
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -37,7 +37,7 @@ DESCRIPTION:Classes resume Sunday\, January 3.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-deac37301-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Giving Tree Unwrapped Items Due at St. Augustine
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -49,7 +49,7 @@ DESCRIPTION:Lebanon Pregnancy Center tags\; turn in unwrapped items by Ja
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-fel0189b9-20270128@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:K of C General Meeting at St. Augustine
 DTSTART;TZID=America/New_York:20270128T190000
 DTEND;TZID=America/New_York:20270128T200000
@@ -62,7 +62,7 @@ DESCRIPTION:All brother Knights encouraged to attend.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-lit279a5f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Mary\, Mother of God Mass at St. Augustine
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -74,7 +74,7 @@ DESCRIPTION:Intention: Bill & Glenna Craft.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-con13bd77-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Augustine
 DTSTART;TZID=America/New_York:20270105T181500
 DTEND;TZID=America/New_York:20270105T184500
@@ -86,7 +86,7 @@ DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-con892eb1-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Augustine
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T184500
@@ -98,7 +98,7 @@ DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-ado12b135-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. Augustine
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T184500
@@ -109,12 +109,14 @@ DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
  70103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-adoa69f1b-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:SE-1-adoa69f1b-20270108@bulletin-to-calendar
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. Augustine
-DTSTART;TZID=America/New_York:20270101T091500
-DTEND;TZID=America/New_York:20270101T130000
+DTSTART;TZID=America/New_York:20270108T091500
+DTEND;TZID=America/New_York:20270108T130000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20261225T091500
+EXDATE;TZID=America/New_York:20270101T091500
 LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
 DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
  \, Jan 3\, 2027\, page 5. https://files.ecatholic.com/2873/bulletins/202
@@ -122,7 +124,7 @@ DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-eve9dd736-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Pietra Exercise Class at St. Augustine
 DTSTART;TZID=America/New_York:20270105T093000
 DTEND;TZID=America/New_York:20270105T103000
@@ -135,7 +137,7 @@ DESCRIPTION:Prayer\, exercise and fellowship.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-eve416150-20270111@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Monday AM Bible Study at St. Augustine
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -148,7 +150,7 @@ DESCRIPTION:Begins Jan 11\; watching Season 6 of The Chosen.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-evee45eef-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Church History Class at St. Augustine
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000

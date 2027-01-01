@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-4-cond31e2e-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20270107T084000
 DTEND;TZID=America/New_York:20270107T091000
@@ -37,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evea15be3-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Chelsea Lukey Memorial Blood Drive
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T183000
@@ -49,7 +49,7 @@ DESCRIPTION:Community Blood Center\; appointments preferred.\nSource: Hol
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve354cbd-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Christmas Decoration Tear Down
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -61,7 +61,7 @@ DESCRIPTION:Help requested after Mass\; take a flower.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evef6a371-20270116@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Christ Renews His Parish Men's Retreat
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -73,7 +73,7 @@ DESCRIPTION:Jan 16–17 at St. Joseph Hall\; men 21+.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve35dbce-20270116@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Ministry for Infertility or Pregnancy Loss
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -86,7 +86,7 @@ DESCRIPTION:First meeting in New Carlisle\; contact Christen and Sydney.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve8b2ac2-20270213@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:A Date with Fr. Nate: A Celebration of Marriage
 DTSTART;TZID=America/New_York:20270213T183000
 DTEND;TZID=America/New_York:20270213T193000
@@ -99,7 +99,7 @@ DESCRIPTION:Doors 6:30pm\; $85/couple.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lite8a3c1-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Mary\, Mother of God Mass at St. John
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -112,7 +112,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-conf5d9e6-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20270103T071500
 DTEND;TZID=America/New_York:20270103T074500
@@ -126,7 +126,7 @@ DESCRIPTION:No confession Sun Jan 10.\nSource: Holy Face of Jesus Parish
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con5f044f-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T180000
@@ -140,7 +140,7 @@ DESCRIPTION:No confession Jan 5.\nSource: Holy Face of Jesus Parish famil
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-ado852f28-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Holy Hour & Morning Prayer at St. John
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T193000
@@ -152,12 +152,14 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-adof6a981-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:NW-4-adof6a981-20270102@bulletin-to-calendar
+DTSTAMP:20270101T181638Z
 SUMMARY:Holy Hour & Morning Prayer at St. John
-DTSTART;TZID=America/New_York:20270101T063000
-DTEND;TZID=America/New_York:20270101T073000
+DTSTART;TZID=America/New_York:20270102T063000
+DTEND;TZID=America/New_York:20270102T073000
 RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR,SA;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20261225T063000
+EXDATE;TZID=America/New_York:20270101T063000
 LOCATION:St. John\, 11319 Van Buren St\, Wapakoneta\, OH 45895
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
  Face of Jesus Parish family bulletin\, Jan 3\, 2027\, page 4. https://ho
@@ -166,7 +168,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-felaa45c0-20270201@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Alpha Dinner and Conversation
 DTSTART;TZID=America/New_York:20270201T183000
 DTEND;TZID=America/New_York:20270201T193000
@@ -180,7 +182,7 @@ DESCRIPTION:Starting Feb 1 at St. Joseph Hall\; register online.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con2d4c17-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20270102T084000
 DTEND;TZID=America/New_York:20270102T091000

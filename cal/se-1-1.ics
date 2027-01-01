@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-1-fel6b3cf1-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Parish Family Breakfast at St. Columbkille
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -38,7 +38,7 @@ DESCRIPTION:After both AM Masses\; freewill donations\; sponsored by K of
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-eve8817d6-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Faith Formation and OCIA Resume at St. Columbkille
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -50,7 +50,7 @@ DESCRIPTION:Classes resume Sunday\, January 3.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-evef803af-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Baptism Workshop at St. Columbkille
 DTSTART;TZID=America/New_York:20270109T170000
 DTEND;TZID=America/New_York:20270109T180000
@@ -64,7 +64,7 @@ DESCRIPTION:Required for first-time parents\; held only if registered.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-eveb71acc-20270114@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Mobile Pantry at St. Columbkille
 DTSTART;TZID=America/New_York:20270114T110000
 DTEND;TZID=America/New_York:20270114T130000
@@ -77,7 +77,7 @@ DESCRIPTION:Drive-thru only\; income eligibility applies.\nSource: Holy S
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-eve92cc38-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Reflect Synod at St. Columbkille
 DTSTART;TZID=America/New_York:20270206T090000
 DTEND;TZID=America/New_York:20270206T153000
@@ -89,7 +89,7 @@ DESCRIPTION:Family Unity Discernment\; all parishioners invited.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-lit502d24-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Mary\, Mother of God Mass at St. Columbkille
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -101,7 +101,7 @@ DESCRIPTION:Intention: Paul Camp.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-con0808db-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Confession at St. Columbkille
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T154500
@@ -113,7 +113,7 @@ DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-ado64bdd8-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. Columbkille
 DTSTART;TZID=America/New_York:20270106T193000
 DTEND;TZID=America/New_York:20270106T203000
@@ -124,12 +124,14 @@ DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
  70103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-ado0e0937-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:SE-1-ado0e0937-20270108@bulletin-to-calendar
+DTSTAMP:20270101T181638Z
 SUMMARY:Adoration at St. Columbkille
-DTSTART;TZID=America/New_York:20270101T093000
-DTEND;TZID=America/New_York:20270101T150000
+DTSTART;TZID=America/New_York:20270108T093000
+DTEND;TZID=America/New_York:20270108T150000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+EXDATE;TZID=America/New_York:20261225T093000
+EXDATE;TZID=America/New_York:20270101T093000
 LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
 DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
  \, Jan 3\, 2027\, page 5. https://files.ecatholic.com/2873/bulletins/202
@@ -137,7 +139,7 @@ DESCRIPTION:Regular schedule.\nSource: Holy Saints of God family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-eve507b7f-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Caregiver Support Group (CAN) at St. Columbkille
 DTSTART;TZID=America/New_York:20270104T130000
 DTEND;TZID=America/New_York:20270104T140000
@@ -151,7 +153,7 @@ DESCRIPTION:Caregiver Assistance Network support group.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-fel935d43-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Men's 5Th Step Fellowship Breakfast at St. Columbkille
 DTSTART;TZID=America/New_York:20270109T070200
 DTEND;TZID=America/New_York:20270109T080200
@@ -165,7 +167,7 @@ DESCRIPTION:Bring a friend or two.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-eve4aede6-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Sunday Adult Fellowship & Bible Study at St. Columbkille
 DTSTART;TZID=America/New_York:20270110T101500
 DTEND;TZID=America/New_York:20270110T111500
@@ -179,7 +181,7 @@ DESCRIPTION:Resumes Jan 10\; not first Sunday of each month.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-eve98e8cf-20270202@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Tuesday Adult Education at St. Columbkille
 DTSTART;TZID=America/New_York:20270202T190000
 DTEND;TZID=America/New_York:20270202T203000
@@ -192,7 +194,7 @@ DESCRIPTION:Resumes Feb 2.\nSource: Holy Saints of God family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-eve69fec6-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T181638Z
 SUMMARY:Women's Encounter Group at St. Columbkille
 DTSTART;TZID=America/New_York:20270107T094500
 DTEND;TZID=America/New_York:20270107T104500
