@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-97-evedd997e-20270106@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:PSR Resumes at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -41,7 +41,7 @@ DESCRIPTION:Notice says resumes Jan 4\; calendar lists Jan 6.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve943425-20270107@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:Dr. Zolli Health Talk at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -57,7 +57,7 @@ DESCRIPTION:Men's health and screenings\; no registration needed.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve354cbd-20270110@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:OCIA Resumes
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -72,7 +72,7 @@ DESCRIPTION:Resumes Jan 10.\nNo time printed.\nSource: St. Frances Xavier
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-dea7c1491-20270210@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:Liturgical Minister Forms and Virtus Due at St. Frances Xavier Ca
  brini
 DTSTART;VALUE=DATE:20270210
@@ -88,7 +88,7 @@ DESCRIPTION:Signed policies and forms\; background checks to follow.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-dea16987b-20270210@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:Liturgical Minister Forms and Virtus Due at St. Vincent De Paul
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -103,7 +103,7 @@ DESCRIPTION:Signed policies and forms\; background checks to follow.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-deafb0182-20270108@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:Living Angel Award Nominations Due
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -118,7 +118,7 @@ DESCRIPTION:Digital or mailed letter to American Cancer Society.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-lit1099bb-20270101@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:New Year's Day Mass at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -132,7 +132,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-lit3d0756-20270101@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:9:00 AM Mass Canceled at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -147,8 +147,40 @@ DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:CLE-97-lit7ee375-20270107@bulletin-to-calendar
+DTSTAMP:20270101T185226Z
+SUMMARY:Mass (Check the Bulletin) at St. Frances Xavier Cabrini
+DTSTART;TZID=America/New_York:20270107T090000
+DTEND;TZID=America/New_York:20270107T100000
+LOCATION:St. Frances Xavier Cabrini\, St. Frances Xavier Cabrini\, Lorain
+ \, OH
+DESCRIPTION:The bulletin prints both 9:00 AM and 6:00 PM for this day. Ch
+ eck with the parish.\nEnd time not printed\, so it is set to 1 hour.\nSo
+ urce: St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Township
+  family bulletin\, Jan 3\, 2027\, page 3. https://bulletins.discovermass
+ .com/download.php?bulletin=HX1JtQfoojuCcFC6XUi%2FxgRtrdLltPMxSicJXICyCht
+ baUytdYfebT3jKlJHil0R2hl0SlBkBWRHfeNreZ8Gnh6qvjGOwbbFqVNf9ci330M%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-97-lit67f13e-20270108@bulletin-to-calendar
+DTSTAMP:20270101T185226Z
+SUMMARY:Mass (Check the Bulletin) at St. Frances Xavier Cabrini
+DTSTART;TZID=America/New_York:20270108T090000
+DTEND;TZID=America/New_York:20270108T100000
+LOCATION:St. Frances Xavier Cabrini\, St. Frances Xavier Cabrini\, Lorain
+ \, OH
+DESCRIPTION:The bulletin prints this at both of its churches. Check with 
+ the parish.\nEnd time not printed\, so it is set to 1 hour.\nSource: St.
+  Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Township family b
+ ulletin\, Jan 3\, 2027\, page 3. https://bulletins.discovermass.com/down
+ load.php?bulletin=HX1JtQfoojuCcFC6XUi%2FxgRtrdLltPMxSicJXICyChtbaUytdYfe
+ bT3jKlJHil0R2hl0SlBkBWRHfeNreZ8Gnh6qvjGOwbbFqVNf9ci330M%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:CLE-97-cone86812-20270102@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:Confession at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
@@ -164,7 +196,7 @@ DESCRIPTION:Before the 4 PM Mass.\nStart time worked out from the Mass ti
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-ado020f6e-20270105@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:Adoration at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270105T080000
 DTEND;TZID=America/New_York:20270105T170000
@@ -178,7 +210,7 @@ DESCRIPTION:Source: St. Frances Xavier Cabrini\, St. Vincent De Paul\, El
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-cone5d6a3-20270103@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:Confession at St. Vincent De Paul
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -193,7 +225,7 @@ DESCRIPTION:Starting Jan 1\; only after 8 AM Mass.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve8e8ac8-20270113@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:The Chosen Season 4 Bible Study at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T193000
@@ -210,7 +242,7 @@ DESCRIPTION:Starting Jan 13\; 8 weeks\; hospitality provided.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve6e463a-20270114@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270101T185226Z
 SUMMARY:The Chosen Season 4 Bible Study at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270114T093000
 DTEND;TZID=America/New_York:20270114T103000
