@@ -24,8 +24,223 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:S-9-eveeae028-20270102@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Epiphany Home Blessing Kit
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Distributed at all churches\, all Masses Jan 2–3.\nNo time pr
+ inted.\nSource: Eastside Catholics family bulletin\, Jan 3\, 2027\, page
+  14. https://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-felb89860-20270103@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Donut Sunday
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Following Mass at all churches.\nNo time printed.\nSource: Ea
+ stside Catholics family bulletin\, Jan 3\, 2027\, page 14. https://files
+ .ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve260bb2-20270105@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Moms' Group Meeting at St. Cecilia
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:Parish House\, St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 4
+ 5209
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
+ ide Catholics family bulletin\, Jan 3\, 2027\, page 14. https://files.ec
+ atholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve1de917-20270108@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Retrouvaille Weekend Retreat
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Jan 8–10 weekend\; register via QR code or website.\nNo time 
+ printed.\nSource: Eastside Catholics family bulletin\, Jan 3\, 2027\, pa
+ ge 12. https://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-evec930ab-20270111@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
+ h
+DTSTART;TZID=America/New_York:20270111T100000
+DTEND;TZID=America/New_York:20270111T123000
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Session 1 of 3\; Bartlett Center\, Mt. St. Mary Seminary.\nSo
+ urce: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 12. https
+ ://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-you0bfb69-20270112@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Young Adult Men's Guild at St. Cecilia
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T200000
+LOCATION:The Commons\, St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45
+ 209
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
+ ide Catholics family bulletin\, Jan 3\, 2027\, page 14. https://files.ec
+ atholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-you034aa3-20270113@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Young Adult Women's Night at St. Cecilia
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T200000
+LOCATION:The Commons\, St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45
+ 209
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
+ ide Catholics family bulletin\, Jan 3\, 2027\, page 14. https://files.ec
+ atholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-lit06205e-20270114@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Candlelight Mass & Young Adult Social at St. Cecilia
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T200000
+LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
+DESCRIPTION:Followed by Young Adult Social.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Eastside Catholics family bulletin\, Jan 3\,
+  2027\, page 14. https://files.ecatholic.com/12344/bulletins/20270103.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-evecb6127-20270119@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Moms' Group Meeting at St. Cecilia
+DTSTART;TZID=America/New_York:20270119T190000
+DTEND;TZID=America/New_York:20270119T200000
+LOCATION:Parish House\, St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 4
+ 5209
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
+ ide Catholics family bulletin\, Jan 3\, 2027\, page 14. https://files.ec
+ atholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-youa73f2b-20270120@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Young Adult Happy Hour at St. Cecilia
+DTSTART;TZID=America/New_York:20270120T190000
+DTEND;TZID=America/New_York:20270120T200000
+LOCATION:MadTree\, St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
+DESCRIPTION:Following Holy Hour.\nStart time worked out from the Mass tim
+ e printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: East
+ side Catholics family bulletin\, Jan 3\, 2027\, page 14. https://files.e
+ catholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-dea876fae-20270122@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:EPIC Fat Wednesday Reservations Deadline
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Reservations requested for Feb 3 potluck.\nNo time printed.\n
+ Source: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 7. http
+ s://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eved8e1bc-20270125@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
+ h
+DTSTART;TZID=America/New_York:20270125T100000
+DTEND;TZID=America/New_York:20270125T123000
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Session 2 of 3\; Bartlett Center\, Mt. St. Mary Seminary.\nSo
+ urce: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 12. https
+ ://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve8eba24-20270131@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:St. Cecilia School Open House at St. Cecilia
+DTSTART;TZID=America/New_York:20270131T110000
+DTEND;TZID=America/New_York:20270131T120000
+LOCATION:St. Cecilia School\, St. Cecilia\, 3105 Madison Rd\, Cincinnati\
+ , OH 45209
+DESCRIPTION:Follows 10 a.m. Mass\; Catholic Schools Week.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: Eastside Catholics family bull
+ etin\, Jan 3\, 2027\, page 7. https://files.ecatholic.com/12344/bulletin
+ s/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve5e7809-20270201@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
+ h
+DTSTART;TZID=America/New_York:20270201T100000
+DTEND;TZID=America/New_York:20270201T123000
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Session 3 of 3\; Bartlett Center\, Mt. St. Mary Seminary.\nSo
+ urce: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 12. https
+ ://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve82b012-20270202@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Moms' Group Meeting at St. Cecilia
+DTSTART;TZID=America/New_York:20270202T190000
+DTEND;TZID=America/New_York:20270202T200000
+LOCATION:Parish House\, St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 4
+ 5209
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
+ ide Catholics family bulletin\, Jan 3\, 2027\, page 14. https://files.ec
+ atholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-you03df72-20270202@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Young Adult Men's Guild at St. Cecilia
+DTSTART;TZID=America/New_York:20270202T190000
+DTEND;TZID=America/New_York:20270202T200000
+LOCATION:The Commons\, St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45
+ 209
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
+ ide Catholics family bulletin\, Jan 3\, 2027\, page 14. https://files.ec
+ atholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-fela4b666-20270203@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:EPIC Fat Wednesday Pot Luck
+DTSTART;TZID=America/New_York:20270203T113000
+DTEND;TZID=America/New_York:20270203T123000
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Bring a dish\; Mardi Gras beads welcome.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Eastside Catholics family bulletin\
+ , Jan 3\, 2027\, page 7. https://files.ecatholic.com/12344/bulletins/202
+ 70103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:S-9-lit39e7d7-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T215434Z
 SUMMARY:Mary\, Mother of God Mass at St. Cecilia
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -36,193 +251,106 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-9-eve7c169f-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Epiphany Home Blessing Kits at St. Cecilia
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
+UID:S-9-con30fb0c-20270101@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Confession at St. Cecilia
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270330
 LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
-DESCRIPTION:Handed out at all Masses Jan 2-3.\nNo time printed.\nSource: 
- Eastside Catholics family bulletin\, Dec 13\, 2026\, page 14. https://fi
- les.ecatholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-9-fele8b3d4-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Moms' Group Meeting at St. Cecilia
-DTSTART;TZID=America/New_York:20270105T190000
-DTEND;TZID=America/New_York:20270105T200000
-LOCATION:Parish House\, St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 4
- 5209
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
- ide Catholics family bulletin\, Dec 13\, 2026\, page 14. https://files.e
- catholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-9-fela79b85-20270119@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Moms' Group Meeting at St. Cecilia
-DTSTART;TZID=America/New_York:20270119T190000
-DTEND;TZID=America/New_York:20270119T200000
-LOCATION:Parish House\, St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 4
- 5209
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
- ide Catholics family bulletin\, Dec 13\, 2026\, page 14. https://files.e
- catholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-9-youd20712-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Young Adult Men's Guild at St. Cecilia
-DTSTART;TZID=America/New_York:20270105T190000
-DTEND;TZID=America/New_York:20270105T200000
-LOCATION:The Commons\, St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45
- 209
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
- ide Catholics family bulletin\, Dec 13\, 2026\, page 14. https://files.e
- catholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-9-youa71e1e-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Young Adult Women's Night at St. Cecilia
-DTSTART;TZID=America/New_York:20270106T190000
-DTEND;TZID=America/New_York:20270106T200000
-LOCATION:The Commons\, St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45
- 209
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
- ide Catholics family bulletin\, Dec 13\, 2026\, page 14. https://files.e
- catholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-9-youbb0b0c-20270114@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Candlelight Mass and Young Adult Social at St. Cecilia
-DTSTART;TZID=America/New_York:20270114T190000
-DTEND;TZID=America/New_York:20270114T200000
-LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
- ide Catholics family bulletin\, Dec 13\, 2026\, page 14. https://files.e
- catholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-9-youa73f2b-20270120@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Young Adult Holy Hour and Happy Hour at St. Cecilia
-DTSTART;TZID=America/New_York:20270120T190000
-DTEND;TZID=America/New_York:20270120T200000
-LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
- ide Catholics family bulletin\, Dec 13\, 2026\, page 14. https://files.e
- catholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-9-eve8eba24-20270131@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:St. Cecilia School Open House at St. Cecilia
-DTSTART;TZID=America/New_York:20270131T110000
-DTEND;TZID=America/New_York:20270131T120000
-LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
-DESCRIPTION:Following the 10 a.m. Mass.\nStart time worked out from the M
- ass time printed.\nEnd time not printed\, so it is set to 1 hour.\nSourc
- e: Eastside Catholics family bulletin\, Dec 13\, 2026\, page 14. https:/
- /files.ecatholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-9-ado56a1f5-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:All-Day Adoration at St. Cecilia
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330
-LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
-DESCRIPTION:Begins after the 9 a.m. Mass.\nNo time printed.\nSource: East
- side Catholics family bulletin\, Dec 13\, 2026\, page 2. https://files.e
- catholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-9-adobf7e6d-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Holy Hour at St. Cecilia
-DTSTART;TZID=America/New_York:20270106T190000
-DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
-LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
-DESCRIPTION:Source: Eastside Catholics family bulletin\, Dec 13\, 2026\, 
- page 2. https://files.ecatholic.com/12344/bulletins/20261213.pdf\nUnoffi
- cial. Check the bulletin before you go.
+DESCRIPTION:Immediately after 9 a.m. daily Mass.\nNo time printed.\nSourc
+ e: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 2. https://f
+ iles.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-conb130bc-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T215434Z
 SUMMARY:Confession at St. Cecilia
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T195000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
 LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
-DESCRIPTION:Source: Eastside Catholics family bulletin\, Dec 13\, 2026\, 
- page 2. https://files.ecatholic.com/12344/bulletins/20261213.pdf\nUnoffi
- cial. Check the bulletin before you go.
+DESCRIPTION:Wednesday confessions.\nSource: Eastside Catholics family bul
+ letin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/12344/bulleti
+ ns/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-adoc697d8-20270106@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:All-Day Adoration at St. Cecilia
+DTSTART;TZID=America/New_York:20270106T090000
+DTEND;TZID=America/New_York:20270106T100000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
+DESCRIPTION:Follows 9 a.m. Mass on Wednesdays.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Eastside Catholics family bulletin\, Jan 
+ 3\, 2027\, page 2. https://files.ecatholic.com/12344/bulletins/20270103.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-adobf7e6d-20270106@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Holy Hour at St. Cecilia
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
+DESCRIPTION:Wednesday Holy Hour.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Eastside Catholics family bulletin\, Jan 3\, 2027\, pag
+ e 2. https://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-con7d7d00-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T215434Z
 SUMMARY:Confession at St. Cecilia
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T150000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
-DESCRIPTION:One hour before Mass until 30 minutes before.\nSource: Eastsi
- de Catholics family bulletin\, Dec 13\, 2026\, page 2. https://files.eca
- tholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Before 3:30 p.m. Saturday Mass.\nStart time worked out from t
+ he Mass time printed.\nSource: Eastside Catholics family bulletin\, Jan 
+ 3\, 2027\, page 2. https://files.ecatholic.com/12344/bulletins/20270103.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-cona2aaf1-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T215434Z
 SUMMARY:Confession at St. Cecilia
 DTSTART;TZID=America/New_York:20270103T070000
 DTEND;TZID=America/New_York:20270103T073000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
-DESCRIPTION:One hour before Mass until 30 minutes before.\nSource: Eastsi
- de Catholics family bulletin\, Dec 13\, 2026\, page 2. https://files.eca
- tholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Before 8 a.m. Sunday Mass.\nStart time worked out from the Ma
+ ss time printed.\nSource: Eastside Catholics family bulletin\, Jan 3\, 2
+ 027\, page 2. https://files.ecatholic.com/12344/bulletins/20270103.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-con656f3c-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T215434Z
 SUMMARY:Confession at St. Cecilia
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T093000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
-DESCRIPTION:One hour before Mass until 30 minutes before.\nSource: Eastsi
- de Catholics family bulletin\, Dec 13\, 2026\, page 2. https://files.eca
- tholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Before 10 a.m. Sunday Mass.\nStart time worked out from the M
+ ass time printed.\nSource: Eastside Catholics family bulletin\, Jan 3\, 
+ 2027\, page 2. https://files.ecatholic.com/12344/bulletins/20270103.pdf\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-con0f155d-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T215434Z
 SUMMARY:Confession at St. Cecilia
 DTSTART;TZID=America/New_York:20270103T191500
 DTEND;TZID=America/New_York:20270103T194500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. Cecilia\, 3105 Madison Rd\, Cincinnati\, OH 45209
-DESCRIPTION:One hour before Mass until 30 minutes before.\nSource: Eastsi
- de Catholics family bulletin\, Dec 13\, 2026\, page 2. https://files.eca
- tholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Before 8:15 p.m. Sunday Mass.\nStart time worked out from the
+  Mass time printed.\nSource: Eastside Catholics family bulletin\, Jan 3\
+ , 2027\, page 2. https://files.ecatholic.com/12344/bulletins/20270103.pd
+ f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

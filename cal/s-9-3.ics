@@ -24,79 +24,228 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-9-eve3cad99-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Epiphany Home Blessing Kits at St. Mary
+UID:S-9-eveeae028-20270102@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Epiphany Home Blessing Kit
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-LOCATION:St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
-DESCRIPTION:Handed out at all Masses Jan 2-3.\nNo time printed.\nSource: 
- Eastside Catholics family bulletin\, Dec 13\, 2026\, page 14. https://fi
- les.ecatholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bu
- lletin before you go.
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Distributed at all churches\, all Masses Jan 2–3.\nNo time pr
+ inted.\nSource: Eastside Catholics family bulletin\, Jan 3\, 2027\, page
+  14. https://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-9-eve63d056-20270131@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:St. Mary School Open House at St. Mary
-DTSTART;TZID=America/New_York:20270131T113000
-DTEND;TZID=America/New_York:20270131T123000
-LOCATION:St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
-DESCRIPTION:Following the 10:30 a.m. Mass.\nStart time worked out from th
- e Mass time printed.\nEnd time not printed\, so it is set to 1 hour.\nSo
- urce: Eastside Catholics family bulletin\, Dec 13\, 2026\, page 14. http
- s://files.ecatholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check 
+UID:S-9-felb89860-20270103@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Donut Sunday
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Following Mass at all churches.\nNo time printed.\nSource: Ea
+ stside Catholics family bulletin\, Jan 3\, 2027\, page 14. https://files
+ .ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve1de917-20270108@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Retrouvaille Weekend Retreat
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Jan 8–10 weekend\; register via QR code or website.\nNo time 
+ printed.\nSource: Eastside Catholics family bulletin\, Jan 3\, 2027\, pa
+ ge 12. https://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-evec930ab-20270111@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
+ h
+DTSTART;TZID=America/New_York:20270111T100000
+DTEND;TZID=America/New_York:20270111T123000
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Session 1 of 3\; Bartlett Center\, Mt. St. Mary Seminary.\nSo
+ urce: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 12. https
+ ://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve0ef0e5-20270113@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Book Study: The Practice of the Presence of God at St. Mary
+DTSTART;TZID=America/New_York:20270113T180000
+DTEND;TZID=America/New_York:20270113T190000
+LOCATION:Marian Room\, St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
+DESCRIPTION:Evening session\; three-week series\; register via QR code.\n
+ Source: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 4. http
+ s://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check 
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:S-9-eve30e786-20270120@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Book Study: The Practice of the Presence of God at St. Mary
+DTSTART;TZID=America/New_York:20270120T180000
+DTEND;TZID=America/New_York:20270120T190000
+LOCATION:Marian Room\, St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
+DESCRIPTION:Evening session\; three-week series\; register via QR code.\n
+ Source: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 4. http
+ s://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-dea876fae-20270122@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:EPIC Fat Wednesday Reservations Deadline
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Reservations requested for Feb 3 potluck.\nNo time printed.\n
+ Source: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 7. http
+ s://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eved8e1bc-20270125@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
+ h
+DTSTART;TZID=America/New_York:20270125T100000
+DTEND;TZID=America/New_York:20270125T123000
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Session 2 of 3\; Bartlett Center\, Mt. St. Mary Seminary.\nSo
+ urce: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 12. https
+ ://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve2fd216-20270126@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Stump the Priests at St. Mary
+DTSTART;TZID=America/New_York:20270126T190000
+DTEND;TZID=America/New_York:20270126T200000
+LOCATION:Robisch Hall\, St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
+ ide Catholics family bulletin\, Jan 3\, 2027\, page 14. https://files.ec
+ atholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve9c8d1a-20270127@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Book Study: The Practice of the Presence of God at St. Mary
+DTSTART;TZID=America/New_York:20270127T180000
+DTEND;TZID=America/New_York:20270127T190000
+LOCATION:Marian Room\, St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
+DESCRIPTION:Evening session\; three-week series\; register via QR code.\n
+ Source: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 4. http
+ s://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve63d056-20270131@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:St. Mary School Open House at St. Mary
+DTSTART;TZID=America/New_York:20270131T113000
+DTEND;TZID=America/New_York:20270131T123000
+LOCATION:St. Mary School\, St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 452
+ 08
+DESCRIPTION:Follows 10:30 a.m. Mass\; Catholic Schools Week.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Eastside Catholics family b
+ ulletin\, Jan 3\, 2027\, page 7. https://files.ecatholic.com/12344/bulle
+ tins/20270103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve5e7809-20270201@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
+ h
+DTSTART;TZID=America/New_York:20270201T100000
+DTEND;TZID=America/New_York:20270201T123000
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Session 3 of 3\; Bartlett Center\, Mt. St. Mary Seminary.\nSo
+ urce: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 12. https
+ ://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-fela4b666-20270203@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:EPIC Fat Wednesday Pot Luck
+DTSTART;TZID=America/New_York:20270203T113000
+DTEND;TZID=America/New_York:20270203T123000
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Bring a dish\; Mardi Gras beads welcome.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Eastside Catholics family bulletin\
+ , Jan 3\, 2027\, page 7. https://files.ecatholic.com/12344/bulletins/202
+ 70103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-conab0b05-20270104@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Confession at St. Mary
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270330
+LOCATION:St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
+DESCRIPTION:Immediately after 5:30 p.m. daily Mass.\nNo time printed.\nSo
+ urce: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 2. https:
+ //files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:S-9-ado67c081-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T215434Z
 SUMMARY:Holy Hour at St. Mary
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
 LOCATION:St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
-DESCRIPTION:Source: Eastside Catholics family bulletin\, Dec 13\, 2026\, 
- page 2. https://files.ecatholic.com/12344/bulletins/20261213.pdf\nUnoffi
- cial. Check the bulletin before you go.
+DESCRIPTION:Tuesday Holy Hour.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 
+ 2. https://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-con0e3a5b-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T215434Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
 LOCATION:St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
-DESCRIPTION:One hour before Mass until 30 minutes before.\nSource: Eastsi
- de Catholics family bulletin\, Dec 13\, 2026\, page 2. https://files.eca
- tholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Before 4 p.m. Saturday Mass.\nStart time worked out from the 
+ Mass time printed.\nSource: Eastside Catholics family bulletin\, Jan 3\,
+  2027\, page 2. https://files.ecatholic.com/12344/bulletins/20270103.pdf
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-cond4a81d-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T215434Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270103T073000
 DTEND;TZID=America/New_York:20270103T080000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
-DESCRIPTION:One hour before Mass until 30 minutes before.\nSource: Eastsi
- de Catholics family bulletin\, Dec 13\, 2026\, page 2. https://files.eca
- tholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Before 8:30 a.m. Sunday Mass.\nStart time worked out from the
+  Mass time printed.\nSource: Eastside Catholics family bulletin\, Jan 3\
+ , 2027\, page 2. https://files.ecatholic.com/12344/bulletins/20270103.pd
+ f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-conb6c545-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270101T215434Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T100000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
 LOCATION:St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
-DESCRIPTION:One hour before Mass until 30 minutes before.\nSource: Eastsi
- de Catholics family bulletin\, Dec 13\, 2026\, page 2. https://files.eca
- tholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Before 10:30 a.m. Sunday Mass.\nStart time worked out from th
+ e Mass time printed.\nSource: Eastside Catholics family bulletin\, Jan 3
+ \, 2027\, page 2. https://files.ecatholic.com/12344/bulletins/20270103.p
+ df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

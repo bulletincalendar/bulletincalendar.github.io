@@ -23,4 +23,103 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-9-eveeae028-20270102@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Epiphany Home Blessing Kit
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Distributed at all churches\, all Masses Jan 2–3.\nNo time pr
+ inted.\nSource: Eastside Catholics family bulletin\, Jan 3\, 2027\, page
+  14. https://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-felb89860-20270103@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Donut Sunday
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Following Mass at all churches.\nNo time printed.\nSource: Ea
+ stside Catholics family bulletin\, Jan 3\, 2027\, page 14. https://files
+ .ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve1de917-20270108@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Retrouvaille Weekend Retreat
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Jan 8–10 weekend\; register via QR code or website.\nNo time 
+ printed.\nSource: Eastside Catholics family bulletin\, Jan 3\, 2027\, pa
+ ge 12. https://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-evec930ab-20270111@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
+ h
+DTSTART;TZID=America/New_York:20270111T100000
+DTEND;TZID=America/New_York:20270111T123000
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Session 1 of 3\; Bartlett Center\, Mt. St. Mary Seminary.\nSo
+ urce: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 12. https
+ ://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-dea876fae-20270122@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:EPIC Fat Wednesday Reservations Deadline
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Reservations requested for Feb 3 potluck.\nNo time printed.\n
+ Source: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 7. http
+ s://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eved8e1bc-20270125@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
+ h
+DTSTART;TZID=America/New_York:20270125T100000
+DTEND;TZID=America/New_York:20270125T123000
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Session 2 of 3\; Bartlett Center\, Mt. St. Mary Seminary.\nSo
+ urce: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 12. https
+ ://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-eve5e7809-20270201@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
+ h
+DTSTART;TZID=America/New_York:20270201T100000
+DTEND;TZID=America/New_York:20270201T123000
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Session 3 of 3\; Bartlett Center\, Mt. St. Mary Seminary.\nSo
+ urce: Eastside Catholics family bulletin\, Jan 3\, 2027\, page 12. https
+ ://files.ecatholic.com/12344/bulletins/20270103.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-9-fela4b666-20270203@bulletin-to-calendar
+DTSTAMP:20270101T215434Z
+SUMMARY:EPIC Fat Wednesday Pot Luck
+DTSTART;TZID=America/New_York:20270203T113000
+DTEND;TZID=America/New_York:20270203T123000
+LOCATION:Eastside Catholics Family of Parishes
+DESCRIPTION:Bring a dish\; Mardi Gras beads welcome.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Eastside Catholics family bulletin\
+ , Jan 3\, 2027\, page 7. https://files.ecatholic.com/12344/bulletins/202
+ 70103.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR
