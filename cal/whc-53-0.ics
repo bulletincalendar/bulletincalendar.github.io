@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-53-lit38375a-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:The Epiphany of the Lord at St. Matthew
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -38,7 +38,7 @@ DESCRIPTION:Holy day Mass\, solemnity of the Epiphany.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-53-eve829397-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knights of Columbus Session at St. Matthew
 DTSTART;TZID=America/New_York:20270109T184500
 DTEND;TZID=America/New_York:20270109T194500
@@ -51,7 +51,7 @@ DESCRIPTION:Rosary 5:00\, Mass 5:30\, then session.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-53-fel4aa44a-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Ladies Guild Meeting at St. Matthew
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -62,25 +62,12 @@ DESCRIPTION:After 9:00AM Mass.\nNo time printed.\nSource: St. Matthew fam
  7f1798795002\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-53-litd57294-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Matthew
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
-DESCRIPTION:Holy Day Mass\; req. for Nathan Kennedy.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 2
- 7\, 2026\, page 4. https://stmatthewswv.org/download/december-7th-2026-t
- he-holy-family-of-jesus-mary-and-joseph-b/?wpdmdl=1297&refresh=6b2d76b6d
- 17f61798141622\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-53-cone0a401-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Matthew
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T171500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
 DESCRIPTION:Regular Saturday confession.\nSource: St. Matthew family bull
  etin\, Jan 3\, 2027\, page 3. https://stmatthewswv.org/download/january-
@@ -88,12 +75,12 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Matthew family bull
  5002\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-53-adofadd84-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:WHC-53-adofadd84-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Matthew
-DTSTART;TZID=America/New_York:20270101T083000
-DTEND;TZID=America/New_York:20270101T093000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T083000
+DTEND;TZID=America/New_York:20270108T093000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
 DESCRIPTION:Friday morning adoration.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: St. Matthew family bulletin\, Jan 3\, 2027\, page 
@@ -102,12 +89,12 @@ DESCRIPTION:Friday morning adoration.\nEnd time not printed\, so it is se
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-53-adocb4127-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:WHC-53-adocb4127-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:First Friday Benediction at St. Matthew
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270205T180000
+DTEND;TZID=America/New_York:20270205T190000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
 DESCRIPTION:First Friday Benediction.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: St. Matthew family bulletin\, Jan 3\, 2027\, page 
@@ -117,11 +104,11 @@ DESCRIPTION:First Friday Benediction.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-53-lit20a063-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Rosary at St. Matthew
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, WV
 DESCRIPTION:Knights and Ladies Guild\; all welcome.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: St. Matthew family bulletin\, Jan 3\
@@ -131,11 +118,11 @@ DESCRIPTION:Knights and Ladies Guild\; all welcome.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-53-eve79ff8e-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA Sessions at St. Matthew
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331
 LOCATION:Parish Hall\, St. Matthew\, St. Matthew\, Ravenswood\, WV
 DESCRIPTION:After 9:00AM Mass\; year-round formation.\nNo time printed.\n
  Source: St. Matthew family bulletin\, Jan 3\, 2027\, page 6. https://stm

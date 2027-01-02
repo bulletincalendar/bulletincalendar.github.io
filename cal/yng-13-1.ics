@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-13-lit872b94-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass at Immaculate Heart of Mary
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Immaculate
-  Heart of Mary\, Austintown\, OH
-DESCRIPTION:Solemnity of Mary\, for all parishioners.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Blaise Parish family bulletin\
- , Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.ph
- p?bulletin=zlg6dhfzPTfLd%2FaUqdxS%2Fu2KQ%2BA1YT8shvP7SFF4WqYB3HdNNqPntZp
- fgU%2FgFIUVp%2F8z9NQGJ0UJvS9MJc1bXsnTu1YzN4%2FcID5Q%2BOIQR9U%3D\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-13-evef6e146-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Divine Mercy Bible Study at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270106T093000
 DTEND;TZID=America/New_York:20270106T110000
@@ -54,7 +39,7 @@ DESCRIPTION:Wednesday morning Bible study.\nSource: St. Blaise Parish fam
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-13-eveb9f62c-20270113@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Divine Mercy Bible Study at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270113T093000
 DTEND;TZID=America/New_York:20270113T110000
@@ -68,7 +53,7 @@ DESCRIPTION:Wednesday morning Bible study.\nSource: St. Blaise Parish fam
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-13-eveb76858-20270120@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Divine Mercy Bible Study at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270120T093000
 DTEND;TZID=America/New_York:20270120T110000
@@ -82,7 +67,7 @@ DESCRIPTION:Wednesday morning Bible study.\nSource: St. Blaise Parish fam
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-13-evea58506-20270127@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Divine Mercy Bible Study at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270127T093000
 DTEND;TZID=America/New_York:20270127T110000
@@ -96,11 +81,11 @@ DESCRIPTION:Wednesday morning Bible study.\nSource: St. Blaise Parish fam
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-13-adoc5f5be-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Rosary & Adoration at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:Immaculate Heart of Mary Campus\, Immaculate Heart of Mary\, Imm
  aculate Heart of Mary\, Austintown\, OH
 DESCRIPTION:Adoration begins with the Rosary.\nEnd time not printed\, so 

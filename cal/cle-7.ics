@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-7-lit8f902e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass at Gesu
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Marian Chapel\, Gesu\, Gesu\, University Heights\, OH
-DESCRIPTION:Solemnity of Mary\; intention Parishioners of Gesu.\nEnd time
-  not printed\, so it is set to 1 hour.\nSource: Gesu family bulletin\, D
- ec 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/14
- /1687/20261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-7-lit179fcc-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at Gesu
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T090000
@@ -49,7 +37,7 @@ DESCRIPTION:Epiphany of the Lord\; intention Parishioners of Gesu.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-7-litf829ec-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at Gesu
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
@@ -62,7 +50,7 @@ DESCRIPTION:Epiphany of the Lord\; intention all Gesu priests\, living an
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-7-litd07a79-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at Gesu
 DTSTART;TZID=America/New_York:20270103T113000
 DTEND;TZID=America/New_York:20270103T123000
@@ -75,7 +63,7 @@ DESCRIPTION:Epiphany of the Lord\; intention all Jesuit Brothers\, living
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-7-dea2e18b6-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Honduras Immersion Trip Application Deadline at Gesu
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -87,7 +75,7 @@ DESCRIPTION:Apply and place $100 deposit.\nNo time printed.\nSource: Gesu
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-7-deaba400c-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bulletin Submissions Deadline at Gesu
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -99,7 +87,7 @@ DESCRIPTION:For January 17 bulletin\; email bulletin@churchofthegesu.org.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-7-eve381f28-20270123@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Vincent de Paul Ozanam Center Volunteering
 DTSTART;TZID=America/New_York:20270123T090000
 DTEND;TZID=America/New_York:20270123T120000
@@ -111,11 +99,11 @@ DESCRIPTION:Gesu SVDP volunteers\; arrive 9:00 am.\nSource: Gesu family b
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-7-con5d5a4c-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Gesu
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Church\, Gesu\, Gesu\, University Heights\, OH
 DESCRIPTION:Also by appointment.\nSource: Gesu family bulletin\, Dec 27\,
   2026\, page 8. https://container.parishesonline.com/bulletins/14/1687/2
@@ -123,11 +111,11 @@ DESCRIPTION:Also by appointment.\nSource: Gesu family bulletin\, Dec 27\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-7-adoe86995-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Gesu
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Marian Chapel\, Gesu\, Gesu\, University Heights\, OH
 DESCRIPTION:Source: Gesu family bulletin\, Dec 27\, 2026\, page 4. https:
  //container.parishesonline.com/bulletins/14/1687/20261227B.pdf\nUnoffici

@@ -23,16 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:LEX-26-litd093a6-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year Mass at St. Mary
-DTSTART;TZID=America/New_York:20270101T073000
-DTEND;TZID=America/New_York:20270101T083000
-LOCATION:St. Mary\, St. Mary\, Perryville\, KY
-DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Andrew family bulletin\, Dec 27\, 2026\, page 6. https://
- irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+12.27.26.pdf\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
 END:VCALENDAR

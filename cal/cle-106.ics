@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-106-eve441c63-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Catholic Question and Answer at St. Jerome
 DTSTART;TZID=America/New_York:20270110T123000
 DTEND;TZID=America/New_York:20270110T133000
@@ -39,7 +39,7 @@ DESCRIPTION:Open gathering for questions about the Catholic faith.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-106-evef45c2a-20270219@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Tetélestai: Musical Portrayal of Jesus' Trial\, Execution and Res
  urrection at St. Jerome
 DTSTART;VALUE=DATE:20270219
@@ -53,7 +53,7 @@ DESCRIPTION:Feb 19-21\; times not printed.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-106-eve1f1df9-20270220@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Tetélestai: Musical Portrayal of Jesus' Trial\, Execution and Res
  urrection at St. Jerome
 DTSTART;VALUE=DATE:20270220
@@ -67,7 +67,7 @@ DESCRIPTION:Feb 19-21\; times not printed.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-106-evefc5b38-20270221@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Tetélestai: Musical Portrayal of Jesus' Trial\, Execution and Res
  urrection at St. Jerome
 DTSTART;VALUE=DATE:20270221
@@ -80,26 +80,12 @@ DESCRIPTION:Feb 19-21\; times not printed.\nNo time printed.\nSource: St.
  FRwdW74kgH%2FZeFE%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-106-lit7f5636-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Jerome
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Jerome\, St. Jerome\, Cleveland\, OH
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Jerome family bulletin\, Dec 27\, 2026\, page 1.
-  https://bulletins.discovermass.com/download.php?bulletin=c5ESwgOFtBO2hC
- ssvK8nTEtlPCjpjvv2DmQBOHfaXgOshkb%2FPtsO1xTmUlUMnZbEEmDTIS57iLnxk63qHmfY
- X4roMuK4NeUxh%2BJc35KPw3A%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-106-con163f45-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Jerome
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Jerome\, St. Jerome\, Cleveland\, OH
 DESCRIPTION:Saturday before Mass.\nSource: St. Jerome family bulletin\, J
  an 3\, 2027\, page 2. https://bulletins.discovermass.com/download.php?bu
@@ -109,11 +95,11 @@ DESCRIPTION:Saturday before Mass.\nSource: St. Jerome family bulletin\, J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-106-fel872fbf-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Holy Name Society Monthly Meeting at St. Jerome
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270401T045959Z
 LOCATION:Church Rectory\, St. Jerome\, St. Jerome\, Cleveland\, OH
 DESCRIPTION:All men welcome\; contact Jim Nugent.\nEnd time not printed\,
   so it is set to 1 hour.\nSource: St. Jerome family bulletin\, Jan 3\, 2
@@ -124,7 +110,7 @@ DESCRIPTION:All men welcome\; contact Jim Nugent.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-106-con027569-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T190000
@@ -140,7 +126,7 @@ DESCRIPTION:Holy Redeemer\; Holy Hour alternates weekly between parishes.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-106-ado466119-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Holy Hour
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000

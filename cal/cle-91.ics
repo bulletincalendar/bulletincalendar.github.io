@@ -23,16 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:CLE-91-litad70d9-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:The Solemnity of Mary\, Mother of God at St. Dominic
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:St. Dominic\, St. Dominic\, Shaker Heights\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. D
- ominic family bulletin\, Dec 27\, 2026\, page 3. https://container.paris
- hesonline.com/bulletins/14/1831/20261227B.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
 END:VCALENDAR

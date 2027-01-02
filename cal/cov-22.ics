@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COV-22-dea732989-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:First Raffle Drawing at Holy Spirit
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -38,7 +38,7 @@ DESCRIPTION:Buy tickets before drawing\; proceeds to Outreach.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-evea41601-20270123@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Newport Central Catholic Men's Stag
 DTSTART;TZID=America/New_York:20270123T190000
 DTEND;TZID=America/New_York:20270123T230000
@@ -51,7 +51,7 @@ DESCRIPTION:Cash only\; $25\, $15 seniors (65+).\nSource: Holy Spirit fam
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Living Marriage as Sacrament Program
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -64,7 +64,7 @@ DESCRIPTION:One-day program\; space limited\, register early.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-fel919d8b-20270207@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Good Morning Café at Holy Spirit
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -77,7 +77,7 @@ DESCRIPTION:Not held Jan 3\; returns this date.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:E6 Men's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -89,25 +89,12 @@ DESCRIPTION:Mass and Reconciliation offered.\nNo time printed.\nSource: H
  uaz8%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-22-litd384dd-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Holy Spirit
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Holy Spirit\, Holy Spirit\, Newport\, KY
-DESCRIPTION:Holy day.\nEnd time not printed\, so it is set to 1 hour.\nSo
- urce: Holy Spirit family bulletin\, Jan 3\, 2027\, page 3. https://bulle
- tins.discovermass.com/download.php?bulletin=DgHRW0yXrVHsvGLYh6CA12CV9rhR
- 7jQEYQ8%2FmUvb0JQgRxjqtOaNJml9R1Ek8EvsEGlTtsybx%2FTNkVIPW2KiqURN1RyHFrvJ
- eG4i2VPuaz8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-22-con15829b-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Holy Spirit
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Newport\, KY
 DESCRIPTION:Or by appointment.\nSource: Holy Spirit family bulletin\, Jan
   3\, 2027\, page 1. https://bulletins.discovermass.com/download.php?bull
@@ -117,11 +104,11 @@ DESCRIPTION:Or by appointment.\nSource: Holy Spirit family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-ado6a5bfc-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Holy Spirit
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Newport\, KY
 DESCRIPTION:Ends with Benediction\; led by Deacon Joe.\nSource: Holy Spir
  it family bulletin\, Jan 3\, 2027\, page 2. https://bulletins.discoverma
@@ -131,7 +118,7 @@ DESCRIPTION:Ends with Benediction\; led by Deacon Joe.\nSource: Holy Spir
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-22-eve8a17f9-20270121@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:New Beginnings Support Group
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T203000

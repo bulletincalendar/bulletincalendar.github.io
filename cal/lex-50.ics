@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LEX-50-evef06b79-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Parish Council at St. Patrick
 DTSTART;TZID=America/New_York:20270106T174500
 DTEND;TZID=America/New_York:20270106T184500
@@ -37,7 +37,7 @@ DESCRIPTION:Next parish council meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-50-eve22093e-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Special Collection: Opportunities for Life at St. Patrick
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -49,7 +49,7 @@ DESCRIPTION:Parish special collection.\nNo time printed.\nSource: St. Pat
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-50-eve3639f3-20270131@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Special Collection: St Agatha Academy at St. Patrick
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -60,25 +60,12 @@ DESCRIPTION:Parish special collection.\nNo time printed.\nSource: St. Pat
  cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-50-litff9699-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Misa de Año Nuevo\, Solemnidad de María at St. Patrick
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T190000
-LOCATION:St. Patrick\, St. Patrick\, Mt. Sterling\, KY
-DESCRIPTION:Volunteers needed\; sign up at back of church.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: St. Patrick family bulletin\,
-  Dec 27\, 2026\, page 2. https://www.stpatrickmtsterling.com/_files/ugd/
- c5cbd9_39b4402cf7f14c2b8ff69245906a2b90.pdf\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LEX-50-conf97e79-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Reconciliation/Confession at St. Patrick
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331
 LOCATION:St. Patrick\, St. Patrick\, Mt. Sterling\, KY
 DESCRIPTION:Fr Rob\, before Wed Mass.\nNo time printed.\nSource: St. Patr
  ick family bulletin\, Jan 3\, 2027\, page 1. https://www.stpatrickmtster
@@ -87,11 +74,11 @@ DESCRIPTION:Fr Rob\, before Wed Mass.\nNo time printed.\nSource: St. Patr
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-50-con090def-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Reconciliation/Confession at St. Patrick
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331
 LOCATION:St. Patrick\, St. Patrick\, Mt. Sterling\, KY
 DESCRIPTION:Fr Ben\, before Sunday Mass.\nNo time printed.\nSource: St. P
  atrick family bulletin\, Jan 3\, 2027\, page 1. https://www.stpatrickmts
@@ -100,11 +87,11 @@ DESCRIPTION:Fr Ben\, before Sunday Mass.\nNo time printed.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-50-con8a9758-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Reconciliation/Confession at St. Patrick
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331
 LOCATION:St. Patrick\, St. Patrick\, Mt. Sterling\, KY
 DESCRIPTION:Fr Ben\, after Sunday Mass.\nNo time printed.\nSource: St. Pa
  trick family bulletin\, Jan 3\, 2027\, page 1. https://www.stpatrickmtst
@@ -113,11 +100,11 @@ DESCRIPTION:Fr Ben\, after Sunday Mass.\nNo time printed.\nSource: St. Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-50-you3cd634-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Religious Ed at St. Patrick
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Patrick\, St. Patrick\, Mt. Sterling\, KY
 DESCRIPTION:Fall thru Spring.\nSource: St. Patrick family bulletin\, Jan 
  3\, 2027\, page 1. https://www.stpatrickmtsterling.com/_files/ugd/c5cbd9

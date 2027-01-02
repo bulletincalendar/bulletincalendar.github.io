@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-48-lit5c5c99-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Jude
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Jude\, St. Jude\, Fort Wayne\, IN
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Jude\, Fort Wayne family bulletin\, Dec 27\, 2026\, page 
- 3. https://bulletins.discovermass.com/download.php?bulletin=WvRC6Qkr4VK%
- 2BIICXjNyD2hixRGxafYgXqQUBubjov1tT5L2kOU%2B8i3w%2BUKAYv53%2FkK6lLbDC5yeY
- KuTy7troBzDrBAW2lFdBKSLaAUtle6g%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-48-eve06a70c-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Nativity Tear-Down at St. Jude
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -53,7 +39,7 @@ DESCRIPTION:Volunteers needed\; contact Jessica Heise.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-48-dea430286-20270131@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:NCYC Interest Deadline at St. Jude
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -67,11 +53,11 @@ DESCRIPTION:Tell Melissa interest by Jan 31\; cost $150 per student.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-48-cona19e3a-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Jude
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331
 LOCATION:St. Jude\, St. Jude\, Fort Wayne\, IN
 DESCRIPTION:After 7:00am Mass\; no reconciliation on holy days/holidays.\
  nNo time printed.\nSource: St. Jude\, Fort Wayne family bulletin\, Dec 2
@@ -82,11 +68,11 @@ DESCRIPTION:After 7:00am Mass\; no reconciliation on holy days/holidays.\
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-48-con06f766-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Jude
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T174500
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270401T045959Z
 LOCATION:St. Jude\, St. Jude\, Fort Wayne\, IN
 DESCRIPTION:No reconciliation on holy days/holidays.\nSource: St. Jude\, 
  Fort Wayne family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.d
@@ -96,11 +82,11 @@ DESCRIPTION:No reconciliation on holy days/holidays.\nSource: St. Jude\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-48-con5bcf1c-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Jude
 DTSTART;TZID=America/New_York:20270106T161500
 DTEND;TZID=America/New_York:20270106T164500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Jude\, St. Jude\, Fort Wayne\, IN
 DESCRIPTION:No reconciliation on holy days/holidays.\nSource: St. Jude\, 
  Fort Wayne family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.d
@@ -110,11 +96,11 @@ DESCRIPTION:No reconciliation on holy days/holidays.\nSource: St. Jude\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-48-conb74d18-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Jude
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Jude\, St. Jude\, Fort Wayne\, IN
 DESCRIPTION:No reconciliation on holy days/holidays.\nSource: St. Jude\, 
  Fort Wayne family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.d
@@ -124,11 +110,11 @@ DESCRIPTION:No reconciliation on holy days/holidays.\nSource: St. Jude\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-48-conc4660a-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Jude
 DTSTART;TZID=America/New_York:20270102T154500
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Jude\, St. Jude\, Fort Wayne\, IN
 DESCRIPTION:No reconciliation on holy days/holidays.\nSource: St. Jude\, 
  Fort Wayne family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.d
@@ -137,12 +123,12 @@ DESCRIPTION:No reconciliation on holy days/holidays.\nSource: St. Jude\,
  LaAUtle6g%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-48-adoc39431-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:FWSB-48-adoc39431-20270102@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Perpetual Adoration at St. Jude
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270330
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270331
 LOCATION:Perpetual Chapel\, St. Jude\, St. Jude\, Fort Wayne\, IN
 DESCRIPTION:Open 24/7.\nNo time printed.\nSource: St. Jude\, Fort Wayne f
  amily bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.
@@ -151,12 +137,12 @@ DESCRIPTION:Open 24/7.\nNo time printed.\nSource: St. Jude\, Fort Wayne f
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-48-ado69f64d-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:FWSB-48-ado69f64d-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:First Friday Adoration at St. Jude
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270205T180000
+DTEND;TZID=America/New_York:20270205T190000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 LOCATION:Church\, St. Jude\, St. Jude\, Fort Wayne\, IN
 DESCRIPTION:First Friday of the month.\nEnd time not printed\, so it is s
  et to 1 hour.\nSource: St. Jude\, Fort Wayne family bulletin\, Dec 27\, 
@@ -167,11 +153,11 @@ DESCRIPTION:First Friday of the month.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-48-eve1f8fe6-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:ReMembering Church at St. Jude
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Jude\, St. Jude\, Fort Wayne\, IN
 DESCRIPTION:Starting Jan 12\; weekly adult faith sessions.\nEnd time not 
  printed\, so it is set to 1 hour.\nSource: St. Jude\, Fort Wayne family 
@@ -182,11 +168,11 @@ DESCRIPTION:Starting Jan 12\; weekly adult faith sessions.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-48-eve86822c-20270118@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Baptism Class at St. Jude
 DTSTART;TZID=America/New_York:20270118T190000
 DTEND;TZID=America/New_York:20270118T200000
-RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270401T045959Z
 LOCATION:St. Jude\, St. Jude\, Fort Wayne\, IN
 DESCRIPTION:Every third Monday of the month.\nEnd time not printed\, so i
  t is set to 1 hour.\nSource: St. Jude\, Fort Wayne family bulletin\, Dec

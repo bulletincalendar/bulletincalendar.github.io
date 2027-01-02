@@ -24,79 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-4-lit341ee4-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Our Lady of the Rosary
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Our Lady of the Rosary\, 17 Farragut Rd\, Cincinnati\, OH 45218
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Queen of Apostles family bulletin\, Dec 27\, 2026\, page 6. h
- ttps://bulletins.discovermass.com/download.php?bulletin=fk4FJNqarI3sbeZH
- DBMeQnPAhLVJNLaEHsqrUHohfzhTDRBzUTP2rmLYx1KunqY%2FB6PdWZXVBcaunBngIjKamN
- 0yr%2Bv5CEDRLTM3gQygAuc%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:S-4-lit32f25f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Our Lady of the Rosary
-DTSTART;TZID=America/New_York:20270101T113000
-DTEND;TZID=America/New_York:20270101T123000
-LOCATION:Our Lady of the Rosary\, 17 Farragut Rd\, Cincinnati\, OH 45218
-DESCRIPTION:Holy day Mass in Spanish.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Queen of Apostles family bulletin\, Dec 27\, 2026\
- , page 6. https://bulletins.discovermass.com/download.php?bulletin=fk4FJ
- NqarI3sbeZHDBMeQnPAhLVJNLaEHsqrUHohfzhTDRBzUTP2rmLYx1KunqY%2FB6PdWZXVBca
- unBngIjKamN0yr%2Bv5CEDRLTM3gQygAuc%3D\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-4-litf776fc-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Our Lady of the Rosary
-DTSTART;TZID=America/New_York:20270101T133000
-DTEND;TZID=America/New_York:20270101T143000
-LOCATION:Our Lady of the Rosary\, 17 Farragut Rd\, Cincinnati\, OH 45218
-DESCRIPTION:Holy day Mass in Spanish.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Queen of Apostles family bulletin\, Dec 27\, 2026\
- , page 6. https://bulletins.discovermass.com/download.php?bulletin=fk4FJ
- NqarI3sbeZHDBMeQnPAhLVJNLaEHsqrUHohfzhTDRBzUTP2rmLYx1KunqY%2FB6PdWZXVBca
- unBngIjKamN0yr%2Bv5CEDRLTM3gQygAuc%3D\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-4-ado24d484-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Overnight Adoration at Our Lady of the Rosary
-DTSTART;TZID=America/New_York:20270101T150000
-DTEND;TZID=America/New_York:20270101T160000
-LOCATION:Our Lady of the Rosary\, 17 Farragut Rd\, Cincinnati\, OH 45218
-DESCRIPTION:Time change\; ends Saturday 7:30am\; two people per hour\; Ru
- ns past midnight\, until 07:30 the next day.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Queen of Apostles family bulletin\, Dec 27
- \, 2026\, page 8. https://bulletins.discovermass.com/download.php?bullet
- in=fk4FJNqarI3sbeZHDBMeQnPAhLVJNLaEHsqrUHohfzhTDRBzUTP2rmLYx1KunqY%2FB6P
- dWZXVBcaunBngIjKamN0yr%2Bv5CEDRLTM3gQygAuc%3D\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-4-lite6b41d-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:8:15 AM Mass Canceled at Our Lady of the Rosary
-DTSTART;TZID=America/New_York:20270101T081500
-DTEND;TZID=America/New_York:20270101T091500
-LOCATION:Our Lady of the Rosary\, 17 Farragut Rd\, Cincinnati\, OH 45218
-DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
- \nEnd time not printed\, so it is set to 1 hour.\nSource: Queen of Apost
- les family bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discover
- mass.com/download.php?bulletin=fk4FJNqarI3sbeZHDBMeQnPAhLVJNLaEHsqrUHohf
- zhTDRBzUTP2rmLYx1KunqY%2FB6PdWZXVBcaunBngIjKamN0yr%2Bv5CEDRLTM3gQygAuc%3
- D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-4-eve4f6731-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Epiphany Home Blessing Materials
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -110,7 +39,7 @@ DESCRIPTION:Materials available at Masses\; take home to bless homes.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-fel50fd58-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA Luncheon
 DTSTART;TZID=America/New_York:20270110T121500
 DTEND;TZID=America/New_York:20270110T124500
@@ -123,7 +52,7 @@ DESCRIPTION:OCIA reconvenes\; light luncheon most Sundays.\nSource: Queen
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-eve354cbd-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Family Faith Formation
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -136,7 +65,7 @@ DESCRIPTION:Reconvenes January 10\, 2027.\nNo time printed.\nSource: Quee
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-deab50bc5-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Return Keep Christ in Christmas Signs
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -149,11 +78,11 @@ DESCRIPTION:Return signs to church by this Sunday.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-evedd4447-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Rosary at Our Lady of the Rosary
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Our Lady of the Rosary\, 17 Farragut Rd\, Cincinnati\, OH 45218
 DESCRIPTION:Weekly Holy Rosary.\nEnd time not printed\, so it is set to 1
   hour.\nSource: Queen of Apostles family bulletin\, Dec 27\, 2026\, page
@@ -164,11 +93,11 @@ DESCRIPTION:Weekly Holy Rosary.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-con70bc2d-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confesiones (Español) at Our Lady of the Rosary
 DTSTART;TZID=America/New_York:20270106T113000
 DTEND;TZID=America/New_York:20270106T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Our Lady of the Rosary\, 17 Farragut Rd\, Cincinnati\, OH 45218
 DESCRIPTION:Spanish confessions.\nSource: Queen of Apostles family bullet
  in\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download
@@ -178,11 +107,11 @@ DESCRIPTION:Spanish confessions.\nSource: Queen of Apostles family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-conefdc7a-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoración y Confesiones (Español) at Our Lady of the Rosary
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:Our Lady of the Rosary\, 17 Farragut Rd\, Cincinnati\, OH 45218
 DESCRIPTION:Spanish adoration and confessions.\nSource: Queen of Apostles
   family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermas
@@ -191,12 +120,12 @@ DESCRIPTION:Spanish adoration and confessions.\nSource: Queen of Apostles
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-4-ado2935ac-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:S-4-ado2935ac-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Our Lady of the Rosary
-DTSTART;TZID=America/New_York:20270101T091500
-DTEND;TZID=America/New_York:20270101T193000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T091500
+DTEND;TZID=America/New_York:20270108T193000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:Our Lady of the Rosary\, 17 Farragut Rd\, Cincinnati\, OH 45218
 DESCRIPTION:Overnight on first Fridays.\nSource: Queen of Apostles family
   bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/d
@@ -206,11 +135,11 @@ DESCRIPTION:Overnight on first Fridays.\nSource: Queen of Apostles family
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-con1148df-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration and Confession at Our Lady of the Rosary
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T103000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Our Lady of the Rosary\, 17 Farragut Rd\, Cincinnati\, OH 45218
 DESCRIPTION:Saturday adoration and confessions.\nSource: Queen of Apostle
  s family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discoverma
@@ -220,11 +149,11 @@ DESCRIPTION:Saturday adoration and confessions.\nSource: Queen of Apostle
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-con326954-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of the Rosary
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Our Lady of the Rosary\, 17 Farragut Rd\, Cincinnati\, OH 45218
 DESCRIPTION:Saturday confessions.\nSource: Queen of Apostles family bulle
  tin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downloa

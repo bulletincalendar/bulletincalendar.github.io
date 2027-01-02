@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-41-lit3725ff-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year's Day Mass at St. Lawrence
-DTSTART;TZID=America/New_York:20270101T103000
-DTEND;TZID=America/New_York:20270101T113000
-LOCATION:Church\, St. Lawrence\, St. Lawrence\, Louisville\, KY
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Lawrence family bulletin\, Dec 27\, 2026\, page 2. https:
- //bulletins.discovermass.com/download.php?bulletin=f%2BbFKtwuRggqmzaYr01
- P6ziWO0%2FxMIkfu%2FCeGPk%2Ff%2BSzhfR6YVWHVPBV57ZrAZsvlaVFuJWCC4tENfKjGPA
- MnJ3hbXVCXOinxTzblovT21U%3D\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-41-you34a26a-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Religious Education at St. Lawrence
 DTSTART;TZID=America/New_York:20270103T091500
 DTEND;TZID=America/New_York:20270103T101500
@@ -53,7 +39,7 @@ DESCRIPTION:Sunday religious education.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-41-dea22a3c3-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:2026 CSA Donation Tax Cutoff at St. Lawrence
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -67,11 +53,11 @@ DESCRIPTION:Later donations count toward tax year 2027.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-41-ado847ee2-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Lawrence
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T130000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Chapel\, St. Lawrence\, St. Lawrence\, Louisville\, KY
 DESCRIPTION:Wednesday adoration in the Chapel.\nSource: St. Lawrence fami
  ly bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com
@@ -81,11 +67,11 @@ DESCRIPTION:Wednesday adoration in the Chapel.\nSource: St. Lawrence fami
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-41-con8a490e-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20270105T163000
 DTEND;TZID=America/New_York:20270105T172000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Lawrence\, St. Lawrence\, Louisville\, KY
 DESCRIPTION:Every Tuesday penance.\nSource: St. Lawrence family bulletin\
  , Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/download.ph
@@ -95,11 +81,11 @@ DESCRIPTION:Every Tuesday penance.\nSource: St. Lawrence family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-41-con2327d2-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T165000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Lawrence\, St. Lawrence\, Louisville\, KY
 DESCRIPTION:Every Saturday penance.\nSource: St. Lawrence family bulletin
  \, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/download.p

@@ -25,22 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-36-lit344291-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Joseph Cathedral
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Joseph Cathedral\, St. Joseph Cathedral\, Columbus\, OH
-DESCRIPTION:Holy Day of Obligation\; intention of Rose Crane.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: St. Joseph Cathedral and H
- oly Cross Church family bulletin\, Dec 27\, 2026\, page 2. https://files
- .tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjIvNjFoM3c2a3dx
- dF8yMDI2XzEyXzI3X0J1bGxldGluX3NqY2hjYy5wZGYiXV0/2026-12-27%20Bulletin%20
- sjchcc.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-36-eve585620-20270124@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Joseph Cathedral Music Concert with Jim Garvey\, Organist at 
  St. Joseph Cathedral
 DTSTART;TZID=America/New_York:20270124T150000
@@ -55,11 +41,11 @@ DESCRIPTION:Funded in part by Mirolo Charitable Foundation.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-36-cona77005-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Joseph Cathedral
 DTSTART;TZID=America/New_York:20270103T091500
 DTEND;TZID=America/New_York:20270103T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Joseph Cathedral\, St. Joseph Cathedral\, Columbus\, OH
 DESCRIPTION:Regular weekly confessions.\nSource: St. Joseph Cathedral and
   Holy Cross Church family bulletin\, Dec 27\, 2026\, page 2. https://fil
@@ -69,11 +55,11 @@ DESCRIPTION:Regular weekly confessions.\nSource: St. Joseph Cathedral and
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-36-cona9f860-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Joseph Cathedral
 DTSTART;TZID=America/New_York:20270105T104500
 DTEND;TZID=America/New_York:20270105T114500
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270401T045959Z
 LOCATION:St. Joseph Cathedral\, St. Joseph Cathedral\, Columbus\, OH
 DESCRIPTION:Regular weekly confessions.\nSource: St. Joseph Cathedral and
   Holy Cross Church family bulletin\, Dec 27\, 2026\, page 2. https://fil
@@ -83,12 +69,12 @@ DESCRIPTION:Regular weekly confessions.\nSource: St. Joseph Cathedral and
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-36-adoc1c80d-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Exposition of the Blessed Sacrament with Confessions at St. Josep
  h Cathedral
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Joseph Cathedral\, St. Joseph Cathedral\, Columbus\, OH
 DESCRIPTION:Regular weekly exposition.\nSource: St. Joseph Cathedral and 
  Holy Cross Church family bulletin\, Dec 27\, 2026\, page 2. https://file
@@ -98,11 +84,11 @@ DESCRIPTION:Regular weekly exposition.\nSource: St. Joseph Cathedral and
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-36-ado1c6bcc-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration and Confession at Holy Cross
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331
 EXDATE;VALUE=DATE:20270102
 LOCATION:Holy Cross\, Holy Cross\, Columbus\, OH
 DESCRIPTION:Saturday following Mass\; no Mass Jan 2.\nNo time printed.\nS

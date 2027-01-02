@@ -24,50 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-6-lit22ae1f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass at St. Saviour
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 45236
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, pag
- e 5. https://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe
- 12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgt
- lC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-6-lit255a46-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass at Nativity of Our Lord
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Nativity of Our Lord\, 5935 Pandora Ave\, Cincinnati\, OH 45213
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, pag
- e 5. https://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe
- 12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgt
- lC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-6-lit7c6b4b-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass (Spanish) at Holy Trinity
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
-DESCRIPTION:New Year's Day Spanish Mass.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 20
- 26\, page 5. https://bulletins.discovermass.com/download.php?bulletin=ND
- YcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hO
- Z6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-6-eve3d9290-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Epiphany Celebration at St. Saviour
 DTSTART;TZID=America/New_York:20270102T170000
 DTEND;TZID=America/New_York:20270102T180000
@@ -82,7 +40,7 @@ DESCRIPTION:Bilingual Mass\, potluck\, activities\, music\, dancing.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eveccdacf-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Asamblea at Holy Trinity
 DTSTART;TZID=America/New_York:20270102T170000
 DTEND;TZID=America/New_York:20270102T180000
@@ -95,7 +53,7 @@ DESCRIPTION:Asamblea.\nEnd time not printed\, so it is set to 1 hour.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve8437e2-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Latina Baptism Class at Holy Trinity
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -110,7 +68,7 @@ DESCRIPTION:Baptism preparation class.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eved81aeb-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Sunday Atrium at Nativity of Our Lord
 DTSTART;TZID=America/New_York:20270103T104500
 DTEND;TZID=America/New_York:20270103T114500
@@ -124,7 +82,7 @@ DESCRIPTION:Sunday Atrium.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-evec5c8d3-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Comunidad Bible Study at Holy Trinity
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
@@ -139,7 +97,7 @@ DESCRIPTION:Comunidad Bible Study.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve589aad-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Holy Trinity SVdP Meeting at Holy Trinity
 DTSTART;TZID=America/New_York:20270105T130000
 DTEND;TZID=America/New_York:20270105T140000
@@ -154,7 +112,7 @@ DESCRIPTION:St. Vincent de Paul meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eved9a6de-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Comunidad Bible Study at Holy Trinity
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
@@ -169,7 +127,7 @@ DESCRIPTION:Comunidad Bible Study.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve66aa79-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Saviour SVdP Meeting at St. Saviour
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
@@ -183,7 +141,7 @@ DESCRIPTION:St. Vincent de Paul meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-evea41973-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Wednesday Wonderings at Nativity of Our Lord
 DTSTART;TZID=America/New_York:20270106T093000
 DTEND;TZID=America/New_York:20270106T103000
@@ -198,7 +156,7 @@ DESCRIPTION:Wednesday Wonderings.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve74f0ae-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:SJ/SS Choir Rehearsal at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -213,7 +171,7 @@ DESCRIPTION:Joint St. John/St. Saviour choir rehearsal.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-evea8fd6b-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Holy Trinity Men's Club Mtg at Holy Trinity
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -228,7 +186,7 @@ DESCRIPTION:Men's Club meeting.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-evec4c2fd-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. John Dad's & Men's Club at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270106T200000
 DTEND;TZID=America/New_York:20270106T210000
@@ -243,7 +201,7 @@ DESCRIPTION:Dad's & Men's Club meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-evea68ebe-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Men's Prayer Group at Holy Trinity
 DTSTART;TZID=America/New_York:20270107T060000
 DTEND;TZID=America/New_York:20270107T070000
@@ -258,7 +216,7 @@ DESCRIPTION:Men's prayer group.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve1db2fa-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Atrium at Nativity of Our Lord
 DTSTART;TZID=America/New_York:20270107T093000
 DTEND;TZID=America/New_York:20270107T103000
@@ -272,7 +230,7 @@ DESCRIPTION:Atrium.\nEnd time not printed\, so it is set to 1 hour.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-felac4356-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Senior Lunch & Games at St. Saviour
 DTSTART;TZID=America/New_York:20270107T120000
 DTEND;TZID=America/New_York:20270107T130000
@@ -286,7 +244,7 @@ DESCRIPTION:Senior lunch and games.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve86954d-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bible Study at St. Saviour
 DTSTART;TZID=America/New_York:20270107T133000
 DTEND;TZID=America/New_York:20270107T143000
@@ -299,7 +257,7 @@ DESCRIPTION:Bible study.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve8e4c3b-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Atrium 2 at Nativity of Our Lord
 DTSTART;TZID=America/New_York:20270107T163000
 DTEND;TZID=America/New_York:20270107T173000
@@ -313,7 +271,7 @@ DESCRIPTION:Atrium 2.\nEnd time not printed\, so it is set to 1 hour.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve92cc21-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:BOW at Nativity of Our Lord
 DTSTART;TZID=America/New_York:20270107T163000
 DTEND;TZID=America/New_York:20270107T173000
@@ -327,7 +285,7 @@ DESCRIPTION:BOW.\nEnd time not printed\, so it is set to 1 hour.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve4b69ae-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Comunidad Prayer Group at Holy Trinity
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -341,7 +299,7 @@ DESCRIPTION:Comunidad prayer group.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-you2238c3-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Comunidad Youth Group at Holy Trinity
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T200000
@@ -356,7 +314,7 @@ DESCRIPTION:Comunidad youth group.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve6fb37d-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Asamblea at Holy Trinity
 DTSTART;TZID=America/New_York:20270109T170000
 DTEND;TZID=America/New_York:20270109T180000
@@ -369,7 +327,7 @@ DESCRIPTION:Asamblea.\nEnd time not printed\, so it is set to 1 hour.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-fel878426-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Trivia Night at St. Saviour
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T200000
@@ -384,7 +342,7 @@ DESCRIPTION:Teams up to 8\; $5 per person\; doors 6:30 pm.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-evefab305-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:P.R.E.P Class Families at St. Saviour
 DTSTART;TZID=America/New_York:20270110T093000
 DTEND;TZID=America/New_York:20270110T103000
@@ -399,7 +357,7 @@ DESCRIPTION:P.R.E.P class families.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve2c2b79-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Sunday Atrium at Nativity of Our Lord
 DTSTART;TZID=America/New_York:20270110T104500
 DTEND;TZID=America/New_York:20270110T114500
@@ -413,7 +371,7 @@ DESCRIPTION:Sunday Atrium.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve96c326-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Transfiguration Baptism Class at Nativity of Our Lord
 DTSTART;TZID=America/New_York:20270110T000000
 DTEND;TZID=America/New_York:20270110T010000
@@ -428,7 +386,7 @@ DESCRIPTION:Time printed as 12:00 am.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-evee34746-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confirmation Prep Classes at St. Saviour
 DTSTART;TZID=America/New_York:20270110T063000
 DTEND;TZID=America/New_York:20270110T073000
@@ -443,7 +401,7 @@ DESCRIPTION:Time printed as 6:30 am.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eved608c7-20270130@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:The Rescue Project at St. Saviour
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -457,38 +415,12 @@ DESCRIPTION:Free eight-week Gospel series\; Saturday mornings through Mar
  lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-lit3b742e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:8:00 AM Mass Canceled at St. Saviour
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T090000
-LOCATION:St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 45236
-DESCRIPTION:The bulletin's full Mass schedule for this day leaves it out.
- \nEnd time not printed\, so it is set to 1 hour.\nSource: Crescent Paris
- hes family bulletin\, Dec 27\, 2026. https://bulletins.discovermass.com/
- download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toT
- g9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-6-litec75a9-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:World Day of Peace Mass at Church of the Resurrection
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T130000
-LOCATION:Church of the Resurrection\, 1619 California Ave\, Cincinnati\, 
- OH 45237
-DESCRIPTION:Peace and Faithful Citizenship.\nSource: Posted by Archdioces
- e of Cincinnati. https://resources.catholicaoc.org/event/world-day-of-pe
- ace-mass\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-6-ado88aa9d-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Holy Trinity
 DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T210000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Church\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
 DESCRIPTION:Weekly Saturday adoration.\nSource: Crescent Parishes family 
  bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/do
@@ -498,11 +430,11 @@ DESCRIPTION:Weekly Saturday adoration.\nSource: Crescent Parishes family
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-conb03431-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Saviour
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 45236
 DESCRIPTION:Weekly Saturday confession.\nSource: Crescent Parishes family
   bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/d
@@ -512,11 +444,11 @@ DESCRIPTION:Weekly Saturday confession.\nSource: Crescent Parishes family
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-con7ffe02-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession (Spanish) at Holy Trinity
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T210000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270401T045959Z
 LOCATION:Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
 DESCRIPTION:Spanish confession\, 2nd and 4th Saturdays.\nSource: Crescent
   Parishes family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.di
@@ -526,11 +458,11 @@ DESCRIPTION:Spanish confession\, 2nd and 4th Saturdays.\nSource: Crescent
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve01f59e-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Living Rosary at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270110T114000
 DTEND;TZID=America/New_York:20270110T124000
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270401T045959Z
 LOCATION:St. John the Evangelist\, 7121 Plainfield Rd\, Cincinnati\, OH 4
  5236
 DESCRIPTION:After 10:30 Mass\; all are welcome.\nStart time worked out fr
@@ -542,7 +474,7 @@ DESCRIPTION:After 10:30 Mass\; all are welcome.\nStart time worked out fr
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve22a0ee-20270202@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:GriefShare at Holy Trinity
 DTSTART;TZID=America/New_York:20270202T163000
 DTEND;TZID=America/New_York:20270202T180000

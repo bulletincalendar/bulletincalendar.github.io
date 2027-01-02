@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-11-eved62f84-20270102@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Epiphany Concert at Our Lady of Good Hope
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -37,7 +37,7 @@ DESCRIPTION:Parish ensembles and Gaudete Brass\; Saturday before 6 p.m.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-fel49f429-20270105@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Parish Staff Christmastide Party at Our Lady of Good Hope
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -49,7 +49,7 @@ DESCRIPTION:Hosted by pastor for parish staff.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-deafb0182-20270108@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Totus Tuus Missionary Applications Due
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -61,7 +61,7 @@ DESCRIPTION:Diocesan summer camp program for college-aged young adults.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-you05d3ae-20270114@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Fraternus Kickoff at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270114T183000
 DTEND;TZID=America/New_York:20270114T203000
@@ -74,7 +74,7 @@ DESCRIPTION:Boys grades 6-12\; girls chapter meets elsewhere for now.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-eve170064-20270130@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Hope in Christ Commitment Weekend at Our Lady of Good Hope
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -86,7 +86,7 @@ DESCRIPTION:Commitment Weekend Jan 30 and 31.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-dea56b29e-20270130@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Ecce Young Adult Choir Auditions Final Day
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -98,7 +98,7 @@ DESCRIPTION:Ages 18-33\; email Jessica Schuster.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-eve094c75-20270227@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Brunch with His Brides
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
@@ -109,37 +109,12 @@ DESCRIPTION:Calling all mothers and daughters.\nNo time printed.\nSource:
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-11-litd4c940-20270101@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
-SUMMARY:Mary\, Mother of God Mass at Our Lady of Good Hope
-DTSTART;TZID=America/New_York:20270101T093000
-DTEND;TZID=America/New_York:20270101T103000
-LOCATION:Church\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
- yne\, IN
-DESCRIPTION:Incense-free.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Our Lady of Good Hope family bulletin\, Dec 27\, 2026\, page 3
- . https://files.ecatholic.com/38464/bulletins/20261227.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-11-eve418efa-20270101@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
-SUMMARY:Epiphany Choir Practice at Our Lady of Good Hope
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T210000
-LOCATION:Church\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
- yne\, IN
-DESCRIPTION:Source: Our Lady of Good Hope family bulletin\, Dec 27\, 2026
- \, page 4. https://files.ecatholic.com/38464/bulletins/20261227.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-11-con395882-20270103@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270103T074500
 DTEND;TZID=America/New_York:20270103T081500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wayne\, IN
 DESCRIPTION:Before 8:30 am Mass.\nStart time worked out from the Mass tim
  e printed.\nSource: Our Lady of Good Hope family bulletin\, Jan 3\, 2027
@@ -148,11 +123,11 @@ DESCRIPTION:Before 8:30 am Mass.\nStart time worked out from the Mass tim
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-conbb3d44-20270105@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270105T083000
 DTEND;TZID=America/New_York:20270105T085000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20261230T083000
 EXDATE;TZID=America/New_York:20261231T083000
 EXDATE;TZID=America/New_York:20270101T083000
@@ -164,11 +139,11 @@ DESCRIPTION:Before 9:00 am weekday Mass.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-con103a29-20270106@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20261230T170000
 LOCATION:Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wayne\, IN
 DESCRIPTION:Wednesday evening.\nSource: Our Lady of Good Hope family bull
@@ -177,11 +152,11 @@ DESCRIPTION:Wednesday evening.\nSource: Our Lady of Good Hope family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-con44ab3e-20270102@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270102T151500
 DTEND;TZID=America/New_York:20270102T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wayne\, IN
 DESCRIPTION:Before 4:30 pm Saturday Mass.\nStart time worked out from the
   Mass time printed.\nSource: Our Lady of Good Hope family bulletin\, Jan
@@ -190,11 +165,11 @@ DESCRIPTION:Before 4:30 pm Saturday Mass.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-adoe02d5b-20270105@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270105T093000
 DTEND;TZID=America/New_York:20270105T213000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wayne\, IN
 DESCRIPTION:Tuesday 9:30 am to 9:30 pm.\nSource: Our Lady of Good Hope fa
  mily bulletin\, Jan 3\, 2027\, page 2. https://files.ecatholic.com/38464
@@ -202,11 +177,11 @@ DESCRIPTION:Tuesday 9:30 am to 9:30 pm.\nSource: Our Lady of Good Hope fa
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-lit155e07-20270103@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Rosary at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Church\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
  yne\, IN
 DESCRIPTION:Weekly Sunday rosary.\nEnd time not printed\, so it is set to
@@ -216,11 +191,11 @@ DESCRIPTION:Weekly Sunday rosary.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-youbc2b6a-20270104@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Children's Choir at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270104T150000
 DTEND;TZID=America/New_York:20270104T160000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:St Cecilia (Library)\, Our Lady of Good Hope\, Our Lady of Good 
  Hope\, Fort Wayne\, IN
 DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan 
@@ -229,11 +204,11 @@ DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-eveb689ad-20270104@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Pro-Life Group at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T203000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:Rm 202\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
  yne\, IN
 DESCRIPTION:Next meeting Jan 4.\nSource: Our Lady of Good Hope family bul
@@ -242,11 +217,11 @@ DESCRIPTION:Next meeting Jan 4.\nSource: Our Lady of Good Hope family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-fele59b71-20270104@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:CIR Men's Group at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:Rm 201\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
  yne\, IN
 DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan 
@@ -255,11 +230,11 @@ DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-eve364f41-20270104@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:SVdP Assistance at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270104T110000
 DTEND;TZID=America/New_York:20270104T130000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270401T045959Z
 LOCATION:SVdP Office\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fo
  rt Wayne\, IN
 DESCRIPTION:Assistance days.\nSource: Our Lady of Good Hope family bullet
@@ -268,11 +243,11 @@ DESCRIPTION:Assistance days.\nSource: Our Lady of Good Hope family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-evef09fb4-20270105@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adult Choir at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T210000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St Cecilia (Library)\, Our Lady of Good Hope\, Our Lady of Good 
  Hope\, Fort Wayne\, IN
 DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan 
@@ -281,11 +256,11 @@ DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-lit520b31-20270106@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Divine Mercy Prayers at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270106T093000
 DTEND;TZID=America/New_York:20270106T103000
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270401T045959Z
 LOCATION:Church\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
  yne\, IN
 DESCRIPTION:Weekly.\nEnd time not printed\, so it is set to 1 hour.\nSour
@@ -295,11 +270,11 @@ DESCRIPTION:Weekly.\nEnd time not printed\, so it is set to 1 hour.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-fel522e40-20270106@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mahjong at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270106T093000
 DTEND;TZID=America/New_York:20270106T140000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Gathering Space\, Our Lady of Good Hope\, Our Lady of Good Hope\
  , Fort Wayne\, IN
 DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan 
@@ -308,11 +283,11 @@ DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-youa547f4-20270106@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Homeschool Choir at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270106T094500
 DTEND;TZID=America/New_York:20270106T103000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St Cecilia (Library)\, Our Lady of Good Hope\, Our Lady of Good 
  Hope\, Fort Wayne\, IN
 DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan 
@@ -321,11 +296,11 @@ DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-eve07e86a-20270106@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:KoC Bible Timeline at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Rm 201\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
  yne\, IN
 DESCRIPTION:Weekly Bible study.\nSource: Our Lady of Good Hope family bul
@@ -334,11 +309,11 @@ DESCRIPTION:Weekly Bible study.\nSource: Our Lady of Good Hope family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-evee0cc75-20270106@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Being Catholic (OCIA) at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T203000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Rm 202\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
  yne\, IN
 DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan 
@@ -347,11 +322,11 @@ DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-fele0ca46-20270106@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Templars at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270106T193000
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Rm 200B\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort W
  ayne\, IN
 DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan 
@@ -360,11 +335,11 @@ DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-evebf333e-20270107@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Ladies Study of Genesis at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T203000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St JPII\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort W
  ayne\, IN
 DESCRIPTION:Weekly Bible study.\nSource: Our Lady of Good Hope family bul
@@ -373,11 +348,11 @@ DESCRIPTION:Weekly Bible study.\nSource: Our Lady of Good Hope family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-felcb363f-20270107@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knights of Columbus Council 12417 at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T210000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:Rm 202\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
  yne\, IN
 DESCRIPTION:Socials Jan 7 and Jan 21.\nSource: Our Lady of Good Hope fami
@@ -386,11 +361,11 @@ DESCRIPTION:Socials Jan 7 and Jan 21.\nSource: Our Lady of Good Hope fami
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-11-you3c2181-20270107@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Fraternus (Boys Grades 6-12) at Our Lady of Good Hope
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T203000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:Parish Gym\, Our Lady of Good Hope\, Our Lady of Good Hope\, For
  t Wayne\, IN
 DESCRIPTION:Kickoff Jan 14\; no registration needed.\nSource: Our Lady of
@@ -399,12 +374,12 @@ DESCRIPTION:Kickoff Jan 14\; no registration needed.\nSource: Our Lady of
  ore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-11-fel1fef03-20270101@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+UID:FWSB-11-fel1fef03-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Monica Group at Our Lady of Good Hope
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T090000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T080000
+DTEND;TZID=America/New_York:20270108T090000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:Cry Rm\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
  yne\, IN
 DESCRIPTION:Weekly.\nEnd time not printed\, so it is set to 1 hour.\nSour
@@ -413,12 +388,12 @@ DESCRIPTION:Weekly.\nEnd time not printed\, so it is set to 1 hour.\nSour
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-11-fel11ee10-20270101@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+UID:FWSB-11-fel11ee10-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Euchre at Our Lady of Good Hope
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T210000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T180000
+DTEND;TZID=America/New_York:20270108T210000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:Parish Hall\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fo
  rt Wayne\, IN
 DESCRIPTION:Weekly.\nSource: Our Lady of Good Hope family bulletin\, Jan 

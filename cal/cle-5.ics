@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-5-litc6ca35-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass at Communion of Saints
-DTSTART;TZID=America/New_York:20270101T113000
-DTEND;TZID=America/New_York:20270101T123000
-LOCATION:St. Ann Church\, Communion of Saints\, Communion of Saints\, Cle
- veland Heights\, OH
-DESCRIPTION:Holy Day of Obligation\; pro populo.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: Communion of Saints family bulletin\, D
- ec 27\, 2026\, page 6. https://container.parishesonline.com/bulletins/14
- /0414/20261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-5-evebd4b29-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Swoosh Basketball at Communion of Saints
 DTSTART;TZID=America/New_York:20270102T070000
 DTEND;TZID=America/New_York:20270102T080000
@@ -51,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Commu
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-5-felbaa076-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Fellowship Meeting at Communion of Saints
 DTSTART;TZID=America/New_York:20270102T093000
 DTEND;TZID=America/New_York:20270102T103000
@@ -64,7 +51,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Commu
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-5-lit8db501-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at Communion of Saints
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
@@ -77,7 +64,7 @@ DESCRIPTION:Presider's intention.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-5-lit67b5cc-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at Communion of Saints
 DTSTART;TZID=America/New_York:20270103T083000
 DTEND;TZID=America/New_York:20270103T093000
@@ -90,7 +77,7 @@ DESCRIPTION:Epiphany\; intention Mary Creamer.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-5-lit6c6d99-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at St. Philomena
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
@@ -103,7 +90,7 @@ DESCRIPTION:Epiphany\; pro populo.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-5-eve20db31-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adult Faith Formation at St. Philomena
 DTSTART;TZID=America/New_York:20270103T111500
 DTEND;TZID=America/New_York:20270103T121500
@@ -116,7 +103,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Commu
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-5-lit0c0ca4-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at Communion of Saints
 DTSTART;TZID=America/New_York:20270103T113000
 DTEND;TZID=America/New_York:20270103T123000
@@ -129,11 +116,11 @@ DESCRIPTION:Epiphany\; intention Lenora Joy Adams.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-5-con20a828-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Communion of Saints
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Ann Church\, Communion of Saints\, Communion of Saints\, Cle
  veland Heights\, OH
 DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
@@ -143,11 +130,11 @@ DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-5-confe499a-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Communion of Saints
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T193000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270401T045959Z
 LOCATION:St. Ann Church\, Communion of Saints\, Communion of Saints\, Cle
  veland Heights\, OH
 DESCRIPTION:First Wednesday of each month\; also any time on request.\nEn
@@ -158,7 +145,7 @@ DESCRIPTION:First Wednesday of each month\; also any time on request.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-5-eve8b5449-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:The Word of God at Vatican II (Bible Study) at Communion of Saint
  s
 DTSTART;TZID=America/New_York:20270106T183000

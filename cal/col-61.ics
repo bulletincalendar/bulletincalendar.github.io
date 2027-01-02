@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-61-lite96bc4-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Holy Family
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Holy Family\, Holy Family\, Columbus\, OH
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page 7
- . https://irp.cdn-website.com/f5189972/files/uploaded/2026-12-20.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-61-litc9d447-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Holy Family
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:Holy Family\, Holy Family\, Columbus\, OH
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page 7
- . https://irp.cdn-website.com/f5189972/files/uploaded/2026-12-20.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-61-lit36ab44-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Corporate Mass for the Unborn and Priests at Holy Family
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T120000
@@ -61,7 +37,7 @@ DESCRIPTION:Knights of Columbus monthly Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-evecba2c3-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knights of Columbus Council Meeting at Holy Family
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -73,7 +49,7 @@ DESCRIPTION:Right after 11am Mass.\nNo time printed.\nSource: Holy Family
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-evec6a86a-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Respect Life Ministry Meeting at Holy Family
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
@@ -84,7 +60,7 @@ DESCRIPTION:All are welcome.\nSource: Holy Family family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-eve10ca12-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Choir Practice at Holy Family
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -96,7 +72,7 @@ DESCRIPTION:Next choir practice.\nNo time printed.\nSource: Holy Family f
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-evefa6cd3-20270111@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bible Study\, Matthew Class at Holy Family
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -108,7 +84,7 @@ DESCRIPTION:Next Bible study.\nNo time printed.\nSource: Holy Family fami
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-eveccd54a-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA Class at Holy Family
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
@@ -120,7 +96,7 @@ DESCRIPTION:Next OCIA class.\nNo time printed.\nSource: Holy Family famil
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-felc96204-20270207@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Chicken Noodle Dinner at Holy Family
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -131,12 +107,12 @@ DESCRIPTION:Save-the-date parish dinner.\nNo time printed.\nSource: Holy
  tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-61-con9db018-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-61-con9db018-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Holy Family
-DTSTART;TZID=America/New_York:20270101T113000
-DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T113000
+DTEND;TZID=America/New_York:20270104T120000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270401T045959Z
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:Weekday confessions.\nEnd time not printed\, so it is set to 
  30 minutes.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page 
@@ -144,12 +120,12 @@ DESCRIPTION:Weekday confessions.\nEnd time not printed\, so it is set to
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-61-litbda796-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-61-litbda796-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Most Holy Rosary at Holy Family
-DTSTART;TZID=America/New_York:20270101T113000
-DTEND;TZID=America/New_York:20270101T123000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T113000
+DTEND;TZID=America/New_York:20270104T123000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270401T045959Z
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:Chaplet of Divine Mercy follows.\nEnd time not printed\, so i
  t is set to 1 hour.\nSource: Holy Family family bulletin\, Dec 20\, 2026
@@ -158,11 +134,11 @@ DESCRIPTION:Chaplet of Divine Mercy follows.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-con9d190f-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Holy Family
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:8:15 a.m. on First Saturday.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: Holy Family family bulletin\, Dec 20\, 2026
@@ -171,11 +147,11 @@ DESCRIPTION:8:15 a.m. on First Saturday.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-con640e76-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Holy Family
 DTSTART;TZID=America/New_York:20270103T083000
 DTEND;TZID=America/New_York:20270103T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page 1
@@ -184,11 +160,11 @@ DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-con8ba0d0-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Holy Family
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page 1
@@ -197,11 +173,11 @@ DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-con242e9d-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Holy Family
 DTSTART;TZID=America/New_York:20270103T163000
 DTEND;TZID=America/New_York:20270103T170000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page 1
@@ -210,11 +186,11 @@ DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-con95e3a1-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Holy Family
 DTSTART;TZID=America/New_York:20270103T193000
 DTEND;TZID=America/New_York:20270103T200000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page 1
@@ -223,11 +199,11 @@ DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-adof72328-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Holy Family
 DTSTART;TZID=America/New_York:20270107T130000
 DTEND;TZID=America/New_York:20270107T140000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:Thursday adoration.\nEnd time not printed\, so it is set to 1
   hour.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page 1. ht
@@ -235,12 +211,12 @@ DESCRIPTION:Thursday adoration.\nEnd time not printed\, so it is set to 1
  cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-61-ado11451c-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-61-ado11451c-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Holy Family
-DTSTART;TZID=America/New_York:20270101T120000
-DTEND;TZID=America/New_York:20270101T130000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T120000
+DTEND;TZID=America/New_York:20270108T130000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:Friday adoration.\nEnd time not printed\, so it is set to 1 h
  our.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page 1. http
@@ -249,11 +225,11 @@ DESCRIPTION:Friday adoration.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-lit59bcad-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Anthony of Padua Devotions at Holy Family
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:Following 12:15 p.m. Mass.\nNo time printed.\nSource: Holy Fa
  mily family bulletin\, Dec 20\, 2026\, page 1. https://irp.cdn-website.c
@@ -262,11 +238,11 @@ DESCRIPTION:Following 12:15 p.m. Mass.\nNo time printed.\nSource: Holy Fa
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-litf8eef2-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Our Lady of Mercy Devotions at Holy Family
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:Following 9:00 a.m. Mass.\nNo time printed.\nSource: Holy Fam
  ily family bulletin\, Dec 20\, 2026\, page 1. https://irp.cdn-website.co
@@ -275,11 +251,11 @@ DESCRIPTION:Following 9:00 a.m. Mass.\nNo time printed.\nSource: Holy Fam
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-lit10a83e-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Good Saint Joseph Mass at Holy Family
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270401T045959Z
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:Offered first Wednesday of each month.\nEnd time not printed\
  , so it is set to 1 hour.\nSource: Holy Family family bulletin\, Dec 20\
@@ -287,12 +263,12 @@ DESCRIPTION:Offered first Wednesday of each month.\nEnd time not printed\
  6-12-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-61-litb4187a-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-61-litb4187a-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Act of Consecration to the Sacred Heart at Holy Family
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:Following 12:15 and 7:00 p.m. Mass.\nNo time printed.\nSource
  : Holy Family family bulletin\, Dec 20\, 2026\, page 1. https://irp.cdn-
@@ -300,12 +276,12 @@ DESCRIPTION:Following 12:15 and 7:00 p.m. Mass.\nNo time printed.\nSource
  e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-61-ado458040-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-61-ado458040-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Holy Family
-DTSTART;TZID=America/New_York:20270101T200000
-DTEND;TZID=America/New_York:20270101T210000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270205T200000
+DTEND;TZID=America/New_York:20270205T210000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:First Friday adoration.\nEnd time not printed\, so it is set 
  to 1 hour.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page 1
@@ -314,11 +290,11 @@ DESCRIPTION:First Friday adoration.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-61-ado205843-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Holy Family
 DTSTART;TZID=America/New_York:20270102T084500
 DTEND;TZID=America/New_York:20270102T094500
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270401T045959Z
 LOCATION:Holy Family\, Holy Family\, Columbus\, OH
 DESCRIPTION:First Saturday adoration.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: Holy Family family bulletin\, Dec 20\, 2026\, page

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-32-eve0b9cef-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Divine Mercy Cenacle Meeting
 DTSTART;TZID=America/New_York:20270112T093000
 DTEND;TZID=America/New_York:20270112T103000
@@ -38,7 +38,7 @@ DESCRIPTION:Divine Mercy Cenacle meeting.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-32-eved55d1f-20270121@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Parish Council at Immaculate Conception
 DTSTART;TZID=America/New_York:20270121T173000
 DTEND;TZID=America/New_York:20270121T183000
@@ -52,7 +52,7 @@ DESCRIPTION:Parish Council meeting.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-32-evef9356d-20270122@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Finance Council at Immaculate Conception
 DTSTART;TZID=America/New_York:20270122T173000
 DTEND;TZID=America/New_York:20270122T183000
@@ -65,39 +65,12 @@ DESCRIPTION:Finance Council meeting.\nEnd time not printed\, so it is set
  tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-32-lit366bc6-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20270101T083000
-DTEND;TZID=America/New_York:20270101T093000
-LOCATION:Immaculate Conception\, Immaculate Conception\, New Cumberland\,
-  WV
-DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 20\
- , 2026\, page 2. https://immaculateconceptionnc.org/download/bulletin-12
- -20-26/?wpdmdl=755&refresh=6b2303985bae81797456792\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-32-lit976324-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:Sacred Heart\, Chester
-DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 20\
- , 2026\, page 2. https://immaculateconceptionnc.org/download/bulletin-12
- -20-26/?wpdmdl=755&refresh=6b2303985bae81797456792\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-32-con788797-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Immaculate Conception
 DTSTART;TZID=America/New_York:20270103T073000
 DTEND;TZID=America/New_York:20270103T081500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Immaculate Conception\, Immaculate Conception\, New Cumberland\,
   WV
 DESCRIPTION:or by appointment.\nSource: Immaculate Conception family bull

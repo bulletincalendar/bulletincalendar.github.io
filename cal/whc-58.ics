@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-58-litfa40f4-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Our Lady of Peace
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Our Lady of Peace\, Our Lady of Peace\, Wheeling\, WV
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Our Lady of Peace family bulletin\, Dec 27\, 2026\, 
- page 8. https://olpwv.org/download/nativity-of-the-lord-december-25-2026
- /?wpdmdl=45815&refresh=6b334a936d8dd1798523539\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-58-litd34c37-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:The Epiphany of the Lord at Our Lady of Peace
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -50,7 +37,7 @@ DESCRIPTION:Mass time not printed.\nNo time printed.\nSource: Our Lady of
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-58-lite7b616-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:The Baptism of Our Lord at Our Lady of Peace
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111

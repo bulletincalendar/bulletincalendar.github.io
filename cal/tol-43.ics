@@ -24,35 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-43-lite09916-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20270101T103000
-DTEND;TZID=America/New_York:20270101T113000
-LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
-DESCRIPTION:Volunteers still needed.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 202
- 6\, page 5. https://bulletins.discovermass.com/download.php?bulletin=qCL
- SNsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP2
- H4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-43-you50bb4f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:SEEK (Jan 1-5\, 2027)
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-LOCATION:St. Charles Borromeo Family of Parishes
-DESCRIPTION:Register via QR code or seek.focus.org.\nNo time printed.\nSo
- urce: St. Charles Borromeo family bulletin\, Dec 20\, 2026\, page 5. htt
- ps://bulletins.discovermass.com/download.php?bulletin=qCLSNsegwThUMSdtYA
- Bjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP2H4kmvaYgEpO73%2
- FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-43-eve3efb7a-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Walking with Purpose Bible Study at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T100000
@@ -67,7 +40,7 @@ DESCRIPTION:Fearless and Free study\, video "Chosen".\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-evedbe15f-20270122@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Men of Ohio Catholic Men's Retreat
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -82,11 +55,11 @@ DESCRIPTION:Jan 22-24\; leader Deacon Art Miller\; register online.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-con9ba72f-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
 DESCRIPTION:Before Saturday evening Mass.\nStart time worked out from the
   Mass time printed.\nSource: St. Charles Borromeo family bulletin\, Dec 
@@ -97,11 +70,11 @@ DESCRIPTION:Before Saturday evening Mass.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-conb727b5-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270107T070000
 DTEND;TZID=America/New_York:20270107T073000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
 DESCRIPTION:Before Thursday Morning Prayer and Mass.\nStart time worked o
  ut from the Mass time printed.\nSource: St. Charles Borromeo family bull

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-36-fel68c7cf-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Coffee and Donuts
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T103000
@@ -38,7 +38,7 @@ DESCRIPTION:Sunday coffee and donuts.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-36-eve486da1-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA Session 11
 DTSTART;TZID=America/New_York:20270103T010000
 DTEND;TZID=America/New_York:20270103T020000
@@ -50,7 +50,7 @@ DESCRIPTION:Printed as 1:00 am.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-36-eve59f0eb-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:The Gospel with Father Matt
 DTSTART;TZID=America/New_York:20270106T083000
 DTEND;TZID=America/New_York:20270106T093000
@@ -63,7 +63,7 @@ DESCRIPTION:Bible study with Fr. Matt.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-36-eve08ff3f-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:CCD
 DTSTART;TZID=America/New_York:20270106T184500
 DTEND;TZID=America/New_York:20270106T194500
@@ -75,7 +75,7 @@ DESCRIPTION:Faith formation.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-36-fel567e7a-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Pints with a Priest
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -87,7 +87,7 @@ DESCRIPTION:Social with a priest.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-36-eve30ef14-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA Session 12
 DTSTART;TZID=America/New_York:20270110T010000
 DTEND;TZID=America/New_York:20270110T020000
@@ -99,7 +99,7 @@ DESCRIPTION:Printed as 1:00 am.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-36-fel3b50fa-20270113@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Ann Altar Rosary Society Meeting at St. Ann
 DTSTART;TZID=America/New_York:20270113T120000
 DTEND;TZID=America/New_York:20270113T130000
@@ -110,24 +110,12 @@ DESCRIPTION:Next meeting.\nEnd time not printed\, so it is set to 1 hour.
  Fremont%201-3.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-36-lit5aa15d-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Ann
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Ann Church\, St. Ann\, St. Ann\, Fremont\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Ann and St. Joseph family bulletin\, Dec 27\, 2026\, page
-  6. https://files.ecatholic.com/24777/documents/2026/12/Ann%20%20Joseph%
- 20Fremont%2012-27.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-36-ado4f753b-20270120@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Holy Hour and Confession at St. Ann
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T193000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270401T045959Z
 LOCATION:St. Ann\, St. Ann\, Fremont\, OH
 DESCRIPTION:Holy Hour and confessions.\nSource: St. Ann and St. Joseph fa
  mily bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/24777
@@ -136,11 +124,11 @@ DESCRIPTION:Holy Hour and confessions.\nSource: St. Ann and St. Joseph fa
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-36-litc17cfd-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Communion Service at St. Ann
 DTSTART;TZID=America/New_York:20270104T080000
 DTEND;TZID=America/New_York:20270104T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:St. Ann\, St. Ann\, Fremont\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
  nn and St. Joseph family bulletin\, Jan 3\, 2027. https://files.ecatholi

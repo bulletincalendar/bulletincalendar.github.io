@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-4-lit89ecb7-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Our Lady of the Valley
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Our Lady of the Valley\, 330 W Vine St\, Cincinnati\, OH 45215
-DESCRIPTION:Holy day Mass\, English.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: Queen of Apostles family bulletin\, Dec 27\, 2026\,
-  page 6. https://bulletins.discovermass.com/download.php?bulletin=fk4FJN
- qarI3sbeZHDBMeQnPAhLVJNLaEHsqrUHohfzhTDRBzUTP2rmLYx1KunqY%2FB6PdWZXVBcau
- nBngIjKamN0yr%2Bv5CEDRLTM3gQygAuc%3D\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-4-eve4f6731-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Epiphany Home Blessing Materials
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -53,7 +39,7 @@ DESCRIPTION:Materials available at Masses\; take home to bless homes.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-dea0afc2e-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Meatloaf Drop-Off at Our Lady of the Valley
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -67,7 +53,7 @@ DESCRIPTION:Drop off frozen meatloaves before Masses\, Jan 9/10.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-fel50fd58-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA Luncheon
 DTSTART;TZID=America/New_York:20270110T121500
 DTEND;TZID=America/New_York:20270110T124500
@@ -80,7 +66,7 @@ DESCRIPTION:OCIA reconvenes\; light luncheon most Sundays.\nSource: Queen
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-eve354cbd-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Family Faith Formation
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -93,7 +79,7 @@ DESCRIPTION:Reconvenes January 10\, 2027.\nNo time printed.\nSource: Quee
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-deab50bc5-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Return Keep Christ in Christmas Signs
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -106,11 +92,11 @@ DESCRIPTION:Return signs to church by this Sunday.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-con4a5259-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of the Valley
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Our Lady of the Valley\, 330 W Vine St\, Cincinnati\, OH 45215
 DESCRIPTION:Saturday confessions.\nSource: Queen of Apostles family bulle
  tin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -120,11 +106,11 @@ DESCRIPTION:Saturday confessions.\nSource: Queen of Apostles family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-ado1bf0f8-20270120@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Our Lady of the Valley
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T193000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270401T045959Z
 LOCATION:Our Lady of the Valley\, 330 W Vine St\, Cincinnati\, OH 45215
 DESCRIPTION:Third Wednesday of the month.\nSource: Queen of Apostles fami
  ly bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com

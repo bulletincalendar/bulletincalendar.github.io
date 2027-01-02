@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-8-lit3a25be-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year's Day Mass at St. Anthony
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Anthony family bulletin\, Dec 27\, 2026\, page 2. https:/
- /st-anthonyfwv.org/download/december-27-2026/?wpdmdl=1118&refresh=6b334a
- 5b0aa4a1798523483\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-8-eve9a8656-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA Meeting at St. Anthony
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -49,7 +37,7 @@ DESCRIPTION:Next OCIA meeting for 2027.\nNo time printed.\nSource: St. An
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-felbc1062-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mardi Gras Festival at St. Anthony
 DTSTART;TZID=America/New_York:20270206T173000
 DTEND;TZID=America/New_York:20270206T200000
@@ -62,11 +50,11 @@ DESCRIPTION:Tickets $35 adult\, $10 children\; available Jan 3.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-con995227-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Anthony
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
 DESCRIPTION:Or by appointment.\nSource: St. Anthony family bulletin\, Dec
   27\, 2026\, page 2. https://st-anthonyfwv.org/download/december-27-2026
@@ -75,11 +63,11 @@ DESCRIPTION:Or by appointment.\nSource: St. Anthony family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-coneef12b-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Anthony
 DTSTART;TZID=America/New_York:20270106T080000
 DTEND;TZID=America/New_York:20270106T083000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
 DESCRIPTION:Source: St. Anthony family bulletin\, Dec 27\, 2026\, page 2.
   https://st-anthonyfwv.org/download/december-27-2026/?wpdmdl=1118&refres
@@ -87,11 +75,11 @@ DESCRIPTION:Source: St. Anthony family bulletin\, Dec 27\, 2026\, page 2.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-ado7ceb96-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Anthony
 DTSTART;TZID=America/New_York:20270105T173000
 DTEND;TZID=America/New_York:20270105T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
 DESCRIPTION:Source: St. Anthony family bulletin\, Dec 27\, 2026\, page 2.
   https://st-anthonyfwv.org/download/december-27-2026/?wpdmdl=1118&refres
@@ -99,11 +87,11 @@ DESCRIPTION:Source: St. Anthony family bulletin\, Dec 27\, 2026\, page 2.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-adof109ff-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Anthony
 DTSTART;TZID=America/New_York:20270106T080000
 DTEND;TZID=America/New_York:20270106T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
 DESCRIPTION:Sign-up sheets in church entry.\nSource: St. Anthony family b
  ulletin\, Dec 27\, 2026\, page 2. https://st-anthonyfwv.org/download/dec
@@ -111,12 +99,12 @@ DESCRIPTION:Sign-up sheets in church entry.\nSource: St. Anthony family b
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-8-lit47036d-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:WHC-8-lit47036d-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Divine Mercy Devotion at St. Anthony
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270330
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331
 LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
 DESCRIPTION:After 7:30am Mass.\nNo time printed.\nSource: St. Anthony fam
  ily bulletin\, Dec 27\, 2026\, page 2. https://st-anthonyfwv.org/downloa
@@ -124,12 +112,12 @@ DESCRIPTION:After 7:30am Mass.\nNo time printed.\nSource: St. Anthony fam
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-8-litd41aa2-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:WHC-8-litd41aa2-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Anointing Service at St. Anthony
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331
 LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
 DESCRIPTION:First Friday\, after 7:30am Mass.\nNo time printed.\nSource: 
  St. Anthony family bulletin\, Dec 27\, 2026\, page 2. https://st-anthony
@@ -138,11 +126,11 @@ DESCRIPTION:First Friday\, after 7:30am Mass.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-felb40cdc-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Holy Name Meeting at St. Anthony
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270331
 LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
 DESCRIPTION:After 8am Mass.\nNo time printed.\nSource: St. Anthony family
   bulletin\, Dec 27\, 2026\, page 2. https://st-anthonyfwv.org/download/d
@@ -151,11 +139,11 @@ DESCRIPTION:After 8am Mass.\nNo time printed.\nSource: St. Anthony family
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-8-fel2f7219-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Altar & Rosary Society Meeting at St. Anthony
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270331
 LOCATION:St. Anthony\, St. Anthony\, Follansbee\, WV
 DESCRIPTION:After 8am Mass\; all women welcome.\nNo time printed.\nSource
  : St. Anthony family bulletin\, Dec 27\, 2026\, page 2. https://st-antho

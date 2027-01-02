@@ -24,24 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:EVV-45-litc9664b-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Our Lady of Hope
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Our Lady of Hope\, Our Lady of Hope\, Washington\, IN
-DESCRIPTION:Intention: Al Hoevel (deceased).\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Our Lady of Hope family bulletin\, Dec 27\,
-  2026\, page 6. https://container.parishesonline.com/bulletins/01/1044/2
- 0261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-45-cona81785-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of Hope
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Our Lady of Hope\, Our Lady of Hope\, Washington\, IN
 DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 27\, 2026\, pa
  ge 1. https://container.parishesonline.com/bulletins/01/1044/20261227B.p
@@ -49,23 +37,23 @@ DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 27\, 2026\, pa
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-45-con0d21e6-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of Hope
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Our Lady of Hope\, Our Lady of Hope\, Washington\, IN
 DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 27\, 2026\, pa
  ge 1. https://container.parishesonline.com/bulletins/01/1044/20261227B.p
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-45-ado3253ae-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:EVV-45-ado3253ae-20270102@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Perpetual Adoration at Our Lady of Hope
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T160000
-RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T160000
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270401T045959Z
 LOCATION:Immaculate Heart of Mary Perpetual Adoration Chapel\, Our Lady o
  f Hope\, Our Lady of Hope\, Washington\, IN
 DESCRIPTION:Chapel unlocked daily\; sign up at ccwash.org.\nSource: Our L

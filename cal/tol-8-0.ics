@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-8-lita4fdd8-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year's Day Mass at Gesu
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Gesu\, Gesu\, Toledo\, OH
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Gesu and St. Pius X family bulletin\, Dec 20\, 2026\, p
- age 4. https://bulletins.discovermass.com/download.php?bulletin=uj7v4KwD
- hsGZjkJA547pqHEiV8gNlpULkLRLnHHJRtTF2OMz3EplKUQIrUDKBPd%2BSmlBBMqchRW3py
- M6EfIWS5jRdDw5LRWFJ7MAxLCC4G8%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-8-ado4b5af4-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Second Friday Eucharistic Adoration at Gesu
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -52,11 +38,11 @@ DESCRIPTION:Second Friday adoration.\nNo time printed.\nSource: Gesu and
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-8-con2e03d2-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Gesu
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Gesu\, Gesu\, Toledo\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Gesu and St. Pius X family bulletin\, Dec 20\

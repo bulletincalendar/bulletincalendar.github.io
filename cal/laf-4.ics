@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-4-lit299386-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Holy Family
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Holy Family\, Holy Family\, Gas City\, IN
-DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, 
- page 1. https://files.ecatholic.com/17806/bulletins/20261227.pdf\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-4-con16d106-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T163000
@@ -48,7 +36,7 @@ DESCRIPTION:Penance before Epiphany weekend.\nSource: Holy Family family
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-4-con93093c-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T084500
@@ -60,7 +48,7 @@ DESCRIPTION:Epiphany of the Lord.\nSource: Holy Family family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-4-eve3ba26f-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Rosary at Holy Family
 DTSTART;TZID=America/New_York:20270103T160000
 DTEND;TZID=America/New_York:20270103T170000

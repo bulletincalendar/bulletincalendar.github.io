@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-70-lita737c3-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Our Lady of Lourdes
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Church\, Our Lady of Lourdes\, Our Lady of Lourdes\, Indianapoli
- s\, IN
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Our Lady of Lourdes family bulletin\, Dec 27\, 2026\
- , page 5. https://container.parishesonline.com/bulletins/01/1050/2026122
- 7B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-70-eve2d53fa-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA: Introduction to the Sacraments at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T203000
@@ -51,7 +38,7 @@ DESCRIPTION:Break Dec 22 and 29.\nSource: Our Lady of Lourdes family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-70-felaa8d29-20270114@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Socialaires Lunch
 DTSTART;TZID=America/New_York:20270114T114500
 DTEND;TZID=America/New_York:20270114T124500
@@ -64,7 +51,7 @@ DESCRIPTION:Call Diane Beasley before Jan 11 for reservations.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-70-evec378d9-20270219@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Worldwide Marriage Encounter Weekend
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -76,11 +63,11 @@ DESCRIPTION:Feb 19-21\; apply early\, weekends fill quickly.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-70-con3c9e9e-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Church\, Our Lady of Lourdes\, Our Lady of Lourdes\, Indianapoli
  s\, IN
 DESCRIPTION:Saturday prior to Mass.\nEnd time not printed\, so it is set 

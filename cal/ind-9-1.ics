@@ -25,62 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-9-lit948f32-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass
-DTSTART;TZID=America/New_York:20270101T073000
-DTEND;TZID=America/New_York:20270101T083000
-LOCATION:ASP-St. Paul
-DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 6. https:
- //bulletins.discovermass.com/download.php?bulletin=GecqudVzlA9QcLHDVmpyE
- PADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3Zx
- fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-litaa3bd2-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Mary of the Immaculate Conceptio
- n
-DTSTART;TZID=America/New_York:20270101T073000
-DTEND;TZID=America/New_York:20270101T083000
-LOCATION:St. Mary of the Immaculate Conception\, St. Mary of the Immacula
- te Conception\, Aurora\, IN
-DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 6. https:
- //bulletins.discovermass.com/download.php?bulletin=GecqudVzlA9QcLHDVmpyE
- PADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3Zx
- fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-lita36f15-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass
-DTSTART;TZID=America/New_York:20270101T091500
-DTEND;TZID=America/New_York:20270101T101500
-LOCATION:ASP-St. John
-DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 6. https:
- //bulletins.discovermass.com/download.php?bulletin=GecqudVzlA9QcLHDVmpyE
- PADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3Zx
- fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-lit78835a-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:ASP-St. Joseph
-DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 6. https:
- //bulletins.discovermass.com/download.php?bulletin=GecqudVzlA9QcLHDVmpyE
- PADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3Zx
- fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-9-eve5280a6-20270114@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Fiat Classical Academy Christmas Concert & Art Show at St. Mary o
  f the Immaculate Conception
 DTSTART;TZID=America/New_York:20270114T190000
@@ -95,7 +41,7 @@ DESCRIPTION:Source: St. Lawrence family bulletin\, Dec 20\, 2026\, page 8
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:E6 Catholic Men's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -108,11 +54,11 @@ DESCRIPTION:Tickets at e6cmc.com\; promo code CHRISTMAS.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-eve39615b-20270125@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Community Prayer Day
 DTSTART;TZID=America/New_York:20270125T170000
 DTEND;TZID=America/New_York:20270125T180000
-RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270401T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:Aurora Churches Association\; colder months at City Hall.\nEn
  d time not printed\, so it is set to 1 hour.\nSource: St. Lawrence famil
@@ -123,11 +69,11 @@ DESCRIPTION:Aurora Churches Association\; colder months at City Hall.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-evec0e637-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Natural Family Planning Classes
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270401T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:Sympto-Thermal method\; $40 materials fee\; call or text to r
  eserve.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 9. 
@@ -137,12 +83,12 @@ DESCRIPTION:Sympto-Thermal method\; $40 materials fee\; call or text to r
  o.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-9-con92a370-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:IND-9-con92a370-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Dearborn County Confession (12 Hours)
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T210000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270205T090000
+DTEND;TZID=America/New_York:20270205T210000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:At St. Martin church.\nSource: St. Lawrence family bulletin\,
   Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/download.ph
@@ -152,12 +98,12 @@ DESCRIPTION:At St. Martin church.\nSource: St. Lawrence family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-con2617d7-20270115@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Dearborn County Confession (12 Hours) at St. Mary of the Immacula
  te Conception
 DTSTART;TZID=America/New_York:20270115T090000
 DTEND;TZID=America/New_York:20270115T210000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270401T045959Z
 LOCATION:St. Mary of the Immaculate Conception\, St. Mary of the Immacula
  te Conception\, Aurora\, IN
 DESCRIPTION:At St. Mary's\, Aurora.\nSource: St. Lawrence family bulletin
@@ -168,11 +114,11 @@ DESCRIPTION:At St. Mary's\, Aurora.\nSource: St. Lawrence family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-con10f90d-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary of the Immaculate Conception
 DTSTART;TZID=America/New_York:20270103T070000
 DTEND;TZID=America/New_York:20270103T073000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Mary\, St. Mary of the Immaculate Conception\, St. Mary of t
  he Immaculate Conception\, Aurora\, IN
 DESCRIPTION:30 minutes before Mass.\nEnd time not printed\, so it is set 
@@ -184,11 +130,11 @@ DESCRIPTION:30 minutes before Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-con44e66e-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary of the Immaculate Conception
 DTSTART;TZID=America/New_York:20270107T081500
 DTEND;TZID=America/New_York:20270107T084500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St. Mary\, St. Mary of the Immaculate Conception\, St. Mary of t
  he Immaculate Conception\, Aurora\, IN
 DESCRIPTION:30 minutes before Mass.\nEnd time not printed\, so it is set 

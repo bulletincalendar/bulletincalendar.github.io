@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-78-you9bdc97-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:No Sunday School at St. Michael
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -36,32 +36,8 @@ DESCRIPTION:No Sunday School Dec 27 or Jan 3.\nNo time printed.\nSource:
  tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-78-lit61d8e1-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass at St. Michael
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Michael\, St. Michael\, Kalida\, OH
-DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 1. htt
- ps://www.stmichaelskalida.org/s/BULLETINDECEMBER272026.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-78-lit79e62e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Chaplet of Divine Mercy at St. Michael
-DTSTART;TZID=America/New_York:20270101T150000
-DTEND;TZID=America/New_York:20270101T160000
-LOCATION:Church\, St. Michael\, St. Michael\, Kalida\, OH
-DESCRIPTION:Solemnity of Mary day.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 2.
-  https://www.stmichaelskalida.org/s/BULLETINDECEMBER272026.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-78-fel4dc7c4-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Christmas Open House at St. Michael
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -73,7 +49,7 @@ DESCRIPTION:After 8:00 and 11:00 a.m. Masses.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-78-eveabc8f0-20270216@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Live Jesus/Small Group Mentor Formation at St. Michael
 DTSTART;TZID=America/New_York:20270216T190000
 DTEND;TZID=America/New_York:20270216T210000
@@ -85,7 +61,7 @@ DESCRIPTION:First of five Tuesdays\, Feb 16 to Mar 16.\nSource: St. Micha
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-78-youd4569f-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:High School Small Groups Kickoff at St. Michael
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -97,7 +73,7 @@ DESCRIPTION:Parents stay for talk\; then every other Wednesday.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-78-fel77be62-20270122@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Holy Name Party at St. Michael
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -109,7 +85,7 @@ DESCRIPTION:After 5:30 p.m. Mass\; more info to come.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-78-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Men's Welcome Retreat
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -121,11 +97,11 @@ DESCRIPTION:Men 18 and older\; runs through Jan 31.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-78-youba0348-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Junior High CCD Crossing Guard at St. Michael
 DTSTART;TZID=America/New_York:20270105T075000
 DTEND;TZID=America/New_York:20270105T083500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Highway Intersection\, St. Michael\, St. Michael\, Kalida\, OH
 DESCRIPTION:Volunteers needed\; contact Jess Recker.\nSource: St. Michael
   family bulletin\, Dec 27\, 2026\, page 2. https://www.stmichaelskalida.

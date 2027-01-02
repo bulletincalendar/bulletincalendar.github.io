@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-22-dea558a31-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Deadline for Jan 10 Bulletin at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T121500
@@ -37,7 +37,7 @@ DESCRIPTION:Articles due by noon.\nSource: Our Lady of Lourdes family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-22-fel691006-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Men's Club at Our Lady of Lourdes
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -49,7 +49,7 @@ DESCRIPTION:No time printed.\nSource: Our Lady of Lourdes family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-22-eve3d9ee2-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Hospitality Kitchen at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270106T090000
 DTEND;TZID=America/New_York:20270106T110000
@@ -61,7 +61,7 @@ DESCRIPTION:Source: Our Lady of Lourdes family bulletin\, Jan 3\, 2027\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-22-fel3a3164-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:55 & Over Luncheon
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T130000
@@ -73,7 +73,7 @@ DESCRIPTION:Call Rita Zeller 419-344-7128.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-22-eveab4f03-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Choir at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -86,7 +86,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-22-eve4ef1ad-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Vincent de Paul Society Charity Donation at Our Lady of Lourd
  es
 DTSTART;VALUE=DATE:20270109
@@ -99,7 +99,7 @@ DESCRIPTION:After Mass.\nNo time printed.\nSource: Our Lady of Lourdes fa
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-22-eve8cfc8d-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Vincent de Paul Society Charity Donation at Our Lady of Lourd
  es
 DTSTART;VALUE=DATE:20270110
@@ -112,7 +112,7 @@ DESCRIPTION:After Masses.\nNo time printed.\nSource: Our Lady of Lourdes
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-22-you8af4f8-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:8Th Grade Confirmation Class at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270110T113000
 DTEND;TZID=America/New_York:20270110T123000
@@ -125,23 +125,23 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-22-con115e29-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Toledo\, OH
 DESCRIPTION:or by appointment.\nSource: Our Lady of Lourdes family bullet
  in\, Jan 3\, 2027\, page 1. https://container.parishesonline.com/bulleti
  ns/15/0545/20270103B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-22-ado96a9d4-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:TOL-22-ado96a9d4-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Our Lady of Lourdes
-DTSTART;TZID=America/New_York:20270101T084500
-DTEND;TZID=America/New_York:20270101T094500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T084500
+DTEND;TZID=America/New_York:20270108T094500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Toledo\, OH
 DESCRIPTION:Source: Our Lady of Lourdes family bulletin\, Jan 3\, 2027\, 
  page 4. https://container.parishesonline.com/bulletins/15/0545/20270103B
@@ -149,7 +149,7 @@ DESCRIPTION:Source: Our Lady of Lourdes family bulletin\, Jan 3\, 2027\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-22-eve425224-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:"I Am the Bread of Life" Bible Study at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T193000

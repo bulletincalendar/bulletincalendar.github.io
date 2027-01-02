@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-57-evea66700-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Formation Meeting
-DTSTART;TZID=America/New_York:20270101T151500
-DTEND;TZID=America/New_York:20270101T161500
-LOCATION:St. Peter the Apostle Family of Parishes
-DESCRIPTION:Title partly unreadable in scan\; verify.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Peter the Apostle family bulle
- tin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/bulle
- tins/01/0956/20261227B.pdf\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-57-youd13fb4-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Religious Education
 DTSTART;TZID=America/New_York:20270103T101500
 DTEND;TZID=America/New_York:20270103T111500
@@ -50,7 +37,7 @@ DESCRIPTION:Sunday religious education\, all rooms.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-57-fele95117-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Annual Men's Day of Reflection at St. Peter the Apostle
 DTSTART;TZID=America/New_York:20270206T090000
 DTEND;TZID=America/New_York:20270206T120000
@@ -63,11 +50,11 @@ DESCRIPTION:Guest Fr. Chuck Walker\; coffee at 8:15 am.\nSource: St. Pete
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-57-con56f37c-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Peter the Apostle
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Peter the Apostle\, St. Peter the Apostle\, Louisville\, KY
 DESCRIPTION:Regular Saturday confession.\nSource: St. Peter the Apostle f
  amily bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonlin
@@ -76,11 +63,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Peter the Apostle f
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-57-ado512ea2-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Peter the Apostle
 DTSTART;TZID=America/New_York:20270104T130000
 DTEND;TZID=America/New_York:20270104T140000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:Our Lady's Chapel\, St. Peter the Apostle\, St. Peter the Apostl
  e\, Louisville\, KY
 DESCRIPTION:Regular Monday adoration.\nSource: St. Peter the Apostle fami
@@ -89,12 +76,12 @@ DESCRIPTION:Regular Monday adoration.\nSource: St. Peter the Apostle fami
  e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-57-conee8ef5-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:LOU-57-conee8ef5-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Peter the Apostle
-DTSTART;TZID=America/New_York:20270101T150000
-DTEND;TZID=America/New_York:20270101T170000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270205T150000
+DTEND;TZID=America/New_York:20270205T170000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 LOCATION:Our Lady's Chapel\, St. Peter the Apostle\, St. Peter the Apostl
  e\, Louisville\, KY
 DESCRIPTION:First Friday confession\, with adoration and benediction.\nSo
@@ -103,12 +90,12 @@ DESCRIPTION:First Friday confession\, with adoration and benediction.\nSo
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-57-ado29f390-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:LOU-57-ado29f390-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration and Benediction at St. Peter the Apostle
-DTSTART;TZID=America/New_York:20270101T150000
-DTEND;TZID=America/New_York:20270101T170000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270205T150000
+DTEND;TZID=America/New_York:20270205T170000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 LOCATION:Our Lady's Chapel\, St. Peter the Apostle\, St. Peter the Apostl
  e\, Louisville\, KY
 DESCRIPTION:First Friday\; confession and benediction included.\nSource: 
@@ -118,11 +105,11 @@ DESCRIPTION:First Friday\; confession and benediction included.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-57-ado03a85d-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Peter the Apostle
 DTSTART;TZID=America/New_York:20270108T150000
 DTEND;TZID=America/New_York:20270108T170000
-RRULE:FREQ=MONTHLY;BYDAY=2FR,3FR,4FR;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2FR,3FR,4FR;UNTIL=20270401T045959Z
 LOCATION:Our Lady's Chapel\, St. Peter the Apostle\, St. Peter the Apostl
  e\, Louisville\, KY
 DESCRIPTION:Other Fridays (English).\nSource: St. Peter the Apostle famil
@@ -131,12 +118,12 @@ DESCRIPTION:Other Fridays (English).\nSource: St. Peter the Apostle famil
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-57-adof3cd58-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:LOU-57-adof3cd58-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration (Spanish) at St. Peter the Apostle
-DTSTART;TZID=America/New_York:20270101T190000
-DTEND;TZID=America/New_York:20270101T200000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T200000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:Our Lady's Chapel\, St. Peter the Apostle\, St. Peter the Apostl
  e\, Louisville\, KY
 DESCRIPTION:Spanish adoration\, Viernes.\nSource: St. Peter the Apostle f
@@ -146,11 +133,11 @@ DESCRIPTION:Spanish adoration\, Viernes.\nSource: St. Peter the Apostle f
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-57-dea45194b-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bulletin Deadline at St. Peter the Apostle
 DTSTART;TZID=America/New_York:20270104T100000
 DTEND;TZID=America/New_York:20270104T101500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:St. Peter the Apostle\, St. Peter the Apostle\, Louisville\, KY
 DESCRIPTION:Email abadillo@saintpeterapostle.org.\nSource: St. Peter the 
  Apostle family bulletin\, Dec 27\, 2026\, page 1. https://container.pari

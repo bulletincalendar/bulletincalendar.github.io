@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-29-eveb756f8-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:School of Religion
 DTSTART;TZID=America/New_York:20270103T101500
 DTEND;TZID=America/New_York:20270103T111500
@@ -36,24 +36,12 @@ DESCRIPTION:Class session.\nSource: Holy Rosary family bulletin\, Jan 3\,
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-29-litbc3561-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Holy Rosary
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:H.R. Church\, Holy Rosary\, Holy Rosary\, Buckhannon\, WV
-DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Holy Rosary family bulletin\, Dec 27\, 2026\, page 2
- . https://holyrosarywv.org/download/december-27/?wpdmdl=13387&refresh=6b
- 2dc381a78a41798161281\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-29-ado365f37-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Holy Rosary
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Holy Rosary\, Holy Rosary\, Buckhannon\, WV
 DESCRIPTION:Prayers for our benefactors.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: Holy Rosary family bulletin\, Jan 3\, 2027\, pa
@@ -62,11 +50,11 @@ DESCRIPTION:Prayers for our benefactors.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-29-fel289ae7-20270115@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Parents Night Out
 DTSTART;TZID=America/New_York:20270115T173000
 DTEND;TZID=America/New_York:20270115T183000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270401T045959Z
 LOCATION:The Daily Grind
 DESCRIPTION:Kids drop-off 5:15 pm at Parish Center\; pickup by 7:15 pm. N
  ext Jan 15.\nEnd time not printed\, so it is set to 1 hour.\nSource: Hol

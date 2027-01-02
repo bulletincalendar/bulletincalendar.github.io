@@ -24,49 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-13-litd2763e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
-SUMMARY:Mary\, Mother of God Mass at St. Cecilia
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Cecilia\, St. Cecilia\, Independence\, KY
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 27\, 2026\, page 2
- . https://bulletins.discovermass.com/download.php?bulletin=WfmH3pqkyaA7e
- Edo1XMWWkZYnCOYP7UNTI6ARiIKMZh3Ce2m3WAR6mpNzVnsq%2Bl%2FAbf4y9Jzk9S4f7SwA
- fUdvL5uOAn%2FlpycH3DyAw3mk5Q%3D\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-13-lit29a1e6-20270101@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
-SUMMARY:Mary\, Mother of God Mass at St. Cecilia
-DTSTART;TZID=America/New_York:20270101T190000
-DTEND;TZID=America/New_York:20270101T200000
-LOCATION:St. Cecilia\, St. Cecilia\, Independence\, KY
-DESCRIPTION:Holy Day of Obligation\; no New Year's Eve Vigil.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: St. Cecilia family bulleti
- n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
- php?bulletin=WfmH3pqkyaA7eEdo1XMWWkZYnCOYP7UNTI6ARiIKMZh3Ce2m3WAR6mpNzVn
- sq%2Bl%2FAbf4y9Jzk9S4f7SwAfUdvL5uOAn%2FlpycH3DyAw3mk5Q%3D\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-13-eve9cf2ba-20270101@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
-SUMMARY:New Year's Day Raffle at St. Cecilia
-DTSTART;TZID=America/New_York:20270101T130000
-DTEND;TZID=America/New_York:20270101T140000
-LOCATION:St. Cecilia\, St. Cecilia\, Independence\, KY
-DESCRIPTION:Good luck.\nEnd time not printed\, so it is set to 1 hour.\nS
- ource: St. Cecilia family bulletin\, Dec 27\, 2026\, page 2. https://bul
- letins.discovermass.com/download.php?bulletin=WfmH3pqkyaA7eEdo1XMWWkZYnC
- OYP7UNTI6ARiIKMZh3Ce2m3WAR6mpNzVnsq%2Bl%2FAbf4y9Jzk9S4f7SwAfUdvL5uOAn%2F
- lpycH3DyAw3mk5Q%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-13-you39aa68-20270110@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Sacramental Prep\, 2Nd and 8Th Grades at St. Cecilia
 DTSTART;TZID=America/New_York:20270110T094500
 DTEND;TZID=America/New_York:20270110T104500
@@ -79,7 +38,7 @@ DESCRIPTION:Parent or guardian must attend\; siblings welcome.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-13-deacdb018-20270115@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Sweetheart Dance Tickets on Sale at St. Cecilia
 DTSTART;TZID=America/New_York:20270115T073000
 DTEND;TZID=America/New_York:20270115T074500
@@ -92,7 +51,7 @@ DESCRIPTION:Dance tickets $65\; event March 13.\nSource: St. Cecilia fami
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-13-evedb077a-20270123@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Night at the Races at St. Cecilia
 DTSTART;TZID=America/New_York:20270123T180000
 DTEND;TZID=America/New_York:20270123T190000
@@ -106,7 +65,7 @@ DESCRIPTION:Hosted by Holy Name Society\; 21 and older only.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-13-evec6645a-20270129@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Trivia Night at St. Cecilia
 DTSTART;TZID=America/New_York:20270129T183000
 DTEND;TZID=America/New_York:20270129T193000
@@ -120,11 +79,11 @@ DESCRIPTION:Doors open 6:30 pm\; general knowledge and fun facts.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-13-cona4449d-20270102@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Cecilia
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Cecilia\, St. Cecilia\, Independence\, KY
 DESCRIPTION:Regular Saturday confession.\nSource: St. Cecilia family bull
  etin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downlo
@@ -134,11 +93,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Cecilia family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-13-con18bd0b-20270103@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Cecilia
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Cecilia\, St. Cecilia\, Independence\, KY
 DESCRIPTION:30 minutes before 8:30 am Mass.\nSource: St. Cecilia family b
  ulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/dow
@@ -148,11 +107,11 @@ DESCRIPTION:30 minutes before 8:30 am Mass.\nSource: St. Cecilia family b
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-13-conbd3b41-20270103@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Cecilia
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Cecilia\, St. Cecilia\, Independence\, KY
 DESCRIPTION:30 minutes before 11:00 am Mass.\nSource: St. Cecilia family 
  bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/do
@@ -162,11 +121,11 @@ DESCRIPTION:30 minutes before 11:00 am Mass.\nSource: St. Cecilia family
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-13-con67cd4d-20270105@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Cecilia
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Cecilia\, St. Cecilia\, Independence\, KY
 DESCRIPTION:Regular Tuesday confession.\nSource: St. Cecilia family bulle
  tin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downloa
@@ -176,11 +135,11 @@ DESCRIPTION:Regular Tuesday confession.\nSource: St. Cecilia family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-13-ado108b92-20270107@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Cecilia
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331
 EXDATE;VALUE=DATE:20261228
 EXDATE;VALUE=DATE:20261229
 EXDATE;VALUE=DATE:20261230
@@ -195,11 +154,11 @@ DESCRIPTION:After daily Mass until Benediction\; closed Dec 28-31.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-13-eve63b582-20270105@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Holy Face Devotion at St. Cecilia
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T184500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Cecilia\, St. Cecilia\, Independence\, KY
 DESCRIPTION:Weekly prayer for Church leaders and country.\nSource: St. Ce
  cilia family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discov
@@ -209,11 +168,11 @@ DESCRIPTION:Weekly prayer for Church leaders and country.\nSource: St. Ce
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-13-lit624156-20270112@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Healing Service at St. Cecilia
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270401T045959Z
 LOCATION:St. Cecilia\, St. Cecilia\, Independence\, KY
 DESCRIPTION:Second Tuesday of each month.\nEnd time not printed\, so it i
  s set to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 27\, 2026\, 
@@ -224,11 +183,11 @@ DESCRIPTION:Second Tuesday of each month.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-13-eveab197b-20270111@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Family Faith Formation at St. Cecilia
 DTSTART;TZID=America/New_York:20270111T174500
 DTEND;TZID=America/New_York:20270111T184500
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270401T045959Z
 LOCATION:Undercroft\, St. Cecilia\, St. Cecilia\, Independence\, KY
 DESCRIPTION:Dinner first\; focus is The Mass.\nEnd time not printed\, so 
  it is set to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 27\, 202
@@ -239,11 +198,11 @@ DESCRIPTION:Dinner first\; focus is The Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-13-adob93f5c-20270105@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Holy Face Devotion at St. Cecilia
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T184500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20261229T180000
 LOCATION:St. Cecilia\, St. Cecilia\, Independence\, KY
 DESCRIPTION:Weekly prayer for Church leaders and country.\nSource: St. Ce

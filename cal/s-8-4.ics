@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-8-eve15f2aa-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Rosary at Holy Cross-Immaculata
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
@@ -39,7 +39,7 @@ DESCRIPTION:Follows Monday adoration.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-you06b656-20270122@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Young Adult Rave with DJ Oatmeal
 DTSTART;TZID=America/New_York:20270122T183000
 DTEND;TZID=America/New_York:20270122T193000
@@ -52,7 +52,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: River
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-eveac3ecc-20270210@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Newman's Humane Epistemology Lecture by Logan Paul Gage\, Ph.D.
 DTSTART;TZID=America/New_York:20270210T193000
 DTEND;TZID=America/New_York:20270210T203000
@@ -66,7 +66,7 @@ DESCRIPTION:Free and open to public\; Mount St. Mary's Seminary.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-eve6c95e0-20270213@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Coffee\, Donuts\, & Valentine's Day Service
 DTSTART;TZID=America/New_York:20270213T090000
 DTEND;TZID=America/New_York:20270213T100000
@@ -79,26 +79,12 @@ DESCRIPTION:Men's ministry event.\nEnd time not printed\, so it is set to
  efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-8-lit5d7687-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Holy Day Mass at Holy Cross-Immaculata
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T190000
-LOCATION:Holy Cross-Immaculata\, 30 Guido St\, Cincinnati\, OH 45202
-DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: Riverview Catholics family bulletin\, Dec
-  27\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bul
- letin=doQNUhIBwdEPKoOxnDnSASSAbt3q7%2BLtKP2e12rEqKxoNS3rWF%2FqYiMzCNw9B7
- W4JuXMGaxpkX%2F%2BznaTrMT7Q7P7lmR6cuaAOJ%2BDvwP%2FYbE%3D\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-8-ado27acc6-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Holy Cross-Immaculata
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:Holy Cross-Immaculata\, 30 Guido St\, Cincinnati\, OH 45202
 DESCRIPTION:Rosary follows at 7:00 PM.\nEnd time not printed\, so it is s
  et to 1 hour.\nSource: Riverview Catholics family bulletin\, Jan 3\, 202
@@ -109,11 +95,11 @@ DESCRIPTION:Rosary follows at 7:00 PM.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-confb7910-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Holy Cross-Immaculata
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:Holy Cross-Immaculata\, 30 Guido St\, Cincinnati\, OH 45202
 DESCRIPTION:Source: Riverview Catholics family bulletin\, Jan 3\, 2027\, 
  page 10. https://bulletins.discovermass.com/download.php?bulletin=ZYwjl0
@@ -123,11 +109,11 @@ DESCRIPTION:Source: Riverview Catholics family bulletin\, Jan 3\, 2027\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-dea1537c7-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bulletin Submissions Due
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:Riverview Catholics Family of Parishes
 DESCRIPTION:Due noon Monday before upcoming bulletin.\nSource: Riverview 
  Catholics family bulletin\, Jan 3\, 2027\, page 4. https://bulletins.dis

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-4-eve6f4a18-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Vitamin Drive for Haiti at St. Anthony of Padua
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -37,7 +37,7 @@ DESCRIPTION:Weekends Jan 9/10 and Jan 16/17\; financial donations.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-fel78f121-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Coffee Social at St. Anthony of Padua
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -50,7 +50,7 @@ DESCRIPTION:After 8am Mass\; all welcome.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-eve381cb0-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bingo Meeting at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
@@ -63,7 +63,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-eve5cdfd8-20270114@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Live Nativity Meeting at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20270114T180000
 DTEND;TZID=America/New_York:20270114T190000
@@ -76,7 +76,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-you3f1d62-20270116@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Family Day for Vocations
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T120000
@@ -89,7 +89,7 @@ DESCRIPTION:Families with children of all ages.\nSource: St. Anthony of P
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:2027 E6 Men's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -100,37 +100,12 @@ DESCRIPTION:Register at www.e6cmc.com.\nNo time printed.\nSource: St. Ant
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-4-lit7b7549-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Anthony of Padua
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T090000
-LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Morris\, IN
-DESCRIPTION:Holy Day of Obligation\; no 6:30am Friday Mass.\nEnd time not
-  printed\, so it is set to 1 hour.\nSource: St. Anthony of Padua family 
- bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/21855/bul
- letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-4-ado8eb121-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Adoration at St. Anthony of Padua
-DTSTART;TZID=America/New_York:20270101T070000
-DTEND;TZID=America/New_York:20270101T080000
-LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Morris\, IN
-DESCRIPTION:Before 8am Mass\; date from schedule layout.\nStart time work
- ed out from the Mass time printed.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Anthony of Padua family bulletin\, Dec 27\, 2026
- \, page 1. https://files.ecatholic.com/21855/bulletins/20261227.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-4-con818feb-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T173000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Morris\, IN
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Anthony of Padua family bulletin\, Jan 3\, 2027\, page 2. https://fil
@@ -139,11 +114,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-con0c3d66-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Morris\, IN
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Anthony of Padua family bulletin\, Jan 3\, 2027\, page 2. https://fil
@@ -152,11 +127,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-ado79b0b5-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Morris\, IN
 DESCRIPTION:Held with Saturday confession.\nEnd time not printed\, so it 
  is set to 1 hour.\nSource: St. Anthony of Padua family bulletin\, Jan 3\
@@ -165,11 +140,11 @@ DESCRIPTION:Held with Saturday confession.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-ado0efe5e-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20270103T070000
 DTEND;TZID=America/New_York:20270103T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Morris\, IN
 DESCRIPTION:Before 8am Mass.\nStart time worked out from the Mass time pr
  inted.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Anth

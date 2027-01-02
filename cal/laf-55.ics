@@ -25,39 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-55-con049a6d-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Confession at St. Thomas Aquinas Catholic Center at Purdue
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T112500
-LOCATION:Church\, St. Thomas Aquinas Catholic Center at Purdue\, St. Thom
- as Aquinas Catholic Center at Purdue\, West Lafayette\, IN
-DESCRIPTION:Before 11:30 holy day Mass.\nStart time worked out from the M
- ass time printed.\nSource: St. Thomas Aquinas Catholic Center at Purdue 
- family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass
- .com/download.php?bulletin=rbu7ImZFAkMbDmtU1k%2FuopTqBiH3ZKLlcsE2T7xSxgx
- ciMnQrJqKHuB%2FULc00znpT6gVVklRGdvd2mmvMdAEmSQRmXGUzdh86Riyfcjl2Mg%3D\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-55-lit497dad-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Thomas Aquinas Catholic Center a
- t Purdue
-DTSTART;TZID=America/New_York:20270101T113000
-DTEND;TZID=America/New_York:20270101T123000
-LOCATION:Church\, St. Thomas Aquinas Catholic Center at Purdue\, St. Thom
- as Aquinas Catholic Center at Purdue\, West Lafayette\, IN
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Thomas Aquinas Catholic Center at Purdue family bulletin\
- , Dec 20\, 2026\, page 5. https://bulletins.discovermass.com/download.ph
- p?bulletin=rbu7ImZFAkMbDmtU1k%2FuopTqBiH3ZKLlcsE2T7xSxgxciMnQrJqKHuB%2FU
- Lc00znpT6gVVklRGdvd2mmvMdAEmSQRmXGUzdh86Riyfcjl2Mg%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-55-lit28cb39-20270127@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Thomas Aquinas Vigil Mass at St. Thomas Aquinas Catholic Cent
  er at Purdue
 DTSTART;TZID=America/New_York:20270127T210000
@@ -73,7 +42,7 @@ DESCRIPTION:Feast vigil Mass celebrated by Fr. Peter Lewitzke.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-litdb26e4-20270128@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Thomas Aquinas Feast Mass at St. Thomas Aquinas Catholic Cent
  er at Purdue
 DTSTART;TZID=America/New_York:20270128T173000
@@ -89,12 +58,12 @@ DESCRIPTION:Feast Mass celebrated by Fr. Peter Lewitzke.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-dea9c12dd-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:ACE Food Pantry Donation Drop-Off at St. Thomas Aquinas Catholic 
  Center at Purdue
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270331
 LOCATION:Church\, St. Thomas Aquinas Catholic Center at Purdue\, St. Thom
  as Aquinas Catholic Center at Purdue\, West Lafayette\, IN
 DESCRIPTION:Drop off donations at church before first Monday.\nNo time pr

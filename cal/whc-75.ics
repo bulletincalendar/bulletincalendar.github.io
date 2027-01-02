@@ -24,24 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-75-litb726d2-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Stephen
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-LOCATION:St. Stephen\, St. Stephen\, Ona\, WV
-DESCRIPTION:Holy Day of Obligation\; time not printed.\nNo time printed.\
- nSource: St. Stephen family bulletin\, Dec 20\, 2026\, page 3. http://st
- stephens1.com/download/december-20-2026-bulletin/?wpdmdl=1099&refresh=6b
- 2557b2b0a871797609394\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-75-eveb358b7-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bible Study at St. Stephen
 DTSTART;TZID=America/New_York:20270106T100000
 DTEND;TZID=America/New_York:20270106T110000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Stephen\, St. Stephen\, Ona\, WV
 DESCRIPTION:After morning Mass\; contact Bobbi Carr.\nStart time worked o
  ut from the Mass time printed.\nEnd time not printed\, so it is set to 1

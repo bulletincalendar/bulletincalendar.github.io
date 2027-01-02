@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-6-eve4f6731-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Right to Life Meeting
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -37,7 +37,7 @@ DESCRIPTION:After the Sunday 8:30am Mass.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-eveabb753-20270121@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Finance Committee Meeting
 DTSTART;TZID=America/New_York:20270121T180000
 DTEND;TZID=America/New_York:20270121T190000
@@ -49,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-eve3f1a83-20270121@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Parish Council Meeting
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T200000
@@ -60,24 +60,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-6-lit0e1228-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year's Day Mass
-DTSTART;TZID=America/New_York:20270101T083000
-DTEND;TZID=America/New_York:20270101T093000
-LOCATION:St. Nicholas Church
-DESCRIPTION:Mary\, Mother of God Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 27\, 2
- 026\, page 1. https://files.ecatholic.com/14105/bulletins/20261227.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-6-con4b8070-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Milan\, IN
 DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo fami
  ly bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/14105/b
@@ -85,11 +73,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo fami
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-cond73ac4-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Milan\, IN
 DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo fami
  ly bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/14105/b
@@ -97,11 +85,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo fami
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado6c2de1-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270103T000000
 DTEND;TZID=America/New_York:20270103T010000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
 DESCRIPTION:Always open\; goal of 2 adorers per hour.\nEnd time not print
  ed\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bullet
@@ -110,11 +98,11 @@ DESCRIPTION:Always open\; goal of 2 adorers per hour.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado649be6-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270103T010000
 DTEND;TZID=America/New_York:20270103T020000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
 DESCRIPTION:Open hour\; contact Jennifer to sign up.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bulleti
@@ -123,11 +111,11 @@ DESCRIPTION:Open hour\; contact Jennifer to sign up.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-adof71ac2-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270104T080000
 DTEND;TZID=America/New_York:20270104T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
 DESCRIPTION:Open hour\; contact Jennifer to sign up.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bulleti
@@ -136,11 +124,11 @@ DESCRIPTION:Open hour\; contact Jennifer to sign up.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado27a7f0-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270104T140000
 DTEND;TZID=America/New_York:20270104T150000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
 DESCRIPTION:Open hour\; contact Jennifer to sign up.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bulleti
@@ -149,11 +137,11 @@ DESCRIPTION:Open hour\; contact Jennifer to sign up.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-adoc56181-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270102T010000
 DTEND;TZID=America/New_York:20270102T020000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
 DESCRIPTION:Open hour\; contact Jennifer to sign up.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bulleti
@@ -162,11 +150,11 @@ DESCRIPTION:Open hour\; contact Jennifer to sign up.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado3ce987-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270109T170000
 DTEND;TZID=America/New_York:20270109T190000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,5SA;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA,5SA;UNTIL=20270401T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
 DESCRIPTION:Extended hours on 2nd and 5th Saturdays.\nSource: St. Charles
   Borromeo family bulletin\, Jan 3\, 2027\, page 2. https://files.ecathol

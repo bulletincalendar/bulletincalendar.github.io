@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-6-eve19c878-20270106@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Program & Lunch
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T140000
@@ -38,7 +38,7 @@ DESCRIPTION:Sponsored by Brookhaven\; reservations required.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -52,7 +52,7 @@ DESCRIPTION:Free\; register via Flocknote or St. Paul office.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve642b6a-20270107@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA at St. Joseph
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -65,7 +65,7 @@ DESCRIPTION:OCIA session.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-felbc560f-20270110@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Come Brunch with Us! at St. Joseph
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -77,25 +77,12 @@ DESCRIPTION:After 10:30 AM Mass.\nNo time printed.\nSource: Downtown Dayt
  fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-lit7f74b7-20270101@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
-SUMMARY:Mary\, Mother of God Mass at St. Joseph
-DTSTART;TZID=America/New_York:20270101T120000
-DTEND;TZID=America/New_York:20270101T130000
-LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Downtown Dayton Bulletin\, Dec 27\, page 1. https://
- bulletins.discovermass.com/download.php?bulletin=tEr09KbnzV0wOzuadnrVLnG
- apaddAGD6DRca0wNgIrHZ1qKC7hh6ax8Znt0KIR7yjTjRzi6XRGsL%2B78a4lx4OuoKtVE%2
- FUIqICfXb9fB9Aq4%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-6-con62a1d6-20270104@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270104T113000
 DTEND;TZID=America/New_York:20270104T115000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20261224T113000
 EXDATE;TZID=America/New_York:20261225T113000
 EXDATE;TZID=America/New_York:20261231T113000
@@ -109,11 +96,11 @@ DESCRIPTION:Weekday confession.\nSource: Downtown Dayton Bulletin\, Jan 3
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-conb759a4-20270102@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270102T113000
 DTEND;TZID=America/New_York:20270102T115000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
 DESCRIPTION:Saturday confession.\nSource: Downtown Dayton Bulletin\, Jan 
  3\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F
@@ -123,11 +110,11 @@ DESCRIPTION:Saturday confession.\nSource: Downtown Dayton Bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-conb2d9dc-20270102@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T162000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
 DESCRIPTION:Saturday confession.\nSource: Downtown Dayton Bulletin\, Jan 
  3\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2F

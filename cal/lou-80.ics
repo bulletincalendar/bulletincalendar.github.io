@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-80-evee83c0c-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knights Film "the Last Rodeo" at St. Christopher
 DTSTART;TZID=America/New_York:20270109T173000
 DTEND;TZID=America/New_York:20270109T183000
@@ -37,7 +37,7 @@ DESCRIPTION:Free\; PG\, ages 10+ recommended.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-eve76c836-20270116@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Opportunities for Life Collection at St. Christopher
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -48,36 +48,24 @@ DESCRIPTION:Weekend collection Jan 16-17.\nNo time printed.\nSource: St.
  fore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-80-litb263ab-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Christopher
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:St. Christopher\, St. Christopher\, Radcliff\, KY
-DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Christopher family bulletin\, Dec 27\, 2026\, page 3. htt
- ps://files.ecatholic.com/14471/bulletins/20261227.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-80-con0dcfc5-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Christopher
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Christopher\, St. Christopher\, Radcliff\, KY
 DESCRIPTION:Regular Sunday confessions.\nSource: St. Christopher family b
  ulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/14471/bulle
  tins/20270103.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-80-con62b6a8-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:LOU-80-con62b6a8-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Christopher
-DTSTART;TZID=America/New_York:20270101T093000
-DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,TH,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T093000
+DTEND;TZID=America/New_York:20270104T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,TH,FR;UNTIL=20270401T045959Z
 LOCATION:St. Christopher\, St. Christopher\, Radcliff\, KY
 DESCRIPTION:After Mass.\nStart time worked out from the Mass time printed
  .\nSource: St. Christopher family bulletin\, Jan 3\, 2027\, page 3. http
@@ -86,11 +74,11 @@ DESCRIPTION:After Mass.\nStart time worked out from the Mass time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-con51342f-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Christopher
 DTSTART;TZID=America/New_York:20270106T164500
 DTEND;TZID=America/New_York:20270106T174500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Christopher\, St. Christopher\, Radcliff\, KY
 DESCRIPTION:Regular Wednesday confessions.\nSource: St. Christopher famil
  y bulletin\, Jan 3\, 2027\, page 3. https://files.ecatholic.com/14471/bu
@@ -98,11 +86,11 @@ DESCRIPTION:Regular Wednesday confessions.\nSource: St. Christopher famil
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-con19f4bf-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Christopher
 DTSTART;TZID=America/New_York:20270102T144500
 DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Christopher\, St. Christopher\, Radcliff\, KY
 DESCRIPTION:Or by appointment.\nSource: St. Christopher family bulletin\,
   Jan 3\, 2027\, page 3. https://files.ecatholic.com/14471/bulletins/2027
@@ -110,11 +98,11 @@ DESCRIPTION:Or by appointment.\nSource: St. Christopher family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-ado291388-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Christopher
 DTSTART;TZID=America/New_York:20270106T090000
 DTEND;TZID=America/New_York:20270106T174500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Christopher\, St. Christopher\, Radcliff\, KY
 DESCRIPTION:Two adorers per hour\; Holy Hour at 5 pm.\nSource: St. Christ
  opher family bulletin\, Jan 3\, 2027\, page 2. https://files.ecatholic.c
@@ -123,11 +111,11 @@ DESCRIPTION:Two adorers per hour\; Holy Hour at 5 pm.\nSource: St. Christ
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-ado3f7645-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Eucharistic Holy Hour at St. Christopher
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Church\, St. Christopher\, St. Christopher\, Radcliff\, KY
 DESCRIPTION:Every Wednesday.\nEnd time not printed\, so it is set to 1 ho
  ur.\nSource: St. Christopher family bulletin\, Jan 3\, 2027\, page 6. ht
@@ -136,11 +124,11 @@ DESCRIPTION:Every Wednesday.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-youe2dfcd-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Religious Education at St. Christopher
 DTSTART;TZID=America/New_York:20270110T091500
 DTEND;TZID=America/New_York:20270110T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20270103T091500
 LOCATION:Parish Life Center\, St. Christopher\, St. Christopher\, Radclif
  f\, KY
@@ -149,12 +137,12 @@ DESCRIPTION:No RE on Jan 3.\nSource: St. Christopher family bulletin\, Ja
  3.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-80-evea29ae5-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:LOU-80-evea29ae5-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Ora Et Ambulora at St. Christopher
-DTSTART;TZID=America/New_York:20270101T160000
-DTEND;TZID=America/New_York:20270101T170000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T160000
+DTEND;TZID=America/New_York:20270104T170000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270401T045959Z
 LOCATION:PLC Gym\, St. Christopher\, St. Christopher\, Radcliff\, KY
 DESCRIPTION:Pray and walk.\nSource: St. Christopher family bulletin\, Jan
   3\, 2027\, page 6. https://files.ecatholic.com/14471/bulletins/20270103
@@ -162,11 +150,11 @@ DESCRIPTION:Pray and walk.\nSource: St. Christopher family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-eved5a077-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA at St. Christopher
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Church Undercroft\, St. Christopher\, St. Christopher\, Radcliff
  \, KY
 DESCRIPTION:Contact Sandie Lucero 505-659-8988.\nSource: St. Christopher 
@@ -175,11 +163,11 @@ DESCRIPTION:Contact Sandie Lucero 505-659-8988.\nSource: St. Christopher
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-you29ec3c-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Trail Life Troop KY-1225 at St. Christopher
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Parish Life Center\, St. Christopher\, St. Christopher\, Radclif
  f\, KY
 DESCRIPTION:Contact Mike Henderson.\nEnd time not printed\, so it is set 
@@ -189,11 +177,11 @@ DESCRIPTION:Contact Mike Henderson.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-you475971-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Catechism in a Year at St. Christopher
 DTSTART;TZID=America/New_York:20270106T163000
 DTEND;TZID=America/New_York:20270106T173000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:PLC/Youth Room\, St. Christopher\, St. Christopher\, Radcliff\, 
  KY
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
@@ -203,11 +191,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-you810179-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:AHG at St. Christopher
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
-RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270401T045959Z
 LOCATION:Parish Life Center\, St. Christopher\, St. Christopher\, Radclif
  f\, KY
 DESCRIPTION:Contact ahgtroop1225@gmail.com.\nEnd time not printed\, so it
@@ -217,11 +205,11 @@ DESCRIPTION:Contact ahgtroop1225@gmail.com.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-fel7e1cc8-20270126@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Young at Heart Fellowship at St. Christopher
 DTSTART;TZID=America/New_York:20270126T123000
 DTEND;TZID=America/New_York:20270126T133000
-RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270401T045959Z
 LOCATION:Church Undercroft\, St. Christopher\, St. Christopher\, Radcliff
  \, KY
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
@@ -231,11 +219,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-lit4cbbe7-20270111@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Saint Serra Club Rosary for Vocations
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T200000
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270401T045959Z
 LOCATION:Zoom (Online)
 DESCRIPTION:Call 312-626-6799 for link.\nEnd time not printed\, so it is 
  set to 1 hour.\nSource: St. Christopher family bulletin\, Jan 3\, 2027\,
@@ -244,11 +232,11 @@ DESCRIPTION:Call 312-626-6799 for link.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-eve825b53-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knights of Columbus Meeting at St. Christopher
 DTSTART;TZID=America/New_York:20270104T170000
 DTEND;TZID=America/New_York:20270104T180000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270401T045959Z
 LOCATION:Parish Life Center\, St. Christopher\, St. Christopher\, Radclif
  f\, KY
 DESCRIPTION:Refreshments 5 pm\; meeting 6 pm.\nEnd time not printed\, so 
@@ -257,12 +245,12 @@ DESCRIPTION:Refreshments 5 pm\; meeting 6 pm.\nEnd time not printed\, so
  nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-80-litb3e955-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:LOU-80-litb3e955-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:First Friday Devotion to the Sacred Heart at St. Christopher
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331
 LOCATION:St. Christopher\, St. Christopher\, Radcliff\, KY
 DESCRIPTION:Follows 9 am Mass.\nNo time printed.\nSource: St. Christopher
   family bulletin\, Jan 3\, 2027\, page 6. https://files.ecatholic.com/14
@@ -271,12 +259,12 @@ DESCRIPTION:Follows 9 am Mass.\nNo time printed.\nSource: St. Christopher
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-lit4e3225-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:First Saturday Devotion to the Immaculate Heart at St. Christophe
  r
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331
 LOCATION:St. Christopher\, St. Christopher\, Radcliff\, KY
 DESCRIPTION:Follows 4 pm Mass.\nNo time printed.\nSource: St. Christopher
   family bulletin\, Jan 3\, 2027\, page 6. https://files.ecatholic.com/14
@@ -285,11 +273,11 @@ DESCRIPTION:Follows 4 pm Mass.\nNo time printed.\nSource: St. Christopher
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-lit112848-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Our Lady of Perpetual Help Devotion at St. Christopher
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270331
 LOCATION:Church Undercroft\, St. Christopher\, St. Christopher\, Radcliff
  \, KY
 DESCRIPTION:Follows 6 pm Mass\; potluck after.\nNo time printed.\nSource:
@@ -299,11 +287,11 @@ DESCRIPTION:Follows 6 pm Mass\; potluck after.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-fel66c770-20270120@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Dominican Laity Chapter (OLPH) at St. Christopher
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270331
 LOCATION:Formation Room\, Undercroft\, St. Christopher\, St. Christopher\
  , Radcliff\, KY
 DESCRIPTION:Follows 6 pm Mass.\nNo time printed.\nSource: St. Christopher
@@ -313,11 +301,11 @@ DESCRIPTION:Follows 6 pm Mass.\nNo time printed.\nSource: St. Christopher
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-80-fel0f9090-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confraternity of Sts. Francis and Clare at St. Christopher
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270331
 LOCATION:Formation Room\, Undercroft\, St. Christopher\, St. Christopher\
  , Radcliff\, KY
 DESCRIPTION:Follows 11 am Mass\; coffee sales after 8 and 11 am Masses.\n

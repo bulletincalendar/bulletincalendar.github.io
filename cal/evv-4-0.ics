@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:EVV-4-lit8dceb4-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Anthony
-DTSTART;TZID=America/Chicago:20270101T090000
-DTEND;TZID=America/Chicago:20270101T100000
-LOCATION:St. Anthony\, St. Anthony\, Evansville\, IN
-DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: All Saints family bulletin\, Dec 27\, 2026\, p
- age 2. https://container.parishesonline.com/bulletins/01/2047/20261227B.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-4-fele1895a-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Coffee and Donuts at St. Anthony
 DTSTART;TZID=America/Chicago:20270103T090000
 DTEND;TZID=America/Chicago:20270103T100000
@@ -49,7 +37,7 @@ DESCRIPTION:Coffee and donuts.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-4-eve72b4ac-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Family Faith Formation at St. Anthony
 DTSTART;TZID=America/Chicago:20270103T090000
 DTEND;TZID=America/Chicago:20270103T100000
@@ -61,7 +49,7 @@ DESCRIPTION:Family faith formation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-4-eve41367e-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Women's Weekend Retreat
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -72,24 +60,12 @@ DESCRIPTION:Sat-Sun Feb 6-7\; sign-up form on page 6.\nNo time printed.\n
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-4-litb2d688-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:7:00 AM Mass Canceled at St. Anthony
-DTSTART;TZID=America/Chicago:20270101T070000
-DTEND;TZID=America/Chicago:20270101T080000
-LOCATION:St. Anthony\, St. Anthony\, Evansville\, IN
-DESCRIPTION:The bulletin says no Mass at this time.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: All Saints family bulletin\, Dec 27\
- , 2026. https://container.parishesonline.com/bulletins/01/2047/20261227B
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-4-fela0a7f9-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Friendship/Prayer Group at St. Anthony
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331
 LOCATION:St. Anthony\, St. Anthony\, Evansville\, IN
 DESCRIPTION:Starting Jan 3\; follows 10:30am Mass.\nNo time printed.\nSou
  rce: All Saints family bulletin\, Dec 27\, 2026\, page 5. https://contai
@@ -98,7 +74,7 @@ DESCRIPTION:Starting Jan 3\; follows 10:30am Mass.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-4-con62819f-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Anthony
 DTSTART;TZID=America/Chicago:20270103T100000
 DTEND;TZID=America/Chicago:20270103T101500

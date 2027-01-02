@@ -24,26 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-51-lit683a9e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Paul Catholic Center
-DTSTART;TZID=America/New_York:20270101T103000
-DTEND;TZID=America/New_York:20270101T113000
-LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
- n\, IN
-DESCRIPTION:Holy day Mass\; Solemnity of Mary\, Mother of God.\nEnd time 
- not printed\, so it is set to 1 hour.\nSource: St. Paul Catholic Center 
- family bulletin\, Dec 6\, 2026\, page 4. https://container.parishesonlin
- e.com/bulletins/01/0935/20261206B.pdf\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-51-con8e060e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:IND-51-con8e060e-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Paul Catholic Center
-DTSTART;TZID=America/New_York:20270101T114500
-DTEND;TZID=America/New_York:20270101T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T114500
+DTEND;TZID=America/New_York:20270104T121500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270401T045959Z
 LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
  n\, IN
 DESCRIPTION:Weekday confession.\nSource: St. Paul Catholic Center family 
@@ -52,12 +38,12 @@ DESCRIPTION:Weekday confession.\nSource: St. Paul Catholic Center family
  u go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-51-confd7175-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:IND-51-confd7175-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Paul Catholic Center
-DTSTART;TZID=America/New_York:20270101T163000
-DTEND;TZID=America/New_York:20270101T173000
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T163000
+DTEND;TZID=America/New_York:20270104T173000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270401T045959Z
 LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
  n\, IN
 DESCRIPTION:Weekly confession.\nSource: St. Paul Catholic Center family b
@@ -67,11 +53,11 @@ DESCRIPTION:Weekly confession.\nSource: St. Paul Catholic Center family b
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-51-conbe66b9-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Paul Catholic Center
 DTSTART;TZID=America/New_York:20270105T200000
 DTEND;TZID=America/New_York:20270105T210000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270401T045959Z
 LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
  n\, IN
 DESCRIPTION:When IU is in session.\nSource: St. Paul Catholic Center fami
@@ -80,12 +66,12 @@ DESCRIPTION:When IU is in session.\nSource: St. Paul Catholic Center fami
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-51-ado24062e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:IND-51-ado24062e-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Paul Catholic Center
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T090000
+DTEND;TZID=America/New_York:20270104T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270401T045959Z
 LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
  n\, IN
 DESCRIPTION:Weekday adoration.\nSource: St. Paul Catholic Center family b
@@ -95,11 +81,11 @@ DESCRIPTION:Weekday adoration.\nSource: St. Paul Catholic Center family b
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-51-ado181800-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Paul Catholic Center
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270401T045959Z
 LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
  n\, IN
 DESCRIPTION:Evening adoration.\nSource: St. Paul Catholic Center family b
@@ -108,12 +94,12 @@ DESCRIPTION:Evening adoration.\nSource: St. Paul Catholic Center family b
   go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-51-adoc7cca2-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:IND-51-adoc7cca2-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Paul Catholic Center
-DTSTART;TZID=America/New_York:20270101T124500
-DTEND;TZID=America/New_York:20270101T173000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T124500
+DTEND;TZID=America/New_York:20270108T173000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:St. Paul Catholic Center\, St. Paul Catholic Center\, Bloomingto
  n\, IN
 DESCRIPTION:Friday adoration.\nSource: St. Paul Catholic Center family bu
@@ -123,11 +109,11 @@ DESCRIPTION:Friday adoration.\nSource: St. Paul Catholic Center family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-51-eve5e3b15-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Women's Bible Study at St. Paul Catholic Center
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T113000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St. Paul's and Zoom\, St. Paul Catholic Center\, St. Paul Cathol
  ic Center\, Bloomington\, IN
 DESCRIPTION:Weekly\; in person and on Zoom.\nSource: St. Paul Catholic Ce

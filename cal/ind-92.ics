@@ -24,24 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-92-lit5e92b3-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Holy Angels
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Holy Angels\, Holy Angels\, Indianapolis\, IN
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Angels family bulletin\, Dec 27\, 2026\, page 2. https://container.paris
- hesonline.com/bulletins/01/1021/20261227B.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-92-evec1d354-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Virtual Bible Study at Holy Angels
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Zoom\, Holy Angels\, Holy Angels\, Indianapolis\, IN
 DESCRIPTION:Dec 30 studies Daniel 10-12.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: Holy Angels family bulletin\, Dec 27\, 2026\, p
@@ -49,12 +37,12 @@ DESCRIPTION:Dec 30 studies Daniel 10-12.\nEnd time not printed\, so it is
  pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-92-ado6e7928-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:IND-92-ado6e7928-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Holy Angels
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270205T180000
+DTEND;TZID=America/New_York:20270205T190000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 LOCATION:Holy Angels\, Holy Angels\, Indianapolis\, IN
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
  Angels family bulletin\, Dec 27\, 2026\, page 2. https://container.paris

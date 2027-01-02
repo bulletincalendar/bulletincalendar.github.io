@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-18-litd19e4a-20270101@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
-SUMMARY:Mary\, Mother of God Mass at St. Thomas
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:St. Thomas\, St. Thomas\, Bardstown\, KY
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Thomas family bulletin\, Dec 20\, 2026\, page 5. https://
- files.ecatholic.com/2782/bulletins/20261220.pdf\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-18-lit317fe7-20270102@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270102T134521Z
 SUMMARY:9:00 AM Mass Canceled at St. Thomas
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -49,11 +37,11 @@ DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-cona3f328-20270107@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Thomas
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T181500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, KY
 DESCRIPTION:Regular weekly confession.\nSource: St. Thomas family bulleti
  n\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/2782/bulletins/20
@@ -61,11 +49,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Thomas family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-ado7b0009-20270107@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Thomas
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T182000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, KY
 DESCRIPTION:Regular weekly adoration.\nSource: St. Thomas family bulletin
  \, Jan 3\, 2027\, page 1. https://files.ecatholic.com/2782/bulletins/202
@@ -73,11 +61,11 @@ DESCRIPTION:Regular weekly adoration.\nSource: St. Thomas family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-eve438d61-20270103@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Faith Formation at St. Thomas
 DTSTART;TZID=America/New_York:20270103T091500
 DTEND;TZID=America/New_York:20270103T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, KY
 DESCRIPTION:Regular Sunday faith formation.\nEnd time not printed\, so it
   is set to 1 hour.\nSource: St. Thomas family bulletin\, Jan 3\, 2027\, 
@@ -86,11 +74,11 @@ DESCRIPTION:Regular Sunday faith formation.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-youb16512-20270105@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Boy Scouts at St. Thomas
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, KY
 DESCRIPTION:Regular weekly meeting.\nEnd time not printed\, so it is set 
  to 1 hour.\nSource: St. Thomas family bulletin\, Jan 3\, 2027\, page 2. 
@@ -99,11 +87,11 @@ DESCRIPTION:Regular weekly meeting.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-eveb3b089-20270106@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Exercise Class at St. Thomas
 DTSTART;TZID=America/New_York:20270106T164500
 DTEND;TZID=America/New_York:20270106T174500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, KY
 DESCRIPTION:Regular weekly class.\nEnd time not printed\, so it is set to
   1 hour.\nSource: St. Thomas family bulletin\, Jan 3\, 2027\, page 2. ht
@@ -112,11 +100,11 @@ DESCRIPTION:Regular weekly class.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-evec9698c-20270106@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA at St. Thomas
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, KY
 DESCRIPTION:Regular weekly OCIA meeting.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: St. Thomas family bulletin\, Jan 3\, 2027\, pag
@@ -125,11 +113,11 @@ DESCRIPTION:Regular weekly OCIA meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-you466608-20270107@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA Kids at St. Thomas
 DTSTART;TZID=America/New_York:20270107T163000
 DTEND;TZID=America/New_York:20270107T173000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, KY
 DESCRIPTION:Regular weekly OCIA kids meeting.\nEnd time not printed\, so 
  it is set to 1 hour.\nSource: St. Thomas family bulletin\, Jan 3\, 2027\
@@ -138,11 +126,11 @@ DESCRIPTION:Regular weekly OCIA kids meeting.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-dea085e4a-20270106@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bulletin Deadline at St. Thomas
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T121500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, KY
 DESCRIPTION:Noon Wednesday.\nSource: St. Thomas family bulletin\, Jan 3\,
   2027\, page 2. https://files.ecatholic.com/2782/bulletins/20270103.pdf\
@@ -150,11 +138,11 @@ DESCRIPTION:Noon Wednesday.\nSource: St. Thomas family bulletin\, Jan 3\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-litaf1d96-20270206@bulletin-to-calendar
-DTSTAMP:20270101T171115Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at St. Thomas
 DTSTART;TZID=America/New_York:20270206T090000
 DTEND;TZID=America/New_York:20270206T100000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20270102T090000
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, KY
 DESCRIPTION:1st Sat only.\nEnd time not printed\, so it is set to 1 hour.

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-5-fel88736d-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Parish Luncheon at St. Mary
 DTSTART;TZID=America/New_York:20270110T113000
 DTEND;TZID=America/New_York:20270110T123000
@@ -37,7 +37,7 @@ DESCRIPTION:Theme salad buffet.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-felde7562-20270115@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knights of Columbus Fish Fry at St. Mary
 DTSTART;TZID=America/New_York:20270115T163000
 DTEND;TZID=America/New_York:20270115T183000
@@ -48,24 +48,12 @@ DESCRIPTION:Carry-out or eat-in $12\; buffet $15.\nSource: NWV family bul
  u go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-5-lit62dd72-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass (Check the Bulletin) at St. Mary
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T090000
-LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
-DESCRIPTION:Not on the parish's New Year's list. Check the bulletin.\nEnd
-  time not printed\, so it is set to 1 hour.\nSource: NWV family bulletin
- \, Jan 3\, 2027. https://files.cdn-files-a.com/uploads/10753125/normal_6
- b32628a4eb00.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-5-ado953521-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20270106T083000
 DTEND;TZID=America/New_York:20270106T093000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:Benediction 6:15 p.m.\nEnd time not printed\, so it is set to
   1 hour.\nSource: NWV family bulletin\, Jan 3\, 2027\, page 7. https://f
@@ -74,11 +62,11 @@ DESCRIPTION:Benediction 6:15 p.m.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con84501f-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270106T174500
 DTEND;TZID=America/New_York:20270106T181500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:Before Wednesday benediction.\nStart time worked out from the
   Mass time printed.\nSource: NWV family bulletin\, Jan 3\, 2027\, page 7
@@ -87,11 +75,11 @@ DESCRIPTION:Before Wednesday benediction.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con5bb7f4-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:Before 4:30 p.m. Mass.\nStart time worked out from the Mass t
  ime printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource
@@ -101,11 +89,11 @@ DESCRIPTION:Before 4:30 p.m. Mass.\nStart time worked out from the Mass t
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con560ae4-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T081500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:Before 8:30 a.m. Mass.\nStart time worked out from the Mass t
  ime printed.\nSource: NWV family bulletin\, Jan 3\, 2027\, page 7. https
@@ -114,11 +102,11 @@ DESCRIPTION:Before 8:30 a.m. Mass.\nStart time worked out from the Mass t
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con67797b-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270103T094500
 DTEND;TZID=America/New_York:20270103T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:Before 10:30 a.m. Mass.\nStart time worked out from the Mass 
  time printed.\nSource: NWV family bulletin\, Jan 3\, 2027\, page 7. http
@@ -127,11 +115,11 @@ DESCRIPTION:Before 10:30 a.m. Mass.\nStart time worked out from the Mass
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-fel17f07d-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:The Gathering at St. Mary
 DTSTART;TZID=America/New_York:20270110T094500
 DTEND;TZID=America/New_York:20270110T104500
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270401T045959Z
 LOCATION:School Basement\, St. Mary\, 233 W 3rd St\, Greenville\, OH 4533
  1
 DESCRIPTION:Bring a dish\; food by 9:45 a.m.\nEnd time not printed\, so i

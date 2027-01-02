@@ -24,26 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-73-lit1aba49-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:5:15 PM Mass Canceled at SS. Peter and Paul Cathedral
-DTSTART;TZID=America/New_York:20270101T171500
-DTEND;TZID=America/New_York:20270101T181500
-LOCATION:SS. Peter and Paul Cathedral\, SS. Peter and Paul Cathedral\, In
- dianapolis\, IN
-DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: SS. Peter and Paul Cathedra
- l family bulletin\, Dec 27\, 2026\, page 2. https://container.parisheson
- line.com/bulletins/01/0703/20261227B.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-73-con19f418-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:IND-73-con19f418-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at SS. Peter and Paul Cathedral
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270330
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331
 LOCATION:SS. Peter and Paul Cathedral\, SS. Peter and Paul Cathedral\, In
  dianapolis\, IN
 DESCRIPTION:05:45pm after daily Mass\; other times by appointment.\nNo ti

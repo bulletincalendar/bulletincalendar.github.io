@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-10-eve59c29e-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Foundation of Prayer for Priests at St. Nicholas
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
@@ -38,7 +38,7 @@ DESCRIPTION:Prayer group meeting.\nSource: Holy Family and St. Nicholas f
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-eveebdf3e-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:TMIY at St. Nicholas
 DTSTART;TZID=America/New_York:20270109T061500
 DTEND;TZID=America/New_York:20270109T073000
@@ -50,7 +50,7 @@ DESCRIPTION:Source: Holy Family and St. Nicholas family bulletin\, Jan 3\
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-youaecb10-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Sunday School at St. Nicholas
 DTSTART;TZID=America/New_York:20270110T103000
 DTEND;TZID=America/New_York:20270110T113000
@@ -64,7 +64,7 @@ DESCRIPTION:During 10:30 am Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-evee6832e-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Called by Name
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -77,7 +77,7 @@ DESCRIPTION:Weekend\; parishioners invited to pray about vocations.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-you4c3296-20270124@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Sunday School at St. Nicholas
 DTSTART;TZID=America/New_York:20270124T103000
 DTEND;TZID=America/New_York:20270124T113000
@@ -91,7 +91,7 @@ DESCRIPTION:During 10:30 am Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-evee78b06-20270222@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Overwhelmed by Darkness at St. Nicholas
 DTSTART;TZID=America/New_York:20270222T190000
 DTEND;TZID=America/New_York:20270222T201500
@@ -103,7 +103,7 @@ DESCRIPTION:Lenten talk by Pat Oedy-Murray.\nSource: Holy Family and St.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-eve0413fd-20270223@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:You Are Not Alone in the Darkness at St. Nicholas
 DTSTART;TZID=America/New_York:20270223T190000
 DTEND;TZID=America/New_York:20270223T201500
@@ -115,7 +115,7 @@ DESCRIPTION:Lenten talk by Pat Oedy-Murray.\nSource: Holy Family and St.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-evedaa3e4-20270224@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Moving into the Light at St. Nicholas
 DTSTART;TZID=America/New_York:20270224T190000
 DTEND;TZID=America/New_York:20270224T201500
@@ -126,25 +126,12 @@ DESCRIPTION:Lenten talk by Pat Oedy-Murray.\nSource: Holy Family and St.
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-10-litb18491-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Nicholas
-DTSTART;TZID=America/New_York:20270101T103000
-DTEND;TZID=America/New_York:20270101T113000
-LOCATION:St. Nicholas\, St. Nicholas\, Miller City\, OH
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Holy Family and St. Nicholas family bulletin\, Dec 2
- 7\, 2026\, page 4. https://stnicholasholyfamily.org/wp-content/uploads/2
- 026/12/combinepdf-2026-12-24T102523.436.pdf\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-10-con45d878-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Nicholas
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Nicholas\, St. Nicholas\, Miller City\, OH
 DESCRIPTION:Source: Holy Family and St. Nicholas family bulletin\, Jan 3\
  , 2027\, page 2. https://stnicholasholyfamily.org/wp-content/uploads/202
@@ -153,11 +140,11 @@ DESCRIPTION:Source: Holy Family and St. Nicholas family bulletin\, Jan 3\
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-ado00231b-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Nicholas
 DTSTART;TZID=America/New_York:20270105T083000
 DTEND;TZID=America/New_York:20270105T160000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Nicholas\, St. Nicholas\, Miller City\, OH
 DESCRIPTION:Evening Prayer & Benediction at 4:00 pm\; canceled for funera
  ls/delays.\nSource: Holy Family and St. Nicholas family bulletin\, Jan 3
@@ -167,11 +154,11 @@ DESCRIPTION:Evening Prayer & Benediction at 4:00 pm\; canceled for funera
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-youa707c1-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Youth Night Junior High
 DTSTART;TZID=America/New_York:20270106T191500
 DTEND;TZID=America/New_York:20270106T201500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:MCNC
 DESCRIPTION:Grades 6-8 rooms vary\; Grade 8 at SN Parish Center\; Startin
  g Jan 6.\nSource: Holy Family and St. Nicholas family bulletin\, Jan 3\,
@@ -181,11 +168,11 @@ DESCRIPTION:Grades 6-8 rooms vary\; Grade 8 at SN Parish Center\; Startin
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-10-dea200940-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bulletin Entry Deadline
 DTSTART;TZID=America/New_York:20270105T140000
 DTEND;TZID=America/New_York:20270105T141500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Parish Office
 DESCRIPTION:Source: Holy Family and St. Nicholas family bulletin\, Jan 3\
  , 2027\, page 2. https://stnicholasholyfamily.org/wp-content/uploads/202

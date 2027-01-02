@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-49-litfab12a-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year's Day Mass at St. Timothy
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Timothy\, St. Timothy\, Columbus\, OH
-DESCRIPTION:Intention: Richard Lauber.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Timothy family bulletin\, Dec 27\, 2026\, pag
- e 2. https://www.sttimchurch.org/s/Timothy-Cols-12-27.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-49-evee8293a-20270120@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Timothy Shawl Ministry at St. Timothy
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T193000
@@ -49,7 +37,7 @@ DESCRIPTION:Contact Deb Rafferty\, 614-578-9668.\nSource: St. Timothy fam
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-49-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:2027 Catholic Man of the Year Luncheon
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -61,11 +49,11 @@ DESCRIPTION:Bishop Earl Fernandes presents award.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-49-adob1d086-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Timothy
 DTSTART;TZID=America/New_York:20270106T093000
 DTEND;TZID=America/New_York:20270106T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Timothy\, St. Timothy\, Columbus\, OH
 DESCRIPTION:Sign-up book in vestibule.\nSource: St. Timothy family bullet
  in\, Dec 27\, 2026\, page 2. https://www.sttimchurch.org/s/Timothy-Cols-
@@ -73,11 +61,11 @@ DESCRIPTION:Sign-up book in vestibule.\nSource: St. Timothy family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-49-eve5bb21c-20270111@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Spiritual Book Club at St. Timothy
 DTSTART;TZID=America/New_York:20270111T130000
 DTEND;TZID=America/New_York:20270111T150000
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270401T045959Z
 LOCATION:At Church\, St. Timothy\, St. Timothy\, Columbus\, OH
 DESCRIPTION:Jan 11 discussion: "Mystical Hope" by Cynthia Bourgeault.\nSo
  urce: St. Timothy family bulletin\, Dec 27\, 2026\, page 2. https://www.

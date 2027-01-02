@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-27-lit028e0b-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. John the Evangelist
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:St. John\, St. John the Evangelist\, St. John the Evangelist\, C
- ovington\, KY
-DESCRIPTION:Time from intention list.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. John the Evangelist family bulletin\, Dec 27\,
-  2026\, page 3. https://files.ecatholic.com/35785/bulletins/20261227.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-27-lita0460f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:First Friday Mass at St. John the Evangelist
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T190000
-LOCATION:St. John\, St. John the Evangelist\, St. John the Evangelist\, C
- ovington\, KY
-DESCRIPTION:First Friday Mass.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. John the Evangelist family bulletin\, Dec 27\, 2026\,
-  page 2. https://files.ecatholic.com/35785/bulletins/20261227.pdf\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-27-lit4f84bf-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:First Saturday Mass at St. Ann Mission
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -63,7 +37,7 @@ DESCRIPTION:First Saturday Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-27-eveeae028-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Parish Council Meeting
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -74,24 +48,12 @@ DESCRIPTION:Next meeting January 2.\nNo time printed.\nSource: St. John t
   before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-27-litb3f918-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Ann Mission
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Ann Mission\, St. Ann Mission\, Covington\, KY
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. John the Evangelist family bulletin\, Dec 27\, 2026. http
- s://files.ecatholic.com/35785/bulletins/20261227.pdf\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-27-con00150a-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. John\, St. John the Evangelist\, St. John the Evangelist\, C
  ovington\, KY
 DESCRIPTION:Before Saturday 4:00PM Mass.\nStart time worked out from the 
@@ -101,11 +63,11 @@ DESCRIPTION:Before Saturday 4:00PM Mass.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-27-condeaf9b-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270104T171500
 DTEND;TZID=America/New_York:20270104T174500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:St. John\, St. John the Evangelist\, St. John the Evangelist\, C
  ovington\, KY
 DESCRIPTION:Before Monday 6:00PM Mass.\nStart time worked out from the Ma
@@ -115,11 +77,11 @@ DESCRIPTION:Before Monday 6:00PM Mass.\nStart time worked out from the Ma
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-27-adoc4ebf9-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270104T171500
 DTEND;TZID=America/New_York:20270104T174500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:St. John\, St. John the Evangelist\, St. John the Evangelist\, C
  ovington\, KY
 DESCRIPTION:Same time as Monday confession.\nSource: St. John the Evangel
@@ -129,11 +91,11 @@ DESCRIPTION:Same time as Monday confession.\nSource: St. John the Evangel
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-27-con5522ab-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Ann Mission
 DTSTART;TZID=America/New_York:20270105T081500
 DTEND;TZID=America/New_York:20270105T084500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Ann\, St. Ann Mission\, St. Ann Mission\, Covington\, KY
 DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 27\, 20
  26\, page 2. https://files.ecatholic.com/35785/bulletins/20261227.pdf\nU
@@ -141,11 +103,11 @@ DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 27\, 20
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-27-cone1b580-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270106T081500
 DTEND;TZID=America/New_York:20270106T084500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. John\, St. John the Evangelist\, St. John the Evangelist\, C
  ovington\, KY
 DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 27\, 20
@@ -154,23 +116,23 @@ DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 27\, 20
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-27-con3c71d2-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Ann Mission
 DTSTART;TZID=America/New_York:20270107T081500
 DTEND;TZID=America/New_York:20270107T084500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St. Ann\, St. Ann Mission\, St. Ann Mission\, Covington\, KY
 DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 27\, 20
  26\, page 2. https://files.ecatholic.com/35785/bulletins/20261227.pdf\nU
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-27-con2d89a2-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COV-27-con2d89a2-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. John the Evangelist
-DTSTART;TZID=America/New_York:20270101T081500
-DTEND;TZID=America/New_York:20270101T084500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T081500
+DTEND;TZID=America/New_York:20270108T084500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:St. John\, St. John the Evangelist\, St. John the Evangelist\, C
  ovington\, KY
 DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 27\, 20
@@ -178,12 +140,12 @@ DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 27\, 20
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-27-cond86260-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COV-27-cond86260-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. John the Evangelist
-DTSTART;TZID=America/New_York:20270101T170000
-DTEND;TZID=America/New_York:20270101T174500
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270205T170000
+DTEND;TZID=America/New_York:20270205T174500
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 LOCATION:St. John\, St. John the Evangelist\, St. John the Evangelist\, C
  ovington\, KY
 DESCRIPTION:Before First Friday Mass.\nStart time worked out from the Mas
@@ -192,12 +154,12 @@ DESCRIPTION:Before First Friday Mass.\nStart time worked out from the Mas
  pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-27-adoa36b43-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COV-27-adoa36b43-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. John the Evangelist
-DTSTART;TZID=America/New_York:20270101T170000
-DTEND;TZID=America/New_York:20270101T174500
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270205T170000
+DTEND;TZID=America/New_York:20270205T174500
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 LOCATION:St. John\, St. John the Evangelist\, St. John the Evangelist\, C
  ovington\, KY
 DESCRIPTION:Same time as confession.\nSource: St. John the Evangelist fam
@@ -206,11 +168,11 @@ DESCRIPTION:Same time as confession.\nSource: St. John the Evangelist fam
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-27-conc771a6-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Ann Mission
 DTSTART;TZID=America/New_York:20270102T081500
 DTEND;TZID=America/New_York:20270102T084500
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270401T045959Z
 LOCATION:St. Ann\, St. Ann Mission\, St. Ann Mission\, Covington\, KY
 DESCRIPTION:Before First Saturday Mass.\nStart time worked out from the M
  ass time printed.\nSource: St. John the Evangelist family bulletin\, Dec
@@ -219,11 +181,11 @@ DESCRIPTION:Before First Saturday Mass.\nStart time worked out from the M
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-27-adoab1ed2-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Ann Mission
 DTSTART;TZID=America/New_York:20270102T081500
 DTEND;TZID=America/New_York:20270102T084500
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270401T045959Z
 LOCATION:St. Ann\, St. Ann Mission\, St. Ann Mission\, Covington\, KY
 DESCRIPTION:Same time as confession.\nSource: St. John the Evangelist fam
  ily bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/35785
@@ -231,11 +193,11 @@ DESCRIPTION:Same time as confession.\nSource: St. John the Evangelist fam
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-27-eve90300c-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA Classes at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270103T085000
 DTEND;TZID=America/New_York:20270103T104000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. John Meeting Room\, St. John the Evangelist\, St. John the E
  vangelist\, Covington\, KY
 DESCRIPTION:Classes Aug/Sep to Apr/May.\nSource: St. John the Evangelist 
@@ -244,12 +206,12 @@ DESCRIPTION:Classes Aug/Sep to Apr/May.\nSource: St. John the Evangelist
  .
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-27-fel32f69d-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COV-27-fel32f69d-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Young Adults Gathering with Fr. Hennigen
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331
 LOCATION:St. John the Evangelist Family of Parishes
 DESCRIPTION:Monthly faith and fellowship\; no time printed.\nNo time prin
  ted.\nSource: St. John the Evangelist family bulletin\, Dec 27\, 2026\, 
@@ -258,11 +220,11 @@ DESCRIPTION:Monthly faith and fellowship\; no time printed.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-27-lit715f24-20270205@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270205T180000
 DTEND;TZID=America/New_York:20270205T190000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20270101T180000
 LOCATION:St. John the Evangelist\, St. John the Evangelist\, Covington\, 
  KY
@@ -273,11 +235,11 @@ DESCRIPTION:1st Fri only.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-27-lit81b0ff-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at St. Ann Mission
 DTSTART;TZID=America/New_York:20270206T090000
 DTEND;TZID=America/New_York:20270206T100000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20270102T090000
 LOCATION:St. Ann Mission\, St. Ann Mission\, Covington\, KY
 DESCRIPTION:1st Sat only.\nEnd time not printed\, so it is set to 1 hour.

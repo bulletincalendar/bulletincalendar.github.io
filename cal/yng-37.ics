@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-37-eve8ec27e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Bingo at Holy Family Parish
-DTSTART;TZID=America/New_York:20270101T160000
-DTEND;TZID=America/New_York:20270101T170000
-LOCATION:St. Clement Hall\, Holy Family Parish\, Holy Family Parish\, Bre
- wster and Navarre\, OH
-DESCRIPTION:Doors 4pm\, bingo 7pm\, first 150 get free pasta dinner.\nEnd
-  time not printed\, so it is set to 1 hour.\nSource: Holy Family Parish 
- family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass
- .com/download.php?bulletin=slzhypEKeUn6nKShHw36IT6Dm3BZ%2F%2BlLRd9Sum6rK
- 3ACVTUJJNC1WtPSDZRAMjaSwi1WDlGgySqX6fhU8NOcZJs64pStBwKN0jKIRPeTBBc%3D\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-37-eve1a3b3c-20270111@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Community of Praise Prayer Group
 DTSTART;TZID=America/New_York:20270111T183000
 DTEND;TZID=America/New_York:20270111T200000
@@ -52,12 +37,12 @@ DESCRIPTION:Praise\, prayer and song\; everyone welcome.\nSource: Holy Fa
  PeTBBc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-37-eve047695-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:YNG-37-eve047695-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Bingo at Holy Family Parish
-DTSTART;TZID=America/New_York:20270101T190000
-DTEND;TZID=America/New_York:20270101T200000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T200000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:St. Clement Hall\, Holy Family Parish\, Holy Family Parish\, Bre
  wster and Navarre\, OH
 DESCRIPTION:Unless otherwise stated.\nEnd time not printed\, so it is set
@@ -69,11 +54,11 @@ DESCRIPTION:Unless otherwise stated.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-37-con59792c-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Holy Family Parish
 DTSTART;TZID=America/New_York:20270102T154500
 DTEND;TZID=America/New_York:20270102T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Brewster\, Holy Family Parish\, Holy Family Parish\, Brewster an
  d Navarre\, OH
 DESCRIPTION:Every weekend of the month.\nSource: Holy Family Parish famil
@@ -84,11 +69,11 @@ DESCRIPTION:Every weekend of the month.\nSource: Holy Family Parish famil
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-37-conf00b40-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Holy Family Parish
 DTSTART;TZID=America/New_York:20270103T081500
 DTEND;TZID=America/New_York:20270103T084500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Navarre\, Holy Family Parish\, Holy Family Parish\, Brewster and
   Navarre\, OH
 DESCRIPTION:Every weekend of the month.\nSource: Holy Family Parish famil
@@ -99,11 +84,11 @@ DESCRIPTION:Every weekend of the month.\nSource: Holy Family Parish famil
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-37-adoa1e825-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Holy Family Parish
 DTSTART;TZID=America/New_York:20270107T093000
 DTEND;TZID=America/New_York:20270107T203000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:Navarre\, Holy Family Parish\, Holy Family Parish\, Brewster and
   Navarre\, OH
 DESCRIPTION:Weekly adoration.\nSource: Holy Family Parish family bulletin
@@ -113,12 +98,12 @@ DESCRIPTION:Weekly adoration.\nSource: Holy Family Parish family bulletin
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-37-dead1ec82-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:YNG-37-dead1ec82-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Bulletin Deadline at Holy Family Parish
-DTSTART;TZID=America/New_York:20270101T120000
-DTEND;TZID=America/New_York:20270101T121500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T120000
+DTEND;TZID=America/New_York:20270108T121500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:Holy Family Parish\, Holy Family Parish\, Brewster and Navarre\,
   OH
 DESCRIPTION:Info for following week's bulletin\, space permitting.\nSourc

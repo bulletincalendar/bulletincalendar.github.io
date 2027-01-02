@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-3-lit9a9562-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Holy Day Mass at All Saints
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:All Saints\, All Saints\, Walton\, KY
-DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: All Saints family bulletin\, Jan 3\, 2027\, pa
- ge 2. https://bulletins.discovermass.com/download.php?bulletin=A2OGjgHD%
- 2FKqS8QU4vRuj4SUFsoPhedOFdU3dTv7TDAarIOztw%2FN5bwuoJ9wWAMz3K1VkxaOVRXtf2
- 3p3F90H6k28pG%2FDyq3FEc4wi%2FiULu4%3D\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-3-lit2d9a4c-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Holy Day Mass at All Saints
-DTSTART;TZID=America/New_York:20270101T190000
-DTEND;TZID=America/New_York:20270101T200000
-LOCATION:All Saints\, All Saints\, Walton\, KY
-DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: All Saints family bulletin\, Jan 3\, 2027\, pa
- ge 2. https://bulletins.discovermass.com/download.php?bulletin=A2OGjgHD%
- 2FKqS8QU4vRuj4SUFsoPhedOFdU3dTv7TDAarIOztw%2FN5bwuoJ9wWAMz3K1VkxaOVRXtf2
- 3p3F90H6k28pG%2FDyq3FEc4wi%2FiULu4%3D\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-3-lit086371-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Communion Service at All Saints
 DTSTART;TZID=America/New_York:20270105T080000
 DTEND;TZID=America/New_York:20270105T090000
@@ -67,7 +39,7 @@ DESCRIPTION:No Mass this day\; communion service.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-3-lit2afa0a-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Communion Service at All Saints
 DTSTART;TZID=America/New_York:20270106T080000
 DTEND;TZID=America/New_York:20270106T090000
@@ -81,7 +53,7 @@ DESCRIPTION:No Mass this day\; communion service.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-3-lit0abc06-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at All Saints
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -95,7 +67,7 @@ DESCRIPTION:Special intention of KB.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-3-eve49f198-20270111@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Parish Council at All Saints
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T200000
@@ -109,7 +81,7 @@ DESCRIPTION:Parish Council meeting.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-3-eve18302c-20270118@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Vincent de Paul Society Meeting at All Saints
 DTSTART;TZID=America/New_York:20270118T160000
 DTEND;TZID=America/New_York:20270118T170000
@@ -122,7 +94,7 @@ DESCRIPTION:Monthly meeting.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-3-eve4afa9a-20270125@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Finance Committee at All Saints
 DTSTART;TZID=America/New_York:20270125T190000
 DTEND;TZID=America/New_York:20270125T200000
@@ -136,7 +108,7 @@ DESCRIPTION:Finance Committee meeting.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-3-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Living Marriage as Sacrament Program
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -149,11 +121,11 @@ DESCRIPTION:One-day program\; registration required.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-3-cone8ebf8-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at All Saints
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T183000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:All Saints\, All Saints\, Walton\, KY
 DESCRIPTION:Regular confession.\nSource: All Saints family bulletin\, Jan
   3\, 2027\, page 2. https://bulletins.discovermass.com/download.php?bull
@@ -163,11 +135,11 @@ DESCRIPTION:Regular confession.\nSource: All Saints family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-3-con2095b2-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at All Saints
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:All Saints\, All Saints\, Walton\, KY
 DESCRIPTION:Regular confession.\nSource: All Saints family bulletin\, Jan
   3\, 2027\, page 2. https://bulletins.discovermass.com/download.php?bull
@@ -177,11 +149,11 @@ DESCRIPTION:Regular confession.\nSource: All Saints family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-3-con681695-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at All Saints
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:All Saints\, All Saints\, Walton\, KY
 DESCRIPTION:Regular confession.\nSource: All Saints family bulletin\, Jan
   3\, 2027\, page 2. https://bulletins.discovermass.com/download.php?bull
@@ -191,11 +163,11 @@ DESCRIPTION:Regular confession.\nSource: All Saints family bulletin\, Jan
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-3-adoe32a5c-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at All Saints
 DTSTART;TZID=America/New_York:20270107T083000
 DTEND;TZID=America/New_York:20270107T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:All Saints\, All Saints\, Walton\, KY
 DESCRIPTION:Concludes with Rosary and Benediction.\nSource: All Saints fa
  mily bulletin\, Jan 3\, 2027\, page 2. https://bulletins.discovermass.co
@@ -205,11 +177,11 @@ DESCRIPTION:Concludes with Rosary and Benediction.\nSource: All Saints fa
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-3-ado0f5bb1-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at All Saints
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331
 LOCATION:All Saints\, All Saints\, Walton\, KY
 DESCRIPTION:Follows the 9:00 am Mass.\nNo time printed.\nSource: All Sain
  ts family bulletin\, Jan 3\, 2027\, page 2. https://bulletins.discoverma
@@ -219,11 +191,11 @@ DESCRIPTION:Follows the 9:00 am Mass.\nNo time printed.\nSource: All Sain
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-3-lit3ea11d-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at All Saints
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270401T045959Z
 LOCATION:All Saints\, All Saints\, Walton\, KY
 DESCRIPTION:1st Sat only.\nEnd time not printed\, so it is set to 1 hour.
  \nSource: All Saints family bulletin\, Jan 3\, 2027. https://bulletins.d

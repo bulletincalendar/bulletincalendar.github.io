@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-17-fel1dd72c-20270106@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Our Lady of the Lakes Women's Guild Meeting at St. Catherine
 DTSTART;TZID=America/New_York:20270106T103000
 DTEND;TZID=America/New_York:20270106T113000
@@ -41,7 +41,7 @@ DESCRIPTION:Next Women's Guild meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-eved789b4-20270106@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:American Red Cross Blood Drive at St. Joseph
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -55,7 +55,7 @@ DESCRIPTION:Notices posted at church entrances.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-eve09cce5-20270116@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knight at the Races
 DTSTART;TZID=America/New_York:20270116T170000
 DTEND;TZID=America/New_York:20270116T210000
@@ -70,7 +70,7 @@ DESCRIPTION:Knights of Columbus #17398\; $25 dinner\; tickets at parish o
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-eved17d34-20270129@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Retrouvaille Marriage Program
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -85,7 +85,7 @@ DESCRIPTION:Jan 29-31\; 3-phase program\; call 216-509-0301.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-fel704801-20270203@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Mary & St. Joseph Ladies Guild Meeting at St. Joseph
 DTSTART;TZID=America/New_York:20270203T190000
 DTEND;TZID=America/New_York:20270203T200000
@@ -99,23 +99,8 @@ DESCRIPTION:No meeting in January\; next meeting Feb 3.\nEnd time not pri
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-17-lit6bbc2c-20270101@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
-SUMMARY:New Year's Day Mass at St. Joseph
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Joseph Church\, Newton Falls\, St. Joseph\, St. Joseph\, New
- ton Falls\, OH
-DESCRIPTION:Parish office closed Dec 31 and Jan 1.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: Mahoning River Catholic Pastorate (St
- . Joseph\, Newton Falls\, and Our Lady of the Lakes\, Lake Milton) famil
- y bulletin\, Dec 27\, 2026\, page 1. https://www.mahoningriverpastorate.
- com/_files/ugd/c44f36_ba361107f38b45edb4a8952e4aa97c8b.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-17-lit92f6c7-20270107@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:9:00 AM Mass Canceled at St. Joseph
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T100000
@@ -129,7 +114,7 @@ DESCRIPTION:The bulletin prints this day's Mass at St. Catherine.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-lit8cdc70-20270107@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at St. Catherine
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T100000
@@ -143,11 +128,11 @@ DESCRIPTION:From the bulletin's Mass list for this week.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-con89dae0-20270104@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Catherine
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:St. Catherine\, St. Catherine\, Lake Milton\, OH
 DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: Mahoning River Catholic Pastorate (St. Joseph\, Newt
@@ -158,11 +143,11 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-17-con9de4fd-20270102@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Newton Falls\, OH
 DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: Mahoning River Catholic Pastorate (St. Joseph\, Newt

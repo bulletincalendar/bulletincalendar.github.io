@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-66-litf24824-20270101@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
-SUMMARY:Mary\, Mother of God Mass at St. Patrick
-DTSTART;TZID=America/New_York:20270101T103000
-DTEND;TZID=America/New_York:20270101T113000
-LOCATION:St. Patrick\, St. Patrick\, London\, OH
-DESCRIPTION:Parish office closed January 1.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: St. Patrick family bulletin\, Dec 27\, 2026\
- , page 2. https://files.ecatholic.com/23752/bulletins/20261227.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-66-lit93340d-20270102@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:First Saturday Mass at St. Patrick
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -49,7 +37,7 @@ DESCRIPTION:First Saturday Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-lit89cd13-20270103@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Children's Mass at St. Patrick
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T113000
@@ -61,7 +49,7 @@ DESCRIPTION:Children's Mass\; no Children's Liturgy that Sunday.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-you94b933-20270103@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:PSR at St. Patrick
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T101500
@@ -72,7 +60,7 @@ DESCRIPTION:Source: St. Patrick family bulletin\, Dec 27\, 2026\, page 2.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-felfb5b89-20270103@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Donut Sunday at St. Patrick
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -84,7 +72,7 @@ DESCRIPTION:After 7:30 and 10:30 a.m. Masses.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-eve44c63a-20270105@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:O.C.I.A. Practice for Rite of Acceptance of Catechumens at St. Pa
  trick
 DTSTART;VALUE=DATE:20270105
@@ -97,7 +85,7 @@ DESCRIPTION:Practice for Rite of Acceptance and Welcoming of Candidates.\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-eve2ac0f0-20270106@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Vincent de Paul Meeting at St. Patrick
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -109,7 +97,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-eve180a7f-20270106@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Choir Practice at St. Patrick
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -121,7 +109,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-youc28008-20270110@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:PSR at St. Patrick
 DTSTART;TZID=America/New_York:20270110T090000
 DTEND;TZID=America/New_York:20270110T101500
@@ -132,7 +120,7 @@ DESCRIPTION:Source: St. Patrick family bulletin\, Dec 27\, 2026\, page 2.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-lit064569-20270110@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Rite of Acceptance of Catechumens and Welcoming of Candidates at 
  St. Patrick
 DTSTART;TZID=America/New_York:20270110T103000
@@ -145,7 +133,7 @@ DESCRIPTION:Rite of Acceptance and Welcoming of Candidates Mass.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-lit64c02b-20270110@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Blessing of Infants (Under 1 Year Old) at St. Patrick
 DTSTART;TZID=America/New_York:20270110T103000
 DTEND;TZID=America/New_York:20270110T113000
@@ -157,7 +145,7 @@ DESCRIPTION:Blessing of infants under one year old.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-felc29de0-20270112@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Altar & Rosary Game Night at St. Patrick
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
@@ -170,7 +158,7 @@ DESCRIPTION:Weather permitting\; sponsored by Altar & Rosary Society.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-evecd6639-20270112@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knights of Columbus Meeting at St. Patrick
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
@@ -182,7 +170,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-evecb1b22-20270112@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:O.C.I.A. C-10 "the People of God" at St. Patrick
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
@@ -194,7 +182,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-eve0f4434-20270113@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Choir Practice at St. Patrick
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T200000
@@ -206,7 +194,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Columbus Catholic Women's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T170000
@@ -218,7 +206,7 @@ DESCRIPTION:Bus from St. Patrick\; register columbuscatholicwomen.com.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-66-ado861900-20270107@bulletin-to-calendar
-DTSTAMP:20270101T181638Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Holy Hour at St. Patrick
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000

@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-5-lit9943a8-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Joseph
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Plain City\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 2. https://
- files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjgvOTczazh
- 4MTI2OF8yMDI2c2pjYzEyMjcucGRmIl1d/2026sjcc1227.pdf\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-5-evea5c15c-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:SEEK 2027
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-LOCATION:Columbus\, OH
-DESCRIPTION:Ever Ancient\, Ever New\; Jan 1–5.\nNo time printed.\nSource:
-  St. Joseph family bulletin\, Dec 27\, 2026\, page 3. https://files.tilm
- aplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjgvOTczazh4MTI2OF8yM
- DI2c2pjYzEyMjcucGRmIl1d/2026sjcc1227.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-5-deae829de-20270201@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Birthright Baby Supply Drop-Off at St. Joseph
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
@@ -65,11 +39,11 @@ DESCRIPTION:Return tote bags by February 1.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-conb146b4-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270102T093000
 DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Also 3:30 pm Saturdays and by appointment.\nEnd time not prin
  ted\, so it is set to 30 minutes.\nSource: St. Joseph family bulletin\, 
@@ -79,11 +53,11 @@ DESCRIPTION:Also 3:30 pm Saturdays and by appointment.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-condb0e36-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Also 9:30 am Saturdays and by appointment.\nEnd time not prin
  ted\, so it is set to 30 minutes.\nSource: St. Joseph family bulletin\, 
@@ -93,11 +67,11 @@ DESCRIPTION:Also 9:30 am Saturdays and by appointment.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-ado0ec8e1-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20270104T060000
 DTEND;TZID=America/New_York:20270104T110000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270401T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Morning adoration hours.\nSource: St. Joseph family bulletin\
  , Dec 27\, 2026\, page 1. https://files.tilmaplatform.com/system/resourc
@@ -106,11 +80,11 @@ DESCRIPTION:Morning adoration hours.\nSource: St. Joseph family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-ado328175-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270401T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Evening adoration hours.\nSource: St. Joseph family bulletin\
  , Dec 27\, 2026\, page 1. https://files.tilmaplatform.com/system/resourc
@@ -118,12 +92,12 @@ DESCRIPTION:Evening adoration hours.\nSource: St. Joseph family bulletin\
  sjcc1227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-5-ado4319aa-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-5-ado4319aa-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20270101T060000
-DTEND;TZID=America/New_York:20270101T080000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T060000
+DTEND;TZID=America/New_York:20270108T080000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Friday early morning hours.\nSource: St. Joseph family bullet
  in\, Dec 27\, 2026\, page 1. https://files.tilmaplatform.com/system/reso
@@ -131,12 +105,12 @@ DESCRIPTION:Friday early morning hours.\nSource: St. Joseph family bullet
  026sjcc1227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-5-ado772165-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-5-ado772165-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T110000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T090000
+DTEND;TZID=America/New_York:20270108T110000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Friday late morning hours.\nSource: St. Joseph family bulleti
  n\, Dec 27\, 2026\, page 1. https://files.tilmaplatform.com/system/resou
@@ -144,12 +118,12 @@ DESCRIPTION:Friday late morning hours.\nSource: St. Joseph family bulleti
  26sjcc1227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-5-ado83ef42-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-5-ado83ef42-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20270101T163000
-DTEND;TZID=America/New_York:20270101T183000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T163000
+DTEND;TZID=America/New_York:20270108T183000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Friday afternoon hours.\nSource: St. Joseph family bulletin\,
   Dec 27\, 2026\, page 1. https://files.tilmaplatform.com/system/resource
@@ -158,11 +132,11 @@ DESCRIPTION:Friday afternoon hours.\nSource: St. Joseph family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-5-eve701757-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Choir/Cantor Rehearsal at St. Joseph
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Church\, St. Joseph\, St. Joseph\, Plain City\, OH
 DESCRIPTION:Singers high school and older.\nSource: St. Joseph family bul
  letin\, Dec 27\, 2026\, page 3. https://files.tilmaplatform.com/system/r

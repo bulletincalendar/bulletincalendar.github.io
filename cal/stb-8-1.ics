@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-8-litbfdda7-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year's Day Mass at St. Mary
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Mary\, St. Mary\, St. Clairsville\, OH
-DESCRIPTION:Mass for Alzbeta Patakiova.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Mary Church St. Clairsville with St. Frances
-  Cabrini Colerain family bulletin\, Dec 27\, 2026\, page 2. https://file
- s.ecatholic.com/25518/bulletins/20261227.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:STB-8-lit05c64c-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:BECI Mass at St. Mary
 DTSTART;TZID=America/New_York:20270105T140000
 DTEND;TZID=America/New_York:20270105T150000
@@ -51,7 +38,7 @@ DESCRIPTION:Intention: Eileen Fisher.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-fel9ba269-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bingo at St. Mary
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T193000
@@ -63,7 +50,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-eve9f27ad-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA at St. Mary
 DTSTART;TZID=America/New_York:20270107T181500
 DTEND;TZID=America/New_York:20270107T191500
@@ -76,7 +63,7 @@ DESCRIPTION:No OCIA Dec 31.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-eve821d21-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:First Penance/Communion Parent & Student Workshop at St. Mary
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T120000
@@ -89,7 +76,7 @@ DESCRIPTION:For parents and students.\nSource: St. Mary Church St. Clairs
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-eve6bb89f-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Faith and Family Formation Family Series - T.O.B. 101 at St. Mary
 DTSTART;TZID=America/New_York:20270109T173000
 DTEND;TZID=America/New_York:20270109T183000
@@ -101,7 +88,7 @@ DESCRIPTION:Theology of the Body\; also webinar.\nSource: St. Mary Church
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-eve79bda6-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Sunday Morning Bible Study at St. Mary
 DTSTART;TZID=America/New_York:20270110T101000
 DTEND;TZID=America/New_York:20270110T111000
@@ -113,7 +100,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-evee11d33-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knights of Columbus Free Throw Tournament at St. Mary
 DTSTART;TZID=America/New_York:20270117T133000
 DTEND;TZID=America/New_York:20270117T143000
@@ -127,11 +114,11 @@ DESCRIPTION:Arrive by 1:00pm\; ages 9-14 eligible.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-evea31435-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Catechesis of the Good Shepherd at St. Mary
 DTSTART;TZID=America/New_York:20270110T084500
 DTEND;TZID=America/New_York:20270110T101000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20261227T084500
 EXDATE;TZID=America/New_York:20261228T084500
 EXDATE;TZID=America/New_York:20261229T084500
@@ -148,11 +135,11 @@ DESCRIPTION:No classes Dec 27 - Jan 3\; resume Jan 10.\nSource: St. Mary
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-eve7c2c46-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:PSR (Grades 2-8) at St. Mary
 DTSTART;TZID=America/New_York:20270110T101000
 DTEND;TZID=America/New_York:20270110T111500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20261227T101000
 EXDATE;TZID=America/New_York:20261228T101000
 EXDATE;TZID=America/New_York:20261229T101000
@@ -169,11 +156,11 @@ DESCRIPTION:No classes Dec 27 - Jan 3\; resume Jan 10.\nSource: St. Mary
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-cond53c8e-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Church\, St. Mary\, St. Mary\, St. Clairsville\, OH
 DESCRIPTION:1 hour before weekend Masses.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: St. Mary Church St. Clairsville with St. F
@@ -183,11 +170,11 @@ DESCRIPTION:1 hour before weekend Masses.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-cone00ced-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Church\, St. Mary\, St. Mary\, St. Clairsville\, OH
 DESCRIPTION:1 hour before weekend Masses.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: St. Mary Church St. Clairsville with St. F
@@ -197,11 +184,11 @@ DESCRIPTION:1 hour before weekend Masses.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-conf44413-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Church\, St. Mary\, St. Mary\, St. Clairsville\, OH
 DESCRIPTION:1 hour before weekend Masses.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: St. Mary Church St. Clairsville with St. F

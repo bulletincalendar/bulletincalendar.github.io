@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-2-eve65538a-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knights of Columbus Meeting at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
@@ -39,7 +39,7 @@ DESCRIPTION:Monthly Knights of Columbus meeting.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-eve60d3c8-20270126@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Catholic Charities Food Distribution
 DTSTART;TZID=America/New_York:20270126T110000
 DTEND;TZID=America/New_York:20270126T130000
@@ -52,7 +52,7 @@ DESCRIPTION:Volunteers welcome.\nSource: Our Lady of the Hills family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-evef12f73-20270224@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Pastoral Council Meeting at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20270224T173000
 DTEND;TZID=America/New_York:20270224T183000
@@ -65,26 +65,12 @@ DESCRIPTION:Pastoral Council meeting.\nEnd time not printed\, so it is se
  e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-2-litd87272-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Mary Queen of Heaven
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Mary Queen of Heaven\, 205 Wendell Ave\, Peebles\, OH 45660
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Our Lady of the Hills family bulletin\, Dec 27\, 2026\, page 
- 2. https://bulletins.discovermass.com/download.php?bulletin=jtpcSLD8GglQ
- S977r%2FMq9bCfxQhMZWYEliZ8D2RtNcAsVrA%2BDmE8azxkJpMPcmcW4JFbyycyIi2Vcjo4
- BxEpgr00Bufel7rV24vpEpl9vxA%3D\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-2-conbbfc7f-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20270106T093000
 DTEND;TZID=America/New_York:20270106T100000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Mary Queen of Heaven\, 205 Wendell Ave\, Peebles\, OH 45660
 DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: Our Lady of the Hills family bulletin\, Jan 3\, 2027
@@ -95,11 +81,11 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-confbd229-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Mary Queen of Heaven\, 205 Wendell Ave\, Peebles\, OH 45660
 DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: Our Lady of the Hills family bulletin\, Jan 3\, 2027
@@ -110,11 +96,11 @@ DESCRIPTION:Regular confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-ado9bdaa3-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Mary Queen of Heaven\, 205 Wendell Ave\, Peebles\, OH 45660
 DESCRIPTION:New weekly exposition beginning this month.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: Our Lady of the Hills family bul
@@ -125,11 +111,11 @@ DESCRIPTION:New weekly exposition beginning this month.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-lit34356e-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Rosary for Parish and World Peace at St. Mary Queen of Heaven
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Mary Queen of Heaven\, 205 Wendell Ave\, Peebles\, OH 45660
 DESCRIPTION:30 minutes before 8:30AM Mass.\nEnd time not printed\, so it 
  is set to 1 hour.\nSource: Our Lady of the Hills family bulletin\, Jan 3
@@ -140,11 +126,11 @@ DESCRIPTION:30 minutes before 8:30AM Mass.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-dea1537c7-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:Our Lady of the Hills Family of Parishes
 DESCRIPTION:Submit to karnold@ourladyofthehillsoh.com.\nSource: Our Lady 
  of the Hills family bulletin\, Jan 3\, 2027\, page 7. https://bulletins.
@@ -154,11 +140,11 @@ DESCRIPTION:Submit to karnold@ourladyofthehillsoh.com.\nSource: Our Lady
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-2-felcfa04d-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Coffee and Donut Sunday at St. Mary Queen of Heaven
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270331
 LOCATION:St. Mary Queen of Heaven\, 205 Wendell Ave\, Peebles\, OH 45660
 DESCRIPTION:After Mass on first Sunday.\nNo time printed.\nSource: Our La
  dy of the Hills family bulletin\, Jan 3\, 2027\, page 7. https://bulleti

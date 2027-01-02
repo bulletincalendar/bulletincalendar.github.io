@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-65-lit780f89-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Mary Magdalene
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
-DESCRIPTION:English Mass\, holy day.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 27\, 2026\
- , page 2. https://irp.cdn-website.com/53b45990/files/uploaded/Mary+Mag+C
- olumbus+12-27.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-65-lite0f8a9-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Mary Magdalene
-DTSTART;TZID=America/New_York:20270101T190000
-DTEND;TZID=America/New_York:20270101T200000
-LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
-DESCRIPTION:Spanish Mass\, holy day.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 27\, 2026\
- , page 2. https://irp.cdn-website.com/53b45990/files/uploaded/Mary+Mag+C
- olumbus+12-27.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-65-eve2d3204-20270116@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knights of Columbus Euchre Party at St. Mary Magdalene
 DTSTART;TZID=America/New_York:20270116T183000
 DTEND;TZID=America/New_York:20270116T220000
@@ -61,11 +37,11 @@ DESCRIPTION:$20 buy-in\, cash payouts\; call Dick Briggs 614-493-8988.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-65-cona9fbf2-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary Magdalene
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
 DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, 
@@ -74,11 +50,11 @@ DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-65-con6c7b0c-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Mary Magdalene
 DTSTART;TZID=America/New_York:20270107T170000
 DTEND;TZID=America/New_York:20270107T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
 DESCRIPTION:Or by appointment.\nSource: St. Mary Magdalene family bulleti
  n\, Dec 27\, 2026\, page 1. https://irp.cdn-website.com/53b45990/files/u
@@ -87,11 +63,11 @@ DESCRIPTION:Or by appointment.\nSource: St. Mary Magdalene family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-65-ado30a211-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Mary Magdalene
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
 DESCRIPTION:Source: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, 
  page 1. https://irp.cdn-website.com/53b45990/files/uploaded/Mary+Mag+Col
@@ -99,11 +75,11 @@ DESCRIPTION:Source: St. Mary Magdalene family bulletin\, Dec 27\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-65-ado74247b-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Hora Santa (Spanish) at St. Mary Magdalene
 DTSTART;TZID=America/New_York:20270107T194500
 DTEND;TZID=America/New_York:20270107T204500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
  ary Magdalene family bulletin\, Dec 27\, 2026\, page 1. https://irp.cdn-
@@ -112,12 +88,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-65-adobce78a-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Monday Mornings with Mary and Her Son\, Holy Hour at St. Mary Mag
  dalene
 DTSTART;TZID=America/New_York:20270104T083000
 DTEND;TZID=America/New_York:20270104T093000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
 DESCRIPTION:English\; Exposition\, Rosary\, Divine Mercy Chaplet.\nEnd ti
  me not printed\, so it is set to 1 hour.\nSource: St. Mary Magdalene fam
@@ -127,11 +103,11 @@ DESCRIPTION:English\; Exposition\, Rosary\, Divine Mercy Chaplet.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-65-lit7121cc-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Miraculous Medal Novena with Mass at St. Mary Magdalene
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
 DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
  \nSource: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 1. h
@@ -140,11 +116,11 @@ DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-65-eve58f5a0-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Vincent de Paul Food Pantry Collection at St. Mary Magdalene
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331
 LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
 DESCRIPTION:Non-perishable donations\, first weekend of month.\nNo time p
  rinted.\nSource: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, pa

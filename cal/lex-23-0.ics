@@ -24,27 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-23-lit6bec0a-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Holy Mother of God\; New Year's Day at Ss. Francis and Joh
- n
-DTSTART;TZID=America/New_York:20270101T223000
-DTEND;TZID=America/New_York:20270101T233000
-LOCATION:Parish Life Center\, Ss. Francis and John\, Ss. Francis and John
- \, Georgetown\, KY
-DESCRIPTION:Holy Day of Obligation\; World Day of Peace.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: Ss. Francis and John family bul
- letin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/bul
- letins/14/1407/20261227B.pdf\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LEX-23-con8b5555-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Ss. Francis and John
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20261231T180000
 LOCATION:Day Chapel\, Ss. Francis and John\, Ss. Francis and John\, Georg
  etown\, KY
@@ -55,11 +40,11 @@ DESCRIPTION:No confession Dec 31.\nSource: Ss. Francis and John family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-23-ado40c205-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Ss. Francis and John
 DTSTART;TZID=America/New_York:20270107T073000
 DTEND;TZID=America/New_York:20270107T220000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20261231T073000
 LOCATION:Day Chapel\, Ss. Francis and John\, Ss. Francis and John\, Georg
  etown\, KY
@@ -69,12 +54,12 @@ DESCRIPTION:No adoration Dec 31.\nSource: Ss. Francis and John family bul
  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-23-con4d1552-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:LEX-23-con4d1552-20270115@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession (Spanish) at Ss. Francis and John
-DTSTART;TZID=America/New_York:20270101T183000
-DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=MONTHLY;BYDAY=1FR,3FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270115T183000
+DTEND;TZID=America/New_York:20270115T190000
+RRULE:FREQ=MONTHLY;BYDAY=1FR,3FR;UNTIL=20270401T045959Z
 LOCATION:Capilla Principal\, Ss. Francis and John\, Ss. Francis and John\
  , Georgetown\, KY
 DESCRIPTION:Spanish\; before 7:30pm Mass.\nEnd time not printed\, so it i
@@ -84,11 +69,11 @@ DESCRIPTION:Spanish\; before 7:30pm Mass.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-23-eveae751f-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Grupo de Oración at Ss. Francis and John
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Pequeña Capilla\, Ss. Francis and John\, Ss. Francis and John\, 
  Georgetown\, KY
 DESCRIPTION:Spanish prayer group.\nEnd time not printed\, so it is set to
@@ -98,11 +83,11 @@ DESCRIPTION:Spanish prayer group.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-23-fel2d94d2-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:AA Open Meeting at Ss. Francis and John
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:Cardome (Bld 3) Choir Room\, Ss. Francis and John\, Ss. Francis 
  and John\, Georgetown\, KY
 DESCRIPTION:Across from Day Chapel.\nSource: Ss. Francis and John family 
@@ -112,11 +97,11 @@ DESCRIPTION:Across from Day Chapel.\nSource: Ss. Francis and John family
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-23-evedbecb2-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Sacred Heart Fourth Degree Assembly at Ss. Francis and John
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270331
 LOCATION:Parish Hall\, Ss. Francis and John\, Ss. Francis and John\, Geor
  getown\, KY
 DESCRIPTION:Meets 1st Wednesdays.\nNo time printed.\nSource: Ss. Francis 
@@ -126,11 +111,11 @@ DESCRIPTION:Meets 1st Wednesdays.\nNo time printed.\nSource: Ss. Francis
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-23-fel3a33ad-20270111@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Double Nickel Gatherings at Ss. Francis and John
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T190000
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270401T045959Z
 LOCATION:Parish Hall at Cardome\, Ss. Francis and John\, Ss. Francis and 
  John\, Georgetown\, KY
 DESCRIPTION:Questions: Karen at karen@billkarrer.com.\nEnd time not print
@@ -140,11 +125,11 @@ DESCRIPTION:Questions: Karen at karen@billkarrer.com.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-23-fel8143d0-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Clare Sewing Circle at Ss. Francis and John
 DTSTART;TZID=America/New_York:20270108T100000
 DTEND;TZID=America/New_York:20270108T140000
-RRULE:FREQ=MONTHLY;BYDAY=2FR;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2FR;UNTIL=20270401T045959Z
 LOCATION:Parlor at Cardome\, Ss. Francis and John\, Ss. Francis and John\
  , Georgetown\, KY
 DESCRIPTION:Knitters and crocheters welcome.\nSource: Ss. Francis and Joh
@@ -154,11 +139,11 @@ DESCRIPTION:Knitters and crocheters welcome.\nSource: Ss. Francis and Joh
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-23-fel77ae48-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Donut Sunday at Ss. Francis and John
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270331
 LOCATION:Ss. Francis and John\, Ss. Francis and John\, Georgetown\, KY
 DESCRIPTION:After Sunday Masses\; new parishioner packets.\nNo time print
  ed.\nSource: Ss. Francis and John family bulletin\, Dec 27\, 2026\, page
@@ -167,11 +152,11 @@ DESCRIPTION:After Sunday Masses\; new parishioner packets.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-23-evea60efc-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Catholic Way Bible Study at Ss. Francis and John
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Georgetown Room\, Ss. Francis and John\, Ss. Francis and John\, 
  Georgetown\, KY
 DESCRIPTION:Studying the Gospel of Luke.\nEnd time not printed\, so it is
@@ -181,11 +166,11 @@ DESCRIPTION:Studying the Gospel of Luke.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-23-eve96b69d-20270118@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Parish Council Meeting at Ss. Francis and John
 DTSTART;TZID=America/New_York:20270118T183000
 DTEND;TZID=America/New_York:20270118T193000
-RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270401T045959Z
 LOCATION:Georgetown Room\, Ss. Francis and John\, Ss. Francis and John\, 
  Georgetown\, KY
 DESCRIPTION:Open to all parishioners.\nEnd time not printed\, so it is se
@@ -195,11 +180,11 @@ DESCRIPTION:Open to all parishioners.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-23-eve994b98-20270120@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knights of Columbus at Ss. Francis and John
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270331
 LOCATION:Parish Hall\, Ss. Francis and John\, Ss. Francis and John\, Geor
  getown\, KY
 DESCRIPTION:Meets 3rd Wednesdays.\nNo time printed.\nSource: Ss. Francis 

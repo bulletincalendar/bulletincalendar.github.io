@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-92-evef2ff57-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Putnam County Right to Life Meeting
 DTSTART;TZID=America/New_York:20270105T193000
 DTEND;TZID=America/New_York:20270105T203000
@@ -37,7 +37,7 @@ DESCRIPTION:First meeting of 2027\; all welcome.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-eveaa93c7-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Learn Jesus with Ben Kaufman at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -49,7 +49,7 @@ DESCRIPTION:Guest speaker Ben Kaufman.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-you1c3589-20270120@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Youth Adoration/Penance Service at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270120T190000
 DTEND;TZID=America/New_York:20270120T200000
@@ -61,7 +61,7 @@ DESCRIPTION:Grades 8-12 meet in Parish Life Center.\nSource: Sts. Peter a
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-eve465f75-20270207@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Rally for Life
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -72,36 +72,12 @@ DESCRIPTION:Putnam County Right to Life rally.\nNo time printed.\nSource:
  lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-92-lit0c6968-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year's Day Mass at Sts. Peter and Paul
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
-DESCRIPTION:Parish office closed.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, 
- page 6. https://files.ecatholic.com/30328/bulletins/20261227.pdf\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-92-litc31b7f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year's Day Mass at Sts. Peter and Paul
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
-DESCRIPTION:Parish office closed.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, 
- page 6. https://files.ecatholic.com/30328/bulletins/20261227.pdf\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-92-ado7bc513-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270105T090000
 DTEND;TZID=America/New_York:20270105T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
 DESCRIPTION:Source: Sts. Peter and Paul family bulletin\, Jan 3\, 2027\, 
  page 5. https://files.ecatholic.com/30328/bulletins/20270103.pdf\nUnoffi
@@ -109,11 +85,11 @@ DESCRIPTION:Source: Sts. Peter and Paul family bulletin\, Jan 3\, 2027\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-cona24752-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270102T110000
 DTEND;TZID=America/New_York:20270102T113000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  ts. Peter and Paul family bulletin\, Jan 3\, 2027\, page 5. https://file
@@ -122,11 +98,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-eve467562-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sts. 
  Peter and Paul family bulletin\, Jan 3\, 2027\, page 5. https://files.ec
@@ -135,11 +111,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sts.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-eve05b5e6-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Prayer Group at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270105T193000
 DTEND;TZID=America/New_York:20270105T203000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sts. 
  Peter and Paul family bulletin\, Jan 3\, 2027\, page 5. https://files.ec
@@ -148,11 +124,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sts.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-youe6b028-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:PSR (Grades 1-12) at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Ottawa\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sts. 
  Peter and Paul family bulletin\, Jan 3\, 2027\, page 5. https://files.ec
@@ -161,7 +137,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sts.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-eve629abb-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:SHE: More Than Conquerors at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270109T080000
 DTEND;TZID=America/New_York:20270109T091500
@@ -175,7 +151,7 @@ DESCRIPTION:Starting Jan 9\, through Mar 20.\nSource: Sts. Peter and Paul
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-92-eveac790b-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:SHE Shall Be Called Woman at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270102T073000
 DTEND;TZID=America/New_York:20270102T083000

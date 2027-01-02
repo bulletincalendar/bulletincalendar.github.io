@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-97-evedd997e-20270106@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270102T134521Z
 SUMMARY:PSR Resumes at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -40,7 +40,7 @@ DESCRIPTION:Notice says resumes Jan 4\; calendar lists Jan 6.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve943425-20270107@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Dr. Zolli Health Talk at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -56,7 +56,7 @@ DESCRIPTION:Men's health and screenings\; no registration needed.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve354cbd-20270110@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA Resumes
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -71,7 +71,7 @@ DESCRIPTION:Resumes Jan 10.\nNo time printed.\nSource: St. Frances Xavier
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-dea16987b-20270210@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Liturgical Minister Forms and Virtus Due at St. Vincent De Paul
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -86,7 +86,7 @@ DESCRIPTION:Signed policies and forms\; background checks to follow.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-deafb0182-20270108@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Living Angel Award Nominations Due
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -100,26 +100,12 @@ DESCRIPTION:Digital or mailed letter to American Cancer Society.\nNo time
  i330M%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-97-lit1099bb-20270101@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
-SUMMARY:New Year's Day Mass at St. Vincent De Paul
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Elyria Township\, OH
-DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Frances Xavier Cabrini\, St. Vincent 
- De Paul\, Elyria Township family bulletin\, Dec 27\, 2026\, page 3. http
- s://bulletins.discovermass.com/download.php?bulletin=ZNkPGtZGGA0qICriusQ
- VtAvfrj4ADxFjFWVUn%2FY%2BH7xh6OHaAjcFhgUoUexVMWH4G2R%2FI2kz2vUfTT5ZQLt1O
- noOfLEyYqsLF5PFgyWlaWE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-97-ado020f6e-20270105@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270105T080000
 DTEND;TZID=America/New_York:20270105T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Elyria Township\, OH
 DESCRIPTION:Source: St. Frances Xavier Cabrini\, St. Vincent De Paul\, El
  yria Township family bulletin\, Jan 3\, 2027\, page 1. https://bulletins
@@ -129,11 +115,11 @@ DESCRIPTION:Source: St. Frances Xavier Cabrini\, St. Vincent De Paul\, El
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-cone5d6a3-20270103@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Vincent De Paul
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331
 LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Elyria Township\, OH
 DESCRIPTION:Starting Jan 1\; only after 8 AM Mass.\nNo time printed.\nSou
  rce: St. Frances Xavier Cabrini\, St. Vincent De Paul\, Elyria Township 
@@ -144,11 +130,11 @@ DESCRIPTION:Starting Jan 1\; only after 8 AM Mass.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve8e8ac8-20270113@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270102T134521Z
 SUMMARY:The Chosen Season 4 Bible Study at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Social Hall\, St. Vincent De Paul\, St. Vincent De Paul\, Elyria
   Township\, OH
 DESCRIPTION:Starting Jan 13\; 8 weeks\; hospitality provided.\nEnd time n
@@ -161,11 +147,11 @@ DESCRIPTION:Starting Jan 13\; 8 weeks\; hospitality provided.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve6e463a-20270114@bulletin-to-calendar
-DTSTAMP:20270101T183722Z
+DTSTAMP:20270102T134521Z
 SUMMARY:The Chosen Season 4 Bible Study at St. Vincent De Paul
 DTSTART;TZID=America/New_York:20270114T093000
 DTEND;TZID=America/New_York:20270114T103000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:Social Hall\, St. Vincent De Paul\, St. Vincent De Paul\, Elyria
   Township\, OH
 DESCRIPTION:Starting Jan 14\; 8 weeks\; hospitality provided.\nEnd time n

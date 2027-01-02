@@ -24,26 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-98-lit9454e6-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20270101T070000
-DTEND;TZID=America/New_York:20270101T080000
-LOCATION:Immaculate Conception\, Immaculate Conception\, New Haven\, KY
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Immaculate Conception\, St. Catherine and St. Vincent d
- e Paul family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.disco
- vermass.com/download.php?bulletin=9ZsX58zUKCPUhNhn%2BL2vTwzvgt4JyEyFVPs4
- chptYQnAZsEVuKf1RDJY%2BrgsE9a%2FpfwXak34UFQRAsqHTypvVs7vG55NBO5pW7BVybas
- PCM%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-98-con290b97-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Immaculate Conception
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331
 LOCATION:8191 New Haven Rd.\, Culvertown\, Immaculate Conception\, Immacu
  late Conception\, New Haven\, KY
 DESCRIPTION:After 8:45am Mass.\nNo time printed.\nSource: Immaculate Conc

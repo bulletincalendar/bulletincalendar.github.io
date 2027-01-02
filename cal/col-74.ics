@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-74-fel00deb2-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Donut Social at St. Matthew the Apostle
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -38,7 +38,7 @@ DESCRIPTION:Donuts\, coffee and juice after 10:00 a.m. Mass.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-74-adod52c31-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Call to Prayer for Our Nation at St. Matthew the Apostle
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T160000
@@ -51,7 +51,7 @@ DESCRIPTION:Hour of prayer for nation\, leaders\, journalists\, media.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-74-feld2fa08-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Matthew Book Club
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -63,7 +63,7 @@ DESCRIPTION:Discussing From Prodigal to Priest by Fr. Goyo Hidalgo.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-74-felda4afe-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Be Still Fireside Chat: Appetizers & Adoration at St. Matthew the
   Apostle
 DTSTART;TZID=America/New_York:20270107T190000
@@ -76,24 +76,12 @@ DESCRIPTION:Potluck appetizers and adoration discussion\; sign up to brin
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-74-lited7268-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Matthew the Apostle
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Matthew the Apostle\, St. Matthew the Apostle\, Gahanna\, OH
-DESCRIPTION:Holy Day\; 6:30 and 8:30 a.m. Masses cancelled.\nEnd time not
-  printed\, so it is set to 1 hour.\nSource: St. Matthew family bulletin\
- , Dec 27\, 2026\, page 2. https://files.ecatholic.com/22157/bulletins/20
- 261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-74-evee8611c-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-74-evee8611c-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Charitable Works Ministry Open Hours at St. Matthew the Apostle
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T100000
+DTEND;TZID=America/New_York:20270104T120000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270401T045959Z
 LOCATION:PSC Building (Old Convent)\, St. Matthew the Apostle\, St. Matth
  ew the Apostle\, Gahanna\, OH
 DESCRIPTION:Volunteers always needed\; sign up online.\nSource: St. Matth
@@ -103,11 +91,11 @@ DESCRIPTION:Volunteers always needed\; sign up online.\nSource: St. Matth
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-74-eve5209eb-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Charitable Works Ministry Open Hours at St. Matthew the Apostle
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:PSC Building (Old Convent)\, St. Matthew the Apostle\, St. Matth
  ew the Apostle\, Gahanna\, OH
 DESCRIPTION:Evening hours\; volunteers always needed.\nSource: St. Matthe

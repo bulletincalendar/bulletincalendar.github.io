@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-70-deaa777c4-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Christmas Poinsettia Memorial Deadline at St. Joseph
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -37,7 +37,7 @@ DESCRIPTION:Flower memorial listing deadline\; $15 each.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-dea66f3cd-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Marian Ball Registration Deadline at St. Joseph
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -48,7 +48,7 @@ DESCRIPTION:Register by January 4.\nNo time printed.\nSource: St. Mary fa
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-you4c19c1-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:The Marian Ball at St. Joseph
 DTSTART;TZID=America/New_York:20270110T170000
 DTEND;TZID=America/New_York:20270110T200000
@@ -58,17 +58,5 @@ DESCRIPTION:Hosted by St. Isidore\; free\; high school students.\nSource:
   St. Mary family bulletin\, Jan 3\, 2027\, page 3. https://files.ecathol
  ic.com/29703/bulletins/20270103.pdf\nUnofficial. Check the bulletin befo
  re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-70-lit62f8a6-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Michael\, Hicksville
-DESCRIPTION:Holy day Mass at St. Michael\, Hicksville.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27
- \, 2026\, page 2. https://files.ecatholic.com/29703/bulletins/20261227.p
- df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

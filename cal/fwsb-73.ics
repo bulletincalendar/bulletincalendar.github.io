@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-73-evef7eb31-20270106@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knights of Columbus Meeting at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -37,7 +37,7 @@ DESCRIPTION:Monthly Knights of Columbus meeting.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-eve7edfe1-20270107@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Rosary Walk at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270107T193500
 DTEND;TZID=America/New_York:20270107T203500
@@ -49,7 +49,7 @@ DESCRIPTION:Thursday evening Rosary Walk.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-ado48df78-20270108@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270108T090000
 DTEND;TZID=America/New_York:20270108T180000
@@ -61,7 +61,7 @@ DESCRIPTION:Rescheduled First Friday adoration\; at church until 6:00 pm.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-eved1bf4c-20270116@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Baby Bottle Fundraiser at St. Rose of Lima
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -73,7 +73,7 @@ DESCRIPTION:Bottles distributed after all Masses.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-evea6fce6-20270117@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Baby Bottle Fundraiser at St. Rose of Lima
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -85,7 +85,7 @@ DESCRIPTION:Bottles distributed after all Masses.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-eveef3a13-20270126@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:State of the Parish Meeting at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270126T184500
 DTEND;TZID=America/New_York:20270126T194500
@@ -99,7 +99,7 @@ DESCRIPTION:Parish finances and questions\; Parish and Finance Councils.\
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-eve6ebfd0-20270130@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:HASA Casino Night at St. Rose of Lima
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -110,20 +110,8 @@ DESCRIPTION:School calendar\; no time printed.\nNo time printed.\nSource:
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-73-lit613c7c-20270101@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
-SUMMARY:Mary\, Mother of God Mass at St. Rose of Lima
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Rose of Lima\, St. Rose of Lima\, Monroeville\, IN
-DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Rose of Lima family bulletin\, Dec 27\, 202
- 6\, page 3. https://irp.cdn-website.com/55b063a2/files/uploaded/12272026
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-73-lit7f0b90-20270102@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:8:15 AM Mass Canceled at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270102T081500
 DTEND;TZID=America/New_York:20270102T091500
@@ -135,7 +123,7 @@ DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-lit1f551d-20270105@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:6:00 PM Mass Canceled at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
@@ -147,7 +135,7 @@ DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-lit0f24e8-20270106@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:8:15 AM Mass Canceled at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270106T081500
 DTEND;TZID=America/New_York:20270106T091500
@@ -159,11 +147,11 @@ DESCRIPTION:The bulletin says there is no Mass at this time.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-con3d0883-20270102@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Monroeville\, IN
 DESCRIPTION:Source: St. Rose of Lima family bulletin\, Jan 3\, 2027\, pag
  e 1. https://irp.cdn-website.com/55b063a2/files/uploaded/01032027.pdf\nU
@@ -171,11 +159,11 @@ DESCRIPTION:Source: St. Rose of Lima family bulletin\, Jan 3\, 2027\, pag
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-con584127-20270107@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Monroeville\, IN
 DESCRIPTION:Source: St. Rose of Lima family bulletin\, Jan 3\, 2027\, pag
  e 1. https://irp.cdn-website.com/55b063a2/files/uploaded/01032027.pdf\nU
@@ -183,23 +171,23 @@ DESCRIPTION:Source: St. Rose of Lima family bulletin\, Jan 3\, 2027\, pag
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-adoca200d-20270107@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270401T045959Z
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Monroeville\, IN
 DESCRIPTION:Source: St. Rose of Lima family bulletin\, Jan 3\, 2027\, pag
  e 1. https://irp.cdn-website.com/55b063a2/files/uploaded/01032027.pdf\nU
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-73-ado760524-20270101@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+UID:FWSB-73-ado760524-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Rose of Lima
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T180000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270205T090000
+DTEND;TZID=America/New_York:20270205T180000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Monroeville\, IN
 DESCRIPTION:January 2027 moved to Jan 8.\nSource: St. Rose of Lima family
   bulletin\, Jan 3\, 2027\, page 1. https://irp.cdn-website.com/55b063a2/
@@ -208,11 +196,11 @@ DESCRIPTION:January 2027 moved to Jan 8.\nSource: St. Rose of Lima family
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-litca5b0e-20270206@bulletin-to-calendar
-DTSTAMP:20270101T174857Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270206T081500
 DTEND;TZID=America/New_York:20270206T091500
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270401T045959Z
 EXDATE;TZID=America/New_York:20270102T081500
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Monroeville\, IN
 DESCRIPTION:1st Sat only.\nEnd time not printed\, so it is set to 1 hour.

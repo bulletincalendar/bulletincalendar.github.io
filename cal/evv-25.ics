@@ -23,16 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:EVV-25-lit107ccf-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Joseph
-DTSTART;TZID=America/Chicago:20270101T080000
-DTEND;TZID=America/Chicago:20270101T090000
-LOCATION:St. Joseph\, St. Joseph\, Evansville\, IN
-DESCRIPTION:World Day of Prayer for Peace.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, 
- page 2. https://irp.cdn-website.com/b7a881f4/files/uploaded/12-27-2026.p
- df\nUnofficial. Check the bulletin before you go.
-END:VEVENT
 END:VCALENDAR

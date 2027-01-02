@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-44-lit9cb9a9-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year's Day Mass at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20270101T103000
-DTEND;TZID=America/New_York:20270101T113000
-LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Toledo\, OH
-DESCRIPTION:New Year's Day Mass\, Friday January 1.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Charles Borromeo and St. Hyacint
- h family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discoverma
- ss.com/download.php?bulletin=fth9%2B2FLETe2idUp6ZrJmnM%2FDZtybC6qHOXSHpQ
- 2SkSE0zCfd8%2FjR8z%2BUOolOkJkkG17l3Qc1ETz5sRYiE9JG3e9nWF5c2Twu9uQQTasax0
- %3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-44-eved3a392-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Epiphany Carols\, Chanting\, and Cheer
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T160000
@@ -54,7 +40,7 @@ DESCRIPTION:Carol singalong 3 PM\, Solemn Vespers 4 PM\; cookie reception
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-44-fel3a3164-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:55 & Over January Luncheon
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T130000
@@ -68,7 +54,7 @@ DESCRIPTION:Call Rita Zeller 419-344-7128 to reserve.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-44-lit746b4e-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Jubilee Year Closing Solemn Vespers
 DTSTART;TZID=America/New_York:20270110T170000
 DTEND;TZID=America/New_York:20270110T180000
@@ -82,7 +68,7 @@ DESCRIPTION:Franciscan Jubilee closing\; Upper Basilica\, Carey\, OH.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-44-fel433e59-20270114@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Parish Seniors Group Meeting at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270114T103000
 DTEND;TZID=America/New_York:20270114T113000
@@ -96,11 +82,11 @@ DESCRIPTION:Meets after 10:30am Mass\; call Monica 419-536-1396.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-44-coned612c-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Toledo\, OH
 DESCRIPTION:Sunday confession following 10:30am Mass.\nNo time printed.\n
  Source: St. Charles Borromeo and St. Hyacinth family bulletin\, Dec 20\,

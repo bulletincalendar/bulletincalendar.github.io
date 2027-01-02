@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-6-litd906a9-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Precious Blood
-DTSTART;TZID=America/New_York:20270101T083000
-DTEND;TZID=America/New_York:20270101T093000
-LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
-DESCRIPTION:Intention: Our Parishioners.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Gaspar family bulletin\, Dec 27\, 2026\, pa
- ge 2. https://bulletins.discovermass.com/download.php?bulletin=wihX7qZCl
- 0gLmnljxHOZYEkLje9UyUyhyIRiQSfEe%2Fx1aTquN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBd
- dAfuckGWbseOMItCBTHgo8tjuomrcY%3D\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-6-fel42a8e1-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Donut Sunday at Precious Blood
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -52,7 +38,7 @@ DESCRIPTION:After 8:30 am Mass.\nNo time printed.\nSource: St. Gaspar fam
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve19c878-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Program & Lunch
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T140000
@@ -65,7 +51,7 @@ DESCRIPTION:Sponsored by Brookhaven\; reservations required.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -79,11 +65,11 @@ DESCRIPTION:Free\; register via Flocknote or St. Paul office.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-con2348e4-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Precious Blood
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
 DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
  d.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Gasp
@@ -94,11 +80,11 @@ DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-cona8207a-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Precious Blood
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
 DESCRIPTION:Rotates every 4 months\; starting Jan 1.\nSource: St. Gaspar 
  family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass
@@ -108,11 +94,11 @@ DESCRIPTION:Rotates every 4 months\; starting Jan 1.\nSource: St. Gaspar
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-adof7200a-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration and Benediction at Precious Blood
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T173000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270401T045959Z
 LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
 DESCRIPTION:Source: St. Gaspar family bulletin\, Dec 27\, 2026\, page 3. 
  https://bulletins.discovermass.com/download.php?bulletin=wihX7qZCl0gLmnl

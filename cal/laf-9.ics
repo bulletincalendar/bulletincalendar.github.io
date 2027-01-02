@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LAF-9-dea55ef35-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bible Study Fee and Workbook Pickup Deadline at Our Lady of Mount
   Carmel
 DTSTART;VALUE=DATE:20270107
@@ -39,7 +39,7 @@ DESCRIPTION:$28 fee\; pick up workbook before Jan 7.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-you56ca8d-20270213@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Destination Jesus
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -50,64 +50,12 @@ DESCRIPTION:Feb 13–14 (Sat–Sun)\; contact MarinJ@olmc1.org.\nNo time prin
  cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-9-litd59195-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass at Our Lady of Mount Carmel
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
- N
-DESCRIPTION:Holy Day of Obligation\, Solemnity of Mary.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: Our Lady of Mount Carmel family 
- bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/17624/bul
- letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-9-litfa9685-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass at Our Lady of Mount Carmel
-DTSTART;TZID=America/New_York:20270101T173000
-DTEND;TZID=America/New_York:20270101T183000
-LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
- N
-DESCRIPTION:Holy Day of Obligation\, Solemnity of Mary.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: Our Lady of Mount Carmel family 
- bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/17624/bul
- letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-9-ado9065da-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Adoration at Our Lady of Mount Carmel
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
- Carmel\, Carmel\, IN
-DESCRIPTION:No adorer scheduled this week.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: Our Lady of Mount Carmel family bulletin\, De
- c 27\, 2026\, page 3. https://files.ecatholic.com/17624/bulletins/202612
- 27.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-9-adoafa5ab-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Adoration at Our Lady of Mount Carmel
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T190000
-LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
- Carmel\, Carmel\, IN
-DESCRIPTION:No adorer scheduled this week.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: Our Lady of Mount Carmel family bulletin\, De
- c 27\, 2026\, page 3. https://files.ecatholic.com/17624/bulletins/202612
- 27.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-9-conb9db01-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
  N
 DESCRIPTION:Regular Saturday confession.\nSource: Our Lady of Mount Carme
@@ -117,11 +65,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: Our Lady of Mount Carme
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-conf04e84-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270102T123000
 DTEND;TZID=America/New_York:20270102T143000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
  N
 DESCRIPTION:Regular Saturday confession.\nSource: Our Lady of Mount Carme
@@ -131,11 +79,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: Our Lady of Mount Carme
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-con0b4278-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270102T183000
 DTEND;TZID=America/New_York:20270102T190000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
  N
 DESCRIPTION:After Saturday 5:30 p.m. Mass until all are heard.\nStart tim
@@ -146,11 +94,11 @@ DESCRIPTION:After Saturday 5:30 p.m. Mass until all are heard.\nStart tim
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-con0ea5a0-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confesiones en Español at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270103T140000
 DTEND;TZID=America/New_York:20270103T144500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Carmel\, I
  N
 DESCRIPTION:Spanish confessions\; or call Fr. Zak 317.846.3475.\nSource: 
@@ -159,12 +107,12 @@ DESCRIPTION:Spanish confessions\; or call Fr. Zak 317.846.3475.\nSource:
  e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-9-ado17a8cd-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:LAF-9-ado17a8cd-20270102@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Perpetual Adoration at Our Lady of Mount Carmel
-DTSTART;TZID=America/New_York:20270101T000000
-DTEND;TZID=America/New_York:20270101T010000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270102T000000
+DTEND;TZID=America/New_York:20270102T010000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270401T045959Z
 LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
  Carmel\, Carmel\, IN
 DESCRIPTION:Open 24 hours a day\, 365 days a year.\nEnd time not printed\
@@ -174,11 +122,11 @@ DESCRIPTION:Open 24 hours a day\, 365 days a year.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-adob2b38c-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T110000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
  Carmel\, Carmel\, IN
 DESCRIPTION:No adorers scheduled this week.\nEnd time not printed\, so it
@@ -187,12 +135,12 @@ DESCRIPTION:No adorers scheduled this week.\nEnd time not printed\, so it
  03.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-9-ado1fc370-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:LAF-9-ado1fc370-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Our Lady of Mount Carmel
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T180000
+DTEND;TZID=America/New_York:20270108T190000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
  Carmel\, Carmel\, IN
 DESCRIPTION:No adorers scheduled this week.\nEnd time not printed\, so it
@@ -202,7 +150,7 @@ DESCRIPTION:No adorers scheduled this week.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-evea80578-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Financial Peace University at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T210000
@@ -216,7 +164,7 @@ DESCRIPTION:Jan 12–Mar 9\; $99 incl. workbook\; Jan 26 & Feb 23 in St. Ka
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-eve90a8ed-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Winter Bible Study: Galatians with Jeff Cavins at Our Lady of Mou
  nt Carmel
 DTSTART;TZID=America/New_York:20270107T090000
@@ -231,7 +179,7 @@ DESCRIPTION:Runs Jan 7–Feb 15\; $28 fee\; bit.ly/OLMCBibleStudy.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-evef166d2-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Winter Bible Study: Galatians with Jeff Cavins at Our Lady of Mou
  nt Carmel
 DTSTART;TZID=America/New_York:20270107T190000
@@ -246,11 +194,11 @@ DESCRIPTION:Runs Jan 7–Feb 15\; $28 fee\; bit.ly/OLMCBibleStudy.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-9-eved593c9-20270303@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:GriefShare at Our Lady of Mount Carmel
 DTSTART;TZID=America/New_York:20270303T183000
 DTEND;TZID=America/New_York:20270303T203000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. Dominic Room\, Our Lady of Mount Carmel\, Our Lady of Mount 
  Carmel\, Carmel\, IN
 DESCRIPTION:Starting Mar 3\; join anytime\; no pre-registration.\nSource:

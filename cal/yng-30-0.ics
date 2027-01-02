@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-30-evefc58d2-20270114@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Red Cross Blood Drive at St. Ambrose Parish
 DTSTART;TZID=America/New_York:20270114T120000
 DTEND;TZID=America/New_York:20270114T180000
@@ -38,7 +38,7 @@ DESCRIPTION:All blood types needed\; St. Martha Parish hosting.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-evee6832e-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Clothing Collection
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -50,7 +50,7 @@ DESCRIPTION:Jan 17 through Jan 31\; no items outside bin.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-evedbe15f-20270122@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:National March for Life
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -62,7 +62,7 @@ DESCRIPTION:Theme "The Truth Is Pro-Life".\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-you5d1c14-20270124@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confirmation Prep Session
 DTSTART;TZID=America/New_York:20270124T173000
 DTEND;TZID=America/New_York:20270124T190000
@@ -74,11 +74,11 @@ DESCRIPTION:Session: "What is Confirmation?".\nSource: St. Ambrose Parish
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-fel06b92a-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:AA Meeting at St. Ambrose Parish
 DTSTART;TZID=America/New_York:20270103T200000
 DTEND;TZID=America/New_York:20270103T210000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:SA Hall\, St. Ambrose Parish\, St. Ambrose Parish\, Garrettsvill
  e\, OH
 DESCRIPTION:Sundays\; seen Dec 27 and Jan 3.\nEnd time not printed\, so i
@@ -88,11 +88,11 @@ DESCRIPTION:Sundays\; seen Dec 27 and Jan 3.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-evee6debf-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Food Bank Collection at St. Ambrose Parish
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270331
 LOCATION:St. Ambrose Parish\, St. Ambrose Parish\, Garrettsville\, OH
 DESCRIPTION:Non-perishable food or cleaning products\; check expiration d
  ates.\nNo time printed.\nSource: St. Ambrose Parish family bulletin\, De
@@ -101,11 +101,11 @@ DESCRIPTION:Non-perishable food or cleaning products\; check expiration d
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-eveadbd3e-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Vincent de Paul Free Community Meal at St. Ambrose Parish
 DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T183000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270401T045959Z
 LOCATION:Church Hall\, St. Ambrose Parish\, St. Ambrose Parish\, Garretts
  ville\, OH
 DESCRIPTION:Free meal\; all welcome\; next Jan 12.\nSource: St. Ambrose P
@@ -115,11 +115,11 @@ DESCRIPTION:Free meal\; all welcome\; next Jan 12.\nSource: St. Ambrose P
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-you843fd1-20270114@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Young Adult Group
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T200000
-RRULE:FREQ=MONTHLY;BYDAY=2TH,4TH;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH,4TH;UNTIL=20270401T045959Z
 LOCATION:St. Martha Parish Center\, Rm #8 (2Nd Floor)
 DESCRIPTION:Ages 18-25\; next session Jan 14.\nEnd time not printed\, so 
  it is set to 1 hour.\nSource: St. Ambrose Parish family bulletin\, Dec 2
@@ -128,7 +128,7 @@ DESCRIPTION:Ages 18-25\; next session Jan 14.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-youbda483-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Faith Formation Classes (K-8)
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T113000

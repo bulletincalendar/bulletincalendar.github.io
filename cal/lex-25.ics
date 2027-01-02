@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-25-litae3fbf-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Solemnity of Mary\, Mother of God: New Year's Day Mass at Ss. Pet
- er and Paul
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\, KY
-DESCRIPTION:Holy-day Mass replaces normal daily Mass.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: Ss. Peter and Paul family bulletin
- \, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.p
- hp?bulletin=2x62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2BT
- wyLUj%2BZymvbZu8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LEX-25-eve0f4e75-20270123@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Soups-On-Us at Ss. Peter and Paul
 DTSTART;TZID=America/New_York:20270123T070000
 DTEND;TZID=America/New_York:20270123T110000
@@ -53,7 +38,7 @@ DESCRIPTION:Come any time\; no sign-up needed.\nSource: Ss. Peter and Pau
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-litd23a57-20270210@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Ash Wednesday at Ss. Peter and Paul
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -66,7 +51,7 @@ DESCRIPTION:Times not printed.\nNo time printed.\nSource: Ss. Peter and P
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-eve95dd24-20270212@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:First Fish Fry and Kitchen Grand Opening at Ss. Peter and Paul
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -81,11 +66,11 @@ DESCRIPTION:Kitchen remodel target completion Feb 5.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-conf8aeb1-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Ss. Peter and Paul
 DTSTART;TZID=America/New_York:20270102T143000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\, KY
 DESCRIPTION:Or by appointment.\nSource: Ss. Peter and Paul family bulleti
  n\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.
@@ -95,11 +80,11 @@ DESCRIPTION:Or by appointment.\nSource: Ss. Peter and Paul family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-eve4417b9-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Women's Faith: Sharing & Scripture at Ss. Peter and Paul
 DTSTART;TZID=America/New_York:20270105T103000
 DTEND;TZID=America/New_York:20270105T113000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Catholic Center Room 201\, Ss. Peter and Paul\, Ss. Peter and Pa
  ul\, Danville\, KY
 DESCRIPTION:Studying Wild Goose with Fr. Dave Piconka.\nEnd time not prin
@@ -110,12 +95,12 @@ DESCRIPTION:Studying Wild Goose with Fr. Dave Piconka.\nEnd time not prin
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-25-youffed57-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:LEX-25-youffed57-20270102@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Young Adult Group at Ss. Peter and Paul
-DTSTART;TZID=America/New_York:20270101T093000
-DTEND;TZID=America/New_York:20270101T123000
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR,SA;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270102T093000
+DTEND;TZID=America/New_York:20270102T123000
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR,SA;UNTIL=20270401T045959Z
 LOCATION:Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\, KY
 DESCRIPTION:Open Wednesday through Saturday\; connect via Flock Note.\nSo
  urce: Ss. Peter and Paul family bulletin\, Dec 27\, 2026\, page 7. https
@@ -126,12 +111,12 @@ DESCRIPTION:Open Wednesday through Saturday\; connect via Flock Note.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-eved162e9-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Order of Christian Initiation of Adults (OCIA) at Ss. Peter and P
  aul
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Grotto\, Catholic Center\, Ss. Peter and Paul\, Ss. Peter and Pa
  ul\, Danville\, KY
 DESCRIPTION:Contact Deacon Jeremy Watson.\nSource: Ss. Peter and Paul fam
@@ -141,12 +126,12 @@ DESCRIPTION:Contact Deacon Jeremy Watson.\nSource: Ss. Peter and Paul fam
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-25-eveff1505-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:LEX-25-eveff1505-20270106@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Soup Kitchen & Homeless Outreach Ministry at Ss. Peter and Paul
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270106T100000
+DTEND;TZID=America/New_York:20270106T120000
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270401T045959Z
 LOCATION:Undercroft\, Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\
  , KY
 DESCRIPTION:Contact Cliff Dunne.\nSource: Ss. Peter and Paul family bulle
@@ -157,11 +142,11 @@ DESCRIPTION:Contact Cliff Dunne.\nSource: Ss. Peter and Paul family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-25-evede0bfe-20270127@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Prayer Shawl Ministry at Ss. Peter and Paul
 DTSTART;TZID=America/New_York:20270127T130000
 DTEND;TZID=America/New_York:20270127T140000
-RRULE:FREQ=MONTHLY;BYDAY=-1WE;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=-1WE;UNTIL=20270401T045959Z
 LOCATION:Undercroft\, Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\
  , KY
 DESCRIPTION:Next meeting Wed 27 Jan\; yarn available.\nEnd time not print

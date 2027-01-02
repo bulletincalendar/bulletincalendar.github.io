@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-2-eve7a95d1-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Religious Education Family Classroom Session at Cathedral of the 
  Immaculate Conception
 DTSTART;TZID=America/New_York:20270110T100000
@@ -42,7 +42,7 @@ DESCRIPTION:New semester for all families in Religious Education.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-2-eve374acc-20270116@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Baby Bottle Distribution at Cathedral of the Immaculate Conceptio
  n
 DTSTART;VALUE=DATE:20270116
@@ -58,7 +58,7 @@ DESCRIPTION:Distribution dates Jan 16 and 17.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-2-eve92600b-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:First Communion Instruction Meeting at Cathedral of the Immaculat
  e Conception
 DTSTART;TZID=America/New_York:20270117T100000
@@ -74,7 +74,7 @@ DESCRIPTION:For students receiving First Reconciliation and First Communi
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-2-eve3faa55-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Baby Bottle Distribution at Cathedral of the Immaculate Conceptio
  n
 DTSTART;VALUE=DATE:20270117
@@ -90,7 +90,7 @@ DESCRIPTION:Second distribution day.\nNo time printed.\nSource: Cathedral
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-2-dea4c1c88-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Baby Bottle Return Deadline at Cathedral of the Immaculate Concep
  tion
 DTSTART;VALUE=DATE:20270206
@@ -106,7 +106,7 @@ DESCRIPTION:Return filled bottles\; also Feb 7\, 13 and 14.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-2-conb7e69b-20270213@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Cathedral of the Immaculate Conception at Cathedral of the Immacu
  late Conception
 DTSTART;VALUE=DATE:20270213
@@ -122,7 +122,7 @@ DESCRIPTION:First Reconciliation immediately following 8:00 a.m. Mass.\nN
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-2-eve6fac80-20270228@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Lenten Parish Mission at Cathedral of the Immaculate Conception
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
@@ -136,43 +136,12 @@ DESCRIPTION:Bishop Joseph Perry of Chicago\; Feb 28 through Mar 2.\nNo ti
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-2-lit7aa02c-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Holy Day Mass at Cathedral of the Immaculate Conception
-DTSTART;TZID=America/New_York:20270101T083000
-DTEND;TZID=America/New_York:20270101T093000
-LOCATION:Cathedral of the Immaculate Conception\, Cathedral of the Immacu
- late Conception\, Fort Wayne\, IN
-DESCRIPTION:Holy Day of Obligation\; Bishop Rhoades intention.\nEnd time 
- not printed\, so it is set to 1 hour.\nSource: Cathedral of the Immacula
- te Conception family bulletin\, Dec 27\, 2026\, page 2. https://bulletin
- s.discovermass.com/download.php?bulletin=pzoAaNFhukflOu3c9YCkO8GlpMlmUzg
- PA2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba8%2BD22SIclGh0gL2lWowkN
- 5Yo9j%2FDQ%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-2-litbf102f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass (Check the Bulletin) at Cathedral of the Immaculate Concepti
- on
-DTSTART;TZID=America/New_York:20270101T113000
-DTEND;TZID=America/New_York:20270101T123000
-LOCATION:Cathedral of the Immaculate Conception\, Cathedral of the Immacu
- late Conception\, Fort Wayne\, IN
-DESCRIPTION:The bulletin prints 11:30 PM\, which may mean 11:30 AM.\nEnd 
- time not printed\, so it is set to 1 hour.\nSource: Cathedral of the Imm
- aculate Conception family bulletin\, Dec 27\, 2026\, page 2. https://bul
- letins.discovermass.com/download.php?bulletin=pzoAaNFhukflOu3c9YCkO8GlpM
- lmUzgPA2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba8%2BD22SIclGh0gL2l
- WowkN5Yo9j%2FDQ%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-2-con6c8b43-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:FWSB-2-con6c8b43-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Cathedral of the Immaculate Conception
-DTSTART;TZID=America/New_York:20270101T073000
-DTEND;TZID=America/New_York:20270101T075500
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T073000
+DTEND;TZID=America/New_York:20270104T075500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270401T045959Z
 LOCATION:Cathedral of the Immaculate Conception\, Cathedral of the Immacu
  late Conception\, Fort Wayne\, IN
 DESCRIPTION:Weekday confession.\nSource: Cathedral of the Immaculate Conc
@@ -182,12 +151,12 @@ DESCRIPTION:Weekday confession.\nSource: Cathedral of the Immaculate Conc
  GA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-2-conc03b12-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:FWSB-2-conc03b12-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Cathedral of the Immaculate Conception
-DTSTART;TZID=America/New_York:20270101T113000
-DTEND;TZID=America/New_York:20270101T115500
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T113000
+DTEND;TZID=America/New_York:20270104T115500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270401T045959Z
 LOCATION:Cathedral of the Immaculate Conception\, Cathedral of the Immacu
  late Conception\, Fort Wayne\, IN
 DESCRIPTION:Weekday confession.\nSource: Cathedral of the Immaculate Conc
@@ -197,12 +166,12 @@ DESCRIPTION:Weekday confession.\nSource: Cathedral of the Immaculate Conc
  GA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-2-con855bf7-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:FWSB-2-con855bf7-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Cathedral of the Immaculate Conception
-DTSTART;TZID=America/New_York:20270101T163000
-DTEND;TZID=America/New_York:20270101T165500
-RRULE:FREQ=WEEKLY;BYDAY=MO,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T163000
+DTEND;TZID=America/New_York:20270104T165500
+RRULE:FREQ=WEEKLY;BYDAY=MO,FR;UNTIL=20270401T045959Z
 LOCATION:Chapel\, Cathedral of the Immaculate Conception\, Cathedral of t
  he Immaculate Conception\, Fort Wayne\, IN
 DESCRIPTION:Monday and Friday confession.\nSource: Cathedral of the Immac
@@ -213,11 +182,11 @@ DESCRIPTION:Monday and Friday confession.\nSource: Cathedral of the Immac
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-2-conb688d3-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Cathedral of the Immaculate Conception
 DTSTART;TZID=America/New_York:20270102T073000
 DTEND;TZID=America/New_York:20270102T075500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Cathedral of the Immaculate Conception\, Cathedral of the Immacu
  late Conception\, Fort Wayne\, IN
 DESCRIPTION:Saturday confession.\nSource: Cathedral of the Immaculate Con
@@ -228,11 +197,11 @@ DESCRIPTION:Saturday confession.\nSource: Cathedral of the Immaculate Con
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-2-cone206c5-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Cathedral of the Immaculate Conception
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Cathedral of the Immaculate Conception\, Cathedral of the Immacu
  late Conception\, Fort Wayne\, IN
 DESCRIPTION:Saturday confession.\nSource: Cathedral of the Immaculate Con
@@ -243,11 +212,11 @@ DESCRIPTION:Saturday confession.\nSource: Cathedral of the Immaculate Con
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-2-cone66333-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Cathedral of the Immaculate Conception
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Cathedral of the Immaculate Conception\, Cathedral of the Immacu
  late Conception\, Fort Wayne\, IN
 DESCRIPTION:Saturday confession.\nSource: Cathedral of the Immaculate Con
@@ -257,12 +226,12 @@ DESCRIPTION:Saturday confession.\nSource: Cathedral of the Immaculate Con
  TGA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-2-adob167be-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:FWSB-2-adob167be-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Cathedral of the Immaculate Conception
-DTSTART;TZID=America/New_York:20270101T123000
-DTEND;TZID=America/New_York:20270101T170000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T123000
+DTEND;TZID=America/New_York:20270108T170000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:Chapel\, Cathedral of the Immaculate Conception\, Cathedral of t
  he Immaculate Conception\, Fort Wayne\, IN
 DESCRIPTION:Blessed Sacrament exposed\; Benediction begins 4:55 p.m.\nSou

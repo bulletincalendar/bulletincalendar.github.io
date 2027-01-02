@@ -24,69 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-14-lit6ce0fd-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T090000
-LOCATION:St. Ann
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 1. h
- ttps://container.parishesonline.com/bulletins/01/2054/20261227B.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-14-lit89e182-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Mary
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. Mary\, St. Mary\, North Vernon\, IN
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 1. h
- ttps://container.parishesonline.com/bulletins/01/2054/20261227B.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-14-ado640c70-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Adoration Chapel Reopens at St. Mary
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T090000
-LOCATION:Perpetual Adoration Chapel\, St. Mary\, St. Mary\, North Vernon\
- , IN
-DESCRIPTION:Reopens after closure.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3. ht
- tps://container.parishesonline.com/bulletins/01/2054/20261227B.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-14-evea7b3b3-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Knights of Columbus Bingo at St. Mary
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:St. Mary\, St. Mary\, North Vernon\, IN
-DESCRIPTION:Knights of Columbus.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3. http
- s://container.parishesonline.com/bulletins/01/2054/20261227B.pdf\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-14-cond9308f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20270101T153000
-DTEND;TZID=America/New_York:20270101T160000
-LOCATION:St. Mary\, St. Mary\, North Vernon\, IN
-DESCRIPTION:Friday afternoon confession.\nEnd time not printed\, so it is
-  set to 30 minutes.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, 
- page 3. https://container.parishesonline.com/bulletins/01/2054/20261227B
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-14-conc5928b-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -98,7 +37,7 @@ DESCRIPTION:After 6pm Mass.\nNo time printed.\nSource: St. Mary family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-14-youb90c7c-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Grades 7-12 Youth Event at St. Mary
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T200000
@@ -110,7 +49,7 @@ DESCRIPTION:Grades 7-12 youth gathering.\nSource: St. Mary family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-14-you937a67-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Grades 7-12 Youth Event at St. Mary
 DTSTART;TZID=America/New_York:20270117T180000
 DTEND;TZID=America/New_York:20270117T200000
@@ -122,7 +61,7 @@ DESCRIPTION:Grades 7-12 youth gathering.\nSource: St. Mary family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-14-eved1f691-20270123@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Chili Supper & Bingo
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -134,7 +73,7 @@ DESCRIPTION:Knights of Columbus.\nNo time printed.\nSource: St. Mary fami
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-14-eve90fbad-20270130@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Catholic Schools Week at St. Mary
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -145,7 +84,7 @@ DESCRIPTION:No time printed.\nSource: St. Mary family bulletin\, Dec 27\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-14-litd6733d-20270210@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Ash Wednesday
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -157,7 +96,7 @@ DESCRIPTION:Mass times not printed.\nNo time printed.\nSource: St. Mary f
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-14-eve3246cc-20270210@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Lent Small Groups Begin
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -168,11 +107,11 @@ DESCRIPTION:No time printed.\nSource: St. Mary family bulletin\, Dec 27\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-14-ado983349-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Perpetual Adoration Open Hour at St. Mary
 DTSTART;TZID=America/New_York:20270105T230000
 DTEND;TZID=America/New_York:20270106T000000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Perpetual Adoration Chapel\, St. Mary\, St. Mary\, North Vernon\
  , IN
 DESCRIPTION:Sign up at adorationpro.org\; Runs past midnight\, until 00:0
@@ -183,11 +122,11 @@ DESCRIPTION:Sign up at adorationpro.org\; Runs past midnight\, until 00:0
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-14-felf858d8-20270121@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:J.O.Y. Club at St. Mary
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270331
 LOCATION:Missi Room\, St. Mary's Parish Center\, St. Mary\, St. Mary\, No
  rth Vernon\, IN
 DESCRIPTION:Starting Jan 21\; after noon Mass\; soup lunch.\nNo time prin

@@ -23,16 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:IND-23-lit970ef3-20270101@bulletin-to-calendar
-DTSTAMP:20261229T134453Z
-SUMMARY:Mary\, Mother of God Mass at St. Pius V
-DTSTART;TZID=America/Chicago:20270101T080000
-DTEND;TZID=America/Chicago:20270101T090000
-LOCATION:St. Pius V\, St. Pius V\, Troy\, IN
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Mark family bulletin\, Dec 20\, 2026\, page 1. http
- s://irp.cdn-website.com/a29c7199/files/uploaded/Decermber+20-+2026+bulle
- tin+pdf+for+website.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
 END:VCALENDAR

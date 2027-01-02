@@ -25,11 +25,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-2-con1f1e8b-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession
 DTSTART;TZID=America/Chicago:20270102T080000
 DTEND;TZID=America/Chicago:20270102T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T055959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T055959Z
 LOCATION:St. Patrick Family of Parishes
 DESCRIPTION:Saturday confessions.\nSource: St. Patrick family bulletin\, 
  Dec 27\, 2026\, page 6. https://bulletins.discovermass.com/download.php?
@@ -38,12 +38,12 @@ DESCRIPTION:Saturday confessions.\nSource: St. Patrick family bulletin\,
   the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-2-ado8ed9af-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:GRY-2-ado8ed9af-20270102@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270330
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270331
 LOCATION:Our Lady of Guadalupe/Divine Mercy Chapel
 DESCRIPTION:Daily\; times not printed.\nNo time printed.\nSource: St. Pat
  rick family bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discove

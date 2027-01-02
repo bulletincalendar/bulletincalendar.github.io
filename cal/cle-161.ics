@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-161-litd4882d-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass at St. Rocco
-DTSTART;TZID=America/New_York:20270101T093000
-DTEND;TZID=America/New_York:20270101T103000
-LOCATION:St. Rocco\, St. Rocco\, Cleveland\, OH
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Rocco family bulletin\, Dec 27\, 2026\, page 3. htt
- ps://container.parishesonline.com/bulletins/14/1841/20261227B.pdf\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-161-lit5aa954-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass at St. Rocco
-DTSTART;TZID=America/New_York:20270101T120000
-DTEND;TZID=America/New_York:20270101T130000
-LOCATION:St. Rocco\, St. Rocco\, Cleveland\, OH
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Rocco family bulletin\, Dec 27\, 2026\, page 3. htt
- ps://container.parishesonline.com/bulletins/14/1841/20261227B.pdf\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-161-lit398fd9-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Vigil Mass at St. Rocco
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
@@ -61,7 +37,7 @@ DESCRIPTION:No 6:45am Mass on Jan 2.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-161-lit6c4b97-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Blessing of Chalk at St. Rocco
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -73,7 +49,7 @@ DESCRIPTION:Blessed chalk for house lintels\, Epiphany.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-161-lit9c31e0-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Blessing of Epiphany Water at St. Rocco
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -84,12 +60,12 @@ DESCRIPTION:Blessed Epiphany Water for home use.\nNo time printed.\nSourc
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-161-ado0dd1ec-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:CLE-161-ado0dd1ec-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Rocco
-DTSTART;TZID=America/New_York:20270101T183000
-DTEND;TZID=America/New_York:20270101T193000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270205T183000
+DTEND;TZID=America/New_York:20270205T193000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 LOCATION:St. Rocco\, St. Rocco\, Cleveland\, OH
 DESCRIPTION:All night\; ends Saturday 6:45am\; Runs past midnight\, until
   06:45 the next day.\nEnd time not printed\, so it is set to 1 hour.\nSo
@@ -99,11 +75,11 @@ DESCRIPTION:All night\; ends Saturday 6:45am\; Runs past midnight\, until
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-161-adoe6ef42-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Rocco
 DTSTART;TZID=America/New_York:20270105T070000
 DTEND;TZID=America/New_York:20270105T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Raymond's Chapel\, St. Rocco\, St. Rocco\, Cleveland\, OH
 DESCRIPTION:Blessed Sacrament exposed all day.\nSource: St. Rocco family 
  bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/
@@ -111,12 +87,12 @@ DESCRIPTION:Blessed Sacrament exposed all day.\nSource: St. Rocco family
  ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-161-cond32deb-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:CLE-161-cond32deb-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Rocco
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T182000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T182000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270401T045959Z
 LOCATION:St. Rocco\, St. Rocco\, Cleveland\, OH
 DESCRIPTION:Source: St. Rocco family bulletin\, Dec 27\, 2026\, page 1. h
  ttps://container.parishesonline.com/bulletins/14/1841/20261227B.pdf\nUno
@@ -124,11 +100,11 @@ DESCRIPTION:Source: St. Rocco family bulletin\, Dec 27\, 2026\, page 1. h
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-161-conbd7020-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Rocco
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. Rocco\, St. Rocco\, Cleveland\, OH
 DESCRIPTION:Source: St. Rocco family bulletin\, Dec 27\, 2026\, page 1. h
  ttps://container.parishesonline.com/bulletins/14/1841/20261227B.pdf\nUno
@@ -136,11 +112,11 @@ DESCRIPTION:Source: St. Rocco family bulletin\, Dec 27\, 2026\, page 1. h
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-161-conaece4a-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Rocco
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Rocco\, St. Rocco\, Cleveland\, OH
 DESCRIPTION:Source: St. Rocco family bulletin\, Dec 27\, 2026\, page 1. h
  ttps://container.parishesonline.com/bulletins/14/1841/20261227B.pdf\nUno
@@ -148,11 +124,11 @@ DESCRIPTION:Source: St. Rocco family bulletin\, Dec 27\, 2026\, page 1. h
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-161-con748b51-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Rocco
 DTSTART;TZID=America/New_York:20270103T113000
 DTEND;TZID=America/New_York:20270103T123000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:St. Rocco\, St. Rocco\, Cleveland\, OH
 DESCRIPTION:Source: St. Rocco family bulletin\, Dec 27\, 2026\, page 1. h
  ttps://container.parishesonline.com/bulletins/14/1841/20261227B.pdf\nUno

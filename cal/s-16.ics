@@ -24,47 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-16-lit457903-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year's Day Mass (Low Latin) at Old St. Mary's
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Old St. Mary's\, Old St. Mary's\, 123 E 13th St\, Cincinnati\, O
- H 45202
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- hilip Neri family bulletin\, Dec 20\, 2026\, page 2. https://www.oldstma
- rys.org/wp-content/uploads/OSMSH12202026.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-16-lit0a227c-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year's Day Mass (Sung Latin) at Sacred Heart
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Sacred Heart\, Sacred Heart\, 2733 Massachusetts Ave\, Cincinnat
- i\, OH 45225
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- hilip Neri family bulletin\, Dec 20\, 2026\, page 2. https://www.oldstma
- rys.org/wp-content/uploads/OSMSH12202026.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-16-lit88a4a6-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:New Year's Day Mass (English) at Old St. Mary's
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:Old St. Mary's\, Old St. Mary's\, 123 E 13th St\, Cincinnati\, O
- H 45202
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- hilip Neri family bulletin\, Dec 20\, 2026\, page 2. https://www.oldstma
- rys.org/wp-content/uploads/OSMSH12202026.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-16-fel4d19a5-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Monthly Potluck Social at Sacred Heart
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -77,7 +38,7 @@ DESCRIPTION:After 11:00 a.m. Mass\; bring favorite food or beverage.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-fele05421-20270206@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Women's Oratory at Sacred Heart
 DTSTART;TZID=America/New_York:20270206T100000
 DTEND;TZID=America/New_York:20270206T110000

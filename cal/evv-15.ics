@@ -24,80 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:EVV-15-lita8a9fc-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. James
-DTSTART;TZID=America/Chicago:20270101T080000
-DTEND;TZID=America/Chicago:20270101T090000
-LOCATION:St. James\, St. James\, Haubstadt\, IN
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. James family bulletin\, Dec 27\, 2026\, page 4. 
- https://container.parishesonline.com/bulletins/01/0439/20261227B.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-15-ado70f4d3-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:24 Hour Adoration at St. James
-DTSTART;TZID=America/Chicago:20270101T080000
-DTEND;TZID=America/Chicago:20270101T090000
-LOCATION:St. James\, St. James\, Haubstadt\, IN
-DESCRIPTION:Continues until Jan 2 at 8 a.m.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: St. James family bulletin\, Dec 27\, 2026\, 
- page 4. https://container.parishesonline.com/bulletins/01/0439/20261227B
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-15-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass
-DTSTART;TZID=America/Chicago:20270101T100000
-DTEND;TZID=America/Chicago:20270101T110000
-LOCATION:Sts. Peter & Paul\, Haubstadt
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. James family bulletin\, Dec 27\, 2026\, page 6. 
- https://container.parishesonline.com/bulletins/01/0439/20261227B.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-15-lit820442-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. James
-DTSTART;TZID=America/Chicago:20270101T170000
-DTEND;TZID=America/Chicago:20270101T180000
-LOCATION:St. James\, St. James\, Haubstadt\, IN
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. James family bulletin\, Dec 27\, 2026\, page 4. 
- https://container.parishesonline.com/bulletins/01/0439/20261227B.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-15-dea8124fd-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Year-End Donation Deadline at St. James
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-LOCATION:St. James\, St. James\, Haubstadt\, IN
-DESCRIPTION:Must be dated Dec 31\, 2026.\nNo time printed.\nSource: St. J
- ames family bulletin\, Dec 27\, 2026\, page 4. https://container.parishe
- sonline.com/bulletins/01/0439/20261227B.pdf\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-15-deac3961c-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Year-End Donation Deadline
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-LOCATION:Sts. Peter & Paul\, Haubstadt
-DESCRIPTION:Must be dated Dec 31\, 2026.\nNo time printed.\nSource: St. J
- ames family bulletin\, Dec 27\, 2026\, page 6. https://container.parishe
- sonline.com/bulletins/01/0439/20261227B.pdf\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-15-cone2c721-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Prayers & Confession at St. James
 DTSTART;TZID=America/Chicago:20270102T063000
 DTEND;TZID=America/Chicago:20270102T070000
@@ -109,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-15-con5c8941-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession
 DTSTART;TZID=America/Chicago:20270102T081500
 DTEND;TZID=America/Chicago:20270102T084500
@@ -121,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-15-evef71c86-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA
 DTSTART;TZID=America/Chicago:20270103T081500
 DTEND;TZID=America/Chicago:20270103T091500
@@ -133,7 +61,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-15-eve5d3384-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Right to Life of Gibson County Meeting
 DTSTART;TZID=America/Chicago:20270112T190000
 DTEND;TZID=America/Chicago:20270112T200000
@@ -145,7 +73,7 @@ DESCRIPTION:Monthly\; no December meeting.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-15-dea6a0e19-20270113@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:March for Life Bus Registration Deadline
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -157,7 +85,7 @@ DESCRIPTION:Call 812-474-3195 to register.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-15-deaab3b76-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Men's Club Sausage Order Deadline at St. James
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -169,7 +97,7 @@ DESCRIPTION:$20 per 5 lbs\; original or hot/spicy.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-15-eve279d4c-20270120@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Indiana March for Life Bus
 DTSTART;TZID=America/Chicago:20270120T083000
 DTEND;TZID=America/Chicago:20270120T093000
@@ -181,7 +109,7 @@ DESCRIPTION:Chartered bus\; register by Jan 13.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-15-evee54ee5-20270121@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Men's Club Sausage Making and Pickup at St. James
 DTSTART;TZID=America/Chicago:20270121T180000
 DTEND;TZID=America/Chicago:20270121T193000
@@ -192,7 +120,7 @@ DESCRIPTION:Orders due Jan 17.\nSource: St. James family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-15-evef832c5-20270209@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Right to Life of Gibson County Meeting
 DTSTART;TZID=America/Chicago:20270209T190000
 DTEND;TZID=America/Chicago:20270209T200000
@@ -204,7 +132,7 @@ DESCRIPTION:Monthly meeting.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-15-eve4186ed-20270215@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Women's Lenten Book Study
 DTSTART;TZID=America/Chicago:20270215T190000
 DTEND;TZID=America/Chicago:20270215T200000

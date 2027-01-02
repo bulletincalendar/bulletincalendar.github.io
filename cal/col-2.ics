@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-2-lit68d895-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Our Lady of Lourdes
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Marysville\, OH
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Our Lady of Lourdes family bulletin\, Dec 27\, 2026\
- , page 2. https://files.ecatholic.com/35883/documents/2026/12/OLOL%20Mar
- ysville%2012-27.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-2-eve311458-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA Session: About the Sacrament of Confirmation at Our Lady of 
  Lourdes
 DTSTART;TZID=America/New_York:20270105T190000
@@ -51,7 +39,7 @@ DESCRIPTION:Led by Jose Banaag.\nSource: Our Lady of Lourdes family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-2-eve19931b-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:The Bible Timeline Study Begins at Our Lady of Lourdes
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -63,7 +51,7 @@ DESCRIPTION:Register by calling or texting Sharon Walls.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-2-eve4a6f71-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Sacred Heart Prayer Group at Our Lady of Lourdes
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -75,7 +63,7 @@ DESCRIPTION:After 8:00 am Mass\; Holy Family prayer and Rosary.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-2-evea0e52f-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bologna Sandwich Collection at Our Lady of Lourdes
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -87,7 +75,7 @@ DESCRIPTION:Sign up via link in The Grotto\; also Jan 10 Masses.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-2-eve4f0d67-20270118@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Monthly Meeting at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270118T190000
 DTEND;TZID=America/New_York:20270118T200000
@@ -100,7 +88,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-2-evea5d95b-20270121@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Food Distribution at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270121T093000
 DTEND;TZID=America/New_York:20270121T110000
@@ -111,7 +99,7 @@ DESCRIPTION:Source: Our Lady of Lourdes family bulletin\, Dec 27\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-2-you039f6c-20270205@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:MOMents Playgroup at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270205T100000
 DTEND;TZID=America/New_York:20270205T110000
@@ -124,11 +112,11 @@ DESCRIPTION:Guided children's adoration 10-10:15\, then playtime.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-2-fel6e942b-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Senior Group Line Dancing at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270104T133000
 DTEND;TZID=America/New_York:20270104T143000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:PLC Banquet 2\, Our Lady of Lourdes\, Our Lady of Lourdes\, Mary
  sville\, OH
 DESCRIPTION:Exercise with music for senior adults.\nSource: Our Lady of L
@@ -138,11 +126,11 @@ DESCRIPTION:Exercise with music for senior adults.\nSource: Our Lady of L
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-2-evee049fc-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Walking Rosary at Our Lady of Lourdes
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Marysville\, OH
 DESCRIPTION:After 8:00 am Mass\; walk or pray in church.\nNo time printed
  .\nSource: Our Lady of Lourdes family bulletin\, Dec 27\, 2026\, page 5.
@@ -151,11 +139,11 @@ DESCRIPTION:After 8:00 am Mass\; walk or pray in church.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-2-eveb9de8c-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:That Man Is You (Saturday Group) at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270102T071500
 DTEND;TZID=America/New_York:20270102T083000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Parish Life Center Room 15/17\, Our Lady of Lourdes\, Our Lady o
  f Lourdes\, Marysville\, OH
 DESCRIPTION:Season: Apostles of the New Springtime.\nSource: Our Lady of 
@@ -165,11 +153,11 @@ DESCRIPTION:Season: Apostles of the New Springtime.\nSource: Our Lady of
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-2-eve93d184-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:That Man Is You (Tuesday Group) at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Parish Life Center Room 15/17\, Our Lady of Lourdes\, Our Lady o
  f Lourdes\, Marysville\, OH
 DESCRIPTION:Season: Revelation of the Father.\nSource: Our Lady of Lourde
@@ -179,11 +167,11 @@ DESCRIPTION:Season: Revelation of the Father.\nSource: Our Lady of Lourde
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-2-fel826e7d-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Book Club at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270112T130000
 DTEND;TZID=America/New_York:20270112T143000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270401T045959Z
 LOCATION:Parish Life Center Room 16/18\, Our Lady of Lourdes\, Our Lady o
  f Lourdes\, Marysville\, OH
 DESCRIPTION:Next meeting Jan 12\; The Calamity Club.\nSource: Our Lady of
@@ -193,11 +181,11 @@ DESCRIPTION:Next meeting Jan 12\; The Calamity Club.\nSource: Our Lady of
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-2-felbd1035-20270127@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Senior Group Game Day at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270127T140000
 DTEND;TZID=America/New_York:20270127T160000
-RRULE:FREQ=MONTHLY;BYDAY=-1WE;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=-1WE;UNTIL=20270401T045959Z
 LOCATION:Parish Life Center Room 16/18\, Our Lady of Lourdes\, Our Lady o
  f Lourdes\, Marysville\, OH
 DESCRIPTION:Coffee\, water and lemonade provided\; bring a snack.\nSource
@@ -206,12 +194,12 @@ DESCRIPTION:Coffee\, water and lemonade provided\; bring a snack.\nSource
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-2-adoabb62c-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:COL-2-adoabb62c-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:First Friday Exposition and Adoration at Our Lady of Lourdes
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Marysville\, OH
 DESCRIPTION:Not held in January\; next Exposition Feb 5.\nNo time printed
  .\nSource: Our Lady of Lourdes family bulletin\, Dec 27\, 2026\, page 4.

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-19-eved3a392-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Cathedral Schola and St. Michael Handbell Choir Concert
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T160000
@@ -38,7 +38,7 @@ DESCRIPTION:Free admission\; donations to Catholic Charities Neighborhood
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-19-fel08dc6a-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Ladies Guild Meeting at Corpus Christi
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -49,25 +49,12 @@ DESCRIPTION:After 10:30 Mass.\nNo time printed.\nSource: Corpus Christi f
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-19-lit7e6377-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Corpus Christi
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Corpus Christi\, Corpus Christi\, Wheeling\, WV
-DESCRIPTION:Holy day Mass\; no Mass Thursday Dec 31.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: Corpus Christi family bulletin\, De
- c 27\, 2026\, page 2. https://corpuschristiwheeling.org/download/decembe
- r-25th-and-27th/?wpdmdl=2898&refresh=6b2d857355afc1798145395\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-19-con1e72f4-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Corpus Christi
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Corpus Christi\, Corpus Christi\, Wheeling\, WV
 DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: Corpus Christi family bulletin\, Jan 3\, 2027\, page 
@@ -77,11 +64,11 @@ DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-19-ado79b29d-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at Corpus Christi
 DTSTART;TZID=America/New_York:20270105T090000
 DTEND;TZID=America/New_York:20270105T093000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:Corpus Christi\, Corpus Christi\, Wheeling\, WV
 DESCRIPTION:Source: Corpus Christi family bulletin\, Jan 3\, 2027\, page 
  1. https://corpuschristiwheeling.org/download/january-3-2027/?wpdmdl=289
@@ -90,11 +77,11 @@ DESCRIPTION:Source: Corpus Christi family bulletin\, Jan 3\, 2027\, page
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-19-eve51d8b9-20270126@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Catholic in Recovery Meeting
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-RRULE:FREQ=MONTHLY;BYDAY=-1TU;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=-1TU;UNTIL=20270331
 LOCATION:Wheeling Area
 DESCRIPTION:Call 304-312-1595 for time and location.\nNo time printed.\nS
  ource: Corpus Christi family bulletin\, Jan 3\, 2027\, page 5. https://c
@@ -103,11 +90,11 @@ DESCRIPTION:Call 304-312-1595 for time and location.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-19-lit0172d5-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass at Corpus Christi
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270401T045959Z
 LOCATION:Corpus Christi\, Corpus Christi\, Wheeling\, WV
 DESCRIPTION:1st Sat only.\nEnd time not printed\, so it is set to 1 hour.
  \nSource: Corpus Christi family bulletin\, Jan 3\, 2027. https://corpusc

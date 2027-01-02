@@ -24,53 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-4-lit09aa6a-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. James of the Valley
-DTSTART;TZID=America/New_York:20270101T073000
-DTEND;TZID=America/New_York:20270101T083000
-LOCATION:St. James of the Valley\, 411 Springfield Pike\, Wyoming\, OH 45
- 215
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Queen of Apostles family bulletin\, Dec 27\, 2026\, page 6. h
- ttps://bulletins.discovermass.com/download.php?bulletin=fk4FJNqarI3sbeZH
- DBMeQnPAhLVJNLaEHsqrUHohfzhTDRBzUTP2rmLYx1KunqY%2FB6PdWZXVBcaunBngIjKamN
- 0yr%2Bv5CEDRLTM3gQygAuc%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:S-4-lit9d282b-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. James of the Valley
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:St. James of the Valley\, 411 Springfield Pike\, Wyoming\, OH 45
- 215
-DESCRIPTION:Holy day Mass\, English.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: Queen of Apostles family bulletin\, Dec 27\, 2026\,
-  page 6. https://bulletins.discovermass.com/download.php?bulletin=fk4FJN
- qarI3sbeZHDBMeQnPAhLVJNLaEHsqrUHohfzhTDRBzUTP2rmLYx1KunqY%2FB6PdWZXVBcau
- nBngIjKamN0yr%2Bv5CEDRLTM3gQygAuc%3D\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-4-lit174d19-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Ghanaian Mass at St. James of the Valley
-DTSTART;TZID=America/New_York:20270101T130000
-DTEND;TZID=America/New_York:20270101T140000
-LOCATION:St. James of the Valley\, 411 Springfield Pike\, Wyoming\, OH 45
- 215
-DESCRIPTION:Holy day Mass\, Ghanaian community.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: Queen of Apostles family bulletin\, Dec 
- 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
- etin=fk4FJNqarI3sbeZHDBMeQnPAhLVJNLaEHsqrUHohfzhTDRBzUTP2rmLYx1KunqY%2FB
- 6PdWZXVBcaunBngIjKamN0yr%2Bv5CEDRLTM3gQygAuc%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-4-eve4f6731-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Epiphany Home Blessing Materials
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -84,7 +39,7 @@ DESCRIPTION:Materials available at Masses\; take home to bless homes.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-fel50fd58-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA Luncheon
 DTSTART;TZID=America/New_York:20270110T121500
 DTEND;TZID=America/New_York:20270110T124500
@@ -97,7 +52,7 @@ DESCRIPTION:OCIA reconvenes\; light luncheon most Sundays.\nSource: Queen
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-eve354cbd-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Family Faith Formation
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -110,7 +65,7 @@ DESCRIPTION:Reconvenes January 10\, 2027.\nNo time printed.\nSource: Quee
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-deab50bc5-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Return Keep Christ in Christmas Signs
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -122,12 +77,12 @@ DESCRIPTION:Return signs to church by this Sunday.\nNo time printed.\nSou
  Bv5CEDRLTM3gQygAuc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-4-ado21685d-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:S-4-ado21685d-20270104@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. James of the Valley
-DTSTART;TZID=America/New_York:20270101T063000
-DTEND;TZID=America/New_York:20270101T073000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270104T063000
+DTEND;TZID=America/New_York:20270104T073000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270401T045959Z
 LOCATION:St. James of the Valley\, 411 Springfield Pike\, Wyoming\, OH 45
  215
 DESCRIPTION:Confessions after morning Mass.\nSource: Queen of Apostles fa
@@ -138,11 +93,11 @@ DESCRIPTION:Confessions after morning Mass.\nSource: Queen of Apostles fa
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-con2215c9-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration and Confession at St. James of the Valley
 DTSTART;TZID=America/New_York:20270104T163000
 DTEND;TZID=America/New_York:20270104T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:St. James of the Valley\, 411 Springfield Pike\, Wyoming\, OH 45
  215
 DESCRIPTION:Weekly adoration and confessions.\nSource: Queen of Apostles 
@@ -153,11 +108,11 @@ DESCRIPTION:Weekly adoration and confessions.\nSource: Queen of Apostles
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-eved7d2d4-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Rosary at St. James of the Valley
 DTSTART;TZID=America/New_York:20270106T074500
 DTEND;TZID=America/New_York:20270106T084500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:St. James of the Valley\, 411 Springfield Pike\, Wyoming\, OH 45
  215
 DESCRIPTION:Weekly Holy Rosary.\nEnd time not printed\, so it is set to 1

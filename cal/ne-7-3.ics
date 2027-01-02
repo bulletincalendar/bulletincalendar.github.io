@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-7-deaf2c01f-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Chuck Wagon Donation Drop-Off at Holy Angels
 DTSTART;TZID=America/New_York:20270108T071500
 DTEND;TZID=America/New_York:20270108T103000
@@ -38,11 +38,11 @@ DESCRIPTION:Donations for St. Vincent de Paul Shelter.\nSource: Bread of
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-conac8afa-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Holy Angels
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:Holy Angels\, 1322 Brown St\, Dayton\, OH 45409
 DESCRIPTION:Before 5:00 pm Mass.\nStart time worked out from the Mass tim
  e printed.\nSource: Bread of Life / Pan de Vida family bulletin\, Jan 3\
@@ -51,11 +51,11 @@ DESCRIPTION:Before 5:00 pm Mass.\nStart time worked out from the Mass tim
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eveebb4e6-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Rosary Before Mass at Holy Angels
 DTSTART;TZID=America/New_York:20270110T101500
 DTEND;TZID=America/New_York:20270110T111500
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270331T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270401T045959Z
 LOCATION:Holy Angels\, 1322 Brown St\, Dayton\, OH 45409
 DESCRIPTION:Knights of Columbus\; before 10:45 am Mass.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida fami

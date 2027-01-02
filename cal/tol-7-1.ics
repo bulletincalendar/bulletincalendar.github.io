@@ -25,23 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-7-litf0b271-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Epiphany of the Lord - St. Stephen c
- ampus
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
-  - St. Stephen campus\, Toledo\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Epiph
- any of the Lord family bulletin\, Dec 27\, 2026\, page 4. https://bullet
- ins.discovermass.com/download.php?bulletin=CrvgwspaJoXT2lF3k2pQ9swlK3W%2
- FBtI4fks%2B5RMfKY2G%2B9IyyAfxABcoP0faZYuP8dPPoQqLXXA3WKouB6lQlcMXtBTzB3V
- Ex%2B2MujQV848%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-7-lit81988c-20270110@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Mass (Spanish) at Epiphany of the Lord - St. Stephen campus
 DTSTART;TZID=America/New_York:20270110T140000
 DTEND;TZID=America/New_York:20270110T150000
@@ -55,12 +40,12 @@ DESCRIPTION:Begins Jan 10\, 2027\; Sundays.\nEnd time not printed\, so it
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-7-con45293f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:TOL-7-con45293f-20270107@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Epiphany of the Lord - St. Stephen campus
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T082000
-RRULE:FREQ=WEEKLY;BYDAY=TH,FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270107T080000
+DTEND;TZID=America/New_York:20270107T082000
+RRULE:FREQ=WEEKLY;BYDAY=TH,FR;UNTIL=20270401T045959Z
 LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
   - St. Stephen campus\, Toledo\, OH
 DESCRIPTION:Prior to Thursday and Friday morning Mass.\nSource: Epiphany 
@@ -71,11 +56,11 @@ DESCRIPTION:Prior to Thursday and Friday morning Mass.\nSource: Epiphany
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-con9026e8-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Epiphany of the Lord - St. Stephen campus
 DTSTART;TZID=America/New_York:20270103T083000
 DTEND;TZID=America/New_York:20270103T091500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270401T045959Z
 LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
   - St. Stephen campus\, Toledo\, OH
 DESCRIPTION:Prior to Sunday morning Mass.\nSource: Epiphany of the Lord f
@@ -85,13 +70,13 @@ DESCRIPTION:Prior to Sunday morning Mass.\nSource: Epiphany of the Lord f
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-7-adob540ef-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:TOL-7-adob540ef-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration on First Friday at Epiphany of the Lord - St. Stephen c
  ampus
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270330
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331
 LOCATION:Epiphany of the Lord - St. Stephen campus\, Epiphany of the Lord
   - St. Stephen campus\, Toledo\, OH
 DESCRIPTION:After 8:30 AM Mass\, 1 hour.\nNo time printed.\nSource: Epiph
@@ -102,11 +87,11 @@ DESCRIPTION:After 8:30 AM Mass\, 1 hour.\nNo time printed.\nSource: Epiph
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-7-fel160150-20270126@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Free Community Dinner for the Poor
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-RRULE:FREQ=MONTHLY;BYDAY=-1TU;UNTIL=20270330
+RRULE:FREQ=MONTHLY;BYDAY=-1TU;UNTIL=20270331
 LOCATION:Epiphany of the Lord Family of Parishes
 DESCRIPTION:Monthly\, last Tuesday.\nNo time printed.\nSource: Epiphany o
  f the Lord family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.d

@@ -24,64 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-4-lita0c4a6-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Incarnation
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 2. h
- ttps://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT
- %2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWs
- aGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-4-lit94748c-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Francis of Assisi
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Francis of Assisi\, 6245 Wilmington Pike\, Dayton\, OH 45459
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 2. h
- ttps://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT
- %2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWs
- aGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-4-lit5836ed-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at Incarnation
-DTSTART;TZID=America/New_York:20270101T120000
-DTEND;TZID=America/New_York:20270101T130000
-LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 2. h
- ttps://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT
- %2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWs
- aGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-4-litf8160e-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Francis of Assisi
-DTSTART;TZID=America/New_York:20270101T120000
-DTEND;TZID=America/New_York:20270101T130000
-LOCATION:St. Francis of Assisi\, 6245 Wilmington Pike\, Dayton\, OH 45459
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 2. h
- ttps://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT
- %2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWs
- aGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-4-fel7730cb-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Fellowship Sunday at Incarnation
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -95,7 +39,7 @@ DESCRIPTION:Breakfast snacks after morning Masses.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-conff69d2-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Incarnation
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T123000
@@ -109,7 +53,7 @@ DESCRIPTION:Tuesday confession time.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-conb5a0f9-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Incarnation
 DTSTART;TZID=America/New_York:20270106T123000
 DTEND;TZID=America/New_York:20270106T130000
@@ -123,7 +67,7 @@ DESCRIPTION:Wednesday confession time.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-con0d84a9-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T190000
@@ -137,7 +81,7 @@ DESCRIPTION:Wednesday confession time.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve77648d-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Hallow Eucharistic Novena
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -151,7 +95,7 @@ DESCRIPTION:Family-wide prayer challenge for Christ's peace.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-dea4c8cec-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T121500
@@ -164,7 +108,7 @@ DESCRIPTION:Copy-ready emails to bulletin@olldayton.org by noon.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve7ab6b6-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OLL Prayer Shawl Ministry at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270106T130000
 DTEND;TZID=America/New_York:20270106T143000
@@ -178,7 +122,7 @@ DESCRIPTION:Knitters and crocheters welcome\; yarn costs reimbursed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve03cc20-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Foundations: What Do Catholics Believe? at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -193,7 +137,7 @@ DESCRIPTION:10-week course\; $10 materials\; childcare available.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OLL Men's Retreat: Rebuild My Church
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -207,7 +151,7 @@ DESCRIPTION:Franciscan spirituality retreat\; commuter registration open.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-evee57bbd-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:GriefShare: Loss of a Spouse at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T120000
@@ -221,7 +165,7 @@ DESCRIPTION:$5 donation\; registration required.\nSource: Our Lady of Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve8bf8cb-20270109@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Young Adult Epiphany Ball
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T230000
@@ -234,7 +178,7 @@ DESCRIPTION:Dayton Catholic Young Adults\; tickets $20 online.\nSource: O
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve23e244-20270111@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Blood Drive at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270111T130000
 DTEND;TZID=America/New_York:20270111T190000
@@ -248,7 +192,7 @@ DESCRIPTION:Register at donorme.com with sponsor code 1379.\nSource: Our
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-evecd7e27-20270114@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:The Alpha Marriage Course
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
@@ -261,7 +205,7 @@ DESCRIPTION:7-week course\; $10 per couple.\nNo time printed.\nSource: Ou
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-lit0e6388-20270114@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Evening Worship in Community at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T200000
@@ -276,7 +220,7 @@ DESCRIPTION:Reflective\, spiritually focused\; no 8:30 am Mass that day.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve231c1d-20270115@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Pre-Summit Dinner with Catching Foxes Hosts
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T190000
@@ -290,7 +234,7 @@ DESCRIPTION:Dinner and live podcast episode with Q&A.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-evef6a371-20270116@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Evangelization & Leadership Summit
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -303,7 +247,7 @@ DESCRIPTION:Annual summit\; register at olldayton.org.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-fel1b5dc3-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Fellowship Sunday at St. Francis of Assisi
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -318,7 +262,7 @@ DESCRIPTION:Donuts and breakfast\; donations support seminarian fund.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-fel256461-20270117@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:New Parishioner Meet & Greet at St. Francis of Assisi
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -332,7 +276,7 @@ DESCRIPTION:Coffee and donuts after 11:30 am Mass.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-evefbeb02-20270120@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Called & Gifted
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
@@ -346,7 +290,7 @@ DESCRIPTION:Holy Spirit and gifts session\; $35 materials\; register onli
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve510c77-20270125@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OLL Book Club: The Calamity Club at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270125T190000
 DTEND;TZID=America/New_York:20270125T203000
@@ -360,7 +304,7 @@ DESCRIPTION:Book discussion\; contact Sharon Poppenhouse 937-694-8955.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve42b8fc-20270121@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Winter Open House at Incarnation
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -374,11 +318,11 @@ DESCRIPTION:Preschool through second grade\; pizza dinner.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-ado26a4bd-20270217@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270217T090000
 DTEND;TZID=America/New_York:20270217T210000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270401T045959Z
 LOCATION:Eucharistic Prayer Room\, St. Francis of Assisi\, 6245 Wilmingto
  n Pike\, Dayton\, OH 45459
 DESCRIPTION:Begins Feb 17\; at least two adorers per shift.\nSource: Our 
@@ -389,11 +333,11 @@ DESCRIPTION:Begins Feb 17\; at least two adorers per shift.\nSource: Our
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve095c3a-20270106@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Wild Goose Series on the Holy Spirit at St. Francis of Assisi
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270330
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270331
 LOCATION:St. Francis Campus\, St. Francis of Assisi\, 6245 Wilmington Pik
  e\, Dayton\, OH 45459
 DESCRIPTION:14-week Holy Spirit study with videos and small groups.\nNo t
@@ -405,11 +349,11 @@ DESCRIPTION:14-week Holy Spirit study with videos and small groups.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve61ae70-20270105@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:OCIA at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Francis Campus\, St. Francis of Assisi\, 6245 Wilmington Pik
  e\, Dayton\, OH 45459
 DESCRIPTION:Process for joining the Catholic faith.\nEnd time not printed
@@ -421,7 +365,7 @@ DESCRIPTION:Process for joining the Catholic faith.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eveb2c6f4-20270107@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Divorce Care & Support at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T203000
@@ -436,11 +380,11 @@ DESCRIPTION:Jan 7 to Apr 8\; contact Traci Oxley 937-212-8838.\nSource: O
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve4186ed-20270104@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Catholic in Recovery
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270401T045959Z
 LOCATION:St. Mary of the Assumption
 DESCRIPTION:Addiction support\; contact cirdayton@gmail.com.\nEnd time no
  t printed\, so it is set to 1 hour.\nSource: Our Lady of Light family bu
@@ -451,11 +395,11 @@ DESCRIPTION:Addiction support\; contact cirdayton@gmail.com.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-eve7932e5-20270112@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:GriefShare Grief Recovery Series at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T203000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270401T045959Z
 LOCATION:St. Clare Room\, St. Francis of Assisi\, 6245 Wilmington Pike\, 
  Dayton\, OH 45459
 DESCRIPTION:13 weeks starting Jan 12\; registration required.\nSource: Ou
@@ -466,7 +410,7 @@ DESCRIPTION:13 weeks starting Jan 12\; registration required.\nSource: Ou
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-con51ef83-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. Francis of Assisi
 DTSTART;TZID=America/New_York:20270102T151500
 DTEND;TZID=America/New_York:20270102T154500
@@ -482,7 +426,7 @@ DESCRIPTION:Saturday confession time.\nListed on this weekday in more tha
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-4-con928c46-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at Incarnation
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T093000

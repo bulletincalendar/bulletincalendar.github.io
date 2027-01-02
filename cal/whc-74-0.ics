@@ -24,37 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-74-lita4618a-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Sebastian
-DTSTART;TZID=America/New_York:20270101T103000
-DTEND;TZID=America/New_York:20270101T113000
-LOCATION:St. Sebastian\, St. Sebastian\, Kingwood\, WV
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Sebastian family bulletin\, Dec 20\, 2026\, page 2.
-  https://prestoncountycatholic.org/wp-content/uploads/sites/62/2026/12/C
- CPC-Bulletin-12-20-26.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-74-lit26224c-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mass (Check the Bulletin) at St. Sebastian
-DTSTART;TZID=America/New_York:20270101T083000
-DTEND;TZID=America/New_York:20270101T093000
-LOCATION:St. Sebastian\, St. Sebastian\, Kingwood\, WV
-DESCRIPTION:Not on the parish's New Year's list. Check the bulletin.\nEnd
-  time not printed\, so it is set to 1 hour.\nSource: St. Sebastian famil
- y bulletin\, Dec 20\, 2026\, page 2. https://prestoncountycatholic.org/w
- p-content/uploads/sites/62/2026/12/CCPC-Bulletin-12-20-26.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-74-ado7f3839-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:WHC-74-ado7f3839-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Holy Hour/Rosary/Confession at St. Sebastian
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T090000
+DTEND;TZID=America/New_York:20270108T100000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:St. Sebastian\, St. Sebastian\, Kingwood\, WV
 DESCRIPTION:Weekly holy hour\, rosary\, confession.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: St. Sebastian family bulletin\, Dec 
@@ -63,13 +38,13 @@ DESCRIPTION:Weekly holy hour\, rosary\, confession.\nEnd time not printed
  etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-74-lit05205f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:WHC-74-lit05205f-20270205@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:First Friday Devotion\, Consecration to the Sacred Heart of Jesus
   at St. Sebastian
-DTSTART;TZID=America/New_York:20270101T083000
-DTEND;TZID=America/New_York:20270101T093000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270205T083000
+DTEND;TZID=America/New_York:20270205T093000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270401T045959Z
 LOCATION:St. Sebastian\, St. Sebastian\, Kingwood\, WV
 DESCRIPTION:First Friday consecration to Sacred Heart.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: St. Sebastian family bulletin\, D

@@ -23,16 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:C-4-lit77545f-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. Ann
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Ann\, 646 Clinton Ave\, Hamilton\, OH 45015
-DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Immaculate Heart of Mary Advent and Christmas Schedule. http
- s://irp.cdn-website.com/b906314d/files/uploaded/advent-christmas-schedul
- e-handout+%281%29.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
 END:VCALENDAR

@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-110-lit373637-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
-SUMMARY:Mary\, Mother of God Mass at St. John Paul II
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:St. John Paul II\, St. John Paul II\, Sellersburg\, IN
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. John Paul II family bulletin\, Dec 27\, 2026\, p
- age 1. https://bulletins.discovermass.com/download.php?bulletin=LmvcjskK
- TxdeN6fDOsJ6ykYGp3XfsmPKhw%2F%2FnpXI%2Beiwc1A5h6r3OjhUr7EYu1GhIMF07TLKpC
- OwG0siSm8W0AHynjKkimkFDKEP9uvVjow%3D\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-110-eve1c85f0-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:St. Gianna Mtg at St. John Paul II
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -53,7 +39,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-110-felfc9f80-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Donut Sunday at St. John Paul II
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -66,7 +52,7 @@ DESCRIPTION:No time printed.\nSource: St. John Paul II family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-110-youfd8931-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:FaithLife Kids at St. John Paul II
 DTSTART;TZID=America/New_York:20270103T094500
 DTEND;TZID=America/New_York:20270103T104500
@@ -79,7 +65,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-110-adoe43bb4-20270103@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Adoration\, Visit of the Magi at St. John Paul II
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T220000
@@ -94,7 +80,7 @@ DESCRIPTION:Before Blessed Sacrament and Creche.\nStart time worked out f
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-110-deafb0182-20270108@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knight Out Sponsorship Commitment Deadline
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -107,7 +93,7 @@ DESCRIPTION:Commit by Jan 8 for full recognition.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-110-dea352642-20270211@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Knight Out Auction Items and Bottles Due
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
@@ -120,11 +106,11 @@ DESCRIPTION:Items and bottles due to school office.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-110-con91d801-20270102@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. John Paul II
 DTSTART;TZID=America/New_York:20270102T154500
 DTEND;TZID=America/New_York:20270102T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270401T045959Z
 LOCATION:St. John Paul II\, St. John Paul II\, Sellersburg\, IN
 DESCRIPTION:Listed in this week's schedule.\nEnd time not printed\, so it
   is set to 30 minutes.\nSource: St. John Paul II family bulletin\, Dec 2
@@ -134,12 +120,12 @@ DESCRIPTION:Listed in this week's schedule.\nEnd time not printed\, so it
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-110-con4d0dc7-20270101@bulletin-to-calendar
-DTSTAMP:20270101T093541Z
+UID:IND-110-con4d0dc7-20270108@bulletin-to-calendar
+DTSTAMP:20270102T134521Z
 SUMMARY:Confession at St. John Paul II
-DTSTART;TZID=America/New_York:20270101T111500
-DTEND;TZID=America/New_York:20270101T114500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T045959Z
+DTSTART;TZID=America/New_York:20270108T111500
+DTEND;TZID=America/New_York:20270108T114500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270401T045959Z
 LOCATION:St. John Paul II\, St. John Paul II\, Sellersburg\, IN
 DESCRIPTION:Regular Friday confessions.\nSource: St. John Paul II family 
  bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/do
